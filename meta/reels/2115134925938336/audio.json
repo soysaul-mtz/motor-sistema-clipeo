@@ -1,0 +1,1583 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,580"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1580
+			},
+			"text": " Que no me hacía feliz tener muchas mujeres."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,440",
+				"to": "00:00:04,440"
+			},
+			"offsets": {
+				"from": 2440,
+				"to": 4440
+			},
+			"text": " Pues el que dice que no es la felicidad tener muchas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,440",
+				"to": "00:00:08,060"
+			},
+			"offsets": {
+				"from": 4440,
+				"to": 8060
+			},
+			"text": " mujeres es porque nunca lo ha vivido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,840",
+				"to": "00:00:12,160"
+			},
+			"offsets": {
+				"from": 8840,
+				"to": 12160
+			},
+			"text": " Pero es una felicidad efímera, es una felicidad vano."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,200",
+				"to": "00:00:13,640"
+			},
+			"offsets": {
+				"from": 12200,
+				"to": 13640
+			},
+			"text": " Yo te hablo desde mi experiencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,420",
+				"to": "00:00:17,460"
+			},
+			"offsets": {
+				"from": 14420,
+				"to": 17460
+			},
+			"text": " A ver, ponte a pensar en mi historia de vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,380",
+				"to": "00:00:21,400"
+			},
+			"offsets": {
+				"from": 18380,
+				"to": 21400
+			},
+			"text": " Yo no tuve un ejemplo, yo no me quería casar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,480",
+				"to": "00:00:22,420"
+			},
+			"offsets": {
+				"from": 21480,
+				"to": 22420
+			},
+			"text": " De hecho, esto es una historia real."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,420",
+				"to": "00:00:24,650"
+			},
+			"offsets": {
+				"from": 22420,
+				"to": 24650
+			},
+			"text": " Cuando yo conocí a mi esposa, Ana, que es la mamá de mis"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,650",
+				"to": "00:00:27,720"
+			},
+			"offsets": {
+				"from": 24650,
+				"to": 27720
+			},
+			"text": " dos hijas, yo nunca se la canté."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,160",
+				"to": "00:00:31,080"
+			},
+			"offsets": {
+				"from": 28160,
+				"to": 31080
+			},
+			"text": " Yo nunca le dije, ¿quieres ser mi novia? Jamás."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,800",
+				"to": "00:00:33,540"
+			},
+			"offsets": {
+				"from": 31800,
+				"to": 33540
+			},
+			"text": " Fue en un sillón, lo recuerdo muy bien esta escena."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,640",
+				"to": "00:00:35,160"
+			},
+			"offsets": {
+				"from": 33640,
+				"to": 35160
+			},
+			"text": " Estábamos en un sillón, yo estaba acostado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,680",
+				"to": "00:00:37,510"
+			},
+			"offsets": {
+				"from": 35680,
+				"to": 37510
+			},
+			"text": " Ella me dio un beso y me dijo, pues te tengo una noticia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,510",
+				"to": "00:00:38,620"
+			},
+			"offsets": {
+				"from": 37510,
+				"to": 38620
+			},
+			"text": " una buena y una mala."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,720",
+				"to": "00:00:39,100"
+			},
+			"offsets": {
+				"from": 38720,
+				"to": 39100
+			},
+			"text": " ¿Cuál quieres?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,560",
+				"to": "00:00:40,740"
+			},
+			"offsets": {
+				"from": 39560,
+				"to": 40740
+			},
+			"text": " La buena es que te quiero mucho."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,180",
+				"to": "00:00:43,400"
+			},
+			"offsets": {
+				"from": 41180,
+				"to": 43400
+			},
+			"text": " Y la mala es que mi familia piensa que tú y yo somos novios."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,980",
+				"to": "00:00:45,480"
+			},
+			"offsets": {
+				"from": 43980,
+				"to": 45480
+			},
+			"text": " Ah, pues somos novios."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,840",
+				"to": "00:00:46,240"
+			},
+			"offsets": {
+				"from": 45840,
+				"to": 46240
+			},
+			"text": " Así fue."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,760",
+				"to": "00:00:49,500"
+			},
+			"offsets": {
+				"from": 46760,
+				"to": 49500
+			},
+			"text": " Así de imperfecta y de perfecta ha sido nuestra relación."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,320",
+				"to": "00:00:51,660"
+			},
+			"offsets": {
+				"from": 50320,
+				"to": 51660
+			},
+			"text": " Y te explico lo siguiente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,880",
+				"to": "00:00:55,560"
+			},
+			"offsets": {
+				"from": 52880,
+				"to": 55560
+			},
+			"text": " En mi historia de vida, mi mamá tuvo tres parejas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,340",
+				"to": "00:00:57,620"
+			},
+			"offsets": {
+				"from": 56340,
+				"to": 57620
+			},
+			"text": " Y con cada uno tuvo un hijo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,160",
+				"to": "00:00:59,600"
+			},
+			"offsets": {
+				"from": 58160,
+				"to": 59600
+			},
+			"text": " Mi mamá no se supo cuidar muy bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,740",
+				"to": "00:01:00,780"
+			},
+			"offsets": {
+				"from": 59740,
+				"to": 60780
+			},
+			"text": " Mi mamá cometió sus errores."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,260",
+				"to": "00:01:05,000"
+			},
+			"offsets": {
+				"from": 61260,
+				"to": 65000
+			},
+			"text": " Yo no tengo, yo no crezco con el perfil de un matrimonio."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,380",
+				"to": "00:01:08,600"
+			},
+			"offsets": {
+				"from": 65380,
+				"to": 68600
+			},
+			"text": " Papá, mamá, hijos, qué bonito en el hogar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,020",
+				"to": "00:01:11,640"
+			},
+			"offsets": {
+				"from": 69020,
+				"to": 71640
+			},
+			"text": " Nosotros nunca, nunca nos leyeron un cuento."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,080",
+				"to": "00:01:14,040"
+			},
+			"offsets": {
+				"from": 72080,
+				"to": 74040
+			},
+			"text": " Nosotros, yo nunca vi la pareja."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,120",
+				"to": "00:01:16,560"
+			},
+			"offsets": {
+				"from": 74120,
+				"to": 76560
+			},
+			"text": " Yo vi a mi mamá las pocas veces que la veía, porque tenía"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,560",
+				"to": "00:01:18,260"
+			},
+			"offsets": {
+				"from": 76560,
+				"to": 78260
+			},
+			"text": " mucho coraje con ella, llorar por un cabrón."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,800",
+				"to": "00:01:21,260"
+			},
+			"offsets": {
+				"from": 78800,
+				"to": 81260
+			},
+			"text": " Este es el bueno y este cabrón ya no estaba."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,460",
+				"to": "00:01:23,140"
+			},
+			"offsets": {
+				"from": 81460,
+				"to": 83140
+			},
+			"text": " Entonces, yo crezco con eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,280",
+				"to": "00:01:24,300"
+			},
+			"offsets": {
+				"from": 83280,
+				"to": 84300
+			},
+			"text": " No es una justificación."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,940",
+				"to": "00:01:29,960"
+			},
+			"offsets": {
+				"from": 84940,
+				"to": 89960
+			},
+			"text": " Pero mi concepto de relación, de pareja, no era como muy"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,960",
+				"to": "00:01:31,240"
+			},
+			"offsets": {
+				"from": 89960,
+				"to": 91240
+			},
+			"text": " estable."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,840",
+				"to": "00:01:36,470"
+			},
+			"offsets": {
+				"from": 91840,
+				"to": 96470
+			},
+			"text": " Entonces, cuando yo me vengo a Guadalajara y empiezo a ganar"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,470",
+				"to": "00:01:40,010"
+			},
+			"offsets": {
+				"from": 96470,
+				"to": 100010
+			},
+			"text": " dinero y me empiezan a gustar, pues empiezo a tener pegue"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,010",
+				"to": "00:01:42,520"
+			},
+			"offsets": {
+				"from": 100010,
+				"to": 102520
+			},
+			"text": " con una chava y pues esta muchacha está muy bonita."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,000",
+				"to": "00:01:46,050"
+			},
+			"offsets": {
+				"from": 103000,
+				"to": 106050
+			},
+			"text": " Para mí fue muy fácil decir, pues ando con ella y esta me"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,050",
+				"to": "00:01:48,200"
+			},
+			"offsets": {
+				"from": 106050,
+				"to": 108200
+			},
+			"text": " pela, pues también ando con ella."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,680",
+				"to": "00:01:50,020"
+			},
+			"offsets": {
+				"from": 108680,
+				"to": 110020
+			},
+			"text": " Y esta me pela, pues también ando con ella."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,080",
+				"to": "00:01:50,820"
+			},
+			"offsets": {
+				"from": 110080,
+				"to": 110820
+			},
+			"text": " Pues cuál es el problema."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,080",
+				"to": "00:01:55,440"
+			},
+			"offsets": {
+				"from": 112080,
+				"to": 115440
+			},
+			"text": " Y en ese momento de mi vida yo era una persona muy soberbia."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,580",
+				"to": "00:01:57,440"
+			},
+			"offsets": {
+				"from": 115580,
+				"to": 117440
+			},
+			"text": " Era una persona muy..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,440",
+				"to": "00:01:58,420"
+			},
+			"offsets": {
+				"from": 117440,
+				"to": 118420
+			},
+			"text": " Fíjate lo que decía yo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,640",
+				"to": "00:01:59,700"
+			},
+			"offsets": {
+				"from": 118640,
+				"to": 119700
+			},
+			"text": " Me recuerdo muy bien en el despacho."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,780",
+				"to": "00:02:02,600"
+			},
+			"offsets": {
+				"from": 119780,
+				"to": 122600
+			},
+			"text": " Le decía al que era mi socio, el famosísimo Toñeiro."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,180",
+				"to": "00:02:04,660"
+			},
+			"offsets": {
+				"from": 123180,
+				"to": 124660
+			},
+			"text": " Le decía, güey, mira, es que está bien feliz."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,780",
+				"to": "00:02:07,760"
+			},
+			"offsets": {
+				"from": 124780,
+				"to": 127760
+			},
+			"text": " Me dice, cabrón, es que tú eres un sinicaso, me dice."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,320",
+				"to": "00:02:12,290"
+			},
+			"offsets": {
+				"from": 128320,
+				"to": 132290
+			},
+			"text": " O sea, ¿cómo es posible que tengas varias novias y a todas"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,290",
+				"to": "00:02:14,500"
+			},
+			"offsets": {
+				"from": 132290,
+				"to": 134500
+			},
+			"text": " les das el título de novias?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,500",
+				"to": "00:02:16,160"
+			},
+			"offsets": {
+				"from": 134500,
+				"to": 136160
+			},
+			"text": " Yo sé que tiene de malo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,300",
+				"to": "00:02:17,120"
+			},
+			"offsets": {
+				"from": 136300,
+				"to": 137120
+			},
+			"text": " No pasa nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,240",
+				"to": "00:02:18,920"
+			},
+			"offsets": {
+				"from": 137240,
+				"to": 138920
+			},
+			"text": " Yo lo veía normal, que es lo peor del asunto."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,480",
+				"to": "00:02:22,760"
+			},
+			"offsets": {
+				"from": 139480,
+				"to": 142760
+			},
+			"text": " Un día, Mayra se va a acordar, yo creo que de las veces que"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,760",
+				"to": "00:02:25,920"
+			},
+			"offsets": {
+				"from": 142760,
+				"to": 145920
+			},
+			"text": " más la regañé, miraba yo a Mayra y la miraba con coraje,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,500",
+				"to": "00:02:28,120"
+			},
+			"offsets": {
+				"from": 146500,
+				"to": 148120
+			},
+			"text": " porque se equivocó de nombre."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,120",
+				"to": "00:02:32,350"
+			},
+			"offsets": {
+				"from": 149120,
+				"to": 152350
+			},
+			"text": " La invité una a comer a la casa y ella en lugar de decirle,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,350",
+				"to": "00:02:33,740"
+			},
+			"offsets": {
+				"from": 152350,
+				"to": 153740
+			},
+			"text": " vamos a decirle,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,740",
+				"to": "00:02:36,680"
+			},
+			"offsets": {
+				"from": 153740,
+				"to": 156680
+			},
+			"text": " Perla le dijo, ¿cómo estás Margarita?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,820",
+				"to": "00:02:39,580"
+			},
+			"offsets": {
+				"from": 156820,
+				"to": 159580
+			},
+			"text": " Y Perla así con la, pero que estaba, era una niña."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,640",
+				"to": "00:02:42,660"
+			},
+			"offsets": {
+				"from": 160640,
+				"to": 162660
+			},
+			"text": " Y me pegué una encabronada con ella porque me tumbó el"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,660",
+				"to": "00:02:43,560"
+			},
+			"offsets": {
+				"from": 162660,
+				"to": 163560
+			},
+			"text": " changarro."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,040",
+				"to": "00:02:47,150"
+			},
+			"offsets": {
+				"from": 164040,
+				"to": 167150
+			},
+			"text": " Pero, pero no, la verdad es que en ese momento no sentía"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,150",
+				"to": "00:02:49,680"
+			},
+			"offsets": {
+				"from": 167150,
+				"to": 169680
+			},
+			"text": " culpa, no sentía remordimiento."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,780",
+				"to": "00:02:52,480"
+			},
+			"offsets": {
+				"from": 169780,
+				"to": 172480
+			},
+			"text": " Mi respuesta era, ¿qué es lo peor que puede pasar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,000",
+				"to": "00:02:58,020"
+			},
+			"offsets": {
+				"from": 173000,
+				"to": 178020
+			},
+			"text": " Si se dan cuenta, me van a terminar, me voy a poner una peda"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,020",
+				"to": "00:02:59,540"
+			},
+			"offsets": {
+				"from": 178020,
+				"to": 179540
+			},
+			"text": " de seis meses,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,540",
+				"to": "00:03:03,420"
+			},
+			"offsets": {
+				"from": 179540,
+				"to": 183420
+			},
+			"text": " voy a llorar con las canciones de tragos, de amargo, licor."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:03,740",
+				"to": "00:03:06,240"
+			},
+			"offsets": {
+				"from": 183740,
+				"to": 186240
+			},
+			"text": " Me sirve para ponerme un pedonón y voy a llorar, le voy a"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,240",
+				"to": "00:03:08,000"
+			},
+			"offsets": {
+				"from": 186240,
+				"to": 188000
+			},
+			"text": " hacer al tango un rato y luego me busco otra."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:08,300",
+				"to": "00:03:10,620"
+			},
+			"offsets": {
+				"from": 188300,
+				"to": 190620
+			},
+			"text": " Porque soy joven y porque tengo dinero y porque tengo infraestructura."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,720",
+				"to": "00:03:11,360"
+			},
+			"offsets": {
+				"from": 190720,
+				"to": 191360
+			},
+			"text": " Esa era mi respuesta."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:11,780",
+				"to": "00:03:14,240"
+			},
+			"offsets": {
+				"from": 191780,
+				"to": 194240
+			},
+			"text": " Y me la creí, me convencí de que eso era lo bueno."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:14,800",
+				"to": "00:03:15,580"
+			},
+			"offsets": {
+				"from": 194800,
+				"to": 195580
+			},
+			"text": " Y dije, dale candela."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,860",
+				"to": "00:03:20,980"
+			},
+			"offsets": {
+				"from": 196860,
+				"to": 200980
+			},
+			"text": " Mi primer casa que yo construí, la diseñé para hacer un fiesto."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:21,080",
+				"to": "00:03:22,240"
+			},
+			"offsets": {
+				"from": 201080,
+				"to": 202240
+			},
+			"text": " No, no, yo no me quería casar."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:22,460",
+				"to": "00:03:24,460"
+			},
+			"offsets": {
+				"from": 202460,
+				"to": 204460
+			},
+			"text": " No me quería casar que tú entrabas a la casa."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:24,800",
+				"to": "00:03:26,620"
+			},
+			"offsets": {
+				"from": 204800,
+				"to": 206620
+			},
+			"text": " Te acordarás yo que tú la conociste y enfrente había un muro"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:26,620",
+				"to": "00:03:27,120"
+			},
+			"offsets": {
+				"from": 206620,
+				"to": 207120
+			},
+			"text": " llorón."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:28,040",
+				"to": "00:03:29,940"
+			},
+			"offsets": {
+				"from": 208040,
+				"to": 209940
+			},
+			"text": " Ese muro llorón es tan peligroso para los niños."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:30,560",
+				"to": "00:03:32,200"
+			},
+			"offsets": {
+				"from": 210560,
+				"to": 212200
+			},
+			"text": " Yo no tenía niños, es el muro llorón."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:32,460",
+				"to": "00:03:34,930"
+			},
+			"offsets": {
+				"from": 212460,
+				"to": 214930
+			},
+			"text": " A todas las luces les puse daimer porque yo me imaginaba"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:34,930",
+				"to": "00:03:37,080"
+			},
+			"offsets": {
+				"from": 214930,
+				"to": 217080
+			},
+			"text": " que iba a hacer consultas todos los sábados con morritas."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:37,500",
+				"to": "00:03:40,280"
+			},
+			"offsets": {
+				"from": 217500,
+				"to": 220280
+			},
+			"text": " Voy a poner el daimer, voy a poner la musiquita, destapa el"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:40,280",
+				"to": "00:03:40,920"
+			},
+			"offsets": {
+				"from": 220280,
+				"to": 220920
+			},
+			"text": " champán."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:41,440",
+				"to": "00:03:43,940"
+			},
+			"offsets": {
+				"from": 221440,
+				"to": 223940
+			},
+			"text": " Mandé poner una ventana donde no debería haber ventana en"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,940",
+				"to": "00:03:45,120"
+			},
+			"offsets": {
+				"from": 223940,
+				"to": 225120
+			},
+			"text": " el comedor porque decía,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:45,220",
+				"to": "00:03:47,290"
+			},
+			"offsets": {
+				"from": 225220,
+				"to": 227290
+			},
+			"text": " pues iba a pasar la carne asada para los torneos de pócar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:47,290",
+				"to": "00:03:48,160"
+			},
+			"offsets": {
+				"from": 227290,
+				"to": 228160
+			},
+			"text": " para el desmadre."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:48,700",
+				"to": "00:03:50,200"
+			},
+			"offsets": {
+				"from": 228700,
+				"to": 230200
+			},
+			"text": " En mi mente nunca estuvo casarme."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:50,540",
+				"to": "00:03:51,520"
+			},
+			"offsets": {
+				"from": 230540,
+				"to": 231520
+			},
+			"text": " Nunca quise casarme."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:51,680",
+				"to": "00:03:54,060"
+			},
+			"offsets": {
+				"from": 231680,
+				"to": 234060
+			},
+			"text": " Nunca lo..."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:54,060",
+				"to": "00:03:55,120"
+			},
+			"offsets": {
+				"from": 234060,
+				"to": 235120
+			},
+			"text": " Pero pues me enamoré."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:56,300",
+				"to": "00:03:57,920"
+			},
+			"offsets": {
+				"from": 236300,
+				"to": 237920
+			},
+			"text": " Yo creo que..."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:57,920",
+				"to": "00:04:01,360"
+			},
+			"offsets": {
+				"from": 237920,
+				"to": 241360
+			},
+			"text": " Yo creo que una mujer no cambia un hombre."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:02,840",
+				"to": "00:04:05,680"
+			},
+			"offsets": {
+				"from": 242840,
+				"to": 245680
+			},
+			"text": " Yo creo que un hombre decide cambiar"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:05,680",
+				"to": "00:04:12,040"
+			},
+			"offsets": {
+				"from": 245680,
+				"to": 252040
+			},
+			"text": " cuando conoce a la persona correcta en el tiempo correcto."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:12,560",
+				"to": "00:04:13,760"
+			},
+			"offsets": {
+				"from": 252560,
+				"to": 253760
+			},
+			"text": " Para mí ese ha sido todo el tema."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:14,400",
+				"to": "00:04:16,120"
+			},
+			"offsets": {
+				"from": 254400,
+				"to": 256120
+			},
+			"text": " A mí, Ana, mucha gente me echaba carrilla."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:16,500",
+				"to": "00:04:20,060"
+			},
+			"offsets": {
+				"from": 256500,
+				"to": 260060
+			},
+			"text": " Yo dejé de tomar, yo dejé de fumar, yo dejé de andar de cabrón,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:20,060",
+				"to": "00:04:21,280"
+			},
+			"offsets": {
+				"from": 260060,
+				"to": 261280
+			},
+			"text": " así de pum, ya no más."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:21,860",
+				"to": "00:04:23,260"
+			},
+			"offsets": {
+				"from": 261860,
+				"to": 263260
+			},
+			"text": " Mi esposa sabe con quién se casó."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:23,620",
+				"to": "00:04:25,580"
+			},
+			"offsets": {
+				"from": 263620,
+				"to": 265580
+			},
+			"text": " Mi esposa sabía que cuando éramos novios yo era bagazo."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:26,260",
+				"to": "00:04:28,100"
+			},
+			"offsets": {
+				"from": 266260,
+				"to": 268100
+			},
+			"text": " De hecho me torció en una y me torció gacho."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:28,880",
+				"to": "00:04:31,400"
+			},
+			"offsets": {
+				"from": 268880,
+				"to": 271400
+			},
+			"text": " Tuve una de las pláticas más fuertes que tuvimos ella y yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:31,400",
+				"to": "00:04:31,720"
+			},
+			"offsets": {
+				"from": 271400,
+				"to": 271720
+			},
+			"text": " y me dijo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:31,800",
+				"to": "00:04:34,060"
+			},
+			"offsets": {
+				"from": 271800,
+				"to": 274060
+			},
+			"text": " mira, nada más quiero que me digas la verdad."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:34,940",
+				"to": "00:04:37,440"
+			},
+			"offsets": {
+				"from": 274940,
+				"to": 277440
+			},
+			"text": " Mi esposa ha sido una mujer muy inteligente, pero ella no"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:37,440",
+				"to": "00:04:38,300"
+			},
+			"offsets": {
+				"from": 277440,
+				"to": 278300
+			},
+			"text": " me cambió."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:38,300",
+				"to": "00:04:41,060"
+			},
+			"offsets": {
+				"from": 278300,
+				"to": 281060
+			},
+			"text": " Ella nunca me dijo, deja de tomar, deja de fumar, enfócate,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:41,060",
+				"to": "00:04:41,520"
+			},
+			"offsets": {
+				"from": 281060,
+				"to": 281520
+			},
+			"text": " ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:41,820",
+				"to": "00:04:44,200"
+			},
+			"offsets": {
+				"from": 281820,
+				"to": 284200
+			},
+			"text": " Lo hice yo porque me di cuenta de algo."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:45,280",
+				"to": "00:04:52,500"
+			},
+			"offsets": {
+				"from": 285280,
+				"to": 292500
+			},
+			"text": " Descubrí que yo sí quería tener lo que nunca había tenido"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:52,500",
+				"to": "00:04:54,080"
+			},
+			"offsets": {
+				"from": 292500,
+				"to": 294080
+			},
+			"text": " una familia."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:55,080",
+				"to": "00:04:58,880"
+			},
+			"offsets": {
+				"from": 295080,
+				"to": 298880
+			},
+			"text": " Y para tener una familia, creo que un elemento importante"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:58,880",
+				"to": "00:05:00,440"
+			},
+			"offsets": {
+				"from": 298880,
+				"to": 300440
+			},
+			"text": " debe ser la lealtad."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:00,440",
+				"to": "00:05:03,880"
+			},
+			"offsets": {
+				"from": 300440,
+				"to": 303880
+			},
+			"text": " Creo que un elemento importante debe ser la relación de"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:03,880",
+				"to": "00:05:04,600"
+			},
+			"offsets": {
+				"from": 303880,
+				"to": 304600
+			},
+			"text": " pareja."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:04,840",
+				"to": "00:05:07,800"
+			},
+			"offsets": {
+				"from": 304840,
+				"to": 307800
+			},
+			"text": " Creo que un elemento importante es estar con una persona."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:08,520",
+				"to": "00:05:11,180"
+			},
+			"offsets": {
+				"from": 308520,
+				"to": 311180
+			},
+			"text": " Es que sea tu amiga, es que sea tu cómplice, es que haga"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:11,180",
+				"to": "00:05:12,440"
+			},
+			"offsets": {
+				"from": 311180,
+				"to": 312440
+			},
+			"text": " esto que dice mi camisa."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:12,540",
+				"to": "00:05:13,520"
+			},
+			"offsets": {
+				"from": 312540,
+				"to": 313520
+			},
+			"text": " Uno más uno es igual a tres."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:14,240",
+				"to": "00:05:15,100"
+			},
+			"offsets": {
+				"from": 314240,
+				"to": 315100
+			},
+			"text": " Nadie me lo enseñó."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:15,920",
+				"to": "00:05:19,210"
+			},
+			"offsets": {
+				"from": 315920,
+				"to": 319210
+			},
+			"text": " Dice el dicho, nadie da lo que no tiene, yo lo cambio por"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:19,210",
+				"to": "00:05:22,760"
+			},
+			"offsets": {
+				"from": 319210,
+				"to": 322760
+			},
+			"text": " tú siempre, siempre, siempre vas a poder dar lo que no te dieron"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:22,760",
+				"to": "00:05:23,280"
+			},
+			"offsets": {
+				"from": 322760,
+				"to": 323280
+			},
+			"text": " a ti."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:23,800",
+				"to": "00:05:25,120"
+			},
+			"offsets": {
+				"from": 323800,
+				"to": 325120
+			},
+			"text": " Entonces yo lo pasé al opuesto."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:25,860",
+				"to": "00:05:29,200"
+			},
+			"offsets": {
+				"from": 325860,
+				"to": 329200
+			},
+			"text": " Dije, yo no me quiero acabar mi lana, pisteando, en desmadres,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:29,200",
+				"to": "00:05:30,060"
+			},
+			"offsets": {
+				"from": 329200,
+				"to": 330060
+			},
+			"text": " fumando."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:30,620",
+				"to": "00:05:33,730"
+			},
+			"offsets": {
+				"from": 330620,
+				"to": 333730
+			},
+			"text": " Entonces dije, con ella me quiero casar, esta me gusta para"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:33,730",
+				"to": "00:05:37,300"
+			},
+			"offsets": {
+				"from": 333730,
+				"to": 337300
+			},
+			"text": " mí, la parte de los hombres, no me va a entender esto, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:37,800",
+				"to": "00:05:40,290"
+			},
+			"offsets": {
+				"from": 337800,
+				"to": 340290
+			},
+			"text": " Sobre todo cuando eres consciente, cuando estás con esa"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:40,290",
+				"to": "00:05:42,280"
+			},
+			"offsets": {
+				"from": 340290,
+				"to": 342280
+			},
+			"text": " persona y la besas y la abrazas y estás acá,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:42,360",
+				"to": "00:05:45,500"
+			},
+			"offsets": {
+				"from": 342360,
+				"to": 345500
+			},
+			"text": " dicen los jóvenes en El Delicioso, dices, con esta me"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:45,500",
+				"to": "00:05:46,560"
+			},
+			"offsets": {
+				"from": 345500,
+				"to": 346560
+			},
+			"text": " quiero quedar."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:46,560",
+				"to": "00:05:50,720"
+			},
+			"offsets": {
+				"from": 346560,
+				"to": 350720
+			},
+			"text": " Si tú sientes este sentimiento y dices, aquí es, aquí es"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:50,720",
+				"to": "00:05:52,700"
+			},
+			"offsets": {
+				"from": 350720,
+				"to": 352700
+			},
+			"text": " papá, y ahí te quedas."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:53,160",
+				"to": "00:05:55,300"
+			},
+			"offsets": {
+				"from": 353160,
+				"to": 355300
+			},
+			"text": " Así fue, así fue, así fue."
+		}
+	]
+}

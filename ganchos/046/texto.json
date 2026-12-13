@@ -1,0 +1,37 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 2.0,
+  "texto": "Mi hijo me había pedido unos tenis de mil dólares."
+ },
+ {
+  "ini": 2.0,
+  "fin": 2.5,
+  "texto": "Sí."
+ },
+ {
+  "ini": 2.5,
+  "fin": 6.0,
+  "texto": "Y yo antes, la Margarita de antes que tenía muchos techos mentales le hubiera dicho,"
+ },
+ {
+  "ini": 6.0,
+  "fin": 9.0,
+  "texto": "¿estás loco? ¿Cómo se te ocurre que unos tenis de mil dólares?"
+ },
+ {
+  "ini": 9.0,
+  "fin": 11.0,
+  "texto": "Sí vi que se te hizo muy viral ese video."
+ },
+ {
+  "ini": 11.0,
+  "fin": 12.0,
+  "texto": "¿Viste? Ok."
+ },
+ {
+  "ini": 12.0,
+  "fin": 15.0,
+  "texto": "Hoy en día, entonces, ¿sabes? Yo le pregunté, le dije..."
+ }
+]

@@ -1,0 +1,1165 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,220"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2220
+			},
+			"text": " No necesitamos más mentores, estamos muy mentorizadas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,720",
+				"to": "00:00:04,060"
+			},
+			"offsets": {
+				"from": 2720,
+				"to": 4060
+			},
+			"text": " Estudiamos mucho y sabemos mucho."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,700",
+				"to": "00:00:06,990"
+			},
+			"offsets": {
+				"from": 4700,
+				"to": 6990
+			},
+			"text": " Lo que necesitamos son sponsors, gente que te abra la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,990",
+				"to": "00:00:07,640"
+			},
+			"offsets": {
+				"from": 6990,
+				"to": 7640
+			},
+			"text": " puerta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,800",
+				"to": "00:00:09,940"
+			},
+			"offsets": {
+				"from": 7800,
+				"to": 9940
+			},
+			"text": " Durante muchos años fuiste la única mujer en la sala."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,880",
+				"to": "00:00:11,500"
+			},
+			"offsets": {
+				"from": 10880,
+				"to": 11500
+			},
+			"text": " ¿Cómo es eso?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,480",
+				"to": "00:00:15,340"
+			},
+			"offsets": {
+				"from": 12480,
+				"to": 15340
+			},
+			"text": " Mira, pues al principio no me daba ni cuenta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,200",
+				"to": "00:00:17,880"
+			},
+			"offsets": {
+				"from": 16200,
+				"to": 17880
+			},
+			"text": " Al principio yo estaba tan contenta de estar allí"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,880",
+				"to": "00:00:21,080"
+			},
+			"offsets": {
+				"from": 17880,
+				"to": 21080
+			},
+			"text": " que ni me daba cuenta de que era la única mujer."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,700",
+				"to": "00:00:24,540"
+			},
+			"offsets": {
+				"from": 21700,
+				"to": 24540
+			},
+			"text": " No lo registraba, no me daba cuenta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,380",
+				"to": "00:00:27,500"
+			},
+			"offsets": {
+				"from": 25380,
+				"to": 27500
+			},
+			"text": " Más que nada intentas adaptarte."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,500",
+				"to": "00:00:31,040"
+			},
+			"offsets": {
+				"from": 27500,
+				"to": 31040
+			},
+			"text": " Por ejemplo, cuando llegas y es un mundo tan diferente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,040",
+				"to": "00:00:34,260"
+			},
+			"offsets": {
+				"from": 31040,
+				"to": 34260
+			},
+			"text": " como cuando llegas a Silicon Valley y salía de España"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,260",
+				"to": "00:00:39,120"
+			},
+			"offsets": {
+				"from": 34260,
+				"to": 39120
+			},
+			"text": " que para mí lo más importante era integrarme."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,140",
+				"to": "00:00:43,270"
+			},
+			"offsets": {
+				"from": 40140,
+				"to": 43270
+			},
+			"text": " Eso era lo más importante y aprender cuanto más mejor y más"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,270",
+				"to": "00:00:44,100"
+			},
+			"offsets": {
+				"from": 43270,
+				"to": 44100
+			},
+			"text": " rápido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,000",
+				"to": "00:00:45,620"
+			},
+			"offsets": {
+				"from": 45000,
+				"to": 45620
+			},
+			"text": " Y no me daba cuenta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,760",
+				"to": "00:00:50,780"
+			},
+			"offsets": {
+				"from": 45760,
+				"to": 50780
+			},
+			"text": " Pero luego llega un momento cuando tienes los 30 años"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,780",
+				"to": "00:00:54,420"
+			},
+			"offsets": {
+				"from": 50780,
+				"to": 54420
+			},
+			"text": " y estás en un nivel donde empiezas a ser middle management,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,420",
+				"to": "00:00:58,160"
+			},
+			"offsets": {
+				"from": 54420,
+				"to": 58160
+			},
+			"text": " mando intermediario, mando medio, empiezas a tener ciertas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,160",
+				"to": "00:00:59,040"
+			},
+			"offsets": {
+				"from": 58160,
+				"to": 59040
+			},
+			"text": " responsabilidades."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,460",
+				"to": "00:01:00,680"
+			},
+			"offsets": {
+				"from": 59460,
+				"to": 60680
+			},
+			"text": " Y ahí ya empiezas a ver diferencias."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,380",
+				"to": "00:01:04,580"
+			},
+			"offsets": {
+				"from": 61380,
+				"to": 64580
+			},
+			"text": " Diferencias de que a lo mejor otra gente no está tan"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,580",
+				"to": "00:01:05,580"
+			},
+			"offsets": {
+				"from": 64580,
+				"to": 65580
+			},
+			"text": " capacitada"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,580",
+				"to": "00:01:08,280"
+			},
+			"offsets": {
+				"from": 65580,
+				"to": 68280
+			},
+			"text": " y sale más para adelante o le dan más oportunidades."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,560",
+				"to": "00:01:11,540"
+			},
+			"offsets": {
+				"from": 68560,
+				"to": 71540
+			},
+			"text": " Y empiezas a conectar un poco qué está pasando aquí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,800",
+				"to": "00:01:15,470"
+			},
+			"offsets": {
+				"from": 71800,
+				"to": 75470
+			},
+			"text": " Y ves la forma que tienes tú de liderar o de hacer las"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,470",
+				"to": "00:01:16,000"
+			},
+			"offsets": {
+				"from": 75470,
+				"to": 76000
+			},
+			"text": " cosas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,000",
+				"to": "00:01:17,880"
+			},
+			"offsets": {
+				"from": 76000,
+				"to": 77880
+			},
+			"text": " que a lo mejor no se evalúa tanto"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,880",
+				"to": "00:01:21,400"
+			},
+			"offsets": {
+				"from": 77880,
+				"to": 81400
+			},
+			"text": " como se evalúa otras características."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,340",
+				"to": "00:01:26,120"
+			},
+			"offsets": {
+				"from": 82340,
+				"to": 86120
+			},
+			"text": " Y ya empiezas a ver un momento, ¿qué está pasando aquí?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,920",
+				"to": "00:01:27,900"
+			},
+			"offsets": {
+				"from": 86920,
+				"to": 87900
+			},
+			"text": " Y ahí sí que te das cuenta."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,380",
+				"to": "00:01:34,120"
+			},
+			"offsets": {
+				"from": 88380,
+				"to": 94120
+			},
+			"text": " Luego estuve durante mucho tiempo siendo abogada de los"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,120",
+				"to": "00:01:34,920"
+			},
+			"offsets": {
+				"from": 94120,
+				"to": 94920
+			},
+			"text": " derechos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,040",
+				"to": "00:01:38,300"
+			},
+			"offsets": {
+				"from": 95040,
+				"to": 98300
+			},
+			"text": " de las mujeres y de tener una voz y tener que hacer cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,860",
+				"to": "00:01:40,160"
+			},
+			"offsets": {
+				"from": 98860,
+				"to": 100160
+			},
+			"text": " Y luego llegó un momento que me cansé."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,820",
+				"to": "00:01:41,860"
+			},
+			"offsets": {
+				"from": 100820,
+				"to": 101860
+			},
+			"text": " No cambiaba nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,780",
+				"to": "00:01:43,380"
+			},
+			"offsets": {
+				"from": 102780,
+				"to": 103380
+			},
+			"text": " Me cansé."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,000",
+				"to": "00:01:44,860"
+			},
+			"offsets": {
+				"from": 104000,
+				"to": 104860
+			},
+			"text": " Y cambié de técnica."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,380",
+				"to": "00:01:47,220"
+			},
+			"offsets": {
+				"from": 105380,
+				"to": 107220
+			},
+			"text": " Cambié de técnica en lo que yo hacía,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,440",
+				"to": "00:01:50,060"
+			},
+			"offsets": {
+				"from": 108440,
+				"to": 110060
+			},
+			"text": " cómo yo elegía dónde iba"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,060",
+				"to": "00:01:54,790"
+			},
+			"offsets": {
+				"from": 110060,
+				"to": 114790
+			},
+			"text": " y cambié de técnica de cómo ponía mi tiempo en ayudar a las"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,790",
+				"to": "00:01:55,380"
+			},
+			"offsets": {
+				"from": 114790,
+				"to": 115380
+			},
+			"text": " mujeres."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,540",
+				"to": "00:01:58,720"
+			},
+			"offsets": {
+				"from": 116540,
+				"to": 118720
+			},
+			"text": " Primero dejé de amoldarme a la sala"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,720",
+				"to": "00:02:01,060"
+			},
+			"offsets": {
+				"from": 118720,
+				"to": 121060
+			},
+			"text": " y decidí buscar otras salas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,340",
+				"to": "00:02:04,400"
+			},
+			"offsets": {
+				"from": 122340,
+				"to": 124400
+			},
+			"text": " Otras salas donde se valorara lo que yo traía."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,080",
+				"to": "00:02:06,860"
+			},
+			"offsets": {
+				"from": 125080,
+				"to": 126860
+			},
+			"text": " He terminado trabajando para muchas mujeres,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,000",
+				"to": "00:02:09,740"
+			},
+			"offsets": {
+				"from": 127000,
+				"to": 129740
+			},
+			"text": " muchas líderes muy potentes en Silicon Valley"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,740",
+				"to": "00:02:11,400"
+			},
+			"offsets": {
+				"from": 129740,
+				"to": 131400
+			},
+			"text": " que tienen puestos increíbles,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,200",
+				"to": "00:02:15,620"
+			},
+			"offsets": {
+				"from": 132200,
+				"to": 135620
+			},
+			"text": " donde yo notaba que mi forma de liderar se ajustaba y se"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,620",
+				"to": "00:02:16,280"
+			},
+			"offsets": {
+				"from": 135620,
+				"to": 136280
+			},
+			"text": " valoraba."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,820",
+				"to": "00:02:17,660"
+			},
+			"offsets": {
+				"from": 136820,
+				"to": 137660
+			},
+			"text": " Entonces, en vez de adaptarme,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,740",
+				"to": "00:02:21,080"
+			},
+			"offsets": {
+				"from": 137740,
+				"to": 141080
+			},
+			"text": " decir dónde se valora lo que yo traigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,280",
+				"to": "00:02:25,910"
+			},
+			"offsets": {
+				"from": 142280,
+				"to": 145910
+			},
+			"text": " Y segundo, estoy cansada de que se diga que las mujeres"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,910",
+				"to": "00:02:26,900"
+			},
+			"offsets": {
+				"from": 145910,
+				"to": 146900
+			},
+			"text": " necesitan más mentores."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,020",
+				"to": "00:02:28,000"
+			},
+			"offsets": {
+				"from": 147020,
+				"to": 148000
+			},
+			"text": " No necesitamos más mentores."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,120",
+				"to": "00:02:29,120"
+			},
+			"offsets": {
+				"from": 148120,
+				"to": 149120
+			},
+			"text": " Estamos muy mentorizadas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,660",
+				"to": "00:02:30,960"
+			},
+			"offsets": {
+				"from": 149660,
+				"to": 150960
+			},
+			"text": " Estudiamos mucho y sabemos mucho."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,620",
+				"to": "00:02:32,860"
+			},
+			"offsets": {
+				"from": 151620,
+				"to": 152860
+			},
+			"text": " Lo que necesitamos son sponsors."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,620",
+				"to": "00:02:34,580"
+			},
+			"offsets": {
+				"from": 153620,
+				"to": 154580
+			},
+			"text": " Gente que te abra la puerta."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,180",
+				"to": "00:02:38,840"
+			},
+			"offsets": {
+				"from": 155180,
+				"to": 158840
+			},
+			"text": " Gente que piense en ti cuando se está hablando de una"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,840",
+				"to": "00:02:40,020"
+			},
+			"offsets": {
+				"from": 158840,
+				"to": 160020
+			},
+			"text": " oportunidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,300",
+				"to": "00:02:44,390"
+			},
+			"offsets": {
+				"from": 161300,
+				"to": 164390
+			},
+			"text": " Y decidí que la mejor forma que yo tenía para ayudar a"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,390",
+				"to": "00:02:44,820"
+			},
+			"offsets": {
+				"from": 164390,
+				"to": 164820
+			},
+			"text": " otros,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,900",
+				"to": "00:02:45,640"
+			},
+			"offsets": {
+				"from": 164900,
+				"to": 165640
+			},
+			"text": " primero es dar ejemplo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,020",
+				"to": "00:02:47,920"
+			},
+			"offsets": {
+				"from": 166020,
+				"to": 167920
+			},
+			"text": " Ser una mujer potente y vocal,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,920",
+				"to": "00:02:49,060"
+			},
+			"offsets": {
+				"from": 167920,
+				"to": 169060
+			},
+			"text": " con mis cosas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,260",
+				"to": "00:02:51,960"
+			},
+			"offsets": {
+				"from": 170260,
+				"to": 171960
+			},
+			"text": " siendo mujer tal y como soy."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,380",
+				"to": "00:02:55,020"
+			},
+			"offsets": {
+				"from": 173380,
+				"to": 175020
+			},
+			"text": " Y segundo, dando oportunidades"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,020",
+				"to": "00:02:57,300"
+			},
+			"offsets": {
+				"from": 175020,
+				"to": 177300
+			},
+			"text": " a gente que piensa diferente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,740",
+				"to": "00:03:00,500"
+			},
+			"offsets": {
+				"from": 177740,
+				"to": 180500
+			},
+			"text": " a gente que tiene otras formas diferentes de trabajar."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,020",
+				"to": "00:03:02,160"
+			},
+			"offsets": {
+				"from": 181020,
+				"to": 182160
+			},
+			"text": " Hombres y mujeres, los dos."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:03,200",
+				"to": "00:03:06,680"
+			},
+			"offsets": {
+				"from": 183200,
+				"to": 186680
+			},
+			"text": " Y así cambió un poco mi forma de trabajar."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,120",
+				"to": "00:03:09,480"
+			},
+			"offsets": {
+				"from": 187120,
+				"to": 189480
+			},
+			"text": " Fue muy gracioso porque no te puedes imaginar la de años"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:09,480",
+				"to": "00:03:12,400"
+			},
+			"offsets": {
+				"from": 189480,
+				"to": 192400
+			},
+			"text": " que he pasado hablando de fútbol."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,260",
+				"to": "00:03:14,500"
+			},
+			"offsets": {
+				"from": 193260,
+				"to": 194500
+			},
+			"text": " Que no me gusta el fútbol."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:15,880",
+				"to": "00:03:17,700"
+			},
+			"offsets": {
+				"from": 195880,
+				"to": 197700
+			},
+			"text": " ¿Cuántas veces, cuántas conversaciones?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:18,460",
+				"to": "00:03:20,300"
+			},
+			"offsets": {
+				"from": 198460,
+				"to": 200300
+			},
+			"text": " Estudiando, en salas de reuniones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:20,460",
+				"to": "00:03:22,800"
+			},
+			"offsets": {
+				"from": 200460,
+				"to": 202800
+			},
+			"text": " hablando de deporte, fútbol y tener que decir"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:22,800",
+				"to": "00:03:23,780"
+			},
+			"offsets": {
+				"from": 202800,
+				"to": 203780
+			},
+			"text": " ¡Ah, sí, sí!"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:24,000",
+				"to": "00:03:25,100"
+			},
+			"offsets": {
+				"from": 204000,
+				"to": 205100
+			},
+			"text": " Y Guardiola, sí, sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:25,180",
+				"to": "00:03:26,500"
+			},
+			"offsets": {
+				"from": 205180,
+				"to": 206500
+			},
+			"text": " Marcó dos goles, sí, sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:26,560",
+				"to": "00:03:27,260"
+			},
+			"offsets": {
+				"from": 206560,
+				"to": 207260
+			},
+			"text": " Y ahora es entrenador."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:27,360",
+				"to": "00:03:27,860"
+			},
+			"offsets": {
+				"from": 207360,
+				"to": 207860
+			},
+			"text": " ¡Ah, qué bonito!"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:28,220",
+				"to": "00:03:29,120"
+			},
+			"offsets": {
+				"from": 208220,
+				"to": 209120
+			},
+			"text": " No me importa para nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:29,440",
+				"to": "00:03:30,660"
+			},
+			"offsets": {
+				"from": 209440,
+				"to": 210660
+			},
+			"text": " Llegó un momento en el que ya cambió."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:31,740",
+				"to": "00:03:33,680"
+			},
+			"offsets": {
+				"from": 211740,
+				"to": 213680
+			},
+			"text": " Llegó un momento en el que ya cambiaron las cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:33,840",
+				"to": "00:03:35,680"
+			},
+			"offsets": {
+				"from": 213840,
+				"to": 215680
+			},
+			"text": " Y ya dije, vamos a hablar de maquillaje."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:35,900",
+				"to": "00:03:38,400"
+			},
+			"offsets": {
+				"from": 215900,
+				"to": 218400
+			},
+			"text": " Oye, ¿has visto la última colección de este diseñador?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:39,060",
+				"to": "00:03:42,400"
+			},
+			"offsets": {
+				"from": 219060,
+				"to": 222400
+			},
+			"text": " Y ya dije, a tomar, ya está, hasta aquí."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:42,680",
+				"to": "00:03:43,980"
+			},
+			"offsets": {
+				"from": 222680,
+				"to": 223980
+			},
+			"text": " Porque tratamos de encajar en la sala."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,980",
+				"to": "00:03:44,900"
+			},
+			"offsets": {
+				"from": 223980,
+				"to": 224900
+			},
+			"text": " Ya, vale, claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:45,460",
+				"to": "00:03:47,260"
+			},
+			"offsets": {
+				"from": 225460,
+				"to": 227260
+			},
+			"text": " Y ahí llega un momento en el que dije, hasta aquí."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:47,340",
+				"to": "00:03:49,040"
+			},
+			"offsets": {
+				"from": 227340,
+				"to": 229040
+			},
+			"text": " Y no me da ninguna vergüenza decir que no me gustan los"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:49,040",
+				"to": "00:03:49,520"
+			},
+			"offsets": {
+				"from": 229040,
+				"to": 229520
+			},
+			"text": " deportes."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:49,940",
+				"to": "00:03:52,120"
+			},
+			"offsets": {
+				"from": 229940,
+				"to": 232120
+			},
+			"text": " Y hablo de mis hijos y que los tengo que llevar al pediatra."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:52,500",
+				"to": "00:03:55,400"
+			},
+			"offsets": {
+				"from": 232500,
+				"to": 235400
+			},
+			"text": " Y que les pasa esto y que no han dormido porque les duelen"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:55,400",
+				"to": "00:03:55,900"
+			},
+			"offsets": {
+				"from": 235400,
+				"to": 235900
+			},
+			"text": " los dientes."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:56,280",
+				"to": "00:03:57,860"
+			},
+			"offsets": {
+				"from": 236280,
+				"to": 237860
+			},
+			"text": " Y hay un momento en el que, hasta aquí."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:58,940",
+				"to": "00:04:00,260"
+			},
+			"offsets": {
+				"from": 238940,
+				"to": 240260
+			},
+			"text": " Somos 100% lo que somos."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:01,080",
+				"to": "00:04:03,840"
+			},
+			"offsets": {
+				"from": 241080,
+				"to": 243840
+			},
+			"text": " Pero claro, eso te llega también con la confianza."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:04,060",
+				"to": "00:04:06,100"
+			},
+			"offsets": {
+				"from": 244060,
+				"to": 246100
+			},
+			"text": " Cuando tienes confianza de que vales."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:06,680",
+				"to": "00:04:09,260"
+			},
+			"offsets": {
+				"from": 246680,
+				"to": 249260
+			},
+			"text": " Y de que tienes derecho a estar en la sala."
+		}
+	]
+}

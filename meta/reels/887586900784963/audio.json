@@ -1,0 +1,219 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,520"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2520
+			},
+			"text": " ¿Cuál es el camino para empezar a dejar la pobreza?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,560",
+				"to": "00:00:03,920"
+			},
+			"offsets": {
+				"from": 2560,
+				"to": 3920
+			},
+			"text": " Mira, si una persona quiere dejar la pobreza,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,980",
+				"to": "00:00:06,320"
+			},
+			"offsets": {
+				"from": 3980,
+				"to": 6320
+			},
+			"text": " tiene que hacer tres cosas muy poderosas y muy importantes"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,320",
+				"to": "00:00:07,460"
+			},
+			"offsets": {
+				"from": 6320,
+				"to": 7460
+			},
+			"text": " y difíciles de hacer, amigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,540",
+				"to": "00:00:08,800"
+			},
+			"offsets": {
+				"from": 7540,
+				"to": 8800
+			},
+			"text": " La primera es creer en ti."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,000",
+				"to": "00:00:09,620"
+			},
+			"offsets": {
+				"from": 9000,
+				"to": 9620
+			},
+			"text": " ¿Por qué creer en mí?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,700",
+				"to": "00:00:12,060"
+			},
+			"offsets": {
+				"from": 9700,
+				"to": 12060
+			},
+			"text": " Porque si yo no creo en mí con todas mis fuerzas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,380",
+				"to": "00:00:14,320"
+			},
+			"offsets": {
+				"from": 12380,
+				"to": 14320
+			},
+			"text": " yo no voy a atreverme a probar algo diferente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,320",
+				"to": "00:00:17,060"
+			},
+			"offsets": {
+				"from": 14320,
+				"to": 17060
+			},
+			"text": " Y la única garantía de que mañana va a ser mejor"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,060",
+				"to": "00:00:18,960"
+			},
+			"offsets": {
+				"from": 17060,
+				"to": 18960
+			},
+			"text": " es hacer algo diferente que el día de hoy."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,140",
+				"to": "00:00:21,620"
+			},
+			"offsets": {
+				"from": 19140,
+				"to": 21620
+			},
+			"text": " La segunda es tomar acción a pesar del miedo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,860",
+				"to": "00:00:24,420"
+			},
+			"offsets": {
+				"from": 21860,
+				"to": 24420
+			},
+			"text": " Mi hambre por crecer, mi determinación por ser mejor,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,740",
+				"to": "00:00:26,200"
+			},
+			"offsets": {
+				"from": 24740,
+				"to": 26200
+			},
+			"text": " tiene que ser más grande que mis miedos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,340",
+				"to": "00:00:27,180"
+			},
+			"offsets": {
+				"from": 26340,
+				"to": 27180
+			},
+			"text": " Y punto número tres,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,340",
+				"to": "00:00:29,860"
+			},
+			"offsets": {
+				"from": 27340,
+				"to": 29860
+			},
+			"text": " tengo que atreverme a ser un poquito mejor cada día."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:33,600"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 33600
+			},
+			"text": " La gente sobrevalora el corto plazo, pero subestima el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,600",
+				"to": "00:00:34,160"
+			},
+			"offsets": {
+				"from": 33600,
+				"to": 34160
+			},
+			"text": " largo plazo."
+		}
+	]
+}

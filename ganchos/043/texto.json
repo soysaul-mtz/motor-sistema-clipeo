@@ -1,0 +1,27 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 3.8,
+  "texto": "El otro día había un millonario diciendo yo ni siquiera me peleo, ya pues estos son"
+ },
+ {
+  "ini": 3.8,
+  "fin": 8.8,
+  "texto": "extremos más estoicos, yo ni siquiera me peleo en un restaurante que si pedí pescado y me"
+ },
+ {
+  "ini": 8.8,
+  "fin": 13.5,
+  "texto": "trajeron pollo, dice porque mi energía mental la cuido mucho, me como el pollo y ya, y me"
+ },
+ {
+  "ini": 13.5,
+  "fin": 14.5,
+  "texto": "voy."
+ },
+ {
+  "ini": 14.5,
+  "fin": 15.0,
+  "texto": "Hasta ese extremo."
+ }
+]

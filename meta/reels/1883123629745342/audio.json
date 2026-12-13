@@ -1,0 +1,461 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,560",
+				"to": "00:00:04,400"
+			},
+			"offsets": {
+				"from": 560,
+				"to": 4400
+			},
+			"text": " Entonces, si tú me preguntas a mí, ¿en qué me enfocaría?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,520",
+				"to": "00:00:08,050"
+			},
+			"offsets": {
+				"from": 4520,
+				"to": 8050
+			},
+			"text": " Es muy importante que aprendamos a entender el mercado y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,050",
+				"to": "00:00:09,400"
+			},
+			"offsets": {
+				"from": 8050,
+				"to": 9400
+			},
+			"text": " las oportunidades que hay,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,480",
+				"to": "00:00:16,580"
+			},
+			"offsets": {
+				"from": 9480,
+				"to": 16580
+			},
+			"text": " porque no hay otra área que tenga esa fuerza, porque el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,580",
+				"to": "00:00:19,080"
+			},
+			"offsets": {
+				"from": 16580,
+				"to": 19080
+			},
+			"text": " dinero no es un secreto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,340",
+				"to": "00:00:21,800"
+			},
+			"offsets": {
+				"from": 19340,
+				"to": 21800
+			},
+			"text": " o sea, vale mucho menos todos los días, todos los días el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,800",
+				"to": "00:00:22,880"
+			},
+			"offsets": {
+				"from": 21800,
+				"to": 22880
+			},
+			"text": " dólar vale menos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,980",
+				"to": "00:00:26,850"
+			},
+			"offsets": {
+				"from": 23980,
+				"to": 26850
+			},
+			"text": " todos los días hay acciones que no costaban nada, por"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,850",
+				"to": "00:00:27,180"
+			},
+			"offsets": {
+				"from": 26850,
+				"to": 27180
+			},
+			"text": " ejemplo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,800",
+				"to": "00:00:31,300"
+			},
+			"offsets": {
+				"from": 27800,
+				"to": 31300
+			},
+			"text": " hace poco, para que tengas una referencia, hace un año"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,300",
+				"to": "00:00:34,740"
+			},
+			"offsets": {
+				"from": 31300,
+				"to": 34740
+			},
+			"text": " exactamente, año y medio salió Sandisk,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,580",
+				"to": "00:00:38,820"
+			},
+			"offsets": {
+				"from": 35580,
+				"to": 38820
+			},
+			"text": " es una compañía de microchips, inteligencia artificial,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,820",
+				"to": "00:00:41,460"
+			},
+			"offsets": {
+				"from": 38820,
+				"to": 41460
+			},
+			"text": " todo esto, salió en 40 dólares,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,680",
+				"to": "00:00:47,230"
+			},
+			"offsets": {
+				"from": 42680,
+				"to": 47230
+			},
+			"text": " hace dos meses o tres estaba en 2,400, entonces eso hace cuestionar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,230",
+				"to": "00:00:49,400"
+			},
+			"offsets": {
+				"from": 47230,
+				"to": 49400
+			},
+			"text": " absolutamente todo lo que uno sabe,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,120",
+				"to": "00:00:54,220"
+			},
+			"offsets": {
+				"from": 50120,
+				"to": 54220
+			},
+			"text": " y uno dice, bueno, si yo ya hice, por ejemplo, algo en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,220",
+				"to": "00:00:56,400"
+			},
+			"offsets": {
+				"from": 54220,
+				"to": 56400
+			},
+			"text": " proyectos, en propiedad raíz y todo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,600",
+				"to": "00:01:01,280"
+			},
+			"offsets": {
+				"from": 56600,
+				"to": 61280
+			},
+			"text": " qué tal empezar con mucho orden y con mucho estudio y con"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,280",
+				"to": "00:01:02,560"
+			},
+			"offsets": {
+				"from": 61280,
+				"to": 62560
+			},
+			"text": " estrategia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,440",
+				"to": "00:01:07,210"
+			},
+			"offsets": {
+				"from": 63440,
+				"to": 67210
+			},
+			"text": " empezar a invertir en este tipo de activos, pero no"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,210",
+				"to": "00:01:10,260"
+			},
+			"offsets": {
+				"from": 67210,
+				"to": 70260
+			},
+			"text": " pensando en que se bajó el 20% y ya lo voy a vender,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,460",
+				"to": "00:01:16,890"
+			},
+			"offsets": {
+				"from": 70460,
+				"to": 76890
+			},
+			"text": " no, no, es una mentalidad a futuro, es pensar 10, 15, 20"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,890",
+				"to": "00:01:17,520"
+			},
+			"offsets": {
+				"from": 76890,
+				"to": 77520
+			},
+			"text": " años."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,320",
+				"to": "00:01:21,060"
+			},
+			"offsets": {
+				"from": 78320,
+				"to": 81060
+			},
+			"text": " Cuando una persona me preguntaba a mí hace años, cómo te"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,060",
+				"to": "00:01:24,280"
+			},
+			"offsets": {
+				"from": 81060,
+				"to": 84280
+			},
+			"text": " ves tú en 5 años, o en 10 años,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,360",
+				"to": "00:01:27,830"
+			},
+			"offsets": {
+				"from": 84360,
+				"to": 87830
+			},
+			"text": " cuáles son tus proyecciones, yo sabía básicamente que iba a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,830",
+				"to": "00:01:30,080"
+			},
+			"offsets": {
+				"from": 87830,
+				"to": 90080
+			},
+			"text": " estar más rico, que iba a estar muchas cosas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,160",
+				"to": "00:01:32,630"
+			},
+			"offsets": {
+				"from": 90160,
+				"to": 92630
+			},
+			"text": " pero no entendía el concepto de lo que estamos hablando"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,630",
+				"to": "00:01:36,220"
+			},
+			"offsets": {
+				"from": 92630,
+				"to": 96220
+			},
+			"text": " ahora, o sea, una cosa es entender, otra cosa es vivirlo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,420",
+				"to": "00:01:40,280"
+			},
+			"offsets": {
+				"from": 97420,
+				"to": 100280
+			},
+			"text": " entonces tú ya cuestionas todo el dinero que te gastas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,280",
+				"to": "00:01:43,300"
+			},
+			"offsets": {
+				"from": 100280,
+				"to": 103300
+			},
+			"text": " todo, todo lo cuestionas porque dices,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,620",
+				"to": "00:01:46,540"
+			},
+			"offsets": {
+				"from": 104620,
+				"to": 106540
+			},
+			"text": " a la pregunta que me hacías anterior, si estoy siendo buen"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,540",
+				"to": "00:01:47,620"
+			},
+			"offsets": {
+				"from": 106540,
+				"to": 107620
+			},
+			"text": " administrador,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,000",
+				"to": "00:01:52,180"
+			},
+			"offsets": {
+				"from": 110000,
+				"to": 112180
+			},
+			"text": " si me entiendes hacia dónde voy."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,340",
+				"to": "00:01:54,230"
+			},
+			"offsets": {
+				"from": 112340,
+				"to": 114230
+			},
+			"text": " Tú no cuestiones el dinero que te gastas, amigo, ya, tu"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,230",
+				"to": "00:01:57,960"
+			},
+			"offsets": {
+				"from": 114230,
+				"to": 117960
+			},
+			"text": " mente está tan capaz, no, no, no, no, no, no, no."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,440",
+				"to": "00:01:59,160"
+			},
+			"offsets": {
+				"from": 118440,
+				"to": 119160
+			},
+			"text": " Yo lo cuestiono."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,220",
+				"to": "00:01:59,900"
+			},
+			"offsets": {
+				"from": 119220,
+				"to": 119900
+			},
+			"text": " Sí, lo cuestionas o no."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,000",
+				"to": "00:02:04,020"
+			},
+			"offsets": {
+				"from": 120000,
+				"to": 124020
+			},
+			"text": " Claro, claro, porque, y eso me hace ver estar más juicioso."
+		}
+	]
+}

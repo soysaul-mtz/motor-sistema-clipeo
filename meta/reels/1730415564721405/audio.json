@@ -1,0 +1,615 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,010"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4010
+			},
+			"text": " Vamos a ver, es una experiencia única, la verdad. Yo estoy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,010",
+				"to": "00:00:04,960"
+			},
+			"offsets": {
+				"from": 4010,
+				"to": 4960
+			},
+			"text": " muy agradecida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,760",
+				"to": "00:00:08,310"
+			},
+			"offsets": {
+				"from": 5760,
+				"to": 8310
+			},
+			"text": " Lo primero es tener la oportunidad de trabajar con los"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,310",
+				"to": "00:00:10,680"
+			},
+			"offsets": {
+				"from": 8310,
+				"to": 10680
+			},
+			"text": " mejores profesionales del mundo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,640",
+				"to": "00:00:14,820"
+			},
+			"offsets": {
+				"from": 11640,
+				"to": 14820
+			},
+			"text": " Vayas a donde vayas y hagas lo que hagas, el equipo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,820",
+				"to": "00:00:17,580"
+			},
+			"offsets": {
+				"from": 14820,
+				"to": 17580
+			},
+			"text": " tienes alrededor son los mejores."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,280",
+				"to": "00:00:21,220"
+			},
+			"offsets": {
+				"from": 18280,
+				"to": 21220
+			},
+			"text": " Y no te puedes imaginar lo que aprendes cuando estás rodeado"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,220",
+				"to": "00:00:22,920"
+			},
+			"offsets": {
+				"from": 21220,
+				"to": 22920
+			},
+			"text": " de gente espectacular."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,180",
+				"to": "00:00:28,060"
+			},
+			"offsets": {
+				"from": 23180,
+				"to": 28060
+			},
+			"text": " Me acuerdo una vez que llegué, imagínate, tengo el equipo y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,060",
+				"to": "00:00:30,660"
+			},
+			"offsets": {
+				"from": 28060,
+				"to": 30660
+			},
+			"text": " les digo, bueno, a ver, vamos a intentar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,540",
+				"to": "00:00:34,510"
+			},
+			"offsets": {
+				"from": 31540,
+				"to": 34510
+			},
+			"text": " digo, a ver, necesitaría un plan para hacer, imagínate, una"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,510",
+				"to": "00:00:35,680"
+			},
+			"offsets": {
+				"from": 34510,
+				"to": 35680
+			},
+			"text": " tarta de fresa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,860",
+				"to": "00:00:37,820"
+			},
+			"offsets": {
+				"from": 35860,
+				"to": 37820
+			},
+			"text": " Equipo, una tarta de fresa, vamos a hacer una tarta de fresa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,820",
+				"to": "00:00:38,640"
+			},
+			"offsets": {
+				"from": 37820,
+				"to": 38640
+			},
+			"text": " estupendo, venga."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,200",
+				"to": "00:00:41,500"
+			},
+			"offsets": {
+				"from": 39200,
+				"to": 41500
+			},
+			"text": " Se van, vuelven a los dos días."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,160",
+				"to": "00:00:44,720"
+			},
+			"offsets": {
+				"from": 42160,
+				"to": 44720
+			},
+			"text": " Ok, María, vale, ya lo tenemos. Te hemos preparado una tarta"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,720",
+				"to": "00:00:45,180"
+			},
+			"offsets": {
+				"from": 44720,
+				"to": 45180
+			},
+			"text": " de fresa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,940",
+				"to": "00:00:48,440"
+			},
+			"offsets": {
+				"from": 45940,
+				"to": 48440
+			},
+			"text": " También te hemos preparado una tarta de limón, por si acaso,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,440",
+				"to": "00:00:50,440"
+			},
+			"offsets": {
+				"from": 48440,
+				"to": 50440
+			},
+			"text": " porque hemos visto que la fresa estaba un poco demasiado"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,440",
+				"to": "00:00:50,720"
+			},
+			"offsets": {
+				"from": 50440,
+				"to": 50720
+			},
+			"text": " dulce."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,720",
+				"to": "00:00:53,450"
+			},
+			"offsets": {
+				"from": 50720,
+				"to": 53450
+			},
+			"text": " Te hemos preparado tres cupcakes de fresa, dos de limón y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,450",
+				"to": "00:00:55,980"
+			},
+			"offsets": {
+				"from": 53450,
+				"to": 55980
+			},
+			"text": " dos de piña, porque estamos visto que..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,980",
+				"to": "00:00:56,140"
+			},
+			"offsets": {
+				"from": 55980,
+				"to": 56140
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,260",
+				"to": "00:01:01,420"
+			},
+			"offsets": {
+				"from": 57260,
+				"to": 61420
+			},
+			"text": " Ves esa, nunca dar lo mínimo, siempre dar más, siempre ir"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,420",
+				"to": "00:01:02,500"
+			},
+			"offsets": {
+				"from": 61420,
+				"to": 62500
+			},
+			"text": " más allá."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,220",
+				"to": "00:01:08,360"
+			},
+			"offsets": {
+				"from": 63220,
+				"to": 68360
+			},
+			"text": " No quedarte encerrado en lo que te piden, siempre dar más."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,720",
+				"to": "00:01:12,730"
+			},
+			"offsets": {
+				"from": 68720,
+				"to": 72730
+			},
+			"text": " Y tener esa capacidad de imaginar lo que es posible y esa"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,730",
+				"to": "00:01:15,220"
+			},
+			"offsets": {
+				"from": 72730,
+				"to": 75220
+			},
+			"text": " autonomía de poder descubrir."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,220",
+				"to": "00:01:17,730"
+			},
+			"offsets": {
+				"from": 75220,
+				"to": 77730
+			},
+			"text": " Y entonces, todo el mundo con el que trabajas es así,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,730",
+				"to": "00:01:20,430"
+			},
+			"offsets": {
+				"from": 77730,
+				"to": 80430
+			},
+			"text": " entonces es maravilloso poder trabajar con tanta gente tan"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,430",
+				"to": "00:01:20,820"
+			},
+			"offsets": {
+				"from": 80430,
+				"to": 80820
+			},
+			"text": " buena."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,480",
+				"to": "00:01:24,830"
+			},
+			"offsets": {
+				"from": 81480,
+				"to": 84830
+			},
+			"text": " Te da malas costumbres también, porque luego te acostumbras"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,830",
+				"to": "00:01:27,160"
+			},
+			"offsets": {
+				"from": 84830,
+				"to": 87160
+			},
+			"text": " a trabajar con gente muy buena."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,480",
+				"to": "00:01:29,590"
+			},
+			"offsets": {
+				"from": 88480,
+				"to": 89590
+			},
+			"text": " Y luego a veces dices, ay, cuando llega alguien que es"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,590",
+				"to": "00:01:31,420"
+			},
+			"offsets": {
+				"from": 89590,
+				"to": 91420
+			},
+			"text": " menos bueno, dices, ay, ay, ay."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,880",
+				"to": "00:01:33,100"
+			},
+			"offsets": {
+				"from": 91880,
+				"to": 93100
+			},
+			"text": " Pero eso ha sido lo principal."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,680",
+				"to": "00:01:36,660"
+			},
+			"offsets": {
+				"from": 93680,
+				"to": 96660
+			},
+			"text": " Lo segundo son empresas que se mueven muy rápido y no les"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,660",
+				"to": "00:01:39,880"
+			},
+			"offsets": {
+				"from": 96660,
+				"to": 99880
+			},
+			"text": " da miedo probar cosas y dejarlas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,880",
+				"to": "00:01:42,640"
+			},
+			"offsets": {
+				"from": 99880,
+				"to": 102640
+			},
+			"text": " A veces te da pena en el corazón porque has trabajado muy"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,640",
+				"to": "00:01:44,360"
+			},
+			"offsets": {
+				"from": 102640,
+				"to": 104360
+			},
+			"text": " duro en crear algo y lo anulan."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,040",
+				"to": "00:01:47,560"
+			},
+			"offsets": {
+				"from": 105040,
+				"to": 107560
+			},
+			"text": " Pero dices, bueno, pero es que para que una cosa funcione"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,560",
+				"to": "00:01:48,920"
+			},
+			"offsets": {
+				"from": 107560,
+				"to": 108920
+			},
+			"text": " hay que probar diez."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,340",
+				"to": "00:01:49,540"
+			},
+			"offsets": {
+				"from": 109340,
+				"to": 109540
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,980",
+				"to": "00:01:53,250"
+			},
+			"offsets": {
+				"from": 109980,
+				"to": 113250
+			},
+			"text": " Y a lo mejor trabajas en nueve y esas nueve no van a ningún"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,250",
+				"to": "00:01:56,300"
+			},
+			"offsets": {
+				"from": 113250,
+				"to": 116300
+			},
+			"text": " sitio, pero tienes que sobrellevarlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,440",
+				"to": "00:01:59,150"
+			},
+			"offsets": {
+				"from": 116440,
+				"to": 119150
+			},
+			"text": " No, no, no trabajas para ese proyecto, tú trabajas para una"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,150",
+				"to": "00:01:59,800"
+			},
+			"offsets": {
+				"from": 119150,
+				"to": 119800
+			},
+			"text": " empresa."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,700",
+				"to": "00:02:02,400"
+			},
+			"offsets": {
+				"from": 120700,
+				"to": 122400
+			},
+			"text": " Y estamos probándolo todos y estamos trabajando todos"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,400",
+				"to": "00:02:02,980"
+			},
+			"offsets": {
+				"from": 122400,
+				"to": 122980
+			},
+			"text": " juntos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,160",
+				"to": "00:02:06,320"
+			},
+			"offsets": {
+				"from": 123160,
+				"to": 126320
+			},
+			"text": " Entonces, pero esa capacidad que tienen de poder hacer"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,320",
+				"to": "00:02:08,680"
+			},
+			"offsets": {
+				"from": 126320,
+				"to": 128680
+			},
+			"text": " cosas y tirarlas y volver a intentarlo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,680",
+				"to": "00:02:11,070"
+			},
+			"offsets": {
+				"from": 128680,
+				"to": 131070
+			},
+			"text": " es algo muy bueno porque te da muchísimas oportunidades"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,070",
+				"to": "00:02:12,620"
+			},
+			"offsets": {
+				"from": 131070,
+				"to": 132620
+			},
+			"text": " para poder probar cosas nuevas."
+		}
+	]
+}

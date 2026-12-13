@@ -1,0 +1,450 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,960"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2960
+			},
+			"text": " La expectativa era muy baja de los dos mundiales, de Brasil"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,960",
+				"to": "00:00:03,540"
+			},
+			"offsets": {
+				"from": 2960,
+				"to": 3540
+			},
+			"text": " y de este."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,100",
+				"to": "00:00:06,320"
+			},
+			"offsets": {
+				"from": 4100,
+				"to": 6320
+			},
+			"text": " Pues yo llego al Mundial de Brascai, ni siquiera me llevé a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,320",
+				"to": "00:00:07,380"
+			},
+			"offsets": {
+				"from": 6320,
+				"to": 7380
+			},
+			"text": " la selección, me llevé a la América."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,820",
+				"to": "00:00:08,600"
+			},
+			"offsets": {
+				"from": 7820,
+				"to": 8600
+			},
+			"text": " Es la realidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,940",
+				"to": "00:00:10,660"
+			},
+			"offsets": {
+				"from": 8940,
+				"to": 10660
+			},
+			"text": " Le dije a varios comentaristas que ni siquiera un gol íbamos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,660",
+				"to": "00:00:11,140"
+			},
+			"offsets": {
+				"from": 10660,
+				"to": 11140
+			},
+			"text": " a hacer."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,220",
+				"to": "00:00:13,080"
+			},
+			"offsets": {
+				"from": 11220,
+				"to": 13080
+			},
+			"text": " Dijeron, no van a ganar un partido, no van a hacer un gol."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,540",
+				"to": "00:00:15,300"
+			},
+			"offsets": {
+				"from": 13540,
+				"to": 15300
+			},
+			"text": " Van a regresar sin pena ni gloria."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,140",
+				"to": "00:00:19,370"
+			},
+			"offsets": {
+				"from": 16140,
+				"to": 19370
+			},
+			"text": " Y entonces la sensación que dejamos fue muy distinta porque"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,370",
+				"to": "00:00:20,660"
+			},
+			"offsets": {
+				"from": 19370,
+				"to": 20660
+			},
+			"text": " todos esperaban que nos fuera mal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,220",
+				"to": "00:00:22,920"
+			},
+			"offsets": {
+				"from": 21220,
+				"to": 22920
+			},
+			"text": " Y nos fue relativamente bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,620",
+				"to": "00:00:25,000"
+			},
+			"offsets": {
+				"from": 23620,
+				"to": 25000
+			},
+			"text": " Relativamente porque llegamos a lo mismo que todos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,460",
+				"to": "00:00:26,420"
+			},
+			"offsets": {
+				"from": 25460,
+				"to": 26420
+			},
+			"text": " Pero el equipo fue muy bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,760",
+				"to": "00:00:28,940"
+			},
+			"offsets": {
+				"from": 26760,
+				"to": 28940
+			},
+			"text": " Yo vi un equipo contra Croacia espectacular."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,180",
+				"to": "00:00:30,860"
+			},
+			"offsets": {
+				"from": 29180,
+				"to": 30860
+			},
+			"text": " Yo creo que es el mejor partido que he visto de mis equipos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,860",
+				"to": "00:00:31,700"
+			},
+			"offsets": {
+				"from": 30860,
+				"to": 31700
+			},
+			"text": " es el mejor que he visto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,380",
+				"to": "00:00:35,540"
+			},
+			"offsets": {
+				"from": 32380,
+				"to": 35540
+			},
+			"text": " O sea, ¿y cuál es el contexto de poner por qué se convierte"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,540",
+				"to": "00:00:37,000"
+			},
+			"offsets": {
+				"from": 35540,
+				"to": 37000
+			},
+			"text": " en un gran partido?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,140",
+				"to": "00:00:40,650"
+			},
+			"offsets": {
+				"from": 37140,
+				"to": 40650
+			},
+			"text": " Porque en el Mundial de 2014 nosotros le damos un paseo a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,650",
+				"to": "00:00:41,460"
+			},
+			"offsets": {
+				"from": 40650,
+				"to": 41460
+			},
+			"text": " Croacia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,580",
+				"to": "00:00:42,820"
+			},
+			"offsets": {
+				"from": 41580,
+				"to": 42820
+			},
+			"text": " Le ganamos y le dimos un baile."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,360",
+				"to": "00:00:46,220"
+			},
+			"offsets": {
+				"from": 43360,
+				"to": 46220
+			},
+			"text": " Y en el Mundial de 2018 Croacia es finalista."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,460",
+				"to": "00:00:46,680"
+			},
+			"offsets": {
+				"from": 46460,
+				"to": 46680
+			},
+			"text": " Claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,060",
+				"to": "00:00:48,560"
+			},
+			"offsets": {
+				"from": 47060,
+				"to": 48560
+			},
+			"text": " Con el mismo equipo cambiaron dos jugadores."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,640",
+				"to": "00:00:49,040"
+			},
+			"offsets": {
+				"from": 48640,
+				"to": 49040
+			},
+			"text": " Exactamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,240",
+				"to": "00:00:50,680"
+			},
+			"offsets": {
+				"from": 49240,
+				"to": 50680
+			},
+			"text": " Y nosotros nos quedamos en la misma ronda."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,180",
+				"to": "00:00:53,610"
+			},
+			"offsets": {
+				"from": 51180,
+				"to": 53610
+			},
+			"text": " Entonces eso tenemos que aprender, a dar ese paso de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,610",
+				"to": "00:00:54,160"
+			},
+			"offsets": {
+				"from": 53610,
+				"to": 54160
+			},
+			"text": " calidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,580",
+				"to": "00:00:56,740"
+			},
+			"offsets": {
+				"from": 54580,
+				"to": 56740
+			},
+			"text": " Y yo creo que en este Mundial nos faltó eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,160",
+				"to": "00:00:59,760"
+			},
+			"offsets": {
+				"from": 57160,
+				"to": 59760
+			},
+			"text": " Un equipo que también la expectativa era muy baja."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,960",
+				"to": "00:01:02,240"
+			},
+			"offsets": {
+				"from": 59960,
+				"to": 62240
+			},
+			"text": " Que si no, la forma de juego de Javier."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,640",
+				"to": "00:01:04,140"
+			},
+			"offsets": {
+				"from": 62640,
+				"to": 64140
+			},
+			"text": " A mí me encanta como entrenador."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,260",
+				"to": "00:01:06,160"
+			},
+			"offsets": {
+				"from": 64260,
+				"to": 66160
+			},
+			"text": " Javier, somos diametralmente opuestos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,300",
+				"to": "00:01:08,030"
+			},
+			"offsets": {
+				"from": 66300,
+				"to": 68030
+			},
+			"text": " Me gusta atacar, me gusta tener la pelota y le gusta"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,030",
+				"to": "00:01:08,680"
+			},
+			"offsets": {
+				"from": 68030,
+				"to": 68680
+			},
+			"text": " defenderse."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,120",
+				"to": "00:01:10,960"
+			},
+			"offsets": {
+				"from": 69120,
+				"to": 70960
+			},
+			"text": " Pero me encanta porque su equipo es tan bien convencido de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,960",
+				"to": "00:01:11,760"
+			},
+			"offsets": {
+				"from": 70960,
+				"to": 71760
+			},
+			"text": " lo que quiere."
+		}
+	]
+}

@@ -1,0 +1,582 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:05,130"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 5130
+			},
+			"text": " Dinero da poder, pero da un poder que tú tienes que cuidar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,130",
+				"to": "00:00:06,260"
+			},
+			"offsets": {
+				"from": 5130,
+				"to": 6260
+			},
+			"text": " y saber administrar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,340",
+				"to": "00:00:10,500"
+			},
+			"offsets": {
+				"from": 8340,
+				"to": 10500
+			},
+			"text": " De hecho, tú sabes que la mayoría de las personas, la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,500",
+				"to": "00:00:11,360"
+			},
+			"offsets": {
+				"from": 10500,
+				"to": 11360
+			},
+			"text": " mayoría de casos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,600",
+				"to": "00:00:13,760"
+			},
+			"offsets": {
+				"from": 11600,
+				"to": 13760
+			},
+			"text": " tanto en la política, en las relaciones, siempre está el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,760",
+				"to": "00:00:14,540"
+			},
+			"offsets": {
+				"from": 13760,
+				"to": 14540
+			},
+			"text": " dinero involucrado"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,540",
+				"to": "00:00:17,520"
+			},
+			"offsets": {
+				"from": 14540,
+				"to": 17520
+			},
+			"text": " y es un poder muy fuerte que tú tienes que saber administrar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,940",
+				"to": "00:00:20,260"
+			},
+			"offsets": {
+				"from": 17940,
+				"to": 20260
+			},
+			"text": " Él, por ejemplo, con su familia tenían mucho dinero, yo no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,260",
+				"to": "00:00:21,140"
+			},
+			"offsets": {
+				"from": 20260,
+				"to": 21140
+			},
+			"text": " tenía nada,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,600",
+				"to": "00:00:24,960"
+			},
+			"offsets": {
+				"from": 21600,
+				"to": 24960
+			},
+			"text": " ni un dólar tenían para escaparme, ese fue mi problema."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,860",
+				"to": "00:00:28,000"
+			},
+			"offsets": {
+				"from": 25860,
+				"to": 28000
+			},
+			"text": " Cuando llegué a la casa de mi abuelita, yo llevaba"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,000",
+				"to": "00:00:29,440"
+			},
+			"offsets": {
+				"from": 28000,
+				"to": 29440
+			},
+			"text": " esperando por mis papeles americanos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,440",
+				"to": "00:00:32,290"
+			},
+			"offsets": {
+				"from": 29440,
+				"to": 32290
+			},
+			"text": " desde los 13 años, ya yo tenía 18 y siempre pasaba algo y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,290",
+				"to": "00:00:33,120"
+			},
+			"offsets": {
+				"from": 32290,
+				"to": 33120
+			},
+			"text": " nunca se daba."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,800",
+				"to": "00:00:36,360"
+			},
+			"offsets": {
+				"from": 33800,
+				"to": 36360
+			},
+			"text": " Cinco días después de haber llegado a la casa de mi abuelita,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,440",
+				"to": "00:00:39,600"
+			},
+			"offsets": {
+				"from": 37440,
+				"to": 39600
+			},
+			"text": " me llegó un correo electrónico con la cita a la embajada al"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,600",
+				"to": "00:00:40,500"
+			},
+			"offsets": {
+				"from": 39600,
+				"to": 40500
+			},
+			"text": " día siguiente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,500",
+				"to": "00:00:44,960"
+			},
+			"offsets": {
+				"from": 41500,
+				"to": 44960
+			},
+			"text": " a los 15 días de haberme escapado de esa casa, sin yo saberlo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,320",
+				"to": "00:00:48,120"
+			},
+			"offsets": {
+				"from": 45320,
+				"to": 48120
+			},
+			"text": " estaba aterrizando en los Estados Unidos, cosa que yo llevaba"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,120",
+				"to": "00:00:49,640"
+			},
+			"offsets": {
+				"from": 48120,
+				"to": 49640
+			},
+			"text": " esperando desde los 13 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,340",
+				"to": "00:00:54,620"
+			},
+			"offsets": {
+				"from": 50340,
+				"to": 54620
+			},
+			"text": " Plan divino que Dios escribió con su hermosa mano, porque"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,620",
+				"to": "00:00:57,380"
+			},
+			"offsets": {
+				"from": 54620,
+				"to": 57380
+			},
+			"text": " esos milagros solo los hace él."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,380",
+				"to": "00:01:01,360"
+			},
+			"offsets": {
+				"from": 57380,
+				"to": 61360
+			},
+			"text": " Y llegué a los Estados Unidos con mucha energía masculina y"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,360",
+				"to": "00:01:03,440"
+			},
+			"offsets": {
+				"from": 61360,
+				"to": 63440
+			},
+			"text": " empecé a venderme la idea"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,440",
+				"to": "00:01:06,090"
+			},
+			"offsets": {
+				"from": 63440,
+				"to": 66090
+			},
+			"text": " de que si yo tengo el dinero que yo necesito, nunca en la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,090",
+				"to": "00:01:07,760"
+			},
+			"offsets": {
+				"from": 66090,
+				"to": 67760
+			},
+			"text": " vida me volverá a suceder algo así."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,300",
+				"to": "00:01:12,330"
+			},
+			"offsets": {
+				"from": 68300,
+				"to": 72330
+			},
+			"text": " Entonces, un hombre intentaba acercarse a mí, yo puedo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,330",
+				"to": "00:01:14,060"
+			},
+			"offsets": {
+				"from": 72330,
+				"to": 74060
+			},
+			"text": " abrirme la puerta, yo puedo trabajar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,200",
+				"to": "00:01:15,840"
+			},
+			"offsets": {
+				"from": 74200,
+				"to": 75840
+			},
+			"text": " yo tengo mi dinero, yo pago la mitad de la cuenta."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,360",
+				"to": "00:01:18,990"
+			},
+			"offsets": {
+				"from": 76360,
+				"to": 78990
+			},
+			"text": " Y empecé a tener muchos empleos, llegué a tener cuatro"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,990",
+				"to": "00:01:20,760"
+			},
+			"offsets": {
+				"from": 78990,
+				"to": 80760
+			},
+			"text": " empleos, empujaba sillas de ruedas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,860",
+				"to": "00:01:23,810"
+			},
+			"offsets": {
+				"from": 80860,
+				"to": 83810
+			},
+			"text": " vendía gafas en el Sogras, hacía Uber, cuidaba a unas niñas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,810",
+				"to": "00:01:24,520"
+			},
+			"offsets": {
+				"from": 83810,
+				"to": 84520
+			},
+			"text": " como Nani,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,660",
+				"to": "00:01:27,280"
+			},
+			"offsets": {
+				"from": 84660,
+				"to": 87280
+			},
+			"text": " hacía tareas en la universidad, estudiaba para ser piloto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,960",
+				"to": "00:01:30,210"
+			},
+			"offsets": {
+				"from": 87960,
+				"to": 90210
+			},
+			"text": " En mi casa, desde el primer segundo que yo llegué, me"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,210",
+				"to": "00:01:32,480"
+			},
+			"offsets": {
+				"from": 90210,
+				"to": 92480
+			},
+			"text": " conseguí trabajo y a mi papá le pagaba la renta,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,540",
+				"to": "00:01:35,170"
+			},
+			"offsets": {
+				"from": 92540,
+				"to": 95170
+			},
+			"text": " le pagaba el carro, o sea, yo no dejaba que un hombre nunca"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,170",
+				"to": "00:01:36,240"
+			},
+			"offsets": {
+				"from": 95170,
+				"to": 96240
+			},
+			"text": " pagara algo para mí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,020",
+				"to": "00:01:40,340"
+			},
+			"offsets": {
+				"from": 98020,
+				"to": 100340
+			},
+			"text": " O sea, ¿no permitías que ningún hombre pagara nada para ti?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,480",
+				"to": "00:01:42,840"
+			},
+			"offsets": {
+				"from": 100480,
+				"to": 102840
+			},
+			"text": " Nada, ni mi hermano, nadie, nadie."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,900",
+				"to": "00:01:45,000"
+			},
+			"offsets": {
+				"from": 102900,
+				"to": 105000
+			},
+			"text": " Yo no quería que ningún hombre nunca en la vida volviera."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,020",
+				"to": "00:01:46,740"
+			},
+			"offsets": {
+				"from": 105020,
+				"to": 106740
+			},
+			"text": " ¿Y si te querían pagar algo, te ponías brava o qué decías?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,940",
+				"to": "00:01:48,740"
+			},
+			"offsets": {
+				"from": 106940,
+				"to": 108740
+			},
+			"text": " No lo recibía, no, yo no te lo recibía."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,840",
+				"to": "00:01:51,810"
+			},
+			"offsets": {
+				"from": 108840,
+				"to": 111810
+			},
+			"text": " O buscaba la forma de devolverte lo que me diste, o sea,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,810",
+				"to": "00:01:53,280"
+			},
+			"offsets": {
+				"from": 111810,
+				"to": 113280
+			},
+			"text": " pagarte de regreso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,320",
+				"to": "00:01:53,540"
+			},
+			"offsets": {
+				"from": 113320,
+				"to": 113540
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,760",
+				"to": "00:01:57,540"
+			},
+			"offsets": {
+				"from": 114760,
+				"to": 117540
+			},
+			"text": " De hecho, mi papá me regaló un carro en Navidad y se lo pagué."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,600",
+				"to": "00:02:01,360"
+			},
+			"offsets": {
+				"from": 118600,
+				"to": 121360
+			},
+			"text": " De cuando recién aterricé en los Estados Unidos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,480",
+				"to": "00:02:06,140"
+			},
+			"offsets": {
+				"from": 122480,
+				"to": 126140
+			},
+			"text": " Entonces, me di cuenta y empecé a entender que cuando..."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,020",
+				"to": "00:02:09,020"
+			},
+			"offsets": {
+				"from": 128020,
+				"to": 129020
+			},
+			"text": " Gracias."
+		}
+	]
+}

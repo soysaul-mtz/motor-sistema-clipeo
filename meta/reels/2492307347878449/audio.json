@@ -1,0 +1,186 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,300"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2300
+			},
+			"text": " Que lo más importante es cómo te hablas a ti mismo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,820",
+				"to": "00:00:05,680"
+			},
+			"offsets": {
+				"from": 2820,
+				"to": 5680
+			},
+			"text": " Cuida con pinza cómo te hablas y que dejas entrar aquí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,800",
+				"to": "00:00:07,380"
+			},
+			"offsets": {
+				"from": 5800,
+				"to": 7380
+			},
+			"text": " Tu mente es tu apartamento sagrado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,540",
+				"to": "00:00:09,100"
+			},
+			"offsets": {
+				"from": 7540,
+				"to": 9100
+			},
+			"text": " No dejes entrar ahí gente tóxica."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,240",
+				"to": "00:00:12,180"
+			},
+			"offsets": {
+				"from": 9240,
+				"to": 12180
+			},
+			"text": " Gandhi decía, yo no dejo que gente camine por mi mente con"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,180",
+				"to": "00:00:12,980"
+			},
+			"offsets": {
+				"from": 12180,
+				"to": 12980
+			},
+			"text": " los pies sucios."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,640",
+				"to": "00:00:13,880"
+			},
+			"offsets": {
+				"from": 13640,
+				"to": 13880
+			},
+			"text": " ¿Verdad?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,320",
+				"to": "00:00:17,120"
+			},
+			"offsets": {
+				"from": 14320,
+				"to": 17120
+			},
+			"text": " Tal vez alguien te insultó hace 48 horas y tú sigues dándole"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,120",
+				"to": "00:00:17,720"
+			},
+			"offsets": {
+				"from": 17120,
+				"to": 17720
+			},
+			"text": " vueltas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,220",
+				"to": "00:00:20,530"
+			},
+			"offsets": {
+				"from": 18220,
+				"to": 20530
+			},
+			"text": " Le empacaste la maleta y lo trajiste a vivir a tu apartamento"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,530",
+				"to": "00:00:21,280"
+			},
+			"offsets": {
+				"from": 20530,
+				"to": 21280
+			},
+			"text": " sagrado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,400",
+				"to": "00:00:24,020"
+			},
+			"offsets": {
+				"from": 21400,
+				"to": 24020
+			},
+			"text": " Sácalo, súbele la renta, saca esos inquilinos tóxicos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,520",
+				"to": "00:00:26,780"
+			},
+			"offsets": {
+				"from": 24520,
+				"to": 26780
+			},
+			"text": " No dejes entrar nada aquí que no sume."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,780",
+				"to": "00:00:29,300"
+			},
+			"offsets": {
+				"from": 26780,
+				"to": 29300
+			},
+			"text": " Cuida con pinza tu apartamento sagrado."
+		}
+	]
+}

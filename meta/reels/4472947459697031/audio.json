@@ -1,0 +1,725 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,260",
+				"to": "00:00:02,320"
+			},
+			"offsets": {
+				"from": 260,
+				"to": 2320
+			},
+			"text": " ¿Opinas que el matrimonio es para toda la vida?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,500",
+				"to": "00:00:05,360"
+			},
+			"offsets": {
+				"from": 3500,
+				"to": 5360
+			},
+			"text": " Si eres feliz durante toda la vida, sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,440",
+				"to": "00:00:09,210"
+			},
+			"offsets": {
+				"from": 6440,
+				"to": 9210
+			},
+			"text": " Y eso depende de la intencionalidad de la conciencia que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,210",
+				"to": "00:00:10,280"
+			},
+			"offsets": {
+				"from": 9210,
+				"to": 10280
+			},
+			"text": " tengas dentro de la relación."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,900",
+				"to": "00:00:13,610"
+			},
+			"offsets": {
+				"from": 10900,
+				"to": 13610
+			},
+			"text": " O sea, si tú vas a sufrir durante toda tu vida por estar en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,610",
+				"to": "00:00:14,720"
+			},
+			"offsets": {
+				"from": 13610,
+				"to": 14720
+			},
+			"text": " un matrimonio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,980",
+				"to": "00:00:16,820"
+			},
+			"offsets": {
+				"from": 14980,
+				"to": 16820
+			},
+			"text": " ya te lo digo ya, vete y sal corriendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,000",
+				"to": "00:00:20,570"
+			},
+			"offsets": {
+				"from": 18000,
+				"to": 20570
+			},
+			"text": " Pero si tú quieres ser feliz, se trata de una serie de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,570",
+				"to": "00:00:21,320"
+			},
+			"offsets": {
+				"from": 20570,
+				"to": 21320
+			},
+			"text": " decisiones"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,320",
+				"to": "00:00:23,400"
+			},
+			"offsets": {
+				"from": 21320,
+				"to": 23400
+			},
+			"text": " intencionales y conscientes que tú puedes llegar a tomar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,900",
+				"to": "00:00:25,320"
+			},
+			"offsets": {
+				"from": 23900,
+				"to": 25320
+			},
+			"text": " siempre y cuando tengas la colaboración."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,680",
+				"to": "00:00:27,900"
+			},
+			"offsets": {
+				"from": 25680,
+				"to": 27900
+			},
+			"text": " O sea, yo lo que sí recomiendo inclusive es,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,900",
+				"to": "00:00:31,260"
+			},
+			"offsets": {
+				"from": 27900,
+				"to": 31260
+			},
+			"text": " si hay uno de los dos que quiere tener una relación sanifuncional"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,260",
+				"to": "00:00:32,960"
+			},
+			"offsets": {
+				"from": 31260,
+				"to": 32960
+			},
+			"text": " y la otra persona no está poniendo de su parte,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,300",
+				"to": "00:00:36,060"
+			},
+			"offsets": {
+				"from": 33300,
+				"to": 36060
+			},
+			"text": " yo lo que recomiendo es, durante 90 días,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,660",
+				"to": "00:00:38,320"
+			},
+			"offsets": {
+				"from": 36660,
+				"to": 38320
+			},
+			"text": " sé el cambio que tú quieres ver en la relación."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,720",
+				"to": "00:00:41,640"
+			},
+			"offsets": {
+				"from": 38720,
+				"to": 41640
+			},
+			"text": " Haz todo lo que tú puedas hacer sin ningún tipo de estereotipo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,860",
+				"to": "00:00:44,410"
+			},
+			"offsets": {
+				"from": 41860,
+				"to": 44410
+			},
+			"text": " No rechaces a la otra persona ni esperes ningún tipo de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,410",
+				"to": "00:00:45,240"
+			},
+			"offsets": {
+				"from": 44410,
+				"to": 45240
+			},
+			"text": " respuesta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,780",
+				"to": "00:00:48,200"
+			},
+			"offsets": {
+				"from": 45780,
+				"to": 48200
+			},
+			"text": " Sé el cambio que quieres ver durante 90 días,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,460",
+				"to": "00:00:50,840"
+			},
+			"offsets": {
+				"from": 48460,
+				"to": 50840
+			},
+			"text": " porque es el tiempo necesario que se necesita"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,840",
+				"to": "00:00:52,860"
+			},
+			"offsets": {
+				"from": 50840,
+				"to": 52860
+			},
+			"text": " para que las neuronas de espejo empiecen a funcionar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,860",
+				"to": "00:00:55,280"
+			},
+			"offsets": {
+				"from": 52860,
+				"to": 55280
+			},
+			"text": " y así se pueda generar esa transformación."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,540",
+				"to": "00:00:58,900"
+			},
+			"offsets": {
+				"from": 55540,
+				"to": 58900
+			},
+			"text": " Y si entonces ya no se pudo, ya por lo menos habrás roto"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,900",
+				"to": "00:00:59,400"
+			},
+			"offsets": {
+				"from": 58900,
+				"to": 59400
+			},
+			"text": " una relación"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,400",
+				"to": "00:01:01,560"
+			},
+			"offsets": {
+				"from": 59400,
+				"to": 61560
+			},
+			"text": " sabiendo que tú has hecho todo lo que estaba en tu mano"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,560",
+				"to": "00:01:03,660"
+			},
+			"offsets": {
+				"from": 61560,
+				"to": 63660
+			},
+			"text": " para que eso hubiese podido trascender."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,060",
+				"to": "00:01:06,000"
+			},
+			"offsets": {
+				"from": 64060,
+				"to": 66000
+			},
+			"text": " Y si la otra persona no ha podido por cualquier motivo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,360",
+				"to": "00:01:07,540"
+			},
+			"offsets": {
+				"from": 66360,
+				"to": 67540
+			},
+			"text": " no pasa absolutamente nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,200",
+				"to": "00:01:09,730"
+			},
+			"offsets": {
+				"from": 68200,
+				"to": 69730
+			},
+			"text": " Se puede seguir siendo amigo si se tiene una separación"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,730",
+				"to": "00:01:10,480"
+			},
+			"offsets": {
+				"from": 69730,
+				"to": 70480
+			},
+			"text": " consciente."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,740",
+				"to": "00:01:12,980"
+			},
+			"offsets": {
+				"from": 70740,
+				"to": 72980
+			},
+			"text": " Pero una relación se está, obviamente, para ser feliz,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,100",
+				"to": "00:01:14,000"
+			},
+			"offsets": {
+				"from": 73100,
+				"to": 74000
+			},
+			"text": " no para ser infeliz."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,580",
+				"to": "00:01:17,060"
+			},
+			"offsets": {
+				"from": 74580,
+				"to": 77060
+			},
+			"text": " O sea, yo lo que comentaba antes con Chava es que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,060",
+				"to": "00:01:19,920"
+			},
+			"offsets": {
+				"from": 77060,
+				"to": 79920
+			},
+			"text": " yo cuando hablaba en mi adolescencia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,260",
+				"to": "00:01:21,860"
+			},
+			"offsets": {
+				"from": 80260,
+				"to": 81860
+			},
+			"text": " o incluso en mis 20 años con mis amigos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,300",
+				"to": "00:01:24,540"
+			},
+			"offsets": {
+				"from": 82300,
+				"to": 84540
+			},
+			"text": " yo lo decía abiertamente, yo quiero tener una relación"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,540",
+				"to": "00:01:27,740"
+			},
+			"offsets": {
+				"from": 84540,
+				"to": 87740
+			},
+			"text": " como la tuvieron mis abuelos para toda la vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,780",
+				"to": "00:01:31,480"
+			},
+			"offsets": {
+				"from": 88780,
+				"to": 91480
+			},
+			"text": " Pero claro, es que mis abuelos, que no fue el caso,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,040",
+				"to": "00:01:33,800"
+			},
+			"offsets": {
+				"from": 92040,
+				"to": 93800
+			},
+			"text": " si hubiesen tenido violencia de género,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,000",
+				"to": "00:01:36,160"
+			},
+			"offsets": {
+				"from": 94000,
+				"to": 96160
+			},
+			"text": " si hubiesen tenido cualquier tipo de maltrato psicológico,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,120",
+				"to": "00:01:40,620"
+			},
+			"offsets": {
+				"from": 97120,
+				"to": 100620
+			},
+			"text": " si hubiese habido cualquier tipo de dolencia que los esclavizase,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,040",
+				"to": "00:01:42,860"
+			},
+			"offsets": {
+				"from": 101040,
+				"to": 102860
+			},
+			"text": " de cualquier sentido o modo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,420",
+				"to": "00:01:44,140"
+			},
+			"offsets": {
+				"from": 103420,
+				"to": 104140
+			},
+			"text": " ellos estaban ahí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,240",
+				"to": "00:01:45,580"
+			},
+			"offsets": {
+				"from": 104240,
+				"to": 105580
+			},
+			"text": " Entonces ellos tenían mucha resiliencia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,080",
+				"to": "00:01:48,300"
+			},
+			"offsets": {
+				"from": 106080,
+				"to": 108300
+			},
+			"text": " pero ahí no se enseñaba a cómo convivir."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,520",
+				"to": "00:01:51,220"
+			},
+			"offsets": {
+				"from": 108520,
+				"to": 111220
+			},
+			"text": " O sea, amor no se trata de sufrir por amor."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,820",
+				"to": "00:01:54,840"
+			},
+			"offsets": {
+				"from": 111820,
+				"to": 114840
+			},
+			"text": " El amor es mirar los dos a un mismo destino"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,840",
+				"to": "00:01:56,060"
+			},
+			"offsets": {
+				"from": 114840,
+				"to": 116060
+			},
+			"text": " disfrutando de un mismo camino."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,420",
+				"to": "00:01:58,960"
+			},
+			"offsets": {
+				"from": 116420,
+				"to": 118960
+			},
+			"text": " Entonces, como no nos han enseñado inteligencia emocional,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,120",
+				"to": "00:02:00,060"
+			},
+			"offsets": {
+				"from": 119120,
+				"to": 120060
+			},
+			"text": " comunicación asertiva,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,400",
+				"to": "00:02:02,100"
+			},
+			"offsets": {
+				"from": 120400,
+				"to": 122100
+			},
+			"text": " los pilares de una relación extraordinaria,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,440",
+				"to": "00:02:04,580"
+			},
+			"offsets": {
+				"from": 122440,
+				"to": 124580
+			},
+			"text": " como no nos han enseñado a desarrollar tantas cosas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,120",
+				"to": "00:02:05,520"
+			},
+			"offsets": {
+				"from": 125120,
+				"to": 125520
+			},
+			"text": " y por ejemplo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,980",
+				"to": "00:02:09,380"
+			},
+			"offsets": {
+				"from": 125980,
+				"to": 129380
+			},
+			"text": " en España hace relativamente poco"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,380",
+				"to": "00:02:10,360"
+			},
+			"offsets": {
+				"from": 129380,
+				"to": 130360
+			},
+			"text": " se tuvo una guerra civil."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,500",
+				"to": "00:02:12,380"
+			},
+			"offsets": {
+				"from": 130500,
+				"to": 132380
+			},
+			"text": " O sea, el nivel de evolución social que se ha tenido"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,380",
+				"to": "00:02:13,920"
+			},
+			"offsets": {
+				"from": 132380,
+				"to": 133920
+			},
+			"text": " ha sido demasiado elevado"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,920",
+				"to": "00:02:15,700"
+			},
+			"offsets": {
+				"from": 133920,
+				"to": 135700
+			},
+			"text": " para el nivel de conciencia que hemos tenido."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,180",
+				"to": "00:02:18,820"
+			},
+			"offsets": {
+				"from": 136180,
+				"to": 138820
+			},
+			"text": " Entonces, tenemos que ir poco a poco compensándolo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,380",
+				"to": "00:02:22,320"
+			},
+			"offsets": {
+				"from": 139380,
+				"to": 142320
+			},
+			"text": " Y depende de cada quien ser su propio ministro de educación"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,320",
+				"to": "00:02:24,140"
+			},
+			"offsets": {
+				"from": 142320,
+				"to": 144140
+			},
+			"text": " para enseñarse a sí mismo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,140",
+				"to": "00:02:26,500"
+			},
+			"offsets": {
+				"from": 144140,
+				"to": 146500
+			},
+			"text": " lo que el sistema educativo no le ha enseñado hasta ahora."
+		}
+	]
+}

@@ -1,0 +1,285 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,400"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4400
+			},
+			"text": " Mi mamá sí es una madre muy amorosa, pero muy las cosas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,400",
+				"to": "00:00:05,140"
+			},
+			"offsets": {
+				"from": 4400,
+				"to": 5140
+			},
+			"text": " como son."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,860",
+				"to": "00:00:09,480"
+			},
+			"offsets": {
+				"from": 5860,
+				"to": 9480
+			},
+			"text": " Hoy han cambiado mucho esas cosas, pero en ese momento fue"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,480",
+				"to": "00:00:12,640"
+			},
+			"offsets": {
+				"from": 9480,
+				"to": 12640
+			},
+			"text": " como que cuando mi mamá me descubrió en el colegio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,780",
+				"to": "00:00:15,560"
+			},
+			"offsets": {
+				"from": 13780,
+				"to": 15560
+			},
+			"text": " que fue como que, ¿qué pasa contigo esta niña?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,920",
+				"to": "00:00:16,160"
+			},
+			"offsets": {
+				"from": 15920,
+				"to": 16160
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,320",
+				"to": "00:00:19,280"
+			},
+			"offsets": {
+				"from": 16320,
+				"to": 19280
+			},
+			"text": " Y yo le dije que si pasa algo, ¿qué pasa?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,960",
+				"to": "00:00:21,520"
+			},
+			"offsets": {
+				"from": 19960,
+				"to": 21520
+			},
+			"text": " Entonces ahí fue cuando ella me dijo, ¿qué va a pensar la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,520",
+				"to": "00:00:22,800"
+			},
+			"offsets": {
+				"from": 21520,
+				"to": 22800
+			},
+			"text": " familia? ¿Qué va a pensar tu tío?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,880",
+				"to": "00:00:24,000"
+			},
+			"offsets": {
+				"from": 22880,
+				"to": 24000
+			},
+			"text": " Y ahí fue un desmadre."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,120",
+				"to": "00:00:30,070"
+			},
+			"offsets": {
+				"from": 25120,
+				"to": 30070
+			},
+			"text": " Después de eso es cuando llega consenso el, te voy a llevar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,070",
+				"to": "00:00:34,060"
+			},
+			"offsets": {
+				"from": 30070,
+				"to": 34060
+			},
+			"text": " al psicólogo, porque esto hay que verlo, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,120",
+				"to": "00:00:35,320"
+			},
+			"offsets": {
+				"from": 34120,
+				"to": 35320
+			},
+			"text": " O sea, tú nunca has sido así."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,360",
+				"to": "00:00:38,200"
+			},
+			"offsets": {
+				"from": 36360,
+				"to": 38200
+			},
+			"text": " Claro, el hecho que no te haya hecho ver que yo era así no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,200",
+				"to": "00:00:41,360"
+			},
+			"offsets": {
+				"from": 38200,
+				"to": 41360
+			},
+			"text": " quiere decir que no haya estado pasando desde antes, que no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,360",
+				"to": "00:00:42,260"
+			},
+			"offsets": {
+				"from": 41360,
+				"to": 42260
+			},
+			"text": " tenía esa lucha antes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,160",
+				"to": "00:00:46,040"
+			},
+			"offsets": {
+				"from": 43160,
+				"to": 46040
+			},
+			"text": " Pero no puse resistencia a ir al psicólogo, porque incluso"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,040",
+				"to": "00:00:48,980"
+			},
+			"offsets": {
+				"from": 46040,
+				"to": 48980
+			},
+			"text": " yo también quería encontrar respuestas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,000",
+				"to": "00:00:53,180"
+			},
+			"offsets": {
+				"from": 50000,
+				"to": 53180
+			},
+			"text": " Entonces yo nunca fui una niña de, no, me voy a poner rebelde,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,180",
+				"to": "00:00:55,840"
+			},
+			"offsets": {
+				"from": 53180,
+				"to": 55840
+			},
+			"text": " no voy a ir al psicólogo, no voy a ir a esto, no voy a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,840",
+				"to": "00:00:56,900"
+			},
+			"offsets": {
+				"from": 55840,
+				"to": 56900
+			},
+			"text": " colaborar con esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,980",
+				"to": "00:00:59,380"
+			},
+			"offsets": {
+				"from": 56980,
+				"to": 59380
+			},
+			"text": " No, porque yo también estaba en ese mood de, ¿quién soy?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,640",
+				"to": "00:01:00,160"
+			},
+			"offsets": {
+				"from": 59640,
+				"to": 60160
+			},
+			"text": " Sí, te entiendo."
+		}
+	]
+}

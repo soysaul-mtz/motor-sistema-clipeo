@@ -1,0 +1,901 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,670"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4670
+			},
+			"text": " Para un millonario, ¿cómo eliges las personas que decides"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,670",
+				"to": "00:00:06,640"
+			},
+			"offsets": {
+				"from": 4670,
+				"to": 6640
+			},
+			"text": " meter a tu círculo cercano?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,840",
+				"to": "00:00:08,280"
+			},
+			"offsets": {
+				"from": 6840,
+				"to": 8280
+			},
+			"text": " Yo pienso que Dios te pone la gente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,720",
+				"to": "00:00:09,020"
+			},
+			"offsets": {
+				"from": 8720,
+				"to": 9020
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,020",
+				"to": "00:00:12,860"
+			},
+			"offsets": {
+				"from": 10020,
+				"to": 12860
+			},
+			"text": " Yo, por ejemplo, hace años conocí un vecino que es con el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,860",
+				"to": "00:00:15,700"
+			},
+			"offsets": {
+				"from": 12860,
+				"to": 15700
+			},
+			"text": " que hago kayak, Josh, básicamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,020",
+				"to": "00:00:22,540"
+			},
+			"offsets": {
+				"from": 17020,
+				"to": 22540
+			},
+			"text": " Y yo vi muchas cosas en común en él."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,540",
+				"to": "00:00:27,500"
+			},
+			"offsets": {
+				"from": 22540,
+				"to": 27500
+			},
+			"text": " Y él podría decir que es de cercanía, o sea, en frecuencia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,500",
+				"to": "00:00:31,690"
+			},
+			"offsets": {
+				"from": 27500,
+				"to": 31690
+			},
+			"text": " es una persona que yo veo bastante y que compartimos los"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,690",
+				"to": "00:00:35,240"
+			},
+			"offsets": {
+				"from": 31690,
+				"to": 35240
+			},
+			"text": " cumpleaños y cosas de esas así con su familia y esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,460",
+				"to": "00:00:38,630"
+			},
+			"offsets": {
+				"from": 36460,
+				"to": 38630
+			},
+			"text": " Y tenemos esa actividad del kayak, que yo te comenté que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,630",
+				"to": "00:00:40,080"
+			},
+			"offsets": {
+				"from": 38630,
+				"to": 40080
+			},
+			"text": " fue antes y después."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,240",
+				"to": "00:00:43,650"
+			},
+			"offsets": {
+				"from": 40240,
+				"to": 43650
+			},
+			"text": " Entonces tenemos ese espacio en común y a la vez discutimos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,650",
+				"to": "00:00:47,800"
+			},
+			"offsets": {
+				"from": 43650,
+				"to": 47800
+			},
+			"text": " y hablamos cosas personales y nos reímos mucho, básicamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,800",
+				"to": "00:00:51,380"
+			},
+			"offsets": {
+				"from": 47800,
+				"to": 51380
+			},
+			"text": " Entonces yo disfruto mucho esa amistad, pero cuando vas a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,380",
+				"to": "00:00:52,580"
+			},
+			"offsets": {
+				"from": 51380,
+				"to": 52580
+			},
+			"text": " ver, él es igual."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,440",
+				"to": "00:00:55,080"
+			},
+			"offsets": {
+				"from": 53440,
+				"to": 55080
+			},
+			"text": " No es una persona que se abre con todo el mundo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,180",
+				"to": "00:00:58,810"
+			},
+			"offsets": {
+				"from": 55180,
+				"to": 58810
+			},
+			"text": " Y no porque uno sea de espota ni nada, sino porque de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,810",
+				"to": "00:01:02,820"
+			},
+			"offsets": {
+				"from": 58810,
+				"to": 62820
+			},
+			"text": " pronto a través de los años empiezas como a desarrollar"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,820",
+				"to": "00:01:04,360"
+			},
+			"offsets": {
+				"from": 62820,
+				"to": 64360
+			},
+			"text": " ciertos sentidos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,380",
+				"to": "00:01:09,650"
+			},
+			"offsets": {
+				"from": 65380,
+				"to": 69650
+			},
+			"text": " Y empiezas a saber que hay personas de pronto que se acercan"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,650",
+				"to": "00:01:13,600"
+			},
+			"offsets": {
+				"from": 69650,
+				"to": 73600
+			},
+			"text": " a ti con algún interés personal o algo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,600",
+				"to": "00:01:16,840"
+			},
+			"offsets": {
+				"from": 73600,
+				"to": 76840
+			},
+			"text": " Y hay otros que realmente es porque hay algo genuino."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,120",
+				"to": "00:01:17,600"
+			},
+			"offsets": {
+				"from": 77120,
+				"to": 77600
+			},
+			"text": " ¿Sí me entiendes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,680",
+				"to": "00:01:22,840"
+			},
+			"offsets": {
+				"from": 77680,
+				"to": 82840
+			},
+			"text": " Que hay algo que de verdad uno quiere estar ahí y compartir"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,840",
+				"to": "00:01:27,940"
+			},
+			"offsets": {
+				"from": 82840,
+				"to": 87940
+			},
+			"text": " un espacio, así sea, cada día o cada dos días o algo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,100",
+				"to": "00:01:29,020"
+			},
+			"offsets": {
+				"from": 88100,
+				"to": 89020
+			},
+			"text": " Y hay algo afín."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,220",
+				"to": "00:01:33,800"
+			},
+			"offsets": {
+				"from": 90220,
+				"to": 93800
+			},
+			"text": " Pero yo pienso que es como que esa sensibilidad que te"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,800",
+				"to": "00:01:35,260"
+			},
+			"offsets": {
+				"from": 93800,
+				"to": 95260
+			},
+			"text": " ayuda a traer eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,620",
+				"to": "00:01:36,580"
+			},
+			"offsets": {
+				"from": 95620,
+				"to": 96580
+			},
+			"text": " Y te voy a dar un ejemplo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,520",
+				"to": "00:01:40,640"
+			},
+			"offsets": {
+				"from": 97520,
+				"to": 100640
+			},
+			"text": " Hace poco estuvimos en las finales de básquetbol acá en los"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,640",
+				"to": "00:01:42,080"
+			},
+			"offsets": {
+				"from": 100640,
+				"to": 102080
+			},
+			"text": " Estados Unidos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,780",
+				"to": "00:01:44,700"
+			},
+			"offsets": {
+				"from": 102780,
+				"to": 104700
+			},
+			"text": " Entonces yo iba con mis hijos, ¿cierto?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,340",
+				"to": "00:01:48,300"
+			},
+			"offsets": {
+				"from": 105340,
+				"to": 108300
+			},
+			"text": " Y con los amigos que jugamos básquetbol a un sitio."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,040",
+				"to": "00:01:54,080"
+			},
+			"offsets": {
+				"from": 109040,
+				"to": 114080
+			},
+			"text": " Que era como un restaurante donde ponen los partidos y esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,160",
+				"to": "00:01:58,780"
+			},
+			"offsets": {
+				"from": 114160,
+				"to": 118780
+			},
+			"text": " Y había una mesa de americanos súper fanáticos a los Knicks."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,900",
+				"to": "00:02:00,140"
+			},
+			"offsets": {
+				"from": 118900,
+				"to": 120140
+			},
+			"text": " Pero era gente muy agradable."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,900",
+				"to": "00:02:03,000"
+			},
+			"offsets": {
+				"from": 120900,
+				"to": 123000
+			},
+			"text": " La energía era buenísima y todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,160",
+				"to": "00:02:06,180"
+			},
+			"offsets": {
+				"from": 123160,
+				"to": 126180
+			},
+			"text": " Y nos hicimos, digamos, tuvimos ese espacio."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,040",
+				"to": "00:02:10,650"
+			},
+			"offsets": {
+				"from": 128040,
+				"to": 130650
+			},
+			"text": " Pero ellos, claro, consumían licor, fumaban, todas estas"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,650",
+				"to": "00:02:11,380"
+			},
+			"offsets": {
+				"from": 130650,
+				"to": 131380
+			},
+			"text": " cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,800",
+				"to": "00:02:15,740"
+			},
+			"offsets": {
+				"from": 132800,
+				"to": 135740
+			},
+			"text": " Pero con todo y eso eran personas muy agradables."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,120",
+				"to": "00:02:16,420"
+			},
+			"offsets": {
+				"from": 136120,
+				"to": 136420
+			},
+			"text": " ¿Se me entiendes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,540",
+				"to": "00:02:19,460"
+			},
+			"offsets": {
+				"from": 136540,
+				"to": 139460
+			},
+			"text": " Entonces compartimos todos esos partidos y esas cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,520",
+				"to": "00:02:21,860"
+			},
+			"offsets": {
+				"from": 139520,
+				"to": 141860
+			},
+			"text": " Y yo los invitaba y empecé a pagarle la, la, la."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,040",
+				"to": "00:02:25,300"
+			},
+			"offsets": {
+				"from": 142040,
+				"to": 145300
+			},
+			"text": " Porque eran tan, tan, tan, se aproximaban y no es de todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,140",
+				"to": "00:02:27,880"
+			},
+			"offsets": {
+				"from": 146140,
+				"to": 147880
+			},
+			"text": " Sin ellos saber quién era yo ni nada de esas cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,060",
+				"to": "00:02:29,840"
+			},
+			"offsets": {
+				"from": 148060,
+				"to": 149840
+			},
+			"text": " Simplemente que te estábamos pasando un rato agradable."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,060",
+				"to": "00:02:33,020"
+			},
+			"offsets": {
+				"from": 151060,
+				"to": 153020
+			},
+			"text": " Y entonces ya se terminó la temporada."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,340",
+				"to": "00:02:34,080"
+			},
+			"offsets": {
+				"from": 153340,
+				"to": 154080
+			},
+			"text": " Y después me textearon."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,140",
+				"to": "00:02:35,220"
+			},
+			"offsets": {
+				"from": 154140,
+				"to": 155220
+			},
+			"text": " Mira, vamos a hacer un asado."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,300",
+				"to": "00:02:36,080"
+			},
+			"offsets": {
+				"from": 155300,
+				"to": 156080
+			},
+			"text": " Yo no sé qué aquí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,280",
+				"to": "00:02:36,940"
+			},
+			"offsets": {
+				"from": 156280,
+				"to": 156940
+			},
+			"text": " ¿Qué vamos a tomar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,060",
+				"to": "00:02:37,240"
+			},
+			"offsets": {
+				"from": 157060,
+				"to": 157240
+			},
+			"text": " Y eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,040",
+				"to": "00:02:38,940"
+			},
+			"offsets": {
+				"from": 158040,
+				"to": 158940
+			},
+			"text": " Les dije, no, gracias."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,040",
+				"to": "00:02:39,420"
+			},
+			"offsets": {
+				"from": 159040,
+				"to": 159420
+			},
+			"text": " Estoy ocupado."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,480",
+				"to": "00:02:44,020"
+			},
+			"offsets": {
+				"from": 159480,
+				"to": 164020
+			},
+			"text": " Porque es que, claro, ya ellos tienen otros tipos de hábitos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,160",
+				"to": "00:02:44,580"
+			},
+			"offsets": {
+				"from": 164160,
+				"to": 164580
+			},
+			"text": " ¿Sí me entiendes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,580",
+				"to": "00:02:47,240"
+			},
+			"offsets": {
+				"from": 164580,
+				"to": 167240
+			},
+			"text": " Que es el trago, la comida, un montón de cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:48,080",
+				"to": "00:02:49,480"
+			},
+			"offsets": {
+				"from": 168080,
+				"to": 169480
+			},
+			"text": " Yo no puedo estar ahí así quiera."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,560",
+				"to": "00:02:51,940"
+			},
+			"offsets": {
+				"from": 170560,
+				"to": 171940
+			},
+			"text": " Yo no me siento cómodo ahí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,020",
+				"to": "00:02:53,480"
+			},
+			"offsets": {
+				"from": 172020,
+				"to": 173480
+			},
+			"text": " Porque es un espacio ya diferente."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,460",
+				"to": "00:02:57,160"
+			},
+			"offsets": {
+				"from": 174460,
+				"to": 177160
+			},
+			"text": " Entonces pueda que haya compartido ahí con ellos ahí un rato."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,280",
+				"to": "00:02:59,430"
+			},
+			"offsets": {
+				"from": 177280,
+				"to": 179430
+			},
+			"text": " Y de pronto, muy seguramente, en la próxima temporada de la"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,430",
+				"to": "00:03:00,500"
+			},
+			"offsets": {
+				"from": 179430,
+				"to": 180500
+			},
+			"text": " NBA los voy a volver a encontrar."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,120",
+				"to": "00:03:04,700"
+			},
+			"offsets": {
+				"from": 181120,
+				"to": 184700
+			},
+			"text": " Pero no son personas que yo, digamos, pudiera decir, estos"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:04,700",
+				"to": "00:03:06,020"
+			},
+			"offsets": {
+				"from": 184700,
+				"to": 186020
+			},
+			"text": " van a ser mis amigos."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,520",
+				"to": "00:03:07,780"
+			},
+			"offsets": {
+				"from": 186520,
+				"to": 187780
+			},
+			"text": " Son muy buena gente y todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,920",
+				"to": "00:03:09,680"
+			},
+			"offsets": {
+				"from": 187920,
+				"to": 189680
+			},
+			"text": " Simplemente que ellos tienen otras prioridades."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:09,820",
+				"to": "00:03:10,200"
+			},
+			"offsets": {
+				"from": 189820,
+				"to": 190200
+			},
+			"text": " ¿Sí me entiendes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:11,280",
+				"to": "00:03:14,470"
+			},
+			"offsets": {
+				"from": 191280,
+				"to": 194470
+			},
+			"text": " Entonces yo no quiero rodearme de personas que simplemente"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:14,470",
+				"to": "00:03:18,060"
+			},
+			"offsets": {
+				"from": 194470,
+				"to": 198060
+			},
+			"text": " estén destruyendo su mente con el alcohol y el cigarrillo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:18,080",
+				"to": "00:03:18,740"
+			},
+			"offsets": {
+				"from": 198080,
+				"to": 198740
+			},
+			"text": " Y estas cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:18,900",
+				"to": "00:03:21,880"
+			},
+			"offsets": {
+				"from": 198900,
+				"to": 201880
+			},
+			"text": " Sino que busco que la persona sea sana."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:22,860",
+				"to": "00:03:23,200"
+			},
+			"offsets": {
+				"from": 202860,
+				"to": 203200
+			},
+			"text": " ¿Sí me entiendes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:23,240",
+				"to": "00:03:24,400"
+			},
+			"offsets": {
+				"from": 203240,
+				"to": 204400
+			},
+			"text": " Que tenga la misma afinidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:25,120",
+				"to": "00:03:26,100"
+			},
+			"offsets": {
+				"from": 205120,
+				"to": 206100
+			},
+			"text": " Que le gusta el deporte."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:26,400",
+				"to": "00:03:28,140"
+			},
+			"offsets": {
+				"from": 206400,
+				"to": 208140
+			},
+			"text": " Que le gusten las inversiones."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:28,320",
+				"to": "00:03:32,160"
+			},
+			"offsets": {
+				"from": 208320,
+				"to": 212160
+			},
+			"text": " Que le guste algo de que podamos tener una conversación."
+		}
+	]
+}

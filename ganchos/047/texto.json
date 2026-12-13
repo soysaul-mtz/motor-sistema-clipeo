@@ -1,0 +1,22 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 6.3,
+  "texto": "La azúcar se me bajó a 80 o a 60 porque no he comido, por ejemplo, no me falta comer"
+ },
+ {
+  "ini": 6.3,
+  "fin": 10.3,
+  "texto": "o al contrario, me estoy bostezando y estoy cansado porque me subí a 120 y me dio el"
+ },
+ {
+  "ini": 10.3,
+  "fin": 13.0,
+  "texto": "pal mal del puerco y nunca me regreso a mi lugar."
+ },
+ {
+  "ini": 13.0,
+  "fin": 15.0,
+  "texto": "Te voy a dar un ejemplo."
+ }
+]

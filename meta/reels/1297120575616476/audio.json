@@ -1,0 +1,1000 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,340"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4340
+			},
+			"text": " ¿Cuál es el tiempo o la duración o qué tiene que pasar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,340",
+				"to": "00:00:08,320"
+			},
+			"offsets": {
+				"from": 4340,
+				"to": 8320
+			},
+			"text": " dentro del noviazgo para tomar la decisión de ya me voy a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,320",
+				"to": "00:00:09,040"
+			},
+			"offsets": {
+				"from": 8320,
+				"to": 9040
+			},
+			"text": " casar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,100",
+				"to": "00:00:12,340"
+			},
+			"offsets": {
+				"from": 9100,
+				"to": 12340
+			},
+			"text": " ¿Hay que noviar seis meses, un año, dos años? ¿Qué contestas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,560",
+				"to": "00:00:16,100"
+			},
+			"offsets": {
+				"from": 12560,
+				"to": 16100
+			},
+			"text": " Mira, lo primero que te diría es, esto es muy heavy, pero"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,100",
+				"to": "00:00:19,130"
+			},
+			"offsets": {
+				"from": 16100,
+				"to": 19130
+			},
+			"text": " el tiempo promedio que una pareja tarda en casarse es dos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,130",
+				"to": "00:00:19,440"
+			},
+			"offsets": {
+				"from": 19130,
+				"to": 19440
+			},
+			"text": " años."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,340",
+				"to": "00:00:24,380"
+			},
+			"offsets": {
+				"from": 20340,
+				"to": 24380
+			},
+			"text": " Y en dos años todavía se están bajo los efectos del enamoramiento."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,460",
+				"to": "00:00:24,760"
+			},
+			"offsets": {
+				"from": 24460,
+				"to": 24760
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,760",
+				"to": "00:00:28,480"
+			},
+			"offsets": {
+				"from": 24760,
+				"to": 28480
+			},
+			"text": " Y el enamoramiento, si desgrana la palabra, significa enamormiento,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,480",
+				"to": "00:00:31,380"
+			},
+			"offsets": {
+				"from": 28480,
+				"to": 31380
+			},
+			"text": " lo cual significa que venden lo mejor que tú tienes, no te"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,380",
+				"to": "00:00:34,160"
+			},
+			"offsets": {
+				"from": 31380,
+				"to": 34160
+			},
+			"text": " vendes como eres, y te crees lo mejor de la otra persona."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,540",
+				"to": "00:00:36,960"
+			},
+			"offsets": {
+				"from": 34540,
+				"to": 36960
+			},
+			"text": " Y al final existe una burbuja fantasiosa que te hace pensar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,960",
+				"to": "00:00:39,710"
+			},
+			"offsets": {
+				"from": 36960,
+				"to": 39710
+			},
+			"text": " que nunca nada os va a pasar y que la persona que has elegido"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,710",
+				"to": "00:00:41,120"
+			},
+			"offsets": {
+				"from": 39710,
+				"to": 41120
+			},
+			"text": " es la persona correcta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,580",
+				"to": "00:00:43,980"
+			},
+			"offsets": {
+				"from": 41580,
+				"to": 43980
+			},
+			"text": " Y yo lo que digo es, el problema va a ser invariable."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,320",
+				"to": "00:00:46,670"
+			},
+			"offsets": {
+				"from": 44320,
+				"to": 46670
+			},
+			"text": " Si tú quieres realmente saber la persona con la que vas a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,670",
+				"to": "00:00:49,390"
+			},
+			"offsets": {
+				"from": 46670,
+				"to": 49390
+			},
+			"text": " compartir tu vida, tú tienes que estar haciendo match en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,390",
+				"to": "00:00:51,040"
+			},
+			"offsets": {
+				"from": 49390,
+				"to": 51040
+			},
+			"text": " tres cosas fundamentales."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,260",
+				"to": "00:00:55,090"
+			},
+			"offsets": {
+				"from": 51260,
+				"to": 55090
+			},
+			"text": " La primera, la filosofía de vida, la segunda, los valores,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,090",
+				"to": "00:00:57,320"
+			},
+			"offsets": {
+				"from": 55090,
+				"to": 57320
+			},
+			"text": " y la tercera, el estilo de vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,460",
+				"to": "00:00:59,210"
+			},
+			"offsets": {
+				"from": 57460,
+				"to": 59210
+			},
+			"text": " Es decir, cuál es esa visión conjunta que vais a lograr"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,210",
+				"to": "00:00:59,880"
+			},
+			"offsets": {
+				"from": 59210,
+				"to": 59880
+			},
+			"text": " entre los dos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,480",
+				"to": "00:01:03,600"
+			},
+			"offsets": {
+				"from": 60480,
+				"to": 63600
+			},
+			"text": " Porque tú ya lo sabes, solo se llega más rápido, pero"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,600",
+				"to": "00:01:06,140"
+			},
+			"offsets": {
+				"from": 63600,
+				"to": 66140
+			},
+			"text": " juntos se llega mucho más lejos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,800",
+				"to": "00:01:10,300"
+			},
+			"offsets": {
+				"from": 66800,
+				"to": 70300
+			},
+			"text": " Y para generar un imperio lo que necesitas es esa comunicación"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,300",
+				"to": "00:01:11,520"
+			},
+			"offsets": {
+				"from": 70300,
+				"to": 71520
+			},
+			"text": " y esa conexión."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,660",
+				"to": "00:01:14,010"
+			},
+			"offsets": {
+				"from": 71660,
+				"to": 74010
+			},
+			"text": " Y si no tienes esas tres cualidades, todo lo demás va a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,010",
+				"to": "00:01:16,080"
+			},
+			"offsets": {
+				"from": 74010,
+				"to": 76080
+			},
+			"text": " generar mucha fricción y mucha discusión."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,560",
+				"to": "00:01:18,040"
+			},
+			"offsets": {
+				"from": 76560,
+				"to": 78040
+			},
+			"text": " ¿El enamoramiento se acaba, chaval?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,300",
+				"to": "00:01:19,700"
+			},
+			"offsets": {
+				"from": 78300,
+				"to": 79700
+			},
+			"text": " Por supuesto, todo se acaba."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,940",
+				"to": "00:01:21,720"
+			},
+			"offsets": {
+				"from": 79940,
+				"to": 81720
+			},
+			"text": " Porque es un cóctel hormonal, también es necesario."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,940",
+				"to": "00:01:24,020"
+			},
+			"offsets": {
+				"from": 82940,
+				"to": 84020
+			},
+			"text": " No todo se puede mantener."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,200",
+				"to": "00:01:26,840"
+			},
+			"offsets": {
+				"from": 84200,
+				"to": 86840
+			},
+			"text": " O sea, ahí es cuando se conoce realmente el amor maduro."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,240",
+				"to": "00:01:30,320"
+			},
+			"offsets": {
+				"from": 89240,
+				"to": 90320
+			},
+			"text": " ¿Crees en la fidelidad?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,800",
+				"to": "00:01:33,760"
+			},
+			"offsets": {
+				"from": 91800,
+				"to": 93760
+			},
+			"text": " Creo en la fidelidad bien entendida, así es."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,940",
+				"to": "00:01:35,460"
+			},
+			"offsets": {
+				"from": 93940,
+				"to": 95460
+			},
+			"text": " ¿Qué es la fidelidad bien entendida para ti?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,860",
+				"to": "00:01:38,200"
+			},
+			"offsets": {
+				"from": 95860,
+				"to": 98200
+			},
+			"text": " La fidelidad bien entendida es depende de cada persona lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,200",
+				"to": "00:01:39,420"
+			},
+			"offsets": {
+				"from": 98200,
+				"to": 99420
+			},
+			"text": " que entienda como fidelidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,200",
+				"to": "00:01:43,320"
+			},
+			"offsets": {
+				"from": 100200,
+				"to": 103320
+			},
+			"text": " O sea, por ejemplo, yo en sesión he recibido todo tipo de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,320",
+				"to": "00:01:45,860"
+			},
+			"offsets": {
+				"from": 103320,
+				"to": 105860
+			},
+			"text": " parejas, me han pasado todo tipo de circunstancias y cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,260",
+				"to": "00:01:49,020"
+			},
+			"offsets": {
+				"from": 106260,
+				"to": 109020
+			},
+			"text": " Y hay personas que pueden tener relaciones poliamorosas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,020",
+				"to": "00:01:49,940"
+			},
+			"offsets": {
+				"from": 109020,
+				"to": 109940
+			},
+			"text": " otras que no."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,140",
+				"to": "00:01:51,880"
+			},
+			"offsets": {
+				"from": 110140,
+				"to": 111880
+			},
+			"text": " Hay ciertos estudios que hablan sobre el poliamor."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,360",
+				"to": "00:01:54,710"
+			},
+			"offsets": {
+				"from": 112360,
+				"to": 114710
+			},
+			"text": " Hay otras relaciones, por ejemplo, que sí permiten tener"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,710",
+				"to": "00:01:58,080"
+			},
+			"offsets": {
+				"from": 114710,
+				"to": 118080
+			},
+			"text": " relaciones con el sexo opuesto, a nivel de amistad y nada"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,080",
+				"to": "00:01:58,660"
+			},
+			"offsets": {
+				"from": 118080,
+				"to": 118660
+			},
+			"text": " más."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,920",
+				"to": "00:01:59,880"
+			},
+			"offsets": {
+				"from": 118920,
+				"to": 119880
+			},
+			"text": " ¿Qué es el poliamor, chaval?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,880",
+				"to": "00:02:02,720"
+			},
+			"offsets": {
+				"from": 119880,
+				"to": 122720
+			},
+			"text": " El poliamor cuando tú tienes relaciones con varias personas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,000",
+				"to": "00:02:05,350"
+			},
+			"offsets": {
+				"from": 123000,
+				"to": 125350
+			},
+			"text": " Puedes tener diferentes relaciones íntimas, independientemente"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,350",
+				"to": "00:02:06,860"
+			},
+			"offsets": {
+				"from": 125350,
+				"to": 126860
+			},
+			"text": " del compromiso previo que tengas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,640",
+				"to": "00:02:09,280"
+			},
+			"offsets": {
+				"from": 127640,
+				"to": 129280
+			},
+			"text": " Lo que hace que yo no estoy del todo..."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,280",
+				"to": "00:02:11,820"
+			},
+			"offsets": {
+				"from": 129280,
+				"to": 131820
+			},
+			"text": " ¿Y eres fiel aunque tienes poliamor?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,180",
+				"to": "00:02:14,920"
+			},
+			"offsets": {
+				"from": 132180,
+				"to": 134920
+			},
+			"text": " Se puede tener fidelidad a pesar de que se puede tener poliamor."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,080",
+				"to": "00:02:16,740"
+			},
+			"offsets": {
+				"from": 135080,
+				"to": 136740
+			},
+			"text": " Yo no estoy a favor del poliamor por una cuestión."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,280",
+				"to": "00:02:20,920"
+			},
+			"offsets": {
+				"from": 137280,
+				"to": 140920
+			},
+			"text": " Y es que cuando existe poliamor hay un problema de complicidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,160",
+				"to": "00:02:22,420"
+			},
+			"offsets": {
+				"from": 141160,
+				"to": 142420
+			},
+			"text": " Hay un problema de compromiso."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,860",
+				"to": "00:02:25,200"
+			},
+			"offsets": {
+				"from": 142860,
+				"to": 145200
+			},
+			"text": " Porque cuando tú llegas a tener relaciones sexuales, estás"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,200",
+				"to": "00:02:26,360"
+			},
+			"offsets": {
+				"from": 145200,
+				"to": 146360
+			},
+			"text": " liberando ciertas hormonas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,580",
+				"to": "00:02:29,020"
+			},
+			"offsets": {
+				"from": 146580,
+				"to": 149020
+			},
+			"text": " La oxitocina, la dopamina, la adrenalina."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,280",
+				"to": "00:02:32,990"
+			},
+			"offsets": {
+				"from": 149280,
+				"to": 152990
+			},
+			"text": " Y ese match energético, hormonal, lo que hace es que empiezas"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,990",
+				"to": "00:02:35,690"
+			},
+			"offsets": {
+				"from": 152990,
+				"to": 155690
+			},
+			"text": " a pegarte más a esa persona y menos a la persona con la que"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,690",
+				"to": "00:02:36,540"
+			},
+			"offsets": {
+				"from": 155690,
+				"to": 156540
+			},
+			"text": " tienes el compromiso."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,060",
+				"to": "00:02:39,540"
+			},
+			"offsets": {
+				"from": 157060,
+				"to": 159540
+			},
+			"text": " Y cuando tienes un compromiso con otra persona diferente al"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,540",
+				"to": "00:02:42,640"
+			},
+			"offsets": {
+				"from": 159540,
+				"to": 162640
+			},
+			"text": " de tu matrimonio o tu relación, al final te terminas planteando"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,640",
+				"to": "00:02:44,400"
+			},
+			"offsets": {
+				"from": 162640,
+				"to": 164400
+			},
+			"text": " si quieres estar con uno o con otro."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,100",
+				"to": "00:02:48,360"
+			},
+			"offsets": {
+				"from": 165100,
+				"to": 168360
+			},
+			"text": " Entonces, eso no es perdulable en el largo plazo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,100",
+				"to": "00:02:50,930"
+			},
+			"offsets": {
+				"from": 169100,
+				"to": 170930
+			},
+			"text": " También hay que decir que yo no estoy a favor de todas las"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,930",
+				"to": "00:02:51,760"
+			},
+			"offsets": {
+				"from": 170930,
+				"to": 171760
+			},
+			"text": " relaciones."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,040",
+				"to": "00:02:54,100"
+			},
+			"offsets": {
+				"from": 172040,
+				"to": 174100
+			},
+			"text": " O sea, hay momentos en los que también hay que separarse."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,720",
+				"to": "00:02:58,410"
+			},
+			"offsets": {
+				"from": 174720,
+				"to": 178410
+			},
+			"text": " Y que se rompa una relación no es sinónimo de equivocación"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,410",
+				"to": "00:02:59,580"
+			},
+			"offsets": {
+				"from": 178410,
+				"to": 179580
+			},
+			"text": " o de fracaso."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:00,060",
+				"to": "00:03:02,010"
+			},
+			"offsets": {
+				"from": 180060,
+				"to": 182010
+			},
+			"text": " O sea, cuando tú estás mucho tiempo con alguien, tú alcanzas"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,010",
+				"to": "00:03:02,760"
+			},
+			"offsets": {
+				"from": 182010,
+				"to": 182760
+			},
+			"text": " muchas cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,860",
+				"to": "00:03:05,820"
+			},
+			"offsets": {
+				"from": 182860,
+				"to": 185820
+			},
+			"text": " Por ejemplo, en tu caso en concreto, tú tienes una maravillosa"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:05,820",
+				"to": "00:03:06,320"
+			},
+			"offsets": {
+				"from": 185820,
+				"to": 186320
+			},
+			"text": " hija."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,560",
+				"to": "00:03:06,700"
+			},
+			"offsets": {
+				"from": 186560,
+				"to": 186700
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,740",
+				"to": "00:03:07,940"
+			},
+			"offsets": {
+				"from": 186740,
+				"to": 187940
+			},
+			"text": " Tú tienes una muy bonita casa."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:08,440",
+				"to": "00:03:11,260"
+			},
+			"offsets": {
+				"from": 188440,
+				"to": 191260
+			},
+			"text": " O sea, tú has conseguido cierta estabilidad psicoemocional"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:11,260",
+				"to": "00:03:13,340"
+			},
+			"offsets": {
+				"from": 191260,
+				"to": 193340
+			},
+			"text": " o familiar para conseguir todo lo demás."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,780",
+				"to": "00:03:17,440"
+			},
+			"offsets": {
+				"from": 193780,
+				"to": 197440
+			},
+			"text": " Aunque tu relación fracasase, mejor dicho, terminase, hubiese"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:17,440",
+				"to": "00:03:20,500"
+			},
+			"offsets": {
+				"from": 197440,
+				"to": 200500
+			},
+			"text": " tenido una plusvalía, una ganancia abismal."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:21,020",
+				"to": "00:03:22,820"
+			},
+			"offsets": {
+				"from": 201020,
+				"to": 202820
+			},
+			"text": " Entonces, es en el día a día."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:23,500",
+				"to": "00:03:24,680"
+			},
+			"offsets": {
+				"from": 203500,
+				"to": 204680
+			},
+			"text": " Pero aquí estamos, obviamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:24,920",
+				"to": "00:03:29,190"
+			},
+			"offsets": {
+				"from": 204920,
+				"to": 209190
+			},
+			"text": " Mira, la diferencia está en que hay que entender socialmente"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:29,190",
+				"to": "00:03:32,970"
+			},
+			"offsets": {
+				"from": 209190,
+				"to": 212970
+			},
+			"text": " que no hay que sufrir por amor y que amor se trata de disfrutar"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:32,970",
+				"to": "00:03:35,960"
+			},
+			"offsets": {
+				"from": 212970,
+				"to": 215960
+			},
+			"text": " los dos de un mismo camino mirando los dos hacia una misma"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:35,960",
+				"to": "00:03:36,840"
+			},
+			"offsets": {
+				"from": 215960,
+				"to": 216840
+			},
+			"text": " dirección."
+		}
+	]
+}

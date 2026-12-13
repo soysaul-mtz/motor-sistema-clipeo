@@ -1,0 +1,274 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,030"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3030
+			},
+			"text": " ¿Qué mito te gustaría si tuvieses la posibilidad, con un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,030",
+				"to": "00:00:07,280"
+			},
+			"offsets": {
+				"from": 3030,
+				"to": 7280
+			},
+			"text": " clic, de borrar de internet, hablando de nutrición?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,660",
+				"to": "00:00:11,250"
+			},
+			"offsets": {
+				"from": 8660,
+				"to": 11250
+			},
+			"text": " El miedo a los carbohidratos, que los carbohidratos son malos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,250",
+				"to": "00:00:12,860"
+			},
+			"offsets": {
+				"from": 11250,
+				"to": 12860
+			},
+			"text": " son nuestros enemigos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,860",
+				"to": "00:00:16,590"
+			},
+			"offsets": {
+				"from": 12860,
+				"to": 16590
+			},
+			"text": " porque han puesto a los carbohidratos, carbohidratos son,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,590",
+				"to": "00:00:20,260"
+			},
+			"offsets": {
+				"from": 16590,
+				"to": 20260
+			},
+			"text": " sí el pan, la tortilla, el pan dulce es un carbohidrato,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,540",
+				"to": "00:00:22,570"
+			},
+			"offsets": {
+				"from": 20540,
+				"to": 22570
+			},
+			"text": " pero también en los carbohidratos están las frutas, también"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,570",
+				"to": "00:00:23,420"
+			},
+			"offsets": {
+				"from": 22570,
+				"to": 23420
+			},
+			"text": " están las verduras,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,640",
+				"to": "00:00:26,500"
+			},
+			"offsets": {
+				"from": 23640,
+				"to": 26500
+			},
+			"text": " los carbohidratos es un mundo infinito y los hemos satanizado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,740",
+				"to": "00:00:29,670"
+			},
+			"offsets": {
+				"from": 26740,
+				"to": 29670
+			},
+			"text": " en internet a mí me encantaría borrar todos esos videos en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,670",
+				"to": "00:00:30,220"
+			},
+			"offsets": {
+				"from": 29670,
+				"to": 30220
+			},
+			"text": " donde dicen,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,540",
+				"to": "00:00:32,500"
+			},
+			"offsets": {
+				"from": 30540,
+				"to": 32500
+			},
+			"text": " si quitas los carbohidratos bajas de peso y tu gran enemigo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,500",
+				"to": "00:00:33,600"
+			},
+			"offsets": {
+				"from": 32500,
+				"to": 33600
+			},
+			"text": " son los carbohidratos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,700",
+				"to": "00:00:35,540"
+			},
+			"offsets": {
+				"from": 33700,
+				"to": 35540
+			},
+			"text": " ¿quieres bajar esa panza? Olvídate de los carbohidratos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,960",
+				"to": "00:00:39,510"
+			},
+			"offsets": {
+				"from": 35960,
+				"to": 39510
+			},
+			"text": " porque eso está generando que hoy veo muchos pacientes que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,510",
+				"to": "00:00:40,700"
+			},
+			"offsets": {
+				"from": 39510,
+				"to": 40700
+			},
+			"text": " uno consume frutas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,700",
+				"to": "00:00:43,620"
+			},
+			"offsets": {
+				"from": 40700,
+				"to": 43620
+			},
+			"text": " ¿por qué? Porque les dijeron que tiene mucho azúcar y están"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,620",
+				"to": "00:00:44,740"
+			},
+			"offsets": {
+				"from": 43620,
+				"to": 44740
+			},
+			"text": " olvidando,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,920",
+				"to": "00:00:49,720"
+			},
+			"offsets": {
+				"from": 44920,
+				"to": 49720
+			},
+			"text": " que están como limitando toda la rica información de una fruta"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,720",
+				"to": "00:00:52,700"
+			},
+			"offsets": {
+				"from": 49720,
+				"to": 52700
+			},
+			"text": " tiene vitaminas, minerales, fibra"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,700",
+				"to": "00:00:55,920"
+			},
+			"offsets": {
+				"from": 52700,
+				"to": 55920
+			},
+			"text": " y esto ayuda a tus intestinos a trabajar a tiene azúcar, me"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,920",
+				"to": "00:00:58,160"
+			},
+			"offsets": {
+				"from": 55920,
+				"to": 58160
+			},
+			"text": " parece terrible y peligroso."
+		}
+	]
+}

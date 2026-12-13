@@ -1,0 +1,252 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,660"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1660
+			},
+			"text": " Amigo, ¿cuál es tu podcast favorito?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,100",
+				"to": "00:00:02,860"
+			},
+			"offsets": {
+				"from": 2100,
+				"to": 2860
+			},
+			"text": " Synergetics Podcast"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,860",
+				"to": "00:00:04,040"
+			},
+			"offsets": {
+				"from": 2860,
+				"to": 4040
+			},
+			"text": " Oh, no es Spanish"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,040",
+				"to": "00:00:05,280"
+			},
+			"offsets": {
+				"from": 4040,
+				"to": 5280
+			},
+			"text": " Un poco"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,280",
+				"to": "00:00:07,180"
+			},
+			"offsets": {
+				"from": 5280,
+				"to": 7180
+			},
+			"text": " No, ningún afternoon y ningún hello"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,180",
+				"to": "00:00:08,280"
+			},
+			"offsets": {
+				"from": 7180,
+				"to": 8280
+			},
+			"text": " Aquí tú hablas español"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,280",
+				"to": "00:00:09,420"
+			},
+			"offsets": {
+				"from": 8280,
+				"to": 9420
+			},
+			"text": " Un saludo a alguien"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,420",
+				"to": "00:00:09,740"
+			},
+			"offsets": {
+				"from": 9420,
+				"to": 9740
+			},
+			"text": " Hola"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,740",
+				"to": "00:00:10,440"
+			},
+			"offsets": {
+				"from": 9740,
+				"to": 10440
+			},
+			"text": " Thank you very much"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,440",
+				"to": "00:00:12,220"
+			},
+			"offsets": {
+				"from": 10440,
+				"to": 12220
+			},
+			"text": " Oye, amiga, ¿cuál es tu podcast favorito?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,640",
+				"to": "00:00:13,400"
+			},
+			"offsets": {
+				"from": 12640,
+				"to": 13400
+			},
+			"text": " Synergetics Podcast"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,400",
+				"to": "00:00:14,080"
+			},
+			"offsets": {
+				"from": 13400,
+				"to": 14080
+			},
+			"text": " Muchas gracias"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,080",
+				"to": "00:00:15,060"
+			},
+			"offsets": {
+				"from": 14080,
+				"to": 15060
+			},
+			"text": " ¿Tu podcast favorito?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,420",
+				"to": "00:00:16,140"
+			},
+			"offsets": {
+				"from": 15420,
+				"to": 16140
+			},
+			"text": " Synergetics Podcast"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,140",
+				"to": "00:00:16,780"
+			},
+			"offsets": {
+				"from": 16140,
+				"to": 16780
+			},
+			"text": " Muchas gracias"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,780",
+				"to": "00:00:18,280"
+			},
+			"offsets": {
+				"from": 16780,
+				"to": 18280
+			},
+			"text": " Amigo, ¿cuál es tu podcast favorito?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,580",
+				"to": "00:00:19,340"
+			},
+			"offsets": {
+				"from": 18580,
+				"to": 19340
+			},
+			"text": " Synergetics Podcast"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,340",
+				"to": "00:00:20,240"
+			},
+			"offsets": {
+				"from": 19340,
+				"to": 20240
+			},
+			"text": " ¿Le puedes mandar un saludo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,700",
+				"to": "00:00:21,900"
+			},
+			"offsets": {
+				"from": 20700,
+				"to": 21900
+			},
+			"text": " Sí, cómo no, saludos al compadre"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,900",
+				"to": "00:00:22,680"
+			},
+			"offsets": {
+				"from": 21900,
+				"to": 22680
+			},
+			"text": " Creo que hace rato"
+		}
+	]
+}

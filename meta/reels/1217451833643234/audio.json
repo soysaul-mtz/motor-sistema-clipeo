@@ -1,0 +1,329 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,560"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2560
+			},
+			"text": " Andamos nadando con mi princesa Jimena."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,440",
+				"to": "00:00:05,420"
+			},
+			"offsets": {
+				"from": 3440,
+				"to": 5420
+			},
+			"text": " Con esta vista, vean nada más."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,220",
+				"to": "00:00:08,000"
+			},
+			"offsets": {
+				"from": 6220,
+				"to": 8000
+			},
+			"text": " Ahorita vamos a ir a la liberación de tortugas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,180",
+				"to": "00:00:13,000"
+			},
+			"offsets": {
+				"from": 10180,
+				"to": 13000
+			},
+			"text": " Miga diciendo, vamos, tú puedes, muy contenta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,740",
+				"to": "00:00:15,260"
+			},
+			"offsets": {
+				"from": 13740,
+				"to": 15260
+			},
+			"text": " Aquí van las tortuguitas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,340",
+				"to": "00:00:18,100"
+			},
+			"offsets": {
+				"from": 17340,
+				"to": 18100
+			},
+			"text": " Ella casi llega."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,520",
+				"to": "00:00:21,020"
+			},
+			"offsets": {
+				"from": 18520,
+				"to": 21020
+			},
+			"text": " Menita, ¿cómo te sientes liberando tortugas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,560",
+				"to": "00:00:22,480"
+			},
+			"offsets": {
+				"from": 21560,
+				"to": 22480
+			},
+			"text": " Muy feliz."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,440",
+				"to": "00:00:24,160"
+			},
+			"offsets": {
+				"from": 23440,
+				"to": 24160
+			},
+			"text": " ¿Por qué, mi amor?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,860",
+				"to": "00:00:29,960"
+			},
+			"offsets": {
+				"from": 24860,
+				"to": 29960
+			},
+			"text": " Porque las tortuguitas regresan a sus casas, que se los vean,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,960",
+				"to": "00:00:33,000"
+			},
+			"offsets": {
+				"from": 29960,
+				"to": 33000
+			},
+			"text": " y encuentran a sus familiares."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,260",
+				"to": "00:00:35,000"
+			},
+			"offsets": {
+				"from": 33260,
+				"to": 35000
+			},
+			"text": " Qué bonito, ¿compartir?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,780",
+				"to": "00:00:45,160"
+			},
+			"offsets": {
+				"from": 41780,
+				"to": 45160
+			},
+			"text": " Mira, mira, mira, la revolcó a todas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,160",
+				"to": "00:00:48,120"
+			},
+			"offsets": {
+				"from": 47160,
+				"to": 48120
+			},
+			"text": " Se fueron."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,420",
+				"to": "00:00:54,520"
+			},
+			"offsets": {
+				"from": 49420,
+				"to": 54520
+			},
+			"text": " Las gaviotas se las quieren comer a las tortugas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,860",
+				"to": "00:00:56,280"
+			},
+			"offsets": {
+				"from": 54860,
+				"to": 56280
+			},
+			"text": " Vientales piedra, señora."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,860",
+				"to": "00:01:03,050"
+			},
+			"offsets": {
+				"from": 57860,
+				"to": 63050
+			},
+			"text": " El padre Buki va escoltando a su tortuga para que no venga"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,050",
+				"to": "00:01:06,700"
+			},
+			"offsets": {
+				"from": 63050,
+				"to": 66700
+			},
+			"text": " ninguna gaviota mientras vemos el atardecer."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,740",
+				"to": "00:01:10,620"
+			},
+			"offsets": {
+				"from": 67740,
+				"to": 70620
+			},
+			"text": " Es la última, es la última del batallón."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,400",
+				"to": "00:01:11,860"
+			},
+			"offsets": {
+				"from": 71400,
+				"to": 71860
+			},
+			"text": " Tú puedes."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,440",
+				"to": "00:01:16,520"
+			},
+			"offsets": {
+				"from": 73440,
+				"to": 76520
+			},
+			"text": " Padre, ¿cómo te sentiste liberando tortugas en una palabra?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,040",
+				"to": "00:01:18,680"
+			},
+			"offsets": {
+				"from": 78040,
+				"to": 78680
+			},
+			"text": " Conmovido."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,000",
+				"to": "00:01:23,060"
+			},
+			"offsets": {
+				"from": 80000,
+				"to": 83060
+			},
+			"text": " Se me viene a la mente esta reflexión."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,940",
+				"to": "00:01:27,240"
+			},
+			"offsets": {
+				"from": 83940,
+				"to": 87240
+			},
+			"text": " Mis hijas felices con las tortugas, les pusieron nombre, se"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,240",
+				"to": "00:01:28,100"
+			},
+			"offsets": {
+				"from": 87240,
+				"to": 88100
+			},
+			"text": " encariñaron."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,140",
+				"to": "00:01:31,200"
+			},
+			"offsets": {
+				"from": 89140,
+				"to": 91200
+			},
+			"text": " No todo lo que se ama, se retiene."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,820",
+				"to": "00:01:34,300"
+			},
+			"offsets": {
+				"from": 91820,
+				"to": 94300
+			},
+			"text": " Algunas cosas se cuidan mejor soltándolas."
+		}
+	]
+}

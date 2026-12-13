@@ -1,0 +1,384 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,180"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2180
+			},
+			"text": " Pero no hace falta empezar por el marco. Puedes empezar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,180",
+				"to": "00:00:03,920"
+			},
+			"offsets": {
+				"from": 2180,
+				"to": 3920
+			},
+			"text": " haciendo, probando, chiquitito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,080",
+				"to": "00:00:06,460"
+			},
+			"offsets": {
+				"from": 4080,
+				"to": 6460
+			},
+			"text": " Cuando haces un puzle para pasar el tiempo, cuando no estás"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,460",
+				"to": "00:00:08,710"
+			},
+			"offsets": {
+				"from": 6460,
+				"to": 8710
+			},
+			"text": " en una competición, ¿por dónde empiezas, Jorge? ¿Por dónde"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,710",
+				"to": "00:00:09,480"
+			},
+			"offsets": {
+				"from": 8710,
+				"to": 9480
+			},
+			"text": " empiezas a hacer el puzle?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,600",
+				"to": "00:00:11,340"
+			},
+			"offsets": {
+				"from": 9600,
+				"to": 11340
+			},
+			"text": " Yo el puzle es por la orilla."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,520",
+				"to": "00:00:12,220"
+			},
+			"offsets": {
+				"from": 11520,
+				"to": 12220
+			},
+			"text": " Por el cuadro."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,220",
+				"to": "00:00:14,860"
+			},
+			"offsets": {
+				"from": 12220,
+				"to": 14860
+			},
+			"text": " Por las orillas, es como todas las piezas y empiezo por las"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,860",
+				"to": "00:00:15,480"
+			},
+			"offsets": {
+				"from": 14860,
+				"to": 15480
+			},
+			"text": " orillas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,620",
+				"to": "00:00:18,020"
+			},
+			"offsets": {
+				"from": 15620,
+				"to": 18020
+			},
+			"text": " Cuando lo haces tranquilo, sí. Pero si estás en una competición,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,020",
+				"to": "00:00:20,320"
+			},
+			"offsets": {
+				"from": 18020,
+				"to": 20320
+			},
+			"text": " no empiezas por las orillas, porque te hace perder tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,500",
+				"to": "00:00:24,270"
+			},
+			"offsets": {
+				"from": 20500,
+				"to": 24270
+			},
+			"text": " Empiezas por donde hay un patrón, un color. Empiezas poniendo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,270",
+				"to": "00:00:25,160"
+			},
+			"offsets": {
+				"from": 24270,
+				"to": 25160
+			},
+			"text": " empiezas haciendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,320",
+				"to": "00:00:25,660"
+			},
+			"offsets": {
+				"from": 25320,
+				"to": 25660
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,100",
+				"to": "00:00:29,080"
+			},
+			"offsets": {
+				"from": 26100,
+				"to": 29080
+			},
+			"text": " Es más fácil, vas más deprisa. Y en la vida es un poco parecido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,080",
+				"to": "00:00:31,460"
+			},
+			"offsets": {
+				"from": 29080,
+				"to": 31460
+			},
+			"text": " Cuando intentamos hacer algo grande, si empezamos a poner"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,460",
+				"to": "00:00:32,840"
+			},
+			"offsets": {
+				"from": 31460,
+				"to": 32840
+			},
+			"text": " el marco, estamos perdiendo el tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,920",
+				"to": "00:00:34,740"
+			},
+			"offsets": {
+				"from": 32920,
+				"to": 34740
+			},
+			"text": " Estamos pensando lo que es y lo que no es."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,860",
+				"to": "00:00:37,480"
+			},
+			"offsets": {
+				"from": 34860,
+				"to": 37480
+			},
+			"text": " Lo que es y lo que será. Y estamos ahí pensando y pensando"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,480",
+				"to": "00:00:38,600"
+			},
+			"offsets": {
+				"from": 37480,
+				"to": 38600
+			},
+			"text": " y poniéndole el marco."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,680",
+				"to": "00:00:40,430"
+			},
+			"offsets": {
+				"from": 38680,
+				"to": 40430
+			},
+			"text": " Pero no hace falta empezar por el marco. Puedes empezar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,430",
+				"to": "00:00:42,080"
+			},
+			"offsets": {
+				"from": 40430,
+				"to": 42080
+			},
+			"text": " haciendo, probando, chiquitito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,280",
+				"to": "00:00:43,980"
+			},
+			"offsets": {
+				"from": 42280,
+				"to": 43980
+			},
+			"text": " Voy a hacer una prueba. Vamos a ver qué tal funciona aquí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,080",
+				"to": "00:00:46,160"
+			},
+			"offsets": {
+				"from": 44080,
+				"to": 46160
+			},
+			"text": " Y si eso funciona, eso es hacer un trocito del puzle, es"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,160",
+				"to": "00:00:47,260"
+			},
+			"offsets": {
+				"from": 46160,
+				"to": 47260
+			},
+			"text": " poniendo más piezas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,420",
+				"to": "00:00:49,060"
+			},
+			"offsets": {
+				"from": 47420,
+				"to": 49060
+			},
+			"text": " Si salen solas. Si luego salen solas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,500",
+				"to": "00:00:51,720"
+			},
+			"offsets": {
+				"from": 49500,
+				"to": 51720
+			},
+			"text": " El marco ya llegará. Ya llegará el momento de pensar en el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,720",
+				"to": "00:00:52,200"
+			},
+			"offsets": {
+				"from": 51720,
+				"to": 52200
+			},
+			"text": " marco."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,440",
+				"to": "00:00:54,880"
+			},
+			"offsets": {
+				"from": 52440,
+				"to": 54880
+			},
+			"text": " Y a lo mejor ese puzle que estás haciendo, en chiquitito,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,880",
+				"to": "00:00:57,160"
+			},
+			"offsets": {
+				"from": 54880,
+				"to": 57160
+			},
+			"text": " va a ser mucho más grande de ese marco que te estabas poniendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,160",
+				"to": "00:00:57,760"
+			},
+			"offsets": {
+				"from": 57160,
+				"to": 57760
+			},
+			"text": " al principio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,160",
+				"to": "00:00:58,280"
+			},
+			"offsets": {
+				"from": 58160,
+				"to": 58280
+			},
+			"text": " Gracias por ver el video."
+		}
+	]
+}

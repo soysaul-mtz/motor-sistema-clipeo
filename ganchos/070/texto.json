@@ -1,0 +1,42 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 2.5,
+  "texto": "Tienes un video muy viral en tus redes sociales que dice"
+ },
+ {
+  "ini": 2.5,
+  "fin": 5.8,
+  "texto": "Elige el magnesio correcto. Millones de vistas."
+ },
+ {
+  "ini": 5.8,
+  "fin": 6.3,
+  "texto": "Sí."
+ },
+ {
+  "ini": 6.3,
+  "fin": 7.8,
+  "texto": "Me llamó la... ¿Por qué tiene tantas vistas? Yo dije..."
+ },
+ {
+  "ini": 7.8,
+  "fin": 9.3,
+  "texto": "Ay, no sé que tiene el magnesio."
+ },
+ {
+  "ini": 9.3,
+  "fin": 11.5,
+  "texto": "Hablas de magnesio y tiene muchísimas vistas."
+ },
+ {
+  "ini": 11.5,
+  "fin": 13.5,
+  "texto": "Si yo quiero ser viral, hablo del magnesio."
+ },
+ {
+  "ini": 13.5,
+  "fin": 15.0,
+  "texto": "Yo hablo del magnesio y ¡bom! Explota."
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 2.0,
+  "texto": "Entonces el IRS dice oye, sabes qué?"
+ },
+ {
+  "ini": 2.7,
+  "fin": 9.1,
+  "texto": "Fíjate que si tú compras una propiedad, esa propiedad se va devaluando con el tiempo."
+ },
+ {
+  "ini": 9.9,
+  "fin": 15.0,
+  "texto": "¿Por qué? Porque pues sos de cuenta que el techo se va devaluando."
+ }
+]

@@ -1,0 +1,417 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,180"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1180
+			},
+			"text": " ¡Qué bonito sin ir a todo el país!"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,340",
+				"to": "00:00:04,170"
+			},
+			"offsets": {
+				"from": 1340,
+				"to": 4170
+			},
+			"text": " Gracias a todas las personas que conforman el movimiento"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,170",
+				"to": "00:00:04,960"
+			},
+			"offsets": {
+				"from": 4170,
+				"to": 4960
+			},
+			"text": " sinergético."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,180",
+				"to": "00:00:07,230"
+			},
+			"offsets": {
+				"from": 5180,
+				"to": 7230
+			},
+			"text": " Hoy nosotros, es una semana muy importante para el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,230",
+				"to": "00:00:08,560"
+			},
+			"offsets": {
+				"from": 7230,
+				"to": 8560
+			},
+			"text": " movimiento, como saben."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,960",
+				"to": "00:00:11,100"
+			},
+			"offsets": {
+				"from": 8960,
+				"to": 11100
+			},
+			"text": " He estado apareciendo estos videos, la publicidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,580",
+				"to": "00:00:14,410"
+			},
+			"offsets": {
+				"from": 11580,
+				"to": 14410
+			},
+			"text": " Estamos en semana de votaciones, nos nominaron dentro de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,410",
+				"to": "00:00:15,100"
+			},
+			"offsets": {
+				"from": 14410,
+				"to": 15100
+			},
+			"text": " Spotify."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,420",
+				"to": "00:00:18,690"
+			},
+			"offsets": {
+				"from": 15420,
+				"to": 18690
+			},
+			"text": " En los Spotify Podcast Awards, como mejor podcast de negocios"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,690",
+				"to": "00:00:19,740"
+			},
+			"offsets": {
+				"from": 18690,
+				"to": 19740
+			},
+			"text": " y tecnología."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,100",
+				"to": "00:00:22,430"
+			},
+			"offsets": {
+				"from": 20100,
+				"to": 22430
+			},
+			"text": " Estamos participando con otros grandes compañeros de la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,430",
+				"to": "00:00:23,140"
+			},
+			"offsets": {
+				"from": 22430,
+				"to": 23140
+			},
+			"text": " industria."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,340",
+				"to": "00:00:23,840"
+			},
+			"offsets": {
+				"from": 23340,
+				"to": 23840
+			},
+			"text": " ¡Dale spot!"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,980",
+				"to": "00:00:24,240"
+			},
+			"offsets": {
+				"from": 23980,
+				"to": 24240
+			},
+			"text": " ¡Voten!"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,380",
+				"to": "00:00:25,320"
+			},
+			"offsets": {
+				"from": 24380,
+				"to": 25320
+			},
+			"text": " ¡Que no, no me estoy diciendo!"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,520",
+				"to": "00:00:26,140"
+			},
+			"offsets": {
+				"from": 25520,
+				"to": 26140
+			},
+			"text": " Hay que decirles."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,220",
+				"to": "00:00:28,820"
+			},
+			"offsets": {
+				"from": 26220,
+				"to": 28820
+			},
+			"text": " Hay que decirles que voten por sinergéticos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,820",
+				"to": "00:00:30,040"
+			},
+			"offsets": {
+				"from": 28820,
+				"to": 30040
+			},
+			"text": " Ya en pocos días, amigos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,100",
+				"to": "00:00:30,820"
+			},
+			"offsets": {
+				"from": 30100,
+				"to": 30820
+			},
+			"text": " Ya en muy pocos días."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,980",
+				"to": "00:00:32,700"
+			},
+			"offsets": {
+				"from": 30980,
+				"to": 32700
+			},
+			"text": " Estamos en la recta final de la campaña."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,940",
+				"to": "00:00:34,740"
+			},
+			"offsets": {
+				"from": 32940,
+				"to": 34740
+			},
+			"text": " Entonces, pues, es el momento."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,020",
+				"to": "00:00:35,920"
+			},
+			"offsets": {
+				"from": 35020,
+				"to": 35920
+			},
+			"text": " Vienes hasta el 4 de mayo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,060",
+				"to": "00:00:37,780"
+			},
+			"offsets": {
+				"from": 36060,
+				"to": 37780
+			},
+			"text": " Puedes votar, votar, votar, votar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,160",
+				"to": "00:00:39,800"
+			},
+			"offsets": {
+				"from": 38160,
+				"to": 39800
+			},
+			"text": " Déjalo aquí en los comentarios si ya votaste."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,960",
+				"to": "00:00:44,200"
+			},
+			"offsets": {
+				"from": 39960,
+				"to": 44200
+			},
+			"text": " Pero sobre todo, puedes decirle a otras personas que voten."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,260",
+				"to": "00:00:45,600"
+			},
+			"offsets": {
+				"from": 44260,
+				"to": 45600
+			},
+			"text": " Acuérdate que compartir es bueno."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,180",
+				"to": "00:00:47,340"
+			},
+			"offsets": {
+				"from": 46180,
+				"to": 47340
+			},
+			"text": " Y no votes por mí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,500",
+				"to": "00:00:48,380"
+			},
+			"offsets": {
+				"from": 47500,
+				"to": 48380
+			},
+			"text": " No votes por el podcast."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,860",
+				"to": "00:00:49,880"
+			},
+			"offsets": {
+				"from": 48860,
+				"to": 49880
+			},
+			"text": " Vota por el mensaje."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,020",
+				"to": "00:00:50,820"
+			},
+			"offsets": {
+				"from": 50020,
+				"to": 50820
+			},
+			"text": " Esto es más grande."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,920",
+				"to": "00:00:52,140"
+			},
+			"offsets": {
+				"from": 50920,
+				"to": 52140
+			},
+			"text": " El mensaje, el mensaje."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,480",
+				"to": "00:00:54,040"
+			},
+			"offsets": {
+				"from": 52480,
+				"to": 54040
+			},
+			"text": " Un mensaje de expansión."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,380",
+				"to": "00:00:55,660"
+			},
+			"offsets": {
+				"from": 54380,
+				"to": 55660
+			},
+			"text": " Un mensaje de compartir."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,140",
+				"to": "00:00:57,500"
+			},
+			"offsets": {
+				"from": 56140,
+				"to": 57500
+			},
+			"text": " Un mensaje de sinergia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,900",
+				"to": "00:01:00,340"
+			},
+			"offsets": {
+				"from": 57900,
+				"to": 60340
+			},
+			"text": " ¡Familia, nos vemos vosotros seguimos y obtienmelos!"
+		}
+	]
+}

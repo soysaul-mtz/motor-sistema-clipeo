@@ -1,0 +1,307 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:05,360"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 5360
+			},
+			"text": " Yo en mi divorcio, mi ex se queda con mis hijos varones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,360",
+				"to": "00:00:08,480"
+			},
+			"offsets": {
+				"from": 5360,
+				"to": 8480
+			},
+			"text": " pero de común acuerdo, él me lo planteó, lo acepté."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,280",
+				"to": "00:00:13,000"
+			},
+			"offsets": {
+				"from": 9280,
+				"to": 13000
+			},
+			"text": " Y imagínate lo que habrán dicho, qué madre, mira qué tipo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,000",
+				"to": "00:00:16,940"
+			},
+			"offsets": {
+				"from": 13000,
+				"to": 16940
+			},
+			"text": " de madre, qué irresponsable, qué mala madre."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,700",
+				"to": "00:00:20,730"
+			},
+			"offsets": {
+				"from": 17700,
+				"to": 20730
+			},
+			"text": " Imagínate a qué punto yo había trabajado, porque los argentinos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,730",
+				"to": "00:00:22,280"
+			},
+			"offsets": {
+				"from": 20730,
+				"to": 22280
+			},
+			"text": " no sé cuánto nos conoces,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,780",
+				"to": "00:00:25,120"
+			},
+			"offsets": {
+				"from": 22780,
+				"to": 25120
+			},
+			"text": " sí vivimos mucho del que dirán, para nosotros es muy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,120",
+				"to": "00:00:26,740"
+			},
+			"offsets": {
+				"from": 25120,
+				"to": 26740
+			},
+			"text": " importante el que dirán."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,780",
+				"to": "00:00:30,850"
+			},
+			"offsets": {
+				"from": 27780,
+				"to": 30850
+			},
+			"text": " Entonces, imagínate el trabajo que yo ya había hecho"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,850",
+				"to": "00:00:34,040"
+			},
+			"offsets": {
+				"from": 30850,
+				"to": 34040
+			},
+			"text": " personal para llegar a eso, que no me importara lo que dijeran."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,440",
+				"to": "00:00:39,970"
+			},
+			"offsets": {
+				"from": 34440,
+				"to": 39970
+			},
+			"text": " Y seguir, ¿qué me pasó a mí? Yo le bajé de acá, porque yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,970",
+				"to": "00:00:42,100"
+			},
+			"offsets": {
+				"from": 39970,
+				"to": 42100
+			},
+			"text": " era muy cerrada, yo era una persona,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,100",
+				"to": "00:00:45,390"
+			},
+			"offsets": {
+				"from": 43100,
+				"to": 45390
+			},
+			"text": " yo tenía una hermana espiritual y decía, esta hay que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,390",
+				"to": "00:00:47,360"
+			},
+			"offsets": {
+				"from": 45390,
+				"to": 47360
+			},
+			"text": " internarla, ¿de qué habla?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,840",
+				"to": "00:00:54,680"
+			},
+			"offsets": {
+				"from": 49840,
+				"to": 54680
+			},
+			"text": " Y yo era muy, creo que se dice pragmática, y muy de este"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,680",
+				"to": "00:00:55,860"
+			},
+			"offsets": {
+				"from": 54680,
+				"to": 55860
+			},
+			"text": " mundo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,860",
+				"to": "00:00:58,670"
+			},
+			"offsets": {
+				"from": 55860,
+				"to": 58670
+			},
+			"text": " y a mí no me hable de nada que no puedo ver ni tocar, en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,670",
+				"to": "00:00:59,180"
+			},
+			"offsets": {
+				"from": 58670,
+				"to": 59180
+			},
+			"text": " fin."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,800",
+				"to": "00:01:02,220"
+			},
+			"offsets": {
+				"from": 59800,
+				"to": 62220
+			},
+			"text": " Y bueno, me dediqué a los números, en fin."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,200",
+				"to": "00:01:07,440"
+			},
+			"offsets": {
+				"from": 63200,
+				"to": 67440
+			},
+			"text": " Y para mí fue, ¿no es cierto?, todo un cambio de abrirme a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,440",
+				"to": "00:01:08,540"
+			},
+			"offsets": {
+				"from": 67440,
+				"to": 68540
+			},
+			"text": " todo esto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,640",
+				"to": "00:01:11,350"
+			},
+			"offsets": {
+				"from": 68640,
+				"to": 71350
+			},
+			"text": " pero como te digo, eso fue por primera vez lo que me hizo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,350",
+				"to": "00:01:13,240"
+			},
+			"offsets": {
+				"from": 71350,
+				"to": 73240
+			},
+			"text": " feliz, encontrar la espiritualidad,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,980",
+				"to": "00:01:17,300"
+			},
+			"offsets": {
+				"from": 73980,
+				"to": 77300
+			},
+			"text": " el darme cuenta que esto no es, ¿no?, que estamos aquí"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,300",
+				"to": "00:01:18,700"
+			},
+			"offsets": {
+				"from": 77300,
+				"to": 78700
+			},
+			"text": " temporariamente, etc."
+		}
+	]
+}

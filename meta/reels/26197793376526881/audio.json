@@ -1,0 +1,384 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,620"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1620
+			},
+			"text": " Mi mamá tuvo cáncer fase 3."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,780",
+				"to": "00:00:02,900"
+			},
+			"offsets": {
+				"from": 1780,
+				"to": 2900
+			},
+			"text": " Cuando tú dices que tienes cáncer,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,020",
+				"to": "00:00:05,160"
+			},
+			"offsets": {
+				"from": 3020,
+				"to": 5160
+			},
+			"text": " todo el mundo te ofrece los productos milagro, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,160",
+				"to": "00:00:08,480"
+			},
+			"offsets": {
+				"from": 5160,
+				"to": 8480
+			},
+			"text": " Pero Fabi y a Juan Carlos Iturriago le mando un fuerte abrazo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,620",
+				"to": "00:00:10,700"
+			},
+			"offsets": {
+				"from": 8620,
+				"to": 10700
+			},
+			"text": " Que me dijeron, quisiéramos compartirte."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,740",
+				"to": "00:00:13,040"
+			},
+			"offsets": {
+				"from": 10740,
+				"to": 13040
+			},
+			"text": " Yo sé que te ofrecen todo, pero quisiéramos compartirte"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,040",
+				"to": "00:00:13,420"
+			},
+			"offsets": {
+				"from": 13040,
+				"to": 13420
+			},
+			"text": " esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,620",
+				"to": "00:00:14,540"
+			},
+			"offsets": {
+				"from": 13620,
+				"to": 14540
+			},
+			"text": " Que se lo tome tu mamá."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,760",
+				"to": "00:00:15,860"
+			},
+			"offsets": {
+				"from": 14760,
+				"to": 15860
+			},
+			"text": " Quisiéramos que se lo tome tu mamá."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,140",
+				"to": "00:00:16,860"
+			},
+			"offsets": {
+				"from": 16140,
+				"to": 16860
+			},
+			"text": " Yo lo agarro."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,980",
+				"to": "00:00:18,580"
+			},
+			"offsets": {
+				"from": 16980,
+				"to": 18580
+			},
+			"text": " Obviamente lo iba a guardar en un chingado cajón,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,640",
+				"to": "00:00:20,550"
+			},
+			"offsets": {
+				"from": 18640,
+				"to": 20550
+			},
+			"text": " como lo hago con todo, porque para que no te me ofendieran"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,550",
+				"to": "00:00:21,000"
+			},
+			"offsets": {
+				"from": 20550,
+				"to": 21000
+			},
+			"text": " ustedes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,000",
+				"to": "00:00:22,060"
+			},
+			"offsets": {
+				"from": 21000,
+				"to": 22060
+			},
+			"text": " Yo lo sé."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,220",
+				"to": "00:00:23,980"
+			},
+			"offsets": {
+				"from": 22220,
+				"to": 23980
+			},
+			"text": " O sea, yo no ando hablando por hablar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,380",
+				"to": "00:00:26,620"
+			},
+			"offsets": {
+				"from": 24380,
+				"to": 26620
+			},
+			"text": " Mi mamá me dijo a mí, arregla tus papeles."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,120",
+				"to": "00:00:28,000"
+			},
+			"offsets": {
+				"from": 27120,
+				"to": 28000
+			},
+			"text": " Yo me voy a..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,000",
+				"to": "00:00:29,780"
+			},
+			"offsets": {
+				"from": 28000,
+				"to": 29780
+			},
+			"text": " ¿Se lo empieza a tomar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:34,870"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 34870
+			},
+			"text": " Todos, es más, el monocal se volvió famoso en la cuadra, en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,870",
+				"to": "00:00:35,280"
+			},
+			"offsets": {
+				"from": 34870,
+				"to": 35280
+			},
+			"text": " la colonia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,360",
+				"to": "00:00:36,140"
+			},
+			"offsets": {
+				"from": 35360,
+				"to": 36140
+			},
+			"text": " porque todo el mundo decía,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,200",
+				"to": "00:00:38,500"
+			},
+			"offsets": {
+				"from": 36200,
+				"to": 38500
+			},
+			"text": " no, pues doña Cuca ya se la va a llevar la tía de las muchachas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,060",
+				"to": "00:00:41,900"
+			},
+			"offsets": {
+				"from": 39060,
+				"to": 41900
+			},
+			"text": " Y es que le mandaron un producto y que su hijo Jorge,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,140",
+				"to": "00:00:43,760"
+			},
+			"offsets": {
+				"from": 42140,
+				"to": 43760
+			},
+			"text": " se volvió como que famoso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,000",
+				"to": "00:00:45,100"
+			},
+			"offsets": {
+				"from": 44000,
+				"to": 45100
+			},
+			"text": " Yo quería invitarte."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,180",
+				"to": "00:00:47,080"
+			},
+			"offsets": {
+				"from": 45180,
+				"to": 47080
+			},
+			"text": " Yo te decía, quiero que vengas, quiero que vengas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,760",
+				"to": "00:00:48,940"
+			},
+			"offsets": {
+				"from": 47760,
+				"to": 48940
+			},
+			"text": " La gente tiene que saberlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,940",
+				"to": "00:00:51,420"
+			},
+			"offsets": {
+				"from": 48940,
+				"to": 51420
+			},
+			"text": " Tienes que compartir esto, porque hay gente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,540",
+				"to": "00:00:53,360"
+			},
+			"offsets": {
+				"from": 51540,
+				"to": 53360
+			},
+			"text": " parece que ha impactado miles de personas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,200",
+				"to": "00:00:57,040"
+			},
+			"offsets": {
+				"from": 54200,
+				"to": 57040
+			},
+			"text": " pero para el nivel de las estadísticas de los cánceres que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,040",
+				"to": "00:00:57,560"
+			},
+			"offsets": {
+				"from": 57040,
+				"to": 57560
+			},
+			"text": " hay,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,260",
+				"to": "00:00:59,100"
+			},
+			"offsets": {
+				"from": 58260,
+				"to": 59100
+			},
+			"text": " la gente no lo sabe."
+		}
+	]
+}

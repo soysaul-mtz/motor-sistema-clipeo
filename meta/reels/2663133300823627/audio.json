@@ -1,0 +1,373 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,300"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2300
+			},
+			"text": " Y le dije a mi madre, mamá, dejo este trabajo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,000",
+				"to": "00:00:04,160"
+			},
+			"offsets": {
+				"from": 3000,
+				"to": 4160
+			},
+			"text": " Mi madre, ¿perdona?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,740",
+				"to": "00:00:07,960"
+			},
+			"offsets": {
+				"from": 4740,
+				"to": 7960
+			},
+			"text": " En todas las medidas de mi familia, yo era todo un éxito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,120",
+				"to": "00:00:11,410"
+			},
+			"offsets": {
+				"from": 8120,
+				"to": 11410
+			},
+			"text": " Imagínate terminar la carrera de ingeniería, primera graduada"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,410",
+				"to": "00:00:12,120"
+			},
+			"offsets": {
+				"from": 11410,
+				"to": 12120
+			},
+			"text": " de mi familia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,360",
+				"to": "00:00:14,760"
+			},
+			"offsets": {
+				"from": 12360,
+				"to": 14760
+			},
+			"text": " Yo tenía un novio por aquel entonces, llevamos dos años"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,760",
+				"to": "00:00:15,340"
+			},
+			"offsets": {
+				"from": 14760,
+				"to": 15340
+			},
+			"text": " juntos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,680",
+				"to": "00:00:18,340"
+			},
+			"offsets": {
+				"from": 15680,
+				"to": 18340
+			},
+			"text": " Los sábados comíamos en mi casa, los domingos en la suya."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,720",
+				"to": "00:00:21,720"
+			},
+			"offsets": {
+				"from": 18720,
+				"to": 21720
+			},
+			"text": " Y ya veíamos que íbamos a comprar un piso en el mismo barrio"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,720",
+				"to": "00:00:22,520"
+			},
+			"offsets": {
+				"from": 21720,
+				"to": 22520
+			},
+			"text": " donde vivía."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,620",
+				"to": "00:00:25,000"
+			},
+			"offsets": {
+				"from": 22620,
+				"to": 25000
+			},
+			"text": " O sea, mi vida ya estaba perfecta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,820",
+				"to": "00:00:29,040"
+			},
+			"offsets": {
+				"from": 25820,
+				"to": 29040
+			},
+			"text": " Un día volviendo del trabajo, estaba parada en un semáforo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,040",
+				"to": "00:00:29,820"
+			},
+			"offsets": {
+				"from": 29040,
+				"to": 29820
+			},
+			"text": " en rojo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,380",
+				"to": "00:00:32,570"
+			},
+			"offsets": {
+				"from": 30380,
+				"to": 32570
+			},
+			"text": " Y había una canción en la radio, que sonaba, de Pedro"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,570",
+				"to": "00:00:33,800"
+			},
+			"offsets": {
+				"from": 32570,
+				"to": 33800
+			},
+			"text": " Guerra, que se llama"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,800",
+				"to": "00:00:35,420"
+			},
+			"offsets": {
+				"from": 33800,
+				"to": 35420
+			},
+			"text": " La lluvia nunca vuelve a cerrar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,600",
+				"to": "00:00:39,020"
+			},
+			"offsets": {
+				"from": 35600,
+				"to": 39020
+			},
+			"text": " Y esa canción decía, hay una luz tras los que vienen y van,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,460",
+				"to": "00:00:41,380"
+			},
+			"offsets": {
+				"from": 39460,
+				"to": 41380
+			},
+			"text": " y hay una sombra en los que buscan guarida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,840",
+				"to": "00:00:43,060"
+			},
+			"offsets": {
+				"from": 41840,
+				"to": 43060
+			},
+			"text": " La lluvia nunca vuelve a cerrar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,560",
+				"to": "00:00:46,080"
+			},
+			"offsets": {
+				"from": 43560,
+				"to": 46080
+			},
+			"text": " Y yo me quedé parada y digo, estoy en la guarida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,360",
+				"to": "00:00:48,620"
+			},
+			"offsets": {
+				"from": 46360,
+				"to": 48620
+			},
+			"text": " No, aquí no hay luz, no hay idas, no hay venidas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,900",
+				"to": "00:00:49,700"
+			},
+			"offsets": {
+				"from": 48900,
+				"to": 49700
+			},
+			"text": " Y digo, esto no puede ser."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,700",
+				"to": "00:00:52,700"
+			},
+			"offsets": {
+				"from": 49700,
+				"to": 52700
+			},
+			"text": " Y a mi casa, aparqué el coche, subí a casa, y le dije a mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,700",
+				"to": "00:00:54,580"
+			},
+			"offsets": {
+				"from": 52700,
+				"to": 54580
+			},
+			"text": " madre, mamá, dejo este trabajo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,480",
+				"to": "00:00:57,000"
+			},
+			"offsets": {
+				"from": 55480,
+				"to": 57000
+			},
+			"text": " Mi madre, ¿perdona? ¿Qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,500",
+				"to": "00:01:00,500"
+			},
+			"offsets": {
+				"from": 57500,
+				"to": 60500
+			},
+			"text": " Pero si, pero si, esto es el sueño, ¿pero qué estás"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,500",
+				"to": "00:01:01,200"
+			},
+			"offsets": {
+				"from": 60500,
+				"to": 61200
+			},
+			"text": " hablando?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,720",
+				"to": "00:01:03,140"
+			},
+			"offsets": {
+				"from": 61720,
+				"to": 63140
+			},
+			"text": " Y lo dejé, lo dejé."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,240",
+				"to": "00:01:06,000"
+			},
+			"offsets": {
+				"from": 63240,
+				"to": 66000
+			},
+			"text": " No tenía ningún plan, ni sabía lo que iba a hacer, y lo dejé."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,340",
+				"to": "00:01:09,400"
+			},
+			"offsets": {
+				"from": 66340,
+				"to": 69400
+			},
+			"text": " Porque yo sentía que había más."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,540",
+				"to": "00:01:10,640"
+			},
+			"offsets": {
+				"from": 69540,
+				"to": 70640
+			},
+			"text": " El mundo se me quedaba pequeño."
+		}
+	]
+}

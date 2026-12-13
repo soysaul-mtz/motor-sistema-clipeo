@@ -1,0 +1,417 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,570"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2570
+			},
+			"text": " ¿Cuál es la diferencia que encuentras ahora, Nery, entre"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,570",
+				"to": "00:00:08,320"
+			},
+			"offsets": {
+				"from": 2570,
+				"to": 8320
+			},
+			"text": " respetar a los que amas o traicionarte a ti misma?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,040",
+				"to": "00:00:10,260"
+			},
+			"offsets": {
+				"from": 9040,
+				"to": 10260
+			},
+			"text": " ¿Qué diferencia encuentras?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,800",
+				"to": "00:00:14,160"
+			},
+			"offsets": {
+				"from": 10800,
+				"to": 14160
+			},
+			"text": " La diferencia es rodearte de las personas correctas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,820",
+				"to": "00:00:18,880"
+			},
+			"offsets": {
+				"from": 15820,
+				"to": 18880
+			},
+			"text": " Porque cuando eres realmente tú, y eso no lo tengo integrado"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,880",
+				"to": "00:00:22,140"
+			},
+			"offsets": {
+				"from": 18880,
+				"to": 22140
+			},
+			"text": " hace mucho, como puedes darte cuenta,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,900",
+				"to": "00:00:25,440"
+			},
+			"offsets": {
+				"from": 22900,
+				"to": 25440
+			},
+			"text": " pero me di cuenta que cuando eres realmente tú, las"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,440",
+				"to": "00:00:27,320"
+			},
+			"offsets": {
+				"from": 25440,
+				"to": 27320
+			},
+			"text": " personas correctas llegan a tu vida,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,320",
+				"to": "00:00:31,810"
+			},
+			"offsets": {
+				"from": 27320,
+				"to": 31810
+			},
+			"text": " por ende no hay, hay un respeto, un respeto mutuo, porque"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,810",
+				"to": "00:00:34,720"
+			},
+			"offsets": {
+				"from": 31810,
+				"to": 34720
+			},
+			"text": " eres genuinamente tú y la otra persona genuinamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,360",
+				"to": "00:00:38,220"
+			},
+			"offsets": {
+				"from": 35360,
+				"to": 38220
+			},
+			"text": " Entonces, si esa persona te ama tal cual tú eres, no va a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,220",
+				"to": "00:00:40,620"
+			},
+			"offsets": {
+				"from": 38220,
+				"to": 40620
+			},
+			"text": " haber tema, va a haber un respeto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,580",
+				"to": "00:00:44,120"
+			},
+			"offsets": {
+				"from": 41580,
+				"to": 44120
+			},
+			"text": " El problema es que el respeto se quiebra cuando yo quiero"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,120",
+				"to": "00:00:47,180"
+			},
+			"offsets": {
+				"from": 44120,
+				"to": 47180
+			},
+			"text": " que tú seas exactamente como yo espero que tú seas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,160",
+				"to": "00:00:52,520"
+			},
+			"offsets": {
+				"from": 48160,
+				"to": 52520
+			},
+			"text": " Incluso, no solo siendo papás, amigos, conocidos, y válgame"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,520",
+				"to": "00:00:55,760"
+			},
+			"offsets": {
+				"from": 52520,
+				"to": 55760
+			},
+			"text": " de contar, incluso la industria."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,760",
+				"to": "00:00:59,570"
+			},
+			"offsets": {
+				"from": 55760,
+				"to": 59570
+			},
+			"text": " Si no eres exactamente como yo quiero que seas, porque me"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,570",
+				"to": "00:01:02,260"
+			},
+			"offsets": {
+				"from": 59570,
+				"to": 62260
+			},
+			"text": " pasó en Colombia, cuando llegué a Colombia me dijeron,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,760",
+				"to": "00:01:05,480"
+			},
+			"offsets": {
+				"from": 62760,
+				"to": 65480
+			},
+			"text": " qué bonita voz, pero si no tienes los senos operados, si no"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,480",
+				"to": "00:01:08,560"
+			},
+			"offsets": {
+				"from": 65480,
+				"to": 68560
+			},
+			"text": " tienes el rabo operado, si no tienes los labios pinchados y"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,560",
+				"to": "00:01:09,300"
+			},
+			"offsets": {
+				"from": 68560,
+				"to": 69300
+			},
+			"text": " no te ves así,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,780",
+				"to": "00:01:13,600"
+			},
+			"offsets": {
+				"from": 70780,
+				"to": 73600
+			},
+			"text": " no nos sirves para poderte firmar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,860",
+				"to": "00:01:18,150"
+			},
+			"offsets": {
+				"from": 74860,
+				"to": 78150
+			},
+			"text": " Porque no eres la típica mujer que va a pegar en ese"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,150",
+				"to": "00:01:22,300"
+			},
+			"offsets": {
+				"from": 78150,
+				"to": 82300
+			},
+			"text": " momento en la industria, estaba muy pegado el reggaetón,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,300",
+				"to": "00:01:23,360"
+			},
+			"offsets": {
+				"from": 82300,
+				"to": 83360
+			},
+			"text": " por ejemplo, en ese momento."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,500",
+				"to": "00:01:24,160"
+			},
+			"offsets": {
+				"from": 83500,
+				"to": 84160
+			},
+			"text": " ¿Y qué les dijiste?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,540",
+				"to": "00:01:27,340"
+			},
+			"offsets": {
+				"from": 84540,
+				"to": 87340
+			},
+			"text": " Le dije, vale, muchas gracias."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,100",
+				"to": "00:01:28,740"
+			},
+			"offsets": {
+				"from": 88100,
+				"to": 88740
+			},
+			"text": " Y me fui."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,740",
+				"to": "00:01:32,290"
+			},
+			"offsets": {
+				"from": 89740,
+				"to": 92290
+			},
+			"text": " Le dije, yo no estoy dispuesta a someterme a ninguna cirugía"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,290",
+				"to": "00:01:33,840"
+			},
+			"offsets": {
+				"from": 92290,
+				"to": 93840
+			},
+			"text": " estética que yo no quiera,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,640",
+				"to": "00:01:37,460"
+			},
+			"offsets": {
+				"from": 94640,
+				"to": 97460
+			},
+			"text": " porque principalmente no considero hoy que la necesite."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,780",
+				"to": "00:01:40,720"
+			},
+			"offsets": {
+				"from": 98780,
+				"to": 100720
+			},
+			"text": " Y segundo, no tengo que dejar de ser yo para que la gente"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,720",
+				"to": "00:01:41,580"
+			},
+			"offsets": {
+				"from": 100720,
+				"to": 101580
+			},
+			"text": " me quiera."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,980",
+				"to": "00:01:45,120"
+			},
+			"offsets": {
+				"from": 102980,
+				"to": 105120
+			},
+			"text": " Y la gente que me va a querer, me va a querer tal cual soy."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,140",
+				"to": "00:01:49,340"
+			},
+			"offsets": {
+				"from": 107140,
+				"to": 109340
+			},
+			"text": " Ahí está la línea del respeto, para mí es esa."
+		}
+	]
+}

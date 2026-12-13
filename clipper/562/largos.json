@@ -1,0 +1,335 @@
+[
+ {
+  "cod": "LARGO 1",
+  "titulo": "Un experto de la ONU me pidió no estudiar oratoria",
+  "acento": "no estudiar oratoria",
+  "tramos": [
+   [
+    "me dijo lo que usted hace es fantástico",
+    252,
+    "no, no lo haga",
+    262
+   ],
+   [
+    "cuando empezaste en el mundo de la comunicación",
+    153,
+    "y lo disfruto bastante",
+    395
+   ]
+  ],
+  "arreglos": [
+   [
+    "estudie oratorio",
+    "estudie oratoria,"
+   ],
+   [
+    "y es lo hago todo",
+    "y ∅ lo hago todo"
+   ],
+   [
+    "cumplo los los parámetros",
+    "cumplo los ∅ parámetros"
+   ],
+   [
+    "afectan no lo disfruto",
+    "afectan no, lo disfruto"
+   ]
+  ],
+  "claves": [
+   "sin querer queriendo",
+   "mejor no estudie oratoria",
+   "es orgánico",
+   "los aprecio mucho los silencios",
+   "haciendo nada eso es muy japonés"
+  ]
+ },
+ {
+  "cod": "LARGO 2",
+  "titulo": "Lo que un japonés aprendió de los latinos",
+  "acento": "de los latinos",
+  "tramos": [
+   [
+    "pero el japonés tiene esa tendencia",
+    500,
+    "hacerse el harakiri emocionalmente",
+    509
+   ],
+   [
+    "con qué te sientes más identificado",
+    446,
+    "Bailando solo por ahí",
+    621
+   ]
+  ],
+  "arreglos": [
+   [
+    "Japones o colombian",
+    "¿Japonés o colombiano?"
+   ],
+   [
+    "¿Usted tiene una combinación?",
+    "∅ ∅ ∅ ∅"
+   ],
+   [
+    "Diciendo Soeses",
+    "Diciendo soeces"
+   ],
+   [
+    "se llama hanse",
+    "se llama hansei,"
+   ],
+   [
+    "su pecado, hanse",
+    "su pecado, hansei,"
+   ],
+   [
+    "Yo creo que en la carta es más colombiana",
+    "∅ ∅ ∅ ∅ ∅ ∅ ∅ ∅ ∅"
+   ],
+   [
+    "la madre perdió en el diluvio",
+    "∅ más_se perdió en el diluvio."
+   ],
+   [
+    "pero sea samurai",
+    "pero sea samurái,"
+   ],
+   [
+    "Yo sí creo. Yo me siento",
+    "Yo sí creo. Más_colombiano_en_la_casa. me siento"
+   ]
+  ],
+  "claves": [
+   "según lo que me conviene",
+   "me salva el latino que llevo adentro",
+   "aquí hay que ser samurái",
+   "sea honorable, no importa el costo",
+   "muy latino"
+  ]
+ },
+ {
+  "cod": "LARGO 3",
+  "titulo": "Lo que hizo mi papá japonés cuando me colé en el tren",
+  "acento": "me colé en el tren",
+  "tramos": [
+   [
+    "una vez me salté el tren",
+    1676,
+    "se pagó se acabó",
+    1818
+   ]
+  ],
+  "arreglos": [
+   [
+    "pensaba él",
+    "pensaba yo,"
+   ],
+   [
+    "cuando tenían años",
+    "cuando tenían ocho_años,"
+   ],
+   [
+    "nunca más hablo de eso",
+    "nunca más habló de eso"
+   ]
+  ],
+  "claves": [
+   "por su culpa no puedo ir a trabajar mañana",
+   "se fue a trabajar no se despidió",
+   "nunca jamás volvió a hablar de eso",
+   "se pagó se acabó"
+  ]
+ },
+ {
+  "cod": "LARGO 4",
+  "titulo": "Por qué en Japón lo roto vale más",
+  "acento": "lo roto vale más",
+  "tramos": [
+   [
+    "pues todos tenemos heridas",
+    2136,
+    "el que no las tenga",
+    2141
+   ],
+   [
+    "En Japón se heredan",
+    1981,
+    "de eso se trata la vida",
+    2160
+   ]
+  ],
+  "arreglos": [
+   [
+    "le gustó a chicago",
+    "le gustó a Ashikaga,"
+   ],
+   [
+    "hizo quien sigue y quien sigue no",
+    "hizo kintsugi, ∅ ∅ kintsugi ∅ no"
+   ],
+   [
+    "echemos les oro",
+    "echémosles ∅ oro,"
+   ],
+   [
+    "peguemos las ahondemos",
+    "peguémoslas, ∅ ahondemos"
+   ]
+  ],
+  "claves": [
+   "echémosles oro",
+   "así nació el kintsugi",
+   "hay oro en las grietas",
+   "todos tenemos heridas",
+   "de eso se trata la vida"
+  ]
+ },
+ {
+  "cod": "LARGO 5",
+  "titulo": "Los jóvenes de hoy la tienen más difícil que nosotros",
+  "acento": "más difícil que nosotros",
+  "tramos": [
+   [
+    "los papás no ayudan porque dicen",
+    4504,
+    "no escoge rápido",
+    4512
+   ],
+   [
+    "si puedes dar un consejo para los jóvenes",
+    4418,
+    "No, qué difícil es",
+    4561
+   ]
+  ],
+  "arreglos": [
+   [
+    "yo coño que joven",
+    "Yokoi ∅ de joven,"
+   ],
+   [
+    "que dirías no es",
+    "¿qué dirías? No es"
+   ],
+   [
+    "que quiere estudiar y que quiere comer",
+    "¿qué quiere estudiar? ¿y qué quiere comer?"
+   ],
+   [
+    "que yo me sacrifique",
+    "que yo me sacrifiqué"
+   ]
+  ],
+  "claves": [
+   "para mí fue muy fácil",
+   "el cerebro colapsa",
+   "los papás no ayudan",
+   "mire todo lo que hay que perder",
+   "qué difícil es"
+  ]
+ },
+ {
+  "cod": "LARGO 6",
+  "titulo": "Deja de estudiar el algoritmo y construye tu personaje",
+  "acento": "tu personaje",
+  "tramos": [
+   [
+    "demasiado método demasiado hook",
+    4852,
+    "¿quién es el personaje?",
+    4860
+   ],
+   [
+    "cual es tu consejo de como construir una marca",
+    4766,
+    "pero siga por ahí",
+    4986
+   ]
+  ],
+  "arreglos": [
+   [
+    "grabando no haga",
+    "grabando o_no. Haga"
+   ],
+   [
+    "muchas sillas diciendo",
+    "muchas IAs diciendo"
+   ],
+   [
+    "cual es tu consejo de como",
+    "¿Cuál es tu consejo de cómo"
+   ],
+   [
+    "Yokoi Kenji otra vez",
+    "Yokoi Kenji? Otra vez,"
+   ]
+  ],
+  "claves": [
+   "se viralizó el personaje sin ser yo",
+   "lo que se construye es un personaje",
+   "para esta vida, no para las cámaras",
+   "usted es el protagonista",
+   "porque no tiene el personaje"
+  ]
+ },
+ {
+  "cod": "LARGO 7",
+  "titulo": "Por qué 1 + 1 sí puede dar 3",
+  "acento": "sí puede dar 3",
+  "tramos": [
+   [
+    "Pero si 1 más 1 da 3",
+    5181,
+    "es un número sublime",
+    5185
+   ],
+   [
+    "qué se te viene a la mente",
+    5155,
+    "no me lo quiero perder",
+    5284
+   ]
+  ],
+  "arreglos": [],
+  "claves": [
+   "Esos son números sublimes",
+   "el resultado siempre es más",
+   "lo que realmente suma, son números sublimes",
+   "es matemática, pero sublime"
+  ]
+ },
+ {
+  "cod": "LARGO 8",
+  "titulo": "Los japoneses tienen tres verdades y casi nunca dicen la tercera",
+  "acento": "la tercera",
+  "tramos": [
+   [
+    "mire que hay algo de los japoneses",
+    5426,
+    "y eso es válido",
+    5550
+   ]
+  ],
+  "arreglos": [
+   [
+    "tienen los jamones",
+    "tienen los japoneses"
+   ],
+   [
+    "no va a pérdese",
+    "No, vaya ∅ péinese."
+   ],
+   [
+    "eso es válido la",
+    "eso es válido. ∅"
+   ]
+  ],
+  "claves": [
+   "Tres verdades",
+   "la primera es por mí",
+   "la segunda es por usted",
+   "una verdad horrible",
+   "hay que sacárselas"
+  ]
+ }
+]

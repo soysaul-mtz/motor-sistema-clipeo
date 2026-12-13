@@ -1,0 +1,527 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,970"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2970
+			},
+			"text": " Y aquí vale la pena hablar un poco del ronquido, porque una"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,970",
+				"to": "00:00:04,680"
+			},
+			"offsets": {
+				"from": 2970,
+				"to": 4680
+			},
+			"text": " buena parte de la población,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,280",
+				"to": "00:00:08,680"
+			},
+			"offsets": {
+				"from": 5280,
+				"to": 8680
+			},
+			"text": " arriba del 50% de los hombres ronca, cerca del 40% de las"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,680",
+				"to": "00:00:09,960"
+			},
+			"offsets": {
+				"from": 8680,
+				"to": 9960
+			},
+			"text": " mujeres..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,960",
+				"to": "00:00:11,520"
+			},
+			"offsets": {
+				"from": 9960,
+				"to": 11520
+			},
+			"text": " ¿50% de los hombres ronca?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,600",
+				"to": "00:00:15,620"
+			},
+			"offsets": {
+				"from": 11600,
+				"to": 15620
+			},
+			"text": " Sí, hay muchos factores por los que ocurre el ronquido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,900",
+				"to": "00:00:18,140"
+			},
+			"offsets": {
+				"from": 15900,
+				"to": 18140
+			},
+			"text": " A veces es aquí arriba, a veces es aquí abajo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,220",
+				"to": "00:00:21,270"
+			},
+			"offsets": {
+				"from": 18220,
+				"to": 21270
+			},
+			"text": " La mayor parte de las veces el ronquido peligroso es el que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,270",
+				"to": "00:00:22,340"
+			},
+			"offsets": {
+				"from": 21270,
+				"to": 22340
+			},
+			"text": " viene en el cuello."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,500",
+				"to": "00:00:25,300"
+			},
+			"offsets": {
+				"from": 22500,
+				"to": 25300
+			},
+			"text": " Y el 50% de las personas que roncan pudieran llegar a tener"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,300",
+				"to": "00:00:27,000"
+			},
+			"offsets": {
+				"from": 25300,
+				"to": 27000
+			},
+			"text": " apnea obstructiva del sueño."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,220",
+				"to": "00:00:29,540"
+			},
+			"offsets": {
+				"from": 27220,
+				"to": 29540
+			},
+			"text": " Imagino que ya la descartaron en tu caso, porque es el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,540",
+				"to": "00:00:31,600"
+			},
+			"offsets": {
+				"from": 29540,
+				"to": 31600
+			},
+			"text": " punto más importante que tenemos que ver."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,080",
+				"to": "00:00:35,080"
+			},
+			"offsets": {
+				"from": 32080,
+				"to": 35080
+			},
+			"text": " Porque de las personas que sí tienen apnea, como el 80% no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,080",
+				"to": "00:00:35,780"
+			},
+			"offsets": {
+				"from": 35080,
+				"to": 35780
+			},
+			"text": " lo sabe."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,960",
+				"to": "00:00:37,640"
+			},
+			"offsets": {
+				"from": 35960,
+				"to": 37640
+			},
+			"text": " Ni siquiera se lo han diagnosticado nunca."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,740",
+				"to": "00:00:40,540"
+			},
+			"offsets": {
+				"from": 37740,
+				"to": 40540
+			},
+			"text": " Es cuando haces pausa en tu respiración, por lo menos por"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,540",
+				"to": "00:00:43,160"
+			},
+			"offsets": {
+				"from": 40540,
+				"to": 43160
+			},
+			"text": " 10 segundos, al menos 5 veces cada hora."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,640",
+				"to": "00:00:46,090"
+			},
+			"offsets": {
+				"from": 43640,
+				"to": 46090
+			},
+			"text": " Y hay veces que la pareja puede referirlo y decir, está"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,090",
+				"to": "00:00:46,740"
+			},
+			"offsets": {
+				"from": 46090,
+				"to": 46740
+			},
+			"text": " haciendo pausas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,780",
+				"to": "00:00:49,630"
+			},
+			"offsets": {
+				"from": 46780,
+				"to": 49630
+			},
+			"text": " yo lo he escuchado atragantarse después de algunos segundos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,630",
+				"to": "00:00:50,800"
+			},
+			"offsets": {
+				"from": 49630,
+				"to": 50800
+			},
+			"text": " y que vuelve..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,800",
+				"to": "00:00:51,380"
+			},
+			"offsets": {
+				"from": 50800,
+				"to": 51380
+			},
+			"text": " Que se encueca."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,740",
+				"to": "00:00:54,040"
+			},
+			"offsets": {
+				"from": 51740,
+				"to": 54040
+			},
+			"text": " Claro, pero a veces no lo puede referir la pareja, no lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,040",
+				"to": "00:00:56,420"
+			},
+			"offsets": {
+				"from": 54040,
+				"to": 56420
+			},
+			"text": " escucha o está igual de dormida que el otro."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,660",
+				"to": "00:00:59,450"
+			},
+			"offsets": {
+				"from": 56660,
+				"to": 59450
+			},
+			"text": " Entonces hay ciertos estudios que te pueden ayudar a ver"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,450",
+				"to": "00:01:01,440"
+			},
+			"offsets": {
+				"from": 59450,
+				"to": 61440
+			},
+			"text": " cómo está la respiración en la noche."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,580",
+				"to": "00:01:04,100"
+			},
+			"offsets": {
+				"from": 61580,
+				"to": 64100
+			},
+			"text": " Si estás haciendo esas pausas, imagínate qué le pasa al"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,100",
+				"to": "00:01:07,960"
+			},
+			"offsets": {
+				"from": 64100,
+				"to": 67960
+			},
+			"text": " cerebro cuando la saturación de oxígeno va cayendo de 90 y"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,960",
+				"to": "00:01:09,420"
+			},
+			"offsets": {
+				"from": 67960,
+				"to": 69420
+			},
+			"text": " tantos a 70."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,220",
+				"to": "00:01:13,000"
+			},
+			"offsets": {
+				"from": 70220,
+				"to": 73000
+			},
+			"text": " Cuando el cerebro deja de oxigenarse, se empieza a prender"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,000",
+				"to": "00:01:15,490"
+			},
+			"offsets": {
+				"from": 73000,
+				"to": 75490
+			},
+			"text": " el estado de alerta, ese que estábamos hablando del sistema"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,490",
+				"to": "00:01:15,940"
+			},
+			"offsets": {
+				"from": 75490,
+				"to": 75940
+			},
+			"text": " simpático,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,060",
+				"to": "00:01:18,920"
+			},
+			"offsets": {
+				"from": 76060,
+				"to": 78920
+			},
+			"text": " se prende a todo lo que da porque algo está amenazando el"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,920",
+				"to": "00:01:20,180"
+			},
+			"offsets": {
+				"from": 78920,
+				"to": 80180
+			},
+			"text": " oxígeno cerebral."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,420",
+				"to": "00:01:24,040"
+			},
+			"offsets": {
+				"from": 80420,
+				"to": 84040
+			},
+			"text": " Entonces prende todas las vías que tiene para estar alerta."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,420",
+				"to": "00:01:27,470"
+			},
+			"offsets": {
+				"from": 84420,
+				"to": 87470
+			},
+			"text": " La adrenalina, cortisol, no la adrenalina, la gente se despierta"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,470",
+				"to": "00:01:29,500"
+			},
+			"offsets": {
+				"from": 87470,
+				"to": 89500
+			},
+			"text": " normalmente, aunque no lo recuerda,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,780",
+				"to": "00:01:32,980"
+			},
+			"offsets": {
+				"from": 89780,
+				"to": 92980
+			},
+			"text": " pero se despierta agitado, con palpitaciones, inquieto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,980",
+				"to": "00:01:35,580"
+			},
+			"offsets": {
+				"from": 92980,
+				"to": 95580
+			},
+			"text": " preocupado y a veces se vuelve a dormir."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,740",
+				"to": "00:01:38,080"
+			},
+			"offsets": {
+				"from": 95740,
+				"to": 98080
+			},
+			"text": " Pero los niveles de esa adrenalina se quedan elevados, el"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,080",
+				"to": "00:01:39,100"
+			},
+			"offsets": {
+				"from": 98080,
+				"to": 99100
+			},
+			"text": " cortisol también."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,240",
+				"to": "00:01:42,740"
+			},
+			"offsets": {
+				"from": 99240,
+				"to": 102740
+			},
+			"text": " Y imagínate el desgaste del corazón de estar pompeando,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,740",
+				"to": "00:01:44,900"
+			},
+			"offsets": {
+				"from": 102740,
+				"to": 104900
+			},
+			"text": " sintiendo que se le acaba el oxígeno,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,980",
+				"to": "00:01:47,540"
+			},
+			"offsets": {
+				"from": 104980,
+				"to": 107540
+			},
+			"text": " del hígado, de todos nuestros órganos, cómo se desgaste."
+		}
+	]
+}

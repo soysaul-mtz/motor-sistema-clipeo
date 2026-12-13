@@ -1,0 +1,340 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,120",
+				"to": "00:00:02,680"
+			},
+			"offsets": {
+				"from": 120,
+				"to": 2680
+			},
+			"text": " ¿Sabes cuál es la probabilidad que sucede el peor escenario?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,680",
+				"to": "00:00:03,600"
+			},
+			"offsets": {
+				"from": 2680,
+				"to": 3600
+			},
+			"text": " Cercana a cero."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,860",
+				"to": "00:00:06,050"
+			},
+			"offsets": {
+				"from": 3860,
+				"to": 6050
+			},
+			"text": " ¿Quiénes de ustedes son preocupones? ¿Cuántos van a levantar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,050",
+				"to": "00:00:06,560"
+			},
+			"offsets": {
+				"from": 6050,
+				"to": 6560
+			},
+			"text": " la mano?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,660",
+				"to": "00:00:08,320"
+			},
+			"offsets": {
+				"from": 6660,
+				"to": 8320
+			},
+			"text": " Todos. A ver, ¿quién es preocupón?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,880",
+				"to": "00:00:12,820"
+			},
+			"offsets": {
+				"from": 8880,
+				"to": 12820
+			},
+			"text": " Pero la mayoría, entonces, ¿quién te está enseñando a manejar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,820",
+				"to": "00:00:14,140"
+			},
+			"offsets": {
+				"from": 12820,
+				"to": 14140
+			},
+			"text": " la preocupación?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,260",
+				"to": "00:00:16,480"
+			},
+			"offsets": {
+				"from": 14260,
+				"to": 16480
+			},
+			"text": " ¿Sabes de qué viene? De problemas que llegan."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,620",
+				"to": "00:00:19,520"
+			},
+			"offsets": {
+				"from": 16620,
+				"to": 19520
+			},
+			"text": " ¿Sabes cuando llega un problema? Pensamos en el peor escenario,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,520",
+				"to": "00:00:20,320"
+			},
+			"offsets": {
+				"from": 19520,
+				"to": 20320
+			},
+			"text": " ¿no es cierto?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,800",
+				"to": "00:00:24,340"
+			},
+			"offsets": {
+				"from": 21800,
+				"to": 24340
+			},
+			"text": " ¿Sabes cuál es la probabilidad que sucede el peor escenario?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,340",
+				"to": "00:00:25,240"
+			},
+			"offsets": {
+				"from": 24340,
+				"to": 25240
+			},
+			"text": " Cercana a cero."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,360",
+				"to": "00:00:28,680"
+			},
+			"offsets": {
+				"from": 25360,
+				"to": 28680
+			},
+			"text": " Pero ya te pasaste meses y semanas en este problema."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,680",
+				"to": "00:00:30,600"
+			},
+			"offsets": {
+				"from": 28680,
+				"to": 30600
+			},
+			"text": " Porque estamos diseñados para eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,700",
+				"to": "00:00:33,640"
+			},
+			"offsets": {
+				"from": 30700,
+				"to": 33640
+			},
+			"text": " Entonces, ¿cómo aprendes tú a que te llegue un problema y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,640",
+				"to": "00:00:34,360"
+			},
+			"offsets": {
+				"from": 33640,
+				"to": 34360
+			},
+			"text": " le digas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,500",
+				"to": "00:00:35,780"
+			},
+			"offsets": {
+				"from": 34500,
+				"to": 35780
+			},
+			"text": " es un problema o es un desafío?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,880",
+				"to": "00:00:37,780"
+			},
+			"offsets": {
+				"from": 35880,
+				"to": 37780
+			},
+			"text": " Si es un desafío, eso suena positivo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,940",
+				"to": "00:00:38,560"
+			},
+			"offsets": {
+				"from": 37940,
+				"to": 38560
+			},
+			"text": " Me prueba a mí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,520",
+				"to": "00:00:40,880"
+			},
+			"offsets": {
+				"from": 39520,
+				"to": 40880
+			},
+			"text": " Si es un problema, lo rechazo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,060",
+				"to": "00:00:44,660"
+			},
+			"offsets": {
+				"from": 41060,
+				"to": 44660
+			},
+			"text": " A ver, yo era muy preocupón y me dediqué a escribir todas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,660",
+				"to": "00:00:46,000"
+			},
+			"offsets": {
+				"from": 44660,
+				"to": 46000
+			},
+			"text": " las cosas que me preocupaban"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,000",
+				"to": "00:00:47,240"
+			},
+			"offsets": {
+				"from": 46000,
+				"to": 47240
+			},
+			"text": " durante siete años."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,440",
+				"to": "00:00:50,680"
+			},
+			"offsets": {
+				"from": 47440,
+				"to": 50680
+			},
+			"text": " Y me paralizaban terriblemente y me llevó esto y pa, pa, pa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,780",
+				"to": "00:00:52,180"
+			},
+			"offsets": {
+				"from": 50780,
+				"to": 52180
+			},
+			"text": " Y lo escribí, ahí lo tengo escrito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,300",
+				"to": "00:00:53,880"
+			},
+			"offsets": {
+				"from": 52300,
+				"to": 53880
+			},
+			"text": " ¿Sabes cuánto sucedió de eso?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,500",
+				"to": "00:00:55,460"
+			},
+			"offsets": {
+				"from": 54500,
+				"to": 55460
+			},
+			"text": " Nada. Y dejé de escribir."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,360",
+				"to": "00:00:58,220"
+			},
+			"offsets": {
+				"from": 57360,
+				"to": 58220
+			},
+			"text": " CC por Antarctica Films Argentina"
+		}
+	]
+}

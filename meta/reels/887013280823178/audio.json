@@ -1,0 +1,153 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,700"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2700
+			},
+			"text": " ¿Cuántas veces recomiendas que se coma al día entonces?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,660",
+				"to": "00:00:07,560"
+			},
+			"offsets": {
+				"from": 3660,
+				"to": 7560
+			},
+			"text": " Literalmente, idealmente, no deberíamos de comer en un lapso"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,560",
+				"to": "00:00:09,540"
+			},
+			"offsets": {
+				"from": 7560,
+				"to": 9540
+			},
+			"text": " mayor de 12 horas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,820",
+				"to": "00:00:12,980"
+			},
+			"offsets": {
+				"from": 9820,
+				"to": 12980
+			},
+			"text": " Eso es lo ideal. O sea, por lo menos tendríamos que dejar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,980",
+				"to": "00:00:14,940"
+			},
+			"offsets": {
+				"from": 12980,
+				"to": 14940
+			},
+			"text": " pasar 12 horas de ayuno."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,660",
+				"to": "00:00:20,510"
+			},
+			"offsets": {
+				"from": 15660,
+				"to": 20510
+			},
+			"text": " La realidad es que lo más sano es llevar tu ayuno a 14"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,510",
+				"to": "00:00:21,200"
+			},
+			"offsets": {
+				"from": 20510,
+				"to": 21200
+			},
+			"text": " horas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,200",
+				"to": "00:00:26,780"
+			},
+			"offsets": {
+				"from": 21200,
+				"to": 26780
+			},
+			"text": " y hacer dos comidas en ese lapso más o menos de 10 horas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,780",
+				"to": "00:00:30,400"
+			},
+			"offsets": {
+				"from": 26780,
+				"to": 30400
+			},
+			"text": " Te estoy hablando de un mínimo más o menos de 14 horas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,580",
+				"to": "00:00:33,240"
+			},
+			"offsets": {
+				"from": 30580,
+				"to": 33240
+			},
+			"text": " Entonces, dos buenas comidas en ese lapso es lo más"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,240",
+				"to": "00:00:34,340"
+			},
+			"offsets": {
+				"from": 33240,
+				"to": 34340
+			},
+			"text": " recomendable."
+		}
+	]
+}

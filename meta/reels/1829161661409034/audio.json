@@ -1,0 +1,494 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,700",
+				"to": "00:00:04,460"
+			},
+			"offsets": {
+				"from": 700,
+				"to": 4460
+			},
+			"text": " Fundamental, mantener tu lenguaje en positivo, de hablar de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,460",
+				"to": "00:00:07,810"
+			},
+			"offsets": {
+				"from": 4460,
+				"to": 7810
+			},
+			"text": " lo que sí, no el que dice se me olvida que diga ahorita me"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,810",
+				"to": "00:00:10,680"
+			},
+			"offsets": {
+				"from": 7810,
+				"to": 10680
+			},
+			"text": " acuerdo, el que dice traigo una flojera, dice como que la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,680",
+				"to": "00:00:13,700"
+			},
+			"offsets": {
+				"from": 10680,
+				"to": 13700
+			},
+			"text": " energía me va llegando poco a poco, el lenguaje en positivo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,700",
+				"to": "00:00:16,680"
+			},
+			"offsets": {
+				"from": 13700,
+				"to": 16680
+			},
+			"text": " es fundamental, es una práctica y hay que divertirse, yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,680",
+				"to": "00:00:19,460"
+			},
+			"offsets": {
+				"from": 16680,
+				"to": 19460
+			},
+			"text": " modelo en los equipos el que hablan en positivo y cuando"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,460",
+				"to": "00:00:22,870"
+			},
+			"offsets": {
+				"from": 19460,
+				"to": 22870
+			},
+			"text": " alguien está de negativo, quejándose, eh, en positivo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,870",
+				"to": "00:00:26,430"
+			},
+			"offsets": {
+				"from": 22870,
+				"to": 26430
+			},
+			"text": " vamos, o sea, el lenguaje, las imágenes en la mente, el tenérima,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,430",
+				"to": "00:00:28,840"
+			},
+			"offsets": {
+				"from": 26430,
+				"to": 28840
+			},
+			"text": " yo le digo a la gente para que esto lo puedan usar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,840",
+				"to": "00:00:31,600"
+			},
+			"offsets": {
+				"from": 28840,
+				"to": 31600
+			},
+			"text": " y a todos los que nos escuchan, piensen en algo, te digo, a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,600",
+				"to": "00:00:34,090"
+			},
+			"offsets": {
+				"from": 31600,
+				"to": 34090
+			},
+			"text": " ver, te voy a hacer un examen ahorita, te voy a pedir que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,090",
+				"to": "00:00:36,770"
+			},
+			"offsets": {
+				"from": 34090,
+				"to": 36770
+			},
+			"text": " pongas tres imágenes en tu mente, piensa en esto, la que yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,770",
+				"to": "00:00:39,760"
+			},
+			"offsets": {
+				"from": 36770,
+				"to": 39760
+			},
+			"text": " quiera, la que tú quieras y ahorita nos dices que te pasó,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,760",
+				"to": "00:00:43,480"
+			},
+			"offsets": {
+				"from": 39760,
+				"to": 43480
+			},
+			"text": " no te voy a poner en evidencia, eh, te digo, imagen de relajado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,480",
+				"to": "00:00:47,130"
+			},
+			"offsets": {
+				"from": 43480,
+				"to": 47130
+			},
+			"text": " imagen alegre, imagen de fortaleza, ya se acabó, si me dices,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,130",
+				"to": "00:00:50,540"
+			},
+			"offsets": {
+				"from": 47130,
+				"to": 50540
+			},
+			"text": " espérate Molina, estoy buscando la de relajado, porque no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,540",
+				"to": "00:00:53,790"
+			},
+			"offsets": {
+				"from": 50540,
+				"to": 53790
+			},
+			"text": " las tienes, no las tienes programadas y yo sí las tengo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,790",
+				"to": "00:00:55,880"
+			},
+			"offsets": {
+				"from": 53790,
+				"to": 55880
+			},
+			"text": " eso, ¿cuáles van a ver?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,680",
+				"to": "00:01:00,890"
+			},
+			"offsets": {
+				"from": 57680,
+				"to": 60890
+			},
+			"text": " En la alberca con mis hijas. Eso, muy bien, ¿de positivo o"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,890",
+				"to": "00:01:01,520"
+			},
+			"offsets": {
+				"from": 60890,
+				"to": 61520
+			},
+			"text": " alegre?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,840",
+				"to": "00:01:05,040"
+			},
+			"offsets": {
+				"from": 61840,
+				"to": 65040
+			},
+			"text": " Alaska con mi esposa, viendo el... Eso, ¿y fuerte?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,760",
+				"to": "00:01:08,330"
+			},
+			"offsets": {
+				"from": 65760,
+				"to": 68330
+			},
+			"text": " Corriendo. Eso, muy bien, yo me veo a caballo corriendo en"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,330",
+				"to": "00:01:11,420"
+			},
+			"offsets": {
+				"from": 68330,
+				"to": 71420
+			},
+			"text": " la playa de poderoso, y te voy a decir, ¿cómo sirve esto?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,420",
+				"to": "00:01:14,200"
+			},
+			"offsets": {
+				"from": 71420,
+				"to": 74200
+			},
+			"text": " Cuando te achicas en la cancha, tienes que tener una imagen"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,200",
+				"to": "00:01:17,080"
+			},
+			"offsets": {
+				"from": 74200,
+				"to": 77080
+			},
+			"text": " poderosa que te diga, bueno, vamos, porque a veces te achicas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,080",
+				"to": "00:01:19,040"
+			},
+			"offsets": {
+				"from": 77080,
+				"to": 79040
+			},
+			"text": " la mente duda, pum, y regresas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,040",
+				"to": "00:01:22,400"
+			},
+			"offsets": {
+				"from": 79040,
+				"to": 82400
+			},
+			"text": " Entonces, es conquistar el lenguaje, conquistar las imágenes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,400",
+				"to": "00:01:25,360"
+			},
+			"offsets": {
+				"from": 82400,
+				"to": 85360
+			},
+			"text": " conquistar la parte de la postura, o sea, son elementos que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,360",
+				"to": "00:01:28,260"
+			},
+			"offsets": {
+				"from": 85360,
+				"to": 88260
+			},
+			"text": " te ayudan, el lenguaje, las imágenes, la postura, todo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,260",
+				"to": "00:01:31,240"
+			},
+			"offsets": {
+				"from": 88260,
+				"to": 91240
+			},
+			"text": " tiene que ver, la respiración, es otro elemento."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,380",
+				"to": "00:01:33,410"
+			},
+			"offsets": {
+				"from": 91380,
+				"to": 93410
+			},
+			"text": " Ahora, esto no te va a mantener todo el tiempo motivado, y"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,410",
+				"to": "00:01:34,880"
+			},
+			"offsets": {
+				"from": 93410,
+				"to": 94880
+			},
+			"text": " no todo el día estoy en esta energía."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,480",
+				"to": "00:01:37,390"
+			},
+			"offsets": {
+				"from": 95480,
+				"to": 97390
+			},
+			"text": " Lo otro de la motivación es lo que ya estamos hablando de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,390",
+				"to": "00:01:40,330"
+			},
+			"offsets": {
+				"from": 97390,
+				"to": 100330
+			},
+			"text": " la motivación intrínseca, que tienes una contribución, que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,330",
+				"to": "00:01:42,910"
+			},
+			"offsets": {
+				"from": 100330,
+				"to": 102910
+			},
+			"text": " tienes un sentido, y eso en los equipos va a ser algo muy"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,910",
+				"to": "00:01:43,440"
+			},
+			"offsets": {
+				"from": 102910,
+				"to": 103440
+			},
+			"text": " valioso,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,900",
+				"to": "00:01:46,910"
+			},
+			"offsets": {
+				"from": 103900,
+				"to": 106910
+			},
+			"text": " porque muchísima gente en los equipos está desvalorada,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,910",
+				"to": "00:01:49,260"
+			},
+			"offsets": {
+				"from": 106910,
+				"to": 109260
+			},
+			"text": " está desanimada, no está conectada."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,800",
+				"to": "00:01:52,270"
+			},
+			"offsets": {
+				"from": 109800,
+				"to": 112270
+			},
+			"text": " Y parte del trabajo que tenemos que hacer, y entraremos en"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,270",
+				"to": "00:01:54,520"
+			},
+			"offsets": {
+				"from": 112270,
+				"to": 114520
+			},
+			"text": " esos temas, es que tienen que hacer los líderes de los"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,520",
+				"to": "00:01:57,360"
+			},
+			"offsets": {
+				"from": 114520,
+				"to": 117360
+			},
+			"text": " equipos para conectarlos, para hacer que se transformen y"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,360",
+				"to": "00:02:00,080"
+			},
+			"offsets": {
+				"from": 117360,
+				"to": 120080
+			},
+			"text": " que mantengan esta energía, que es lo que tiene que pasar."
+		}
+	]
+}

@@ -1,0 +1,945 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,300",
+				"to": "00:00:02,880"
+			},
+			"offsets": {
+				"from": 300,
+				"to": 2880
+			},
+			"text": " Mili, ¿quién te enseñó la mentalidad de empresaria, la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,880",
+				"to": "00:00:04,340"
+			},
+			"offsets": {
+				"from": 2880,
+				"to": 4340
+			},
+			"text": " mentalidad de finanzas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,480",
+				"to": "00:00:10,020"
+			},
+			"offsets": {
+				"from": 4480,
+				"to": 10020
+			},
+			"text": " O sea, me encanta, dices, no tengo escuela, no tengo títulos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,740",
+				"to": "00:00:13,140"
+			},
+			"offsets": {
+				"from": 10740,
+				"to": 13140
+			},
+			"text": " pero ahorita estaba sacando cuentas, dije, puta, hacer un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,140",
+				"to": "00:00:14,980"
+			},
+			"offsets": {
+				"from": 13140,
+				"to": 14980
+			},
+			"text": " centro deportivo para 3 mil personas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,520",
+				"to": "00:00:19,000"
+			},
+			"offsets": {
+				"from": 15520,
+				"to": 19000
+			},
+			"text": " saqué el tamaño del terreno, las canchas, has comprado propiedades,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,000",
+				"to": "00:00:20,520"
+			},
+			"offsets": {
+				"from": 19000,
+				"to": 20520
+			},
+			"text": " las rentas y lo que tú has hecho,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,440",
+				"to": "00:00:24,060"
+			},
+			"offsets": {
+				"from": 21440,
+				"to": 24060
+			},
+			"text": " pero una cosa es hacer y otra cosa es retener."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,140",
+				"to": "00:00:27,760"
+			},
+			"offsets": {
+				"from": 24140,
+				"to": 27760
+			},
+			"text": " A mí me ayudó ser una lectora, o sea, vamos a ver,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,760",
+				"to": "00:00:31,120"
+			},
+			"offsets": {
+				"from": 27760,
+				"to": 31120
+			},
+			"text": " mi trastorno de la disgrafía fue una bendición, porque leí"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,120",
+				"to": "00:00:33,040"
+			},
+			"offsets": {
+				"from": 31120,
+				"to": 33040
+			},
+			"text": " como una infeliz, ¿verdad?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,220",
+				"to": "00:00:34,540"
+			},
+			"offsets": {
+				"from": 33220,
+				"to": 34540
+			},
+			"text": " Tu debilidad es tu fortaleza."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,560",
+				"to": "00:00:37,760"
+			},
+			"offsets": {
+				"from": 34560,
+				"to": 37760
+			},
+			"text": " Claro, entonces yo dije, a mí eso me lo diagnosticaron recién"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,760",
+				"to": "00:00:38,560"
+			},
+			"offsets": {
+				"from": 37760,
+				"to": 38560
+			},
+			"text": " después de los 40,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,060",
+				"to": "00:00:42,080"
+			},
+			"offsets": {
+				"from": 39060,
+				"to": 42080
+			},
+			"text": " y yo digo, y yo escribí en el libro, lo conté, y ahora hay"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,080",
+				"to": "00:00:43,440"
+			},
+			"offsets": {
+				"from": 42080,
+				"to": 43440
+			},
+			"text": " gente que se me acerca y me dice,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,480",
+				"to": "00:00:45,290"
+			},
+			"offsets": {
+				"from": 43480,
+				"to": 45290
+			},
+			"text": " Mili, yo no sabía que usted tenía eso, y le digo, pues yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,290",
+				"to": "00:00:46,200"
+			},
+			"offsets": {
+				"from": 45290,
+				"to": 46200
+			},
+			"text": " tampoco, como la vez."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,580",
+				"to": "00:00:49,270"
+			},
+			"offsets": {
+				"from": 46580,
+				"to": 49270
+			},
+			"text": " Gracias a Dios no lo supe, porque gracias a eso hice de esa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,270",
+				"to": "00:00:50,820"
+			},
+			"offsets": {
+				"from": 49270,
+				"to": 50820
+			},
+			"text": " debilidad una fortaleza,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,820",
+				"to": "00:00:54,680"
+			},
+			"offsets": {
+				"from": 50820,
+				"to": 54680
+			},
+			"text": " leí, leí, leí, y en aquellos años que no existía tanta"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,680",
+				"to": "00:00:56,620"
+			},
+			"offsets": {
+				"from": 54680,
+				"to": 56620
+			},
+			"text": " información como ahora,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,060",
+				"to": "00:00:59,740"
+			},
+			"offsets": {
+				"from": 57060,
+				"to": 59740
+			},
+			"text": " yo me metía, yo me acuerdo, en aquellos años, pues tenía"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,740",
+				"to": "00:01:02,920"
+			},
+			"offsets": {
+				"from": 59740,
+				"to": 62920
+			},
+			"text": " algunos problemas con el papá de mis hijos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,080",
+				"to": "00:01:06,280"
+			},
+			"offsets": {
+				"from": 63080,
+				"to": 66280
+			},
+			"text": " ¿verdad?, mi esposo, y yo esperaba que él se durmiera en la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,280",
+				"to": "00:01:08,240"
+			},
+			"offsets": {
+				"from": 66280,
+				"to": 68240
+			},
+			"text": " noche para no tener problemas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,320",
+				"to": "00:01:11,300"
+			},
+			"offsets": {
+				"from": 68320,
+				"to": 71300
+			},
+			"text": " y cuando todo el mundo dormía, prendía la computadora ahí"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,300",
+				"to": "00:01:12,580"
+			},
+			"offsets": {
+				"from": 71300,
+				"to": 72580
+			},
+			"text": " en lo oscuro y con audífonos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,580",
+				"to": "00:01:16,150"
+			},
+			"offsets": {
+				"from": 72580,
+				"to": 76150
+			},
+			"text": " para que no tenga problemas, empezaba a buscar videos de lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,150",
+				"to": "00:01:16,900"
+			},
+			"offsets": {
+				"from": 76150,
+				"to": 76900
+			},
+			"text": " que sea."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,300",
+				"to": "00:01:21,010"
+			},
+			"offsets": {
+				"from": 77300,
+				"to": 81010
+			},
+			"text": " Jim Rohn fue mi primer mentor, y yo, todo lo que él ha"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,010",
+				"to": "00:01:23,540"
+			},
+			"offsets": {
+				"from": 81010,
+				"to": 83540
+			},
+			"text": " hecho, hizo, yo me lo he tirado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,660",
+				"to": "00:01:25,750"
+			},
+			"offsets": {
+				"from": 83660,
+				"to": 85750
+			},
+			"text": " quién sabe cuántas veces, ¿verdad?, y yo empecé, esos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,750",
+				"to": "00:01:27,340"
+			},
+			"offsets": {
+				"from": 85750,
+				"to": 87340
+			},
+			"text": " fueron mis mentores en aquel entonces,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,460",
+				"to": "00:01:29,700"
+			},
+			"offsets": {
+				"from": 87460,
+				"to": 89700
+			},
+			"text": " entonces solo empecé a seguir las huellas de la gente."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,360",
+				"to": "00:01:34,540"
+			},
+			"offsets": {
+				"from": 90360,
+				"to": 94540
+			},
+			"text": " El libro de El Hombre Más Rico de Babilonia para mí es un,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,540",
+				"to": "00:01:38,880"
+			},
+			"offsets": {
+				"from": 94540,
+				"to": 98880
+			},
+			"text": " es un, es cátedra de cómo manejar las finanzas de uno."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,880",
+				"to": "00:01:39,060"
+			},
+			"offsets": {
+				"from": 98880,
+				"to": 99060
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,480",
+				"to": "00:01:41,520"
+			},
+			"offsets": {
+				"from": 99480,
+				"to": 101520
+			},
+			"text": " Y yo a todo el mundo, cuando entran las muchachas a la red"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,520",
+				"to": "00:01:43,600"
+			},
+			"offsets": {
+				"from": 101520,
+				"to": 103600
+			},
+			"text": " de mercado, yo les recomiendo ese libro,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,940",
+				"to": "00:01:46,300"
+			},
+			"offsets": {
+				"from": 103940,
+				"to": 106300
+			},
+			"text": " yo les digo, es de lectura obligatoria, piensa y hágase"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,300",
+				"to": "00:01:48,460"
+			},
+			"offsets": {
+				"from": 106300,
+				"to": 108460
+			},
+			"text": " rico, El Hombre Más Rico de Babilonia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,800",
+				"to": "00:01:51,740"
+			},
+			"offsets": {
+				"from": 108800,
+				"to": 111740
+			},
+			"text": " o sea, usted quiere tener buenas finanzas, y yo creo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,740",
+				"to": "00:01:53,280"
+			},
+			"offsets": {
+				"from": 111740,
+				"to": 113280
+			},
+			"text": " ese libro me enseñó un montón,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,860",
+				"to": "00:01:56,700"
+			},
+			"offsets": {
+				"from": 113860,
+				"to": 116700
+			},
+			"text": " y cuando yo me había enfrentado, pero Robert Kiyosaki,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,700",
+				"to": "00:01:58,620"
+			},
+			"offsets": {
+				"from": 116700,
+				"to": 118620
+			},
+			"text": " todos esos mentores fueron,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,840",
+				"to": "00:02:04,280"
+			},
+			"offsets": {
+				"from": 119840,
+				"to": 124280
+			},
+			"text": " porque ayer casualmente que estábamos en el lanzamiento, en"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,280",
+				"to": "00:02:05,340"
+			},
+			"offsets": {
+				"from": 124280,
+				"to": 125340
+			},
+			"text": " lo de Waz,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,340",
+				"to": "00:02:10,360"
+			},
+			"offsets": {
+				"from": 125340,
+				"to": 130360
+			},
+			"text": " y yo oía a este otro escritor, el de N.S. Jersey, yo le"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,360",
+				"to": "00:02:12,760"
+			},
+			"offsets": {
+				"from": 130360,
+				"to": 132760
+			},
+			"text": " decía, yo nunca tuve una persona física."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,100",
+				"to": "00:02:13,760"
+			},
+			"offsets": {
+				"from": 133100,
+				"to": 133760
+			},
+			"text": " Jorge Rosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,900",
+				"to": "00:02:17,360"
+			},
+			"offsets": {
+				"from": 133900,
+				"to": 137360
+			},
+			"text": " Ajá, nunca tuve una persona física que me energizara a mí,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,040",
+				"to": "00:02:21,490"
+			},
+			"offsets": {
+				"from": 138040,
+				"to": 141490
+			},
+			"text": " pero puedo decir que YouTube fue, bueno, yo de ahí saqué"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,490",
+				"to": "00:02:22,080"
+			},
+			"offsets": {
+				"from": 141490,
+				"to": 142080
+			},
+			"text": " todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,140",
+				"to": "00:02:22,940"
+			},
+			"offsets": {
+				"from": 142140,
+				"to": 142940
+			},
+			"text": " YouTube te energizó."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,960",
+				"to": "00:02:24,000"
+			},
+			"offsets": {
+				"from": 142960,
+				"to": 144000
+			},
+			"text": " Ah, sí, a mí me energizó."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,020",
+				"to": "00:02:26,000"
+			},
+			"offsets": {
+				"from": 144020,
+				"to": 146000
+			},
+			"text": " Este podcast energiza a muchas personas, Fidel."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,200",
+				"to": "00:02:29,400"
+			},
+			"offsets": {
+				"from": 146200,
+				"to": 149400
+			},
+			"text": " Exacto, yo digo, vea, gracias a Dios, y yo les digo, hay"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,400",
+				"to": "00:02:30,060"
+			},
+			"offsets": {
+				"from": 149400,
+				"to": 150060
+			},
+			"text": " mentores,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,480",
+				"to": "00:02:32,510"
+			},
+			"offsets": {
+				"from": 150480,
+				"to": 152510
+			},
+			"text": " gente que yo conozco que se pelean conmigo porque dicen que"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,510",
+				"to": "00:02:34,000"
+			},
+			"offsets": {
+				"from": 152510,
+				"to": 154000
+			},
+			"text": " la motivación no sirve para nada,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,000",
+				"to": "00:02:35,990"
+			},
+			"offsets": {
+				"from": 154000,
+				"to": 155990
+			},
+			"text": " yo digo, pues nada, yo soy un caso de estudio, entonces,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,990",
+				"to": "00:02:36,520"
+			},
+			"offsets": {
+				"from": 155990,
+				"to": 156520
+			},
+			"text": " porque a mí,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,960",
+				"to": "00:02:39,610"
+			},
+			"offsets": {
+				"from": 156960,
+				"to": 159610
+			},
+			"text": " la motivación que yo encontraba en YouTube fue la que me"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,610",
+				"to": "00:02:40,600"
+			},
+			"offsets": {
+				"from": 159610,
+				"to": 160600
+			},
+			"text": " sacó delante,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,680",
+				"to": "00:02:43,010"
+			},
+			"offsets": {
+				"from": 160680,
+				"to": 163010
+			},
+			"text": " la que me hizo una empresaria, la que me hacía pensar, y yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,010",
+				"to": "00:02:43,420"
+			},
+			"offsets": {
+				"from": 163010,
+				"to": 163420
+			},
+			"text": " cuando,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,140",
+				"to": "00:02:47,420"
+			},
+			"offsets": {
+				"from": 164140,
+				"to": 167420
+			},
+			"text": " yo tengo el plano de mi casa hecho, yo ahorita rento casa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,760",
+				"to": "00:02:49,220"
+			},
+			"offsets": {
+				"from": 167760,
+				"to": 169220
+			},
+			"text": " porque entendí que era mejor."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,420",
+				"to": "00:02:49,720"
+			},
+			"offsets": {
+				"from": 169420,
+				"to": 169720
+			},
+			"text": " Claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,160",
+				"to": "00:02:52,700"
+			},
+			"offsets": {
+				"from": 170160,
+				"to": 172700
+			},
+			"text": " Pero yo lo entendí porque lo aprendí de Robert Kiyosaki,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,500",
+				"to": "00:02:55,500"
+			},
+			"offsets": {
+				"from": 173500,
+				"to": 175500
+			},
+			"text": " y entonces yo dije, cuando tuve la plata para comprarme la"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,500",
+				"to": "00:02:55,980"
+			},
+			"offsets": {
+				"from": 175500,
+				"to": 175980
+			},
+			"text": " casa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:56,100",
+				"to": "00:02:58,660"
+			},
+			"offsets": {
+				"from": 176100,
+				"to": 178660
+			},
+			"text": " yo compré la propiedad donde tengo el gimnasio, el primer"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,660",
+				"to": "00:02:59,260"
+			},
+			"offsets": {
+				"from": 178660,
+				"to": 179260
+			},
+			"text": " gimnasio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,800",
+				"to": "00:03:01,710"
+			},
+			"offsets": {
+				"from": 179800,
+				"to": 181710
+			},
+			"text": " porque yo dije, esto me va a dar plata y la casa me va a"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,710",
+				"to": "00:03:02,540"
+			},
+			"offsets": {
+				"from": 181710,
+				"to": 182540
+			},
+			"text": " dar un gasto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,900",
+				"to": "00:03:05,440"
+			},
+			"offsets": {
+				"from": 182900,
+				"to": 185440
+			},
+			"text": " y yo eso no lo aprendí sola, no nací con ese conocimiento."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,600",
+				"to": "00:03:09,150"
+			},
+			"offsets": {
+				"from": 186600,
+				"to": 189150
+			},
+			"text": " Entonces yo soy completamente, yo todos los meses a las"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:09,150",
+				"to": "00:03:11,680"
+			},
+			"offsets": {
+				"from": 189150,
+				"to": 191680
+			},
+			"text": " muchachas cuando arrancamos el periodo les mando un audiolibro,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,020",
+				"to": "00:03:15,280"
+			},
+			"offsets": {
+				"from": 193020,
+				"to": 195280
+			},
+			"text": " porque yo soy auditiva, yo amo los audiolibros,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:15,380",
+				"to": "00:03:18,140"
+			},
+			"offsets": {
+				"from": 195380,
+				"to": 198140
+			},
+			"text": " entonces un audiolibro, es gratis, nadie me diga que no"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:18,140",
+				"to": "00:03:19,360"
+			},
+			"offsets": {
+				"from": 198140,
+				"to": 199360
+			},
+			"text": " tiene plata para oír esta vaina."
+		}
+	]
+}

@@ -1,0 +1,670 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,080"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1080
+			},
+			"text": " Pero fue estafa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,980",
+				"to": "00:00:03,140"
+			},
+			"offsets": {
+				"from": 1980,
+				"to": 3140
+			},
+			"text": " Estaban haciendo muy bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,400",
+				"to": "00:00:08,300"
+			},
+			"offsets": {
+				"from": 4400,
+				"to": 8300
+			},
+			"text": " No puedo decir así qué pasó porque no estuvo adentro."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,660",
+				"to": "00:00:09,900"
+			},
+			"offsets": {
+				"from": 8660,
+				"to": 9900
+			},
+			"text": " Yo creo que iniciaron muy bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,220",
+				"to": "00:00:11,860"
+			},
+			"offsets": {
+				"from": 10220,
+				"to": 11860
+			},
+			"text": " Y esto le puede pasar a muchos negocios."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,100",
+				"to": "00:00:13,840"
+			},
+			"offsets": {
+				"from": 12100,
+				"to": 13840
+			},
+			"text": " Estoy hablando de una cafetera que tiene 100 sucursales."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,040",
+				"to": "00:00:14,900"
+			},
+			"offsets": {
+				"from": 14040,
+				"to": 14900
+			},
+			"text": " Atención, atención."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,080",
+				"to": "00:00:17,260"
+			},
+			"offsets": {
+				"from": 15080,
+				"to": 17260
+			},
+			"text": " Pero desarrolladores inmobiliarios que hacen edificios."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,320",
+				"to": "00:00:18,300"
+			},
+			"offsets": {
+				"from": 17320,
+				"to": 18300
+			},
+			"text": " Y creo que le puede pasar a todos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,060",
+				"to": "00:00:20,160"
+			},
+			"offsets": {
+				"from": 19060,
+				"to": 20160
+			},
+			"text": " Creo que iniciaron un negocio bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,480",
+				"to": "00:00:21,440"
+			},
+			"offsets": {
+				"from": 20480,
+				"to": 21440
+			},
+			"text": " Claro, una buena idea."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,620",
+				"to": "00:00:22,520"
+			},
+			"offsets": {
+				"from": 21620,
+				"to": 22520
+			},
+			"text": " Y todo iba muy bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,020",
+				"to": "00:00:23,620"
+			},
+			"offsets": {
+				"from": 23020,
+				"to": 23620
+			},
+			"text": " Es muy delicado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,860",
+				"to": "00:00:26,060"
+			},
+			"offsets": {
+				"from": 23860,
+				"to": 26060
+			},
+			"text": " La palanca financiera de Clowns es muy delicada."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,060",
+				"to": "00:00:27,840"
+			},
+			"offsets": {
+				"from": 26060,
+				"to": 27840
+			},
+			"text": " No nomás pita el lano a lo güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,740",
+				"to": "00:00:32,400"
+			},
+			"offsets": {
+				"from": 28740,
+				"to": 32400
+			},
+			"text": " Creo que sus sucursales no eran rentables."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,760",
+				"to": "00:00:33,400"
+			},
+			"offsets": {
+				"from": 32760,
+				"to": 33400
+			},
+			"text": " ¿Qué pasa, Jorge?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,480",
+				"to": "00:00:35,720"
+			},
+			"offsets": {
+				"from": 33480,
+				"to": 35720
+			},
+			"text": " ¿Tú qué harías si tienes 10 sucursales de una cafetería"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,720",
+				"to": "00:00:37,260"
+			},
+			"offsets": {
+				"from": 35720,
+				"to": 37260
+			},
+			"text": " y ves que no están siendo tan rentables?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,520",
+				"to": "00:00:38,120"
+			},
+			"offsets": {
+				"from": 37520,
+				"to": 38120
+			},
+			"text": " ¿Abres más?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,780",
+				"to": "00:00:39,260"
+			},
+			"offsets": {
+				"from": 38780,
+				"to": 39260
+			},
+			"text": " Claro que no."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,280",
+				"to": "00:00:39,920"
+			},
+			"offsets": {
+				"from": 39280,
+				"to": 39920
+			},
+			"text": " No, no abres más."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,240",
+				"to": "00:00:40,840"
+			},
+			"offsets": {
+				"from": 40240,
+				"to": 40840
+			},
+			"text": " Me contraigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,420",
+				"to": "00:00:41,940"
+			},
+			"offsets": {
+				"from": 41420,
+				"to": 41940
+			},
+			"text": " Me espero."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,360",
+				"to": "00:00:43,460"
+			},
+			"offsets": {
+				"from": 42360,
+				"to": 43460
+			},
+			"text": " Veo cómo mejorar todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,680",
+				"to": "00:00:45,740"
+			},
+			"offsets": {
+				"from": 43680,
+				"to": 45740
+			},
+			"text": " Si de plano no, hasta cierras."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,920",
+				"to": "00:00:48,460"
+			},
+			"offsets": {
+				"from": 46920,
+				"to": 48460
+			},
+			"text": " Yo creo que ellos siguieron abriendo más."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,600",
+				"to": "00:00:51,080"
+			},
+			"offsets": {
+				"from": 49600,
+				"to": 51080
+			},
+			"text": " Pero empezaron a levantar capital."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,640",
+				"to": "00:00:51,780"
+			},
+			"offsets": {
+				"from": 51640,
+				"to": 51780
+			},
+			"text": " ¿Ok?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,180",
+				"to": "00:00:52,380"
+			},
+			"offsets": {
+				"from": 52180,
+				"to": 52380
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,800",
+				"to": "00:00:53,060"
+			},
+			"offsets": {
+				"from": 52800,
+				"to": 53060
+			},
+			"text": " Lana."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,780",
+				"to": "00:00:54,420"
+			},
+			"offsets": {
+				"from": 53780,
+				"to": 54420
+			},
+			"text": " Y abrir, abrir, abrir."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,420",
+				"to": "00:00:56,180"
+			},
+			"offsets": {
+				"from": 54420,
+				"to": 56180
+			},
+			"text": " Oye, pero ¿cómo estás abriendo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,340",
+				"to": "00:00:57,480"
+			},
+			"offsets": {
+				"from": 56340,
+				"to": 57480
+			},
+			"text": " Y ya de inversionistas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,560",
+				"to": "00:00:58,940"
+			},
+			"offsets": {
+				"from": 57560,
+				"to": 58940
+			},
+			"text": " Y ya de gente que le vendes una franquicia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,060",
+				"to": "00:00:59,220"
+			},
+			"offsets": {
+				"from": 59060,
+				"to": 59220
+			},
+			"text": " Pues no."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,060",
+				"to": "00:01:00,360"
+			},
+			"offsets": {
+				"from": 60060,
+				"to": 60360
+			},
+			"text": " ¿Cómo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,520",
+				"to": "00:01:01,460"
+			},
+			"offsets": {
+				"from": 60520,
+				"to": 61460
+			},
+			"text": " ¿Cómo vendes franquicias?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,600",
+				"to": "00:01:02,600"
+			},
+			"offsets": {
+				"from": 61600,
+				"to": 62600
+			},
+			"text": " Y te, y te, y a ver."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,260",
+				"to": "00:01:04,620"
+			},
+			"offsets": {
+				"from": 63260,
+				"to": 64620
+			},
+			"text": " Yo tengo mis cafeterías, Mumu, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,620",
+				"to": "00:01:05,140"
+			},
+			"offsets": {
+				"from": 64620,
+				"to": 65140
+			},
+			"text": " Que tengo dos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,200",
+				"to": "00:01:05,680"
+			},
+			"offsets": {
+				"from": 65200,
+				"to": 65680
+			},
+			"text": " Con mi lana."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,380",
+				"to": "00:01:07,320"
+			},
+			"offsets": {
+				"from": 66380,
+				"to": 67320
+			},
+			"text": " Voy a abrir con mi lana."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,860",
+				"to": "00:01:11,400"
+			},
+			"offsets": {
+				"from": 67860,
+				"to": 71400
+			},
+			"text": " Si algún día franquicio es porque veo que ya tengo un"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,400",
+				"to": "00:01:11,620"
+			},
+			"offsets": {
+				"from": 71400,
+				"to": 71620
+			},
+			"text": " modelo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,620",
+				"to": "00:01:12,580"
+			},
+			"offsets": {
+				"from": 71620,
+				"to": 72580
+			},
+			"text": " súper probado."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,660",
+				"to": "00:01:12,940"
+			},
+			"offsets": {
+				"from": 72660,
+				"to": 72940
+			},
+			"text": " Muy bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,040",
+				"to": "00:01:14,560"
+			},
+			"offsets": {
+				"from": 73040,
+				"to": 74560
+			},
+			"text": " Y te voy a ofrecer."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,080",
+				"to": "00:01:16,840"
+			},
+			"offsets": {
+				"from": 75080,
+				"to": 76840
+			},
+			"text": " No sé si cuando pase primero."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,720",
+				"to": "00:01:21,200"
+			},
+			"offsets": {
+				"from": 77720,
+				"to": 81200
+			},
+			"text": " Pero si veo que tengo 10 y me está yendo mal, pues imagínate"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,200",
+				"to": "00:01:22,140"
+			},
+			"offsets": {
+				"from": 81200,
+				"to": 82140
+			},
+			"text": " que te invito a ti, Jorge,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,200",
+				"to": "00:01:24,530"
+			},
+			"offsets": {
+				"from": 82200,
+				"to": 84530
+			},
+			"text": " que veamos una franquicia y te pinto unos números de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,530",
+				"to": "00:01:26,540"
+			},
+			"offsets": {
+				"from": 84530,
+				"to": 86540
+			},
+			"text": " recuperación de tu capital y de todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,640",
+				"to": "00:01:26,820"
+			},
+			"offsets": {
+				"from": 86640,
+				"to": 86820
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,000",
+				"to": "00:01:28,930"
+			},
+			"offsets": {
+				"from": 87000,
+				"to": 88930
+			},
+			"text": " Que yo sé que no es real porque ni siquiera está pasando en"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,930",
+				"to": "00:01:29,320"
+			},
+			"offsets": {
+				"from": 88930,
+				"to": 89320
+			},
+			"text": " las mías."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,800",
+				"to": "00:01:31,300"
+			},
+			"offsets": {
+				"from": 89800,
+				"to": 91300
+			},
+			"text": " Pues eso ya empieza a ser una estafa, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,380",
+				"to": "00:01:31,560"
+			},
+			"offsets": {
+				"from": 91380,
+				"to": 91560
+			},
+			"text": " Sí."
+		}
+	]
+}

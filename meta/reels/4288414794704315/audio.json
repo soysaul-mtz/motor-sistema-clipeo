@@ -1,0 +1,593 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,520"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1520
+			},
+			"text": " ¿A qué edad murió Ricky?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,760",
+				"to": "00:00:02,840"
+			},
+			"offsets": {
+				"from": 1760,
+				"to": 2840
+			},
+			"text": " A los 19 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,880",
+				"to": "00:00:04,560"
+			},
+			"offsets": {
+				"from": 2880,
+				"to": 4560
+			},
+			"text": " 19 años, entonces ya era un adolescente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,100",
+				"to": "00:00:09,800"
+			},
+			"offsets": {
+				"from": 6100,
+				"to": 9800
+			},
+			"text": " O sea, vivió 19 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,560",
+				"to": "00:00:17,270"
+			},
+			"offsets": {
+				"from": 10560,
+				"to": 17270
+			},
+			"text": " 18 años desahuciado, íbamos con el científico y le decía,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,270",
+				"to": "00:00:18,940"
+			},
+			"offsets": {
+				"from": 17270,
+				"to": 18940
+			},
+			"text": " es que baila, es que canta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,000",
+				"to": "00:00:23,050"
+			},
+			"offsets": {
+				"from": 19000,
+				"to": 23050
+			},
+			"text": " Y aparte era muy brillante en su inteligencia y nos decía,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,050",
+				"to": "00:00:25,020"
+			},
+			"offsets": {
+				"from": 23050,
+				"to": 25020
+			},
+			"text": " no tengo estadísticas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,020",
+				"to": "00:00:28,570"
+			},
+			"offsets": {
+				"from": 25020,
+				"to": 28570
+			},
+			"text": " De hecho, necesito que me dejen los estudios aquí para formar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,570",
+				"to": "00:00:29,440"
+			},
+			"offsets": {
+				"from": 28570,
+				"to": 29440
+			},
+			"text": " estadísticas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,760",
+				"to": "00:00:31,680"
+			},
+			"offsets": {
+				"from": 29760,
+				"to": 31680
+			},
+			"text": " Pero Ricky no puede vivir."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,340",
+				"to": "00:00:34,800"
+			},
+			"offsets": {
+				"from": 32340,
+				"to": 34800
+			},
+			"text": " Y un día que le sacaron estudios a raíz de su ceguera."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,980",
+				"to": "00:00:39,040"
+			},
+			"offsets": {
+				"from": 35980,
+				"to": 39040
+			},
+			"text": " Fuimos a México y le hicieron unos estudios muy complicados."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,140",
+				"to": "00:00:45,090"
+			},
+			"offsets": {
+				"from": 40140,
+				"to": 45090
+			},
+			"text": " El radiólogo pediatra se metió y se radió junto con él para"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,090",
+				"to": "00:00:46,920"
+			},
+			"offsets": {
+				"from": 45090,
+				"to": 46920
+			},
+			"text": " no dormirlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,820",
+				"to": "00:00:51,040"
+			},
+			"offsets": {
+				"from": 47820,
+				"to": 51040
+			},
+			"text": " Y yo estaba en la cabina viendo todos los resultados."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,040",
+				"to": "00:00:53,240"
+			},
+			"offsets": {
+				"from": 51040,
+				"to": 53240
+			},
+			"text": " Y te vuelves un poquito experta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,620",
+				"to": "00:00:56,680"
+			},
+			"offsets": {
+				"from": 53620,
+				"to": 56680
+			},
+			"text": " Porque ya sabes interpretar los cambios que hay."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,940",
+				"to": "00:01:00,760"
+			},
+			"offsets": {
+				"from": 56940,
+				"to": 60760
+			},
+			"text": " Y te vuelves muy, muy, muy doctora."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,860",
+				"to": "00:01:03,580"
+			},
+			"offsets": {
+				"from": 60860,
+				"to": 63580
+			},
+			"text": " Porque de alguna manera, sabes, lo que le hace daño y lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,580",
+				"to": "00:01:04,720"
+			},
+			"offsets": {
+				"from": 63580,
+				"to": 64720
+			},
+			"text": " que no le hace daño."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,020",
+				"to": "00:01:07,280"
+			},
+			"offsets": {
+				"from": 65020,
+				"to": 67280
+			},
+			"text": " El medicamento que le hizo bien y el que no le hizo bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,940",
+				"to": "00:01:11,350"
+			},
+			"offsets": {
+				"from": 67940,
+				"to": 71350
+			},
+			"text": " Y me acuerdo que el radiólogo salió y dijo, no puedo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,350",
+				"to": "00:01:17,460"
+			},
+			"offsets": {
+				"from": 71350,
+				"to": 77460
+			},
+			"text": " entender que este niño, adentro del tomógrafo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,720",
+				"to": "00:01:21,360"
+			},
+			"offsets": {
+				"from": 77720,
+				"to": 81360
+			},
+			"text": " me esté contando chistes con todo lo que tiene en su cerebro."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,640",
+				"to": "00:01:24,560"
+			},
+			"offsets": {
+				"from": 83640,
+				"to": 84560
+			},
+			"text": " No lo entiendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,140",
+				"to": "00:01:25,300"
+			},
+			"offsets": {
+				"from": 85140,
+				"to": 85300
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,360",
+				"to": "00:01:29,020"
+			},
+			"offsets": {
+				"from": 86360,
+				"to": 89020
+			},
+			"text": " Y me estás compartiendo que se lo llevaron a la playa."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,440",
+				"to": "00:01:30,820"
+			},
+			"offsets": {
+				"from": 89440,
+				"to": 90820
+			},
+			"text": " Lo llevamos a la playa."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,600",
+				"to": "00:01:34,520"
+			},
+			"offsets": {
+				"from": 91600,
+				"to": 94520
+			},
+			"text": " En esos días, él ya estaba muy, muy, muy malito."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,400",
+				"to": "00:01:37,140"
+			},
+			"offsets": {
+				"from": 95400,
+				"to": 97140
+			},
+			"text": " Empezaba a estar más malito cada vez."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,340",
+				"to": "00:01:52,180"
+			},
+			"offsets": {
+				"from": 97340,
+				"to": 112180
+			},
+			"text": " Y no salimos de la habitación."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,180",
+				"to": "00:01:55,780"
+			},
+			"offsets": {
+				"from": 112180,
+				"to": 115780
+			},
+			"text": " En la habitación estuvimos tres días, todo el fin de semana."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,320",
+				"to": "00:02:00,240"
+			},
+			"offsets": {
+				"from": 116320,
+				"to": 120240
+			},
+			"text": " Y de regreso, le subíamos sus piececitos para que le diera"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,240",
+				"to": "00:02:00,980"
+			},
+			"offsets": {
+				"from": 120240,
+				"to": 120980
+			},
+			"text": " el aire."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,700",
+				"to": "00:02:03,940"
+			},
+			"offsets": {
+				"from": 121700,
+				"to": 123940
+			},
+			"text": " Y le encantaba recibir el airecito."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,600",
+				"to": "00:02:06,060"
+			},
+			"offsets": {
+				"from": 124600,
+				"to": 126060
+			},
+			"text": " Y sacó su cabecita."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,940",
+				"to": "00:02:08,500"
+			},
+			"offsets": {
+				"from": 126940,
+				"to": 128500
+			},
+			"text": " Y nunca se me olvidará."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,040",
+				"to": "00:02:16,080"
+			},
+			"offsets": {
+				"from": 131040,
+				"to": 136080
+			},
+			"text": " Papá Dios, fue el mejor viaje que he tenido."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,900",
+				"to": "00:02:20,980"
+			},
+			"offsets": {
+				"from": 138900,
+				"to": 140980
+			},
+			"text": " Y no habíamos salido del cuarto."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,880",
+				"to": "00:02:29,010"
+			},
+			"offsets": {
+				"from": 142880,
+				"to": 149010
+			},
+			"text": " ¿Cuántos adolescentes les dan el coche nuevo, los dejan"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,010",
+				"to": "00:02:31,860"
+			},
+			"offsets": {
+				"from": 149010,
+				"to": 151860
+			},
+			"text": " salir, les dan viajes a sabe dónde, ya sabe dónde,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,120",
+				"to": "00:02:34,600"
+			},
+			"offsets": {
+				"from": 152120,
+				"to": 154600
+			},
+			"text": " y están repele y repele y no están contentos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,500",
+				"to": "00:02:37,400"
+			},
+			"offsets": {
+				"from": 155500,
+				"to": 157400
+			},
+			"text": " Y se sienten frustrados."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,720",
+				"to": "00:02:40,280"
+			},
+			"offsets": {
+				"from": 158720,
+				"to": 160280
+			},
+			"text": " Porque estaba agradeciendo, Ricky."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,840",
+				"to": "00:02:43,080"
+			},
+			"offsets": {
+				"from": 161840,
+				"to": 163080
+			},
+			"text": " Porque había ido al mar."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,560",
+				"to": "00:02:44,480"
+			},
+			"offsets": {
+				"from": 163560,
+				"to": 164480
+			},
+			"text": " Lo había escuchado."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,920",
+				"to": "00:02:47,380"
+			},
+			"offsets": {
+				"from": 165920,
+				"to": 167380
+			},
+			"text": " No lo había visto, Jorge."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,880",
+				"to": "00:02:48,680"
+			},
+			"offsets": {
+				"from": 167880,
+				"to": 168680
+			},
+			"text": " Pero lo escuchó."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:48,940",
+				"to": "00:02:49,500"
+			},
+			"offsets": {
+				"from": 168940,
+				"to": 169500
+			},
+			"text": " Ya no veía."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,740",
+				"to": "00:02:50,340"
+			},
+			"offsets": {
+				"from": 169740,
+				"to": 170340
+			},
+			"text": " Ya no veía."
+		}
+	]
+}

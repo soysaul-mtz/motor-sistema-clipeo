@@ -1,0 +1,274 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,210"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3210
+			},
+			"text": " Lo que pasa es que pensamos que somos eternos y la realidad"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,210",
+				"to": "00:00:06,880"
+			},
+			"offsets": {
+				"from": 3210,
+				"to": 6880
+			},
+			"text": " es que la palabra que yo más uso elegir es renunciar, elegir"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,880",
+				"to": "00:00:09,770"
+			},
+			"offsets": {
+				"from": 6880,
+				"to": 9770
+			},
+			"text": " es renunciar, porque si no estás renunciando a nada, pues"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,770",
+				"to": "00:00:11,680"
+			},
+			"offsets": {
+				"from": 9770,
+				"to": 11680
+			},
+			"text": " no estás eligiendo nada importante."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,560",
+				"to": "00:00:15,550"
+			},
+			"offsets": {
+				"from": 12560,
+				"to": 15550
+			},
+			"text": " Y trata de pensar en el hombre que se dedica a subir al"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,550",
+				"to": "00:00:19,870"
+			},
+			"offsets": {
+				"from": 15550,
+				"to": 19870
+			},
+			"text": " Everest o entrega su vida y renuncia y renuncia y renuncia"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,870",
+				"to": "00:00:20,820"
+			},
+			"offsets": {
+				"from": 19870,
+				"to": 20820
+			},
+			"text": " a cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,360",
+				"to": "00:00:24,660"
+			},
+			"offsets": {
+				"from": 21360,
+				"to": 24660
+			},
+			"text": " Cuando no renuncias, no logras nada relevante. Y la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,660",
+				"to": "00:00:28,420"
+			},
+			"offsets": {
+				"from": 24660,
+				"to": 28420
+			},
+			"text": " pregunta, ¿estás viviendo para complacer a los demás, para"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,420",
+				"to": "00:00:30,920"
+			},
+			"offsets": {
+				"from": 28420,
+				"to": 30920
+			},
+			"text": " aparentar o estás viviendo tu vida?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,860",
+				"to": "00:00:34,940"
+			},
+			"offsets": {
+				"from": 31860,
+				"to": 34940
+			},
+			"text": " Y la mayoría están en una vitrina y desgraciadamente en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,940",
+				"to": "00:00:38,180"
+			},
+			"offsets": {
+				"from": 34940,
+				"to": 38180
+			},
+			"text": " estar en esa vitrina se te acaba la vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,260",
+				"to": "00:00:42,040"
+			},
+			"offsets": {
+				"from": 39260,
+				"to": 42040
+			},
+			"text": " Y luego, pues el capitalismo. Hoy los 8 mil millones de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,040",
+				"to": "00:00:45,840"
+			},
+			"offsets": {
+				"from": 42040,
+				"to": 45840
+			},
+			"text": " seres humanos, todos son millonarios en expectativas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,840",
+				"to": "00:00:47,900"
+			},
+			"offsets": {
+				"from": 45840,
+				"to": 47900
+			},
+			"text": " porque ya lo vieron todos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,240",
+				"to": "00:00:51,580"
+			},
+			"offsets": {
+				"from": 48240,
+				"to": 51580
+			},
+			"text": " Acuérdate que también todo esto que estamos hablando viene"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,580",
+				"to": "00:00:54,260"
+			},
+			"offsets": {
+				"from": 51580,
+				"to": 54260
+			},
+			"text": " de un cambio de hace 50 años de Internet."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,500",
+				"to": "00:00:58,370"
+			},
+			"offsets": {
+				"from": 54500,
+				"to": 58370
+			},
+			"text": " Antes de Internet vivíamos en tu casita y te adaptabas a lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,370",
+				"to": "00:01:00,580"
+			},
+			"offsets": {
+				"from": 58370,
+				"to": 60580
+			},
+			"text": " que había y no tenías esta."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,140",
+				"to": "00:01:03,300"
+			},
+			"offsets": {
+				"from": 61140,
+				"to": 63300
+			},
+			"text": " Ahora ya vistes todo lo que sucede en el mundo, no importa"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,300",
+				"to": "00:01:06,210"
+			},
+			"offsets": {
+				"from": 63300,
+				"to": 66210
+			},
+			"text": " si eres pobre, pero cuando regresas a tus bolsillos, ¿para"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,210",
+				"to": "00:01:07,280"
+			},
+			"offsets": {
+				"from": 66210,
+				"to": 67280
+			},
+			"text": " qué te alcanza?"
+		}
+	]
+}

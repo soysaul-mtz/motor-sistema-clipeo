@@ -1,0 +1,263 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,990"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2990
+			},
+			"text": " Me decía, no, no, no, tienes que ir más despacio, tienes"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,990",
+				"to": "00:00:05,560"
+			},
+			"offsets": {
+				"from": 2990,
+				"to": 5560
+			},
+			"text": " que acostumbrarte y lo despedí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,700",
+				"to": "00:00:08,540"
+			},
+			"offsets": {
+				"from": 5700,
+				"to": 8540
+			},
+			"text": " Me cansé de que todo el mundo me dijera durante toda mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,540",
+				"to": "00:00:12,220"
+			},
+			"offsets": {
+				"from": 8540,
+				"to": 12220
+			},
+			"text": " vida, más despacio, más frena, más lento."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,540",
+				"to": "00:00:15,580"
+			},
+			"offsets": {
+				"from": 12540,
+				"to": 15580
+			},
+			"text": " Soy una persona rápida en general, hablo rápido en todos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,580",
+				"to": "00:00:17,300"
+			},
+			"offsets": {
+				"from": 15580,
+				"to": 17300
+			},
+			"text": " los idiomas, por cierto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,680",
+				"to": "00:00:19,460"
+			},
+			"offsets": {
+				"from": 17680,
+				"to": 19460
+			},
+			"text": " Me muevo rápido, tomo decisiones rápidas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,740",
+				"to": "00:00:23,790"
+			},
+			"offsets": {
+				"from": 19740,
+				"to": 23790
+			},
+			"text": " La gota se colmó cuando entré a trabajar en Google, cuando"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,790",
+				"to": "00:00:27,340"
+			},
+			"offsets": {
+				"from": 23790,
+				"to": 27340
+			},
+			"text": " empiezas y eres ejecutivo siempre tienes una executive"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,340",
+				"to": "00:00:27,740"
+			},
+			"offsets": {
+				"from": 27340,
+				"to": 27740
+			},
+			"text": " coach."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,740",
+				"to": "00:00:31,130"
+			},
+			"offsets": {
+				"from": 27740,
+				"to": 31130
+			},
+			"text": " Y me acuerdo que entré y lo primero que me dijo, le dije, ¿qué"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,130",
+				"to": "00:00:34,420"
+			},
+			"offsets": {
+				"from": 31130,
+				"to": 34420
+			},
+			"text": " tal María, qué tal vas tu ramp up, tu boarding y tal?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,800",
+				"to": "00:00:37,780"
+			},
+			"offsets": {
+				"from": 34800,
+				"to": 37780
+			},
+			"text": " Dije, bien, pero yo necesito un poco más de velocidad, aquí"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,780",
+				"to": "00:00:40,740"
+			},
+			"offsets": {
+				"from": 37780,
+				"to": 40740
+			},
+			"text": " las decisiones van muy lento, necesito moverme."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,060",
+				"to": "00:00:44,560"
+			},
+			"offsets": {
+				"from": 41060,
+				"to": 44560
+			},
+			"text": " Y dice, no, no, no, tienes que ir más despacio, tienes que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,560",
+				"to": "00:00:47,280"
+			},
+			"offsets": {
+				"from": 44560,
+				"to": 47280
+			},
+			"text": " acostumbrarte y lo despedí ese mismo día."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,820",
+				"to": "00:00:51,170"
+			},
+			"offsets": {
+				"from": 47820,
+				"to": 51170
+			},
+			"text": " Dije, no, digo, si este es el primer consejo que me das, no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,170",
+				"to": "00:00:53,960"
+			},
+			"offsets": {
+				"from": 51170,
+				"to": 53960
+			},
+			"text": " quiero saber nada de ti, y lo despedí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,960",
+				"to": "00:00:55,760"
+			},
+			"offsets": {
+				"from": 53960,
+				"to": 55760
+			},
+			"text": " Toda la vida diciéndome slowdown."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,080",
+				"to": "00:00:59,110"
+			},
+			"offsets": {
+				"from": 56080,
+				"to": 59110
+			},
+			"text": " Que velocidad no es solo rapidez, velocidad es rapidez con"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,110",
+				"to": "00:00:59,980"
+			},
+			"offsets": {
+				"from": 59110,
+				"to": 59980
+			},
+			"text": " dirección."
+		}
+	]
+}

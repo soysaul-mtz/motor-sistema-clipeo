@@ -1,0 +1,274 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,360"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3360
+			},
+			"text": " Cuando yo me identifico como el hermano del dueño, es"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,360",
+				"to": "00:00:06,880"
+			},
+			"offsets": {
+				"from": 3360,
+				"to": 6880
+			},
+			"text": " cuando, como estaba la teoría que ahí había entrado la joven,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,880",
+				"to": "00:00:09,710"
+			},
+			"offsets": {
+				"from": 6880,
+				"to": 9710
+			},
+			"text": " la noche que desapareció, la gente mala con la que yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,710",
+				"to": "00:00:12,940"
+			},
+			"offsets": {
+				"from": 9710,
+				"to": 12940
+			},
+			"text": " estaba discutiendo hace esas conversaciones falsas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,000",
+				"to": "00:00:18,150"
+			},
+			"offsets": {
+				"from": 14000,
+				"to": 18150
+			},
+			"text": " Y hacen una conversación falsa de WhatsApp, donde usan mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,150",
+				"to": "00:00:22,980"
+			},
+			"offsets": {
+				"from": 18150,
+				"to": 22980
+			},
+			"text": " fotografía con el seudónimo o el apodo de El Jaguar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,480",
+				"to": "00:00:26,690"
+			},
+			"offsets": {
+				"from": 23480,
+				"to": 26690
+			},
+			"text": " donde supuestamente yo conversaba con las amigas de la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,690",
+				"to": "00:00:28,100"
+			},
+			"offsets": {
+				"from": 26690,
+				"to": 28100
+			},
+			"text": " persona que fue."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,380",
+				"to": "00:00:31,880"
+			},
+			"offsets": {
+				"from": 29380,
+				"to": 31880
+			},
+			"text": " Entonces, de ahí viene mi difamación."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,880",
+				"to": "00:00:36,210"
+			},
+			"offsets": {
+				"from": 31880,
+				"to": 36210
+			},
+			"text": " A la par con esto, ¿te recuerdas que te dije del tatuaje de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,210",
+				"to": "00:00:37,220"
+			},
+			"offsets": {
+				"from": 36210,
+				"to": 37220
+			},
+			"text": " mi amigo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,400",
+				"to": "00:00:37,800"
+			},
+			"offsets": {
+				"from": 37400,
+				"to": 37800
+			},
+			"text": " Sí, claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,560",
+				"to": "00:00:43,250"
+			},
+			"offsets": {
+				"from": 38560,
+				"to": 43250
+			},
+			"text": " Salió un evidente de redes sociales diciendo que el asesino"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,250",
+				"to": "00:00:45,180"
+			},
+			"offsets": {
+				"from": 43250,
+				"to": 45180
+			},
+			"text": " tiene un tatuaje."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,400",
+				"to": "00:00:49,140"
+			},
+			"offsets": {
+				"from": 45400,
+				"to": 49140
+			},
+			"text": " A mí me culpan por un acto de amor, de yo plasmar el nombre"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,140",
+				"to": "00:00:50,260"
+			},
+			"offsets": {
+				"from": 49140,
+				"to": 50260
+			},
+			"text": " de mi amigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,960",
+				"to": "00:00:54,770"
+			},
+			"offsets": {
+				"from": 50960,
+				"to": 54770
+			},
+			"text": " Usaron ese tatuaje para señalarme como sospechoso cuando en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,770",
+				"to": "00:00:56,200"
+			},
+			"offsets": {
+				"from": 54770,
+				"to": 56200
+			},
+			"text": " ningún..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,200",
+				"to": "00:00:57,400"
+			},
+			"offsets": {
+				"from": 56200,
+				"to": 57400
+			},
+			"text": " Porque un evidente dijo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,440",
+				"to": "00:00:58,380"
+			},
+			"offsets": {
+				"from": 57440,
+				"to": 58380
+			},
+			"text": " Sí, en redes sociales."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,380",
+				"to": "00:00:59,820"
+			},
+			"offsets": {
+				"from": 58380,
+				"to": 59820
+			},
+			"text": " Es neta, ¿son evidente dijo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,220",
+				"to": "00:01:00,540"
+			},
+			"offsets": {
+				"from": 60220,
+				"to": 60540
+			},
+			"text": " Sí."
+		}
+	]
+}

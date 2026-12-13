@@ -1,0 +1,98 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:07,180"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 7180
+			},
+			"text": " ¿Dónde va?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,980",
+				"to": "00:00:09,220"
+			},
+			"offsets": {
+				"from": 7980,
+				"to": 9220
+			},
+			"text": " No, voy a mi casa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,220",
+				"to": "00:00:10,300"
+			},
+			"offsets": {
+				"from": 9220,
+				"to": 10300
+			},
+			"text": " ¿Que no? ¿Por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,520",
+				"to": "00:00:12,200"
+			},
+			"offsets": {
+				"from": 10520,
+				"to": 12200
+			},
+			"text": " Que no me quiero, no quiero quedarme aquí"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,200",
+				"to": "00:00:13,760"
+			},
+			"offsets": {
+				"from": 12200,
+				"to": 13760
+			},
+			"text": " ¿Pero por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,180",
+				"to": "00:00:15,140"
+			},
+			"offsets": {
+				"from": 14180,
+				"to": 15140
+			},
+			"text": " Porque yo me quiero ir"
+		}
+	]
+}

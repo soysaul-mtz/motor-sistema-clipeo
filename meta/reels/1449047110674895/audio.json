@@ -1,0 +1,890 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,220"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3220
+			},
+			"text": " Y en un momento yo sentí que me iba a desmayar, Jorge."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,320",
+				"to": "00:00:04,840"
+			},
+			"offsets": {
+				"from": 3320,
+				"to": 4840
+			},
+			"text": " Pero, ¿sabes qué hice?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,520",
+				"to": "00:00:08,160"
+			},
+			"offsets": {
+				"from": 5520,
+				"to": 8160
+			},
+			"text": " Dije, yo no me voy a dejar desmayar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,660",
+				"to": "00:00:11,300"
+			},
+			"offsets": {
+				"from": 8660,
+				"to": 11300
+			},
+			"text": " En estos días me pasó algo que no te he contado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,340",
+				"to": "00:00:14,450"
+			},
+			"offsets": {
+				"from": 12340,
+				"to": 14450
+			},
+			"text": " Estaba jugando tenis, llevaba tres horas jugando tenis al"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,450",
+				"to": "00:00:14,760"
+			},
+			"offsets": {
+				"from": 14450,
+				"to": 14760
+			},
+			"text": " sol."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,920",
+				"to": "00:00:16,820"
+			},
+			"offsets": {
+				"from": 15920,
+				"to": 16820
+			},
+			"text": " Era mi cumpleaños."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,400",
+				"to": "00:00:21,210"
+			},
+			"offsets": {
+				"from": 18400,
+				"to": 21210
+			},
+			"text": " Y estaba muy parejo la cosa, estaba jugando contra dos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,210",
+				"to": "00:00:22,740"
+			},
+			"offsets": {
+				"from": 21210,
+				"to": 22740
+			},
+			"text": " personas, pero dos tenistas buenos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,320",
+				"to": "00:00:27,820"
+			},
+			"offsets": {
+				"from": 24320,
+				"to": 27820
+			},
+			"text": " Y en un momento yo sentí que me iba a desmayar, Jorge."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,800",
+				"to": "00:00:29,240"
+			},
+			"offsets": {
+				"from": 28800,
+				"to": 29240
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:31,800"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 31800
+			},
+			"text": " Pero, ¿sabes qué hice?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,460",
+				"to": "00:00:35,120"
+			},
+			"offsets": {
+				"from": 32460,
+				"to": 35120
+			},
+			"text": " Dije, yo no me voy a dejar desmayar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,300",
+				"to": "00:00:35,580"
+			},
+			"offsets": {
+				"from": 35300,
+				"to": 35580
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,540",
+				"to": "00:00:41,080"
+			},
+			"offsets": {
+				"from": 36540,
+				"to": 41080
+			},
+			"text": " Y pude intervenir en mi mente para evitar el desmayo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,680",
+				"to": "00:00:46,080"
+			},
+			"offsets": {
+				"from": 42680,
+				"to": 46080
+			},
+			"text": " Y fue un momento que no es la primera vez que había vivido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,520",
+				"to": "00:00:49,180"
+			},
+			"offsets": {
+				"from": 47520,
+				"to": 49180
+			},
+			"text": " Y yo dije, no, yo no me voy a..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,180",
+				"to": "00:00:52,720"
+			},
+			"offsets": {
+				"from": 49180,
+				"to": 52720
+			},
+			"text": " Mi cuerpo se quiere desmayar por el calor, por el sol, por"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,720",
+				"to": "00:00:56,200"
+			},
+			"offsets": {
+				"from": 52720,
+				"to": 56200
+			},
+			"text": " todo el exceso, de pronto la deshidratación."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,120",
+				"to": "00:00:58,620"
+			},
+			"offsets": {
+				"from": 57120,
+				"to": 58620
+			},
+			"text": " Pero no me dejé desmayar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,800",
+				"to": "00:01:01,480"
+			},
+			"offsets": {
+				"from": 58800,
+				"to": 61480
+			},
+			"text": " Y dije, bueno, ya logré no dejarme desmayar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,640",
+				"to": "00:01:04,700"
+			},
+			"offsets": {
+				"from": 61640,
+				"to": 64700
+			},
+			"text": " Ahora voy a ganar porque es mi cumpleaños y faltaban dos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,700",
+				"to": "00:01:05,380"
+			},
+			"offsets": {
+				"from": 64700,
+				"to": 65380
+			},
+			"text": " puntos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,340",
+				"to": "00:01:08,300"
+			},
+			"offsets": {
+				"from": 66340,
+				"to": 68300
+			},
+			"text": " Y lo empecé a ver antes."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,100",
+				"to": "00:01:13,050"
+			},
+			"offsets": {
+				"from": 69100,
+				"to": 73050
+			},
+			"text": " Yo empecé a ver en ese momento de deshidratación, de cansancio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,050",
+				"to": "00:01:13,900"
+			},
+			"offsets": {
+				"from": 73050,
+				"to": 73900
+			},
+			"text": " de todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,920",
+				"to": "00:01:19,110"
+			},
+			"offsets": {
+				"from": 74920,
+				"to": 79110
+			},
+			"text": " Ya empecé a fabricar yo el punto en mi mente, la estrategia"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,110",
+				"to": "00:01:21,400"
+			},
+			"offsets": {
+				"from": 79110,
+				"to": 81400
+			},
+			"text": " que iba a hacer y pude ganar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,460",
+				"to": "00:01:27,010"
+			},
+			"offsets": {
+				"from": 83460,
+				"to": 87010
+			},
+			"text": " Y en ese punto ya tienes la estrategia en la mente tienes"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,010",
+				"to": "00:01:30,540"
+			},
+			"offsets": {
+				"from": 87010,
+				"to": 90540
+			},
+			"text": " todo, pero faltaba sentirte que habías ganado."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,540",
+				"to": "00:01:33,740"
+			},
+			"offsets": {
+				"from": 91540,
+				"to": 93740
+			},
+			"text": " Entonces yo empecé a sentir que yo ya había ganado y que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,740",
+				"to": "00:01:37,130"
+			},
+			"offsets": {
+				"from": 93740,
+				"to": 97130
+			},
+			"text": " tenía la estrategia y que además es un patrón que he ganado"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,130",
+				"to": "00:01:40,660"
+			},
+			"offsets": {
+				"from": 97130,
+				"to": 100660
+			},
+			"text": " la confianza en el tiempo cuando uno practica algo mucho."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,040",
+				"to": "00:01:43,020"
+			},
+			"offsets": {
+				"from": 101040,
+				"to": 103020
+			},
+			"text": " Porque lo mismo es en la bolsa."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,020",
+				"to": "00:01:46,380"
+			},
+			"offsets": {
+				"from": 103020,
+				"to": 106380
+			},
+			"text": " Hay veces tú estás abajo y no se te da y hay donde mucha"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,380",
+				"to": "00:01:47,380"
+			},
+			"offsets": {
+				"from": 106380,
+				"to": 107380
+			},
+			"text": " gente se rinde."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,180",
+				"to": "00:01:50,970"
+			},
+			"offsets": {
+				"from": 108180,
+				"to": 110970
+			},
+			"text": " Bueno, entonces uno empieza a ver, bueno, salió lo que yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,970",
+				"to": "00:01:53,680"
+			},
+			"offsets": {
+				"from": 110970,
+				"to": 113680
+			},
+			"text": " necesitaba, voy a hacer esto, tengo que persistir."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,320",
+				"to": "00:01:57,660"
+			},
+			"offsets": {
+				"from": 114320,
+				"to": 117660
+			},
+			"text": " Pero no con miedo, no con duda, sino más bien en un estado"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,660",
+				"to": "00:02:00,380"
+			},
+			"offsets": {
+				"from": 117660,
+				"to": 120380
+			},
+			"text": " en el cuerpo en que estás relajado y que ya le hiciste"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,380",
+				"to": "00:02:01,440"
+			},
+			"offsets": {
+				"from": 120380,
+				"to": 121440
+			},
+			"text": " conversar."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,640",
+				"to": "00:02:03,380"
+			},
+			"offsets": {
+				"from": 121640,
+				"to": 123380
+			},
+			"text": " Porque es muy fácil decir convencer a la mente."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,160",
+				"to": "00:02:07,880"
+			},
+			"offsets": {
+				"from": 124160,
+				"to": 127880
+			},
+			"text": " La gente cree que convencer a la mente es hacerle creer al"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,880",
+				"to": "00:02:09,240"
+			},
+			"offsets": {
+				"from": 127880,
+				"to": 129240
+			},
+			"text": " cerebro y ya."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,660",
+				"to": "00:02:12,360"
+			},
+			"offsets": {
+				"from": 129660,
+				"to": 132360
+			},
+			"text": " No, es hacerle creer al cerebro y a todo tu sistema nervioso."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,020",
+				"to": "00:02:17,230"
+			},
+			"offsets": {
+				"from": 133020,
+				"to": 137230
+			},
+			"text": " De que ya realmente lograste lo que quieres y mantenerlo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,230",
+				"to": "00:02:17,920"
+			},
+			"offsets": {
+				"from": 137230,
+				"to": 137920
+			},
+			"text": " ahí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,060",
+				"to": "00:02:19,980"
+			},
+			"offsets": {
+				"from": 138060,
+				"to": 139980
+			},
+			"text": " Porque tú me vas a decir si estoy mintiendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,980",
+				"to": "00:02:24,880"
+			},
+			"offsets": {
+				"from": 139980,
+				"to": 144880
+			},
+			"text": " Tú empiezas, sí, voy a visualizar y se te viene a la cabeza"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,880",
+				"to": "00:02:29,740"
+			},
+			"offsets": {
+				"from": 144880,
+				"to": 149740
+			},
+			"text": " el enemigo, la factura, el proyecto, que tienes que hacer"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,740",
+				"to": "00:02:34,210"
+			},
+			"offsets": {
+				"from": 149740,
+				"to": 154210
+			},
+			"text": " tal evento, que las redes, que esto, que el que te imita,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,210",
+				"to": "00:02:38,600"
+			},
+			"offsets": {
+				"from": 154210,
+				"to": 158600
+			},
+			"text": " que el que te hace plagio, que tal caso, que el otro."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,280",
+				"to": "00:02:43,020"
+			},
+			"offsets": {
+				"from": 159280,
+				"to": 163020
+			},
+			"text": " Y entonces es como la otra parte de la mente haciéndole al"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,020",
+				"to": "00:02:45,580"
+			},
+			"offsets": {
+				"from": 163020,
+				"to": 165580
+			},
+			"text": " pensamiento que tú quieres."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,740",
+				"to": "00:02:50,890"
+			},
+			"offsets": {
+				"from": 166740,
+				"to": 170890
+			},
+			"text": " Entonces hay técnicas, ¿cierto?, que yo he ido, digamos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,890",
+				"to": "00:02:52,300"
+			},
+			"offsets": {
+				"from": 170890,
+				"to": 172300
+			},
+			"text": " perfeccionando."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,220",
+				"to": "00:02:55,870"
+			},
+			"offsets": {
+				"from": 173220,
+				"to": 175870
+			},
+			"text": " Que es como que meterme en mi mente sin estar meditando ni"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,870",
+				"to": "00:02:57,420"
+			},
+			"offsets": {
+				"from": 175870,
+				"to": 177420
+			},
+			"text": " nada de estas cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,520",
+				"to": "00:02:59,780"
+			},
+			"offsets": {
+				"from": 177520,
+				"to": 179780
+			},
+			"text": " Sino, por ejemplo, en un deporte o algo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:00,040",
+				"to": "00:03:01,540"
+			},
+			"offsets": {
+				"from": 180040,
+				"to": 181540
+			},
+			"text": " Cuando estás ahí, cuando estás así."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,140",
+				"to": "00:03:04,880"
+			},
+			"offsets": {
+				"from": 182140,
+				"to": 184880
+			},
+			"text": " Me ha servido mucho crear el punto, sea en basquetbol, sea"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:04,880",
+				"to": "00:03:07,520"
+			},
+			"offsets": {
+				"from": 184880,
+				"to": 187520
+			},
+			"text": " en tenis, sea en algo que estoy haciendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,760",
+				"to": "00:03:10,200"
+			},
+			"offsets": {
+				"from": 187760,
+				"to": 190200
+			},
+			"text": " Crear ese punto en la mente antes de que ocurra."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:11,260",
+				"to": "00:03:13,620"
+			},
+			"offsets": {
+				"from": 191260,
+				"to": 193620
+			},
+			"text": " Y estar, porque cuando tú, tú lo sabes, tú en tenis, cuando"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,620",
+				"to": "00:03:14,620"
+			},
+			"offsets": {
+				"from": 193620,
+				"to": 194620
+			},
+			"text": " te pones así."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:14,620",
+				"to": "00:03:17,160"
+			},
+			"offsets": {
+				"from": 194620,
+				"to": 197160
+			},
+			"text": " Ya, perdiste."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:17,940",
+				"to": "00:03:20,140"
+			},
+			"offsets": {
+				"from": 197940,
+				"to": 200140
+			},
+			"text": " Entonces yo lo primero que hago es que veo el lenguaje"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:20,140",
+				"to": "00:03:21,700"
+			},
+			"offsets": {
+				"from": 200140,
+				"to": 201700
+			},
+			"text": " corporal de la persona."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:22,680",
+				"to": "00:03:25,340"
+			},
+			"offsets": {
+				"from": 202680,
+				"to": 205340
+			},
+			"text": " Veo que tienen duda, que tienen algunos temores, porque el"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:25,340",
+				"to": "00:03:26,880"
+			},
+			"offsets": {
+				"from": 205340,
+				"to": 206880
+			},
+			"text": " score está muy cerca."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:26,980",
+				"to": "00:03:28,800"
+			},
+			"offsets": {
+				"from": 206980,
+				"to": 208800
+			},
+			"text": " Y yo dije, bueno, esta va a ser mi ventaja."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:29,380",
+				"to": "00:03:30,880"
+			},
+			"offsets": {
+				"from": 209380,
+				"to": 210880
+			},
+			"text": " Pero mira todo lo que he comentado."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:31,000",
+				"to": "00:03:35,480"
+			},
+			"offsets": {
+				"from": 211000,
+				"to": 215480
+			},
+			"text": " O sea, primero, no le permito a mi cuerpo que se rinda."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:36,560",
+				"to": "00:03:39,260"
+			},
+			"offsets": {
+				"from": 216560,
+				"to": 219260
+			},
+			"text": " Porque he estado en situaciones así extremas muchas veces."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:40,720",
+				"to": "00:03:43,080"
+			},
+			"offsets": {
+				"from": 220720,
+				"to": 223080
+			},
+			"text": " Dos, empiezo a crear el punto en la mente."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,340",
+				"to": "00:03:47,490"
+			},
+			"offsets": {
+				"from": 223340,
+				"to": 227490
+			},
+			"text": " Y tres, en mi cuerpo, logro crear el mismo estado como si"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:47,490",
+				"to": "00:03:49,220"
+			},
+			"offsets": {
+				"from": 227490,
+				"to": 229220
+			},
+			"text": " ya hubiese ganado."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:50,180",
+				"to": "00:03:51,320"
+			},
+			"offsets": {
+				"from": 230180,
+				"to": 231320
+			},
+			"text": " Y esto a mí me ha funcionado mucho."
+		}
+	]
+}

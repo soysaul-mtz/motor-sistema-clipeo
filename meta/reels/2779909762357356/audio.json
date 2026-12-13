@@ -1,0 +1,384 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,090"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4090
+			},
+			"text": " La inspiración funciona, él se llama Osvaldo, es gerente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,090",
+				"to": "00:00:09,070"
+			},
+			"offsets": {
+				"from": 4090,
+				"to": 9070
+			},
+			"text": " él es Manuel y está pagando todas las bicicletas, todas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,070",
+				"to": "00:00:13,040"
+			},
+			"offsets": {
+				"from": 9070,
+				"to": 13040
+			},
+			"text": " estas bicis, todas estas bicis que vamos a llevar para regalar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,040",
+				"to": "00:00:16,400"
+			},
+			"offsets": {
+				"from": 13040,
+				"to": 16400
+			},
+			"text": " más estos de acá, y vean nada más, yo le llamo las burbujas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,400",
+				"to": "00:00:19,000"
+			},
+			"offsets": {
+				"from": 16400,
+				"to": 19000
+			},
+			"text": " de la esperanza, se me puso la piel chinita, Miguel me"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,000",
+				"to": "00:00:22,720"
+			},
+			"offsets": {
+				"from": 19000,
+				"to": 22720
+			},
+			"text": " explicó ahorita, Miguel, cuéntame, me acabo de enterar hace"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,720",
+				"to": "00:00:26,660"
+			},
+			"offsets": {
+				"from": 22720,
+				"to": 26660
+			},
+			"text": " 3 segundos, estas burbujas no las estamos pagando nosotros,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,660",
+				"to": "00:00:29,120"
+			},
+			"offsets": {
+				"from": 26660,
+				"to": 29120
+			},
+			"text": " ok, yo estoy pagando eso que está allá."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:31,780"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 31780
+			},
+			"text": " ¿Sale? ¿Cómo están estas burbujas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,920",
+				"to": "00:00:35,030"
+			},
+			"offsets": {
+				"from": 31920,
+				"to": 35030
+			},
+			"text": " El encarnado de la Orrera, que nos está dando la mano, nos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,030",
+				"to": "00:00:38,380"
+			},
+			"offsets": {
+				"from": 35030,
+				"to": 38380
+			},
+			"text": " las está donando, dijo que también quiere ser parte de él,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,380",
+				"to": "00:00:41,920"
+			},
+			"offsets": {
+				"from": 38380,
+				"to": 41920
+			},
+			"text": " las está contribuyendo con una donación para los niños."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,300",
+				"to": "00:00:43,760"
+			},
+			"offsets": {
+				"from": 42300,
+				"to": 43760
+			},
+			"text": " ¿Y cómo se enteró de qué estamos haciendo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,580",
+				"to": "00:00:46,890"
+			},
+			"offsets": {
+				"from": 44580,
+				"to": 46890
+			},
+			"text": " Porque le pregunté si conocía el movimiento y mejor que cerrarlos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,890",
+				"to": "00:00:49,390"
+			},
+			"offsets": {
+				"from": 46890,
+				"to": 49390
+			},
+			"text": " me dijo que sí, le dije que iba a venir a Orrera, me dijo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,390",
+				"to": "00:00:51,960"
+			},
+			"offsets": {
+				"from": 49390,
+				"to": 51960
+			},
+			"text": " lo que necesite, si aquí está ayudándonos y aparte está"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,960",
+				"to": "00:00:53,120"
+			},
+			"offsets": {
+				"from": 51960,
+				"to": 53120
+			},
+			"text": " contribuyendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,520",
+				"to": "00:00:56,040"
+			},
+			"offsets": {
+				"from": 53520,
+				"to": 56040
+			},
+			"text": " Miren nada más, qué bonito, fíjense en la inspiración"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,040",
+				"to": "00:00:57,540"
+			},
+			"offsets": {
+				"from": 56040,
+				"to": 57540
+			},
+			"text": " funciona, aquí vamos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,380",
+				"to": "00:01:03,370"
+			},
+			"offsets": {
+				"from": 59380,
+				"to": 63370
+			},
+			"text": " Esas burbujas no las pagué yo, podría decir que Osvaldo de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,370",
+				"to": "00:01:07,220"
+			},
+			"offsets": {
+				"from": 63370,
+				"to": 67220
+			},
+			"text": " Bodeo Orrera, pero yo me quedo con la inspiración."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,220",
+				"to": "00:01:10,780"
+			},
+			"offsets": {
+				"from": 68220,
+				"to": 70780
+			},
+			"text": " Este video no tiene nada que ver con fines de marketing,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,780",
+				"to": "00:01:15,040"
+			},
+			"offsets": {
+				"from": 70780,
+				"to": 75040
+			},
+			"text": " tiene que ver con un concepto, inspirar, inspirar, inspirar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,040",
+				"to": "00:01:16,000"
+			},
+			"offsets": {
+				"from": 75040,
+				"to": 76000
+			},
+			"text": " inspirar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,620",
+				"to": "00:01:17,720"
+			},
+			"offsets": {
+				"from": 76620,
+				"to": 77720
+			},
+			"text": " ¿Cómo eres más abundante?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,300",
+				"to": "00:01:21,140"
+			},
+			"offsets": {
+				"from": 79300,
+				"to": 81140
+			},
+			"text": " Ayudando que otros sean abundantes."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,280",
+				"to": "00:01:24,800"
+			},
+			"offsets": {
+				"from": 81280,
+				"to": 84800
+			},
+			"text": " Me traje a Jimenita también, para que cargue, estamos metiendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,800",
+				"to": "00:01:26,320"
+			},
+			"offsets": {
+				"from": 84800,
+				"to": 86320
+			},
+			"text": " las cosas a los carros."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,380",
+				"to": "00:01:29,820"
+			},
+			"offsets": {
+				"from": 87380,
+				"to": 89820
+			},
+			"text": " Osvaldo, muchas gracias por contribuir con las burbujas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,040",
+				"to": "00:01:31,020"
+			},
+			"offsets": {
+				"from": 90040,
+				"to": 91020
+			},
+			"text": " Un placer, un gusto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,140",
+				"to": "00:01:32,580"
+			},
+			"offsets": {
+				"from": 91140,
+				"to": 92580
+			},
+			"text": " Gracias hermano, muchas gracias."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,500",
+				"to": "00:01:35,780"
+			},
+			"offsets": {
+				"from": 94500,
+				"to": 95780
+			},
+			"text": " Acuérdense que compartir es bueno."
+		}
+	]
+}

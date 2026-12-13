@@ -1,0 +1,549 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,380"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3380
+			},
+			"text": " Mira, a mí una cosa que me ayudó mucho, yo me apunté a un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,380",
+				"to": "00:00:05,800"
+			},
+			"offsets": {
+				"from": 3380,
+				"to": 5800
+			},
+			"text": " grupo que se llama High Power,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,880",
+				"to": "00:00:08,260"
+			},
+			"offsets": {
+				"from": 5880,
+				"to": 8260
+			},
+			"text": " de mujeres ayudando con su marca personal y tal, y el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,260",
+				"to": "00:00:10,280"
+			},
+			"offsets": {
+				"from": 8260,
+				"to": 10280
+			},
+			"text": " primer ejercicio que te hacen hacer"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,280",
+				"to": "00:00:15,550"
+			},
+			"offsets": {
+				"from": 10280,
+				"to": 15550
+			},
+			"text": " es llamar a gente que conoces para que te digan lo fascinante"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,550",
+				"to": "00:00:16,700"
+			},
+			"offsets": {
+				"from": 15550,
+				"to": 16700
+			},
+			"text": " que eres."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,960",
+				"to": "00:00:19,650"
+			},
+			"offsets": {
+				"from": 16960,
+				"to": 19650
+			},
+			"text": " Digo yo, llamar a... Sí, llama a gente con la que has"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,650",
+				"to": "00:00:21,720"
+			},
+			"offsets": {
+				"from": 19650,
+				"to": 21720
+			},
+			"text": " trabajado, a gente que te conoce"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,720",
+				"to": "00:00:24,900"
+			},
+			"offsets": {
+				"from": 21720,
+				"to": 24900
+			},
+			"text": " y pregúntales por qué eres lo mejor del mundo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,140",
+				"to": "00:00:26,860"
+			},
+			"offsets": {
+				"from": 25140,
+				"to": 26860
+			},
+			"text": " Digo, pero ¿cómo les voy a llamar para preguntarles?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,700",
+				"to": "00:00:31,450"
+			},
+			"offsets": {
+				"from": 27700,
+				"to": 31450
+			},
+			"text": " Amalos. Y efectivamente, llamé a varios amigos, ocho o diez"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,450",
+				"to": "00:00:33,460"
+			},
+			"offsets": {
+				"from": 31450,
+				"to": 33460
+			},
+			"text": " amigos, amigos o compañeros,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,880",
+				"to": "00:00:37,150"
+			},
+			"offsets": {
+				"from": 33880,
+				"to": 37150
+			},
+			"text": " y digo, oye, perdona, ¿por qué te gusta trabajar conmigo? ¿Por"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,150",
+				"to": "00:00:39,120"
+			},
+			"offsets": {
+				"from": 37150,
+				"to": 39120
+			},
+			"text": " qué soy buena?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,380",
+				"to": "00:00:39,560"
+			},
+			"offsets": {
+				"from": 39380,
+				"to": 39560
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,700",
+				"to": "00:00:41,500"
+			},
+			"offsets": {
+				"from": 39700,
+				"to": 41500
+			},
+			"text": " ¡Oh, déjame que te cuente! Mira."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,600",
+				"to": "00:00:46,470"
+			},
+			"offsets": {
+				"from": 43600,
+				"to": 46470
+			},
+			"text": " No lo sabía. Muchas veces no nos damos cuenta de lo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,470",
+				"to": "00:00:47,680"
+			},
+			"offsets": {
+				"from": 46470,
+				"to": 47680
+			},
+			"text": " somos capaces de hacer,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,800",
+				"to": "00:00:50,570"
+			},
+			"offsets": {
+				"from": 47800,
+				"to": 50570
+			},
+			"text": " o de lo que hacemos, o de cómo influenciamos a la gente, y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,570",
+				"to": "00:00:52,580"
+			},
+			"offsets": {
+				"from": 50570,
+				"to": 52580
+			},
+			"text": " cuáles son nuestros puntos fuertes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,620",
+				"to": "00:00:55,070"
+			},
+			"offsets": {
+				"from": 52620,
+				"to": 55070
+			},
+			"text": " No nos damos cuenta, porque para nosotros es natural, es"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,070",
+				"to": "00:00:56,700"
+			},
+			"offsets": {
+				"from": 55070,
+				"to": 56700
+			},
+			"text": " algo que llevamos en nuestro cuerpo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,700",
+				"to": "00:01:00,460"
+			},
+			"offsets": {
+				"from": 56700,
+				"to": 60460
+			},
+			"text": " y en nuestra vida es desde siempre. Yo no me doy cuenta,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,460",
+				"to": "00:01:01,820"
+			},
+			"offsets": {
+				"from": 60460,
+				"to": 61820
+			},
+			"text": " pero cuando alguien te lo dice,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,460",
+				"to": "00:01:07,450"
+			},
+			"offsets": {
+				"from": 62460,
+				"to": 67450
+			},
+			"text": " es verdad. Entonces, construir tu marca personal alrededor"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,450",
+				"to": "00:01:09,360"
+			},
+			"offsets": {
+				"from": 67450,
+				"to": 69360
+			},
+			"text": " de tus puntos fuertes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,500",
+				"to": "00:01:12,660"
+			},
+			"offsets": {
+				"from": 69500,
+				"to": 72660
+			},
+			"text": " no hay que imaginarse o crearse algo que no eres. Tú ya"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,660",
+				"to": "00:01:14,200"
+			},
+			"offsets": {
+				"from": 72660,
+				"to": 74200
+			},
+			"text": " eres maravilloso como eres,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,300",
+				"to": "00:01:15,700"
+			},
+			"offsets": {
+				"from": 74300,
+				"to": 75700
+			},
+			"text": " lo que pasa es que no te das cuenta, no le has puesto"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,700",
+				"to": "00:01:16,180"
+			},
+			"offsets": {
+				"from": 75700,
+				"to": 76180
+			},
+			"text": " palabras,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,840",
+				"to": "00:01:19,560"
+			},
+			"offsets": {
+				"from": 76840,
+				"to": 79560
+			},
+			"text": " no le has puesto la energía de cómo otros te ven."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,980",
+				"to": "00:01:21,000"
+			},
+			"offsets": {
+				"from": 79980,
+				"to": 81000
+			},
+			"text": " Entonces, a mí eso me ayuda muchísimo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,000",
+				"to": "00:01:24,260"
+			},
+			"offsets": {
+				"from": 81000,
+				"to": 84260
+			},
+			"text": " Y es un consejo que les doy a mis hijos siempre, y es que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,260",
+				"to": "00:01:26,700"
+			},
+			"offsets": {
+				"from": 84260,
+				"to": 86700
+			},
+			"text": " no estás aquí por ti mismo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,960",
+				"to": "00:01:29,380"
+			},
+			"offsets": {
+				"from": 86960,
+				"to": 89380
+			},
+			"text": " estás porque alguien te ha ayudado. Muchas de las oportunidades,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,380",
+				"to": "00:01:30,440"
+			},
+			"offsets": {
+				"from": 89380,
+				"to": 90440
+			},
+			"text": " todas las oportunidades"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,440",
+				"to": "00:01:34,760"
+			},
+			"offsets": {
+				"from": 90440,
+				"to": 94760
+			},
+			"text": " que he tenido, alguien levantó la mano, alguien me ayudó, y"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,760",
+				"to": "00:01:36,840"
+			},
+			"offsets": {
+				"from": 94760,
+				"to": 96840
+			},
+			"text": " yo he intentado devolverlo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,560",
+				"to": "00:01:39,450"
+			},
+			"offsets": {
+				"from": 97560,
+				"to": 99450
+			},
+			"text": " porque ahí es donde se genera valor, y donde se crea"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,450",
+				"to": "00:01:42,800"
+			},
+			"offsets": {
+				"from": 99450,
+				"to": 102800
+			},
+			"text": " comunidad, y donde se crea un lugar"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,800",
+				"to": "00:01:46,960"
+			},
+			"offsets": {
+				"from": 102800,
+				"to": 106960
+			},
+			"text": " muy bonito, donde yo quiero estar, donde yo ayudo, tú ayudas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,280",
+				"to": "00:01:51,430"
+			},
+			"offsets": {
+				"from": 107280,
+				"to": 111430
+			},
+			"text": " Pero yo pertenezco a muchos grupos de networking, donde es"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,430",
+				"to": "00:01:53,000"
+			},
+			"offsets": {
+				"from": 111430,
+				"to": 113000
+			},
+			"text": " la base."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,680",
+				"to": "00:01:55,860"
+			},
+			"offsets": {
+				"from": 113680,
+				"to": 115860
+			},
+			"text": " Llámame lo que necesites, y yo te ayudo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,020",
+				"to": "00:02:00,640"
+			},
+			"offsets": {
+				"from": 117020,
+				"to": 120640
+			},
+			"text": " Y cuando he necesitado ayuda, he llamado y han respondido."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,300",
+				"to": "00:02:03,820"
+			},
+			"offsets": {
+				"from": 121300,
+				"to": 123820
+			},
+			"text": " Porque uno más uno, es tres o más."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,680",
+				"to": "00:02:05,300"
+			},
+			"offsets": {
+				"from": 124680,
+				"to": 125300
+			},
+			"text": " Y me encanta."
+		}
+	]
+}

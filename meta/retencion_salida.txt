@@ -1,0 +1,129 @@
+reels con texto y curva: 530
+
+== Arranque (primeros 4 s) vs retención y plays ==
+rasgo                n  r3 con  r3 sin  plays con  plays sin  %>100K
+pregunta           203    0.90    0.92       6905       4002     6.9
+numero              97    0.92    0.91       5972       5243     6.2
+confesion_yo        63    0.90    0.91       3469       5621     4.8
+autoridad           12    0.94    0.91       5419       5316     0.0
+tu                 137    0.92    0.91       5639       5176     7.3
+conector            55    0.91    0.91       5631       5294     5.5
+saludo_contexto     13    0.94    0.91       7073       5243     0.0
+negacion_tajante    12    0.90    0.91       3052       5441     0.0
+superlativo         11    0.87    0.91      10254       5294    18.2
+dinero              29    0.92    0.91       7675       5243     3.4
+
+== Retención en segundo 3 vs alcance ==
+r3 0.00-0.70: n=  2 plays mediana=     1376 %>100K=  0.0
+r3 0.70-0.80: n= 56 plays mediana=     2427 %>100K=  1.8
+r3 0.80-0.90: n=170 plays mediana=     5434 %>100K=  1.8
+r3 0.90-0.95: n=146 plays mediana=     5592 %>100K=  5.5
+r3 0.95-2.00: n=156 plays mediana=     6686 %>100K=  9.6
+
+== Duración ==
+   0-30   s n= 32 plays=    7496 r3=0.97 r10=0.37 final=0.21 prom_visto=  6.3s %>100K= 12.5
+  30-60   s n= 75 plays=    7118 r3=0.97 r10=0.48 final=0.15 prom_visto= 10.2s %>100K=  8.0
+  60-90   s n=106 plays=    2452 r3=0.92 r10=0.39 final=0.09 prom_visto=  9.8s %>100K=  1.9
+  90-150  s n=125 plays=    3583 r3=0.93 r10=0.42 final=0.08 prom_visto= 14.0s %>100K=  5.6
+ 150-240  s n=133 plays=    7821 r3=0.84 r10=0.49 final=0.09 prom_visto= 23.6s %>100K=  3.0
+ 240-9999 s n= 59 plays=    4708 r3=0.80 r10=0.45 final=0.05 prom_visto= 21.8s %>100K=  6.8
+
+== Curva típica (mediana) ==
+r1 0.984
+r3 0.914
+r5 0.707
+r10 0.436
+r30 0.243
+r60 0.166
+
+== Final: ¿termina en frase completa? ==
+termina con . ? !    n=493 plays=    5324 replays/plays=0.081
+termina cortado      n= 37 plays=    5294 replays/plays=0.082
+
+== Frases donde MENOS se va la gente (o regresan) ==
+ -0.17%/s    214s  No es porque ganes poco.  [Tu ya eres rico solo estas jugando ]
+ -0.17%/s    215s  Es más, esta teoría la podemos demostrar cientos de veces  [Tu ya eres rico solo estas jugando ]
+ -0.10%/s    203s  Es lo que la gente siempre creo.  [Tu ya eres rico solo estas jugando ]
+ -0.08%/s    193s  Eventualmente me doy cuenta que los niños es la forma de  [No dormir bien te está enferm4nd0]
+ -0.07%/s    182s  Y todo lo que yo sé de Dios, obviamente mi mamá también,  [Deja de trabajar con tu cuerpo y tr]
+ -0.06%/s    204s  Tengo deudas porque gano muy poco.  [Tu ya eres rico solo estas jugando ]
+ -0.03%/s    190s  y empiezo con los niños.  [No dormir bien te está enferm4nd0]
+ -0.02%/s    118s  no podemos estar juntos  [No está contigo porque no quiere e]
+ -0.02%/s    234s  llévenselo a su casa, no entendemos qué fue lo que pasó.  [Le pedí a Dios que me mandara todo ]
+ -0.02%/s    193s  imagen de Jesús y digo,  [Le pedí a Dios que me mandara todo ]
+ -0.02%/s    196s  si yo lo pedía a gritos,  [Le pedí a Dios que me mandara todo ]
+ -0.00%/s    229s  como estaba pronosticado por el médico, al día siguiente  [Le pedí a Dios que me mandara todo ]
+  0.00%/s    139s  Define qué es arrasar, qué es comer mucho.  [EL AYUNO INTERMITENTE TE HARÁ VIVIR]
+  0.00%/s    157s  desde mi inteligencia emocional  [Si te fueron infiel tú saliste gan]
+  0.00%/s    158s  al momento de ver la infidelidad  [Si te fueron infiel tú saliste gan]
+  0.00%/s    160s  yo lo sentí más como  [Si te fueron infiel tú saliste gan]
+  0.00%/s     91s  tenido violencia de género,  [El matrimonio sí es para toda la v]
+  0.00%/s    111s  Oye, Mario, pero tengo mucho miedo.  [Tu éxito empieza en cómo crías a]
+  0.00%/s    158s  Lo peor que puede pasar es que no te funcione.  [Acercarme a Dios mejoró mi vida Mar]
+  0.00%/s    168s  Yo no puedo estar ahí así quiera.  [Cómo elegir a tus amistades correct]
+  0.00%/s    171s  Yo no me siento cómodo ahí.  [Cómo elegir a tus amistades correct]
+  0.00%/s    126s  imagen de Jesús y digo,  [Le reclamé a Dios y me dio un milag]
+  0.00%/s    165s  a dar cuenta que nadie me puede dar información confiable,  [No dormir bien te está enferm4nd0]
+  0.00%/s    115s  eres el amor de mi vida  [No está contigo porque no quiere e]
+  0.01%/s    218s  con personas que se ganan el mínimo y tienen patrimonios  [Tu ya eres rico solo estas jugando ]
+
+== Frases donde MÁS se va la gente ==
+ 10.68%/s     10s  Spotify, en los Spotify Awards, en la categoría de mejor  [🎉 ¡Familia, primero que todo, ¡grac]
+ 10.69%/s      6s  Hoy han cambiado mucho esas cosas, pero en ese momento fue  [Mi mamá descubrió que me gustaban l]
+ 10.70%/s      7s  para las empresas grandes, y no.  [Un CEO se mide por el tamaño de su ]
+ 10.80%/s      8s  No, yo no salía a gritar eso.  [Nunca hagas esto con tus hijos Mari]
+ 10.91%/s      5s  Y eso depende de la intencionalidad de la conciencia que  [El matrimonio sí es para toda la v]
+ 10.94%/s      7s  Aquí tú hablas español  [¿Cual es tu podcast favorito? 🤩]
+ 10.96%/s      6s  Cualquier persona, cuando tú tomas una decisión en base a  [El poder que te da el dinero Maria ]
+ 10.99%/s      5s  Duro por dinero y no veía dinero.  [Dios me sacó de mi peor momento Mar]
+ 11.47%/s      6s  si tienes que repetir antes o después.  [A partir de los 40 años todo el mu]
+ 11.57%/s      9s  ¿qué pudo haber ocasionado lo que yo tenía?  [No dormir bien te está enferm4nd0]
+ 11.63%/s      5s  las big corporate,  [Un CEO se mide por el tamaño de su ]
+ 11.92%/s      6s  Ahorita vamos a ir a la liberación de tortugas.  [Hoy, liberamos tortugas con mi prin]
+ 11.97%/s      6s  que te están pagando.  [La tarjeta de crédito no es para ga]
+ 12.21%/s      5s  de la deslealtad.  [La infidelidad no es un simple erro]
+ 12.29%/s      6s  dentro de un gran toro  [Yo cada que me topo a mi esposo 🤭]
+ 12.84%/s      7s  movimiento, como saben.  [Esto ya no es solo votar por un pod]
+ 13.31%/s      6s  Ok, oscuridad total.  [Nunca duermas en lugares con luz]
+ 13.33%/s      5s  Y eso depende de la intencionalidad de la conciencia que  [El matrimonio sí es para toda la v]
+ 15.50%/s      5s  Hoy nosotros, es una semana muy importante para el  [Esto ya no es solo votar por un pod]
+ 16.31%/s      5s  Estando. No nada más diciéndolo.  [Tu éxito empieza en cómo crías a]
+ 16.55%/s      6s  Si usted no me ha pegado, quiere decir que usted no me ama.  [Nunca hagas esto con tus hijos Mari]
+ 17.15%/s      5s  Estando. No nada más diciéndolo.  [Tu éxito empieza en cómo crías a]
+ 18.14%/s      5s  El mundo avanza más rápido de lo que cualquier humano  [En la escuela no te enseñan cosas ]
+ 18.50%/s      5s  y saber administrar.  [No tener dinero casi me hace perder]
+ 25.31%/s      7s  Familia, y ven también lo que llevo.  [Familia, ya estamos en la calle con]
+
+== Arranques de los 15 con mejor r3 (plays>5K) ==
+r3=1.00 plays=  258805    31s | Mi top de libros buenos, excelentes y ex | Este libro es bueno, este libro es buenísimo, este libro es maravilloso.
+r3=1.00 plays=   19653     9s | Yo y mi esposo cada 2 segundos 🥰 | ¡Suscríbete al canal!
+r3=1.00 plays= 2160437    34s | ¿Cómo salir de la pobreza? 😱 | ¿Cuál es el camino para empezar a dejar la pobreza? Mira, si una persona quiere dejar la p
+r3=1.00 plays=    9456    34s | ¿El ayuno intermitente si funciona? 🍇 | ¿Cuántas veces recomiendas que se coma al día entonces? Literalmente, idealmente, no deber
+r3=1.00 plays=   28135    32s | Debemos comer solo 2 veces al día. 😋 | ¿Cuántas veces recomiendas que se coma al día entonces? Literalmente, idealmente, no deber
+r3=1.00 plays=   34572    59s | Los millonarios no presumen sus lujos | Pero si usted tiene 9 mil millones de dólares, ¿por qué maneja un Toyota Corolla? Hay un v
+r3=1.00 plays= 2476732    59s | Mi mamá tuvo c*ncer fase tres y la desah | Mi mamá tuvo cáncer fase 3. Cuando tú dices que tienes cáncer, todo el mundo te ofrece los
+r3=0.99 plays=   12851   120s | La verdadera abundancia está en lo que c | Es más abundante, comprarte tu arbolito de la abundancia y manifestar la abundancia, compa
+r3=0.99 plays=   13751   122s | Esto pasa si dejas de comer azúcar hoy | ¿Un año sin tomar azúcar? ¿Cómo ha cambiado? Ah, no, no, tengo varios, tengo varios. No, n
+r3=0.99 plays=   12595    60s | Las redes sociales te pueden cambiar la  | Tengo una estudiante que en 27 días ya había hecho 7 mil dólares con TikTok Shop.
+r3=0.99 plays=  770367    19s | Josimar Dias: | Me gustaría, tal vez, de jugar contra el Messi, que para mí es un jugador extraordinario y
+r3=0.99 plays=   23229   122s | Esto pasa si dejas de comer azúcar hoy | ¿Un año sin tomar azúcar? ¿Cómo ha cambiado? Ah, no, no, tengo varios, tengo varios. No, n
+r3=0.99 plays=   23375    16s | Cuando mi esposo me habla por mi nombre  | ¿Dónde va?
+r3=0.99 plays=    6981    59s | ¿Tarjeta de crédito o de débito? | Amigo, ¿es de ricos usar la tarjeta de crédito? Amigo, la gente verdaderamente rica ama us
+r3=0.99 plays=    7608    59s | ¿Tarjeta de crédito o de débito? | Amigo, ¿es de ricos usar la tarjeta de crédito? Amigo, la gente verdaderamente rica ama us
+
+== Arranques de los 15 con peor r3 (plays>5K) ==
+r3=0.74 plays=    7821   225s | No dormir bien te está enferm4nd0 | Mientras estaba formándome como médico, ¿no? Estaba haciendo la carrera de medicina, me en
+r3=0.74 plays=   18441   200s | Cómo quitar lo timido a un niño | ¿Se puede trabajar la inseguridad de un niño? ¿Cómo se trabaja? Sí, definitivamente se pue
+r3=0.74 plays=    5190   259s | Roncar es una señal de que algo está mal | Una buena parte de la población, como alrededor del 50,
+r3=0.76 plays=   10038   232s | Cómo mejorar tu calidad de vida | Nosotros estamos viviendo en una matriz llena de información.
+r3=0.77 plays=    8135   248s | Todos deberíamos trabajar la humildad | Pues mira, yo creo que la humildad es algo que, con lo que debemos traer todos y nacer, no
+r3=0.77 plays=   25344   205s | Tus vacas te mantienen pobre  | ¿Qué es la vaca? La vaca es la historia de una familia que era muy pobre, pobre, pobre, re
+r3=0.77 plays=   11965   250s | Deja de trabajar con tu cuerpo y trabaja | Yo cambié la mentalidad de trabajar con mi cuerpo y empecé a trabajar con mi mente. Eso fu
+r3=0.77 plays=   10600   186s | La deuda no siempre es mala opción | ¿Cuál es el hábito financiero que las personas recomiendan popularmente que consideras inc
+r3=0.78 plays=  124707   215s | Por esto no atraes lo que quieres | ¿Qué realmente elijo? Y aquí tienes que dar una elección absolutamente directiva
+r3=0.79 plays=    5057   207s | Me metieron a la carcel por mi mejor ami | Entonces, el peor error que he cometido en los negocios es confiar en la amistad.
+r3=0.79 plays=    6487   190s | EL AYUNO INTERMITENTE TE HARÁ VIVIR MÁS  | ¿Qué es el ayuno intermitente? El ayuno intermitente es un horario en el que puedes comer
+r3=0.79 plays=   18885   288s | Nunca cometas este error con tus hijos | Yo lo que quiero al preguntarles a todos los papás en casa es ¿Cuántos de ustedes tuvieron
+r3=0.79 plays=   21497   268s | Tu realidad es solo una parte de algo má | Lo importante es entender dónde estamos parados. Estamos parados en una matriz divina.
+r3=0.79 plays=    8324   187s | No es obligatorio darle propina a los me | ¿Es obligatorio dejar propinas a los meseros? No, no, evidentemente no es obligatorio.
+r3=0.79 plays=    6043   200s | Me dijeron que solo me quedaban 3 meses  | ¿Cómo se ve la vida cuando te dicen que te quedan tres meses de vida?

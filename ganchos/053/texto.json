@@ -1,0 +1,22 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 5.8,
+  "texto": "Yo tengo pacientes de 50 años que se ven de 80 y tengo pacientes de 80 que se ven de 50."
+ },
+ {
+  "ini": 5.8,
+  "fin": 8.7,
+  "texto": "Y se los mido en sangre y se los demuestro."
+ },
+ {
+  "ini": 8.7,
+  "fin": 13.7,
+  "texto": "Entonces tú puedes cambiar el rumbo de tu envejecimiento y detenerlo y revertirlo a cualquier edad."
+ },
+ {
+  "ini": 13.7,
+  "fin": 15.0,
+  "texto": "¿Qué significa esto?"
+ }
+]

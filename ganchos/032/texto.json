@@ -1,0 +1,32 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 2.0,
+  "texto": "¿Se divorciaron y siguieron siendo amigos?"
+ },
+ {
+  "ini": 2.0,
+  "fin": 4.0,
+  "texto": "Siguimos siendo pareja."
+ },
+ {
+  "ini": 4.0,
+  "fin": 6.0,
+  "texto": "¿Amigos o pareja?"
+ },
+ {
+  "ini": 6.0,
+  "fin": 8.0,
+  "texto": "Amigos con derechos."
+ },
+ {
+  "ini": 8.0,
+  "fin": 12.0,
+  "texto": "Y con una hija en común."
+ },
+ {
+  "ini": 12.0,
+  "fin": 14.0,
+  "texto": "A ver, barajéame la más despacio."
+ }
+]

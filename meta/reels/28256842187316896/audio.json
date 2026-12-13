@@ -1,0 +1,802 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,340"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3340
+			},
+			"text": " Cuando yo erradiqué en la mentalidad de escasez de mi vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,620",
+				"to": "00:00:05,280"
+			},
+			"offsets": {
+				"from": 3620,
+				"to": 5280
+			},
+			"text": " Mi esposo es un gran visionario también."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,060",
+				"to": "00:00:09,020"
+			},
+			"offsets": {
+				"from": 6060,
+				"to": 9020
+			},
+			"text": " Y José hizo dos cosas que desbloquearon el potencial en mí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,140",
+				"to": "00:00:12,160"
+			},
+			"offsets": {
+				"from": 9140,
+				"to": 12160
+			},
+			"text": " Una fue que él se atrevió a ir, no al banco,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,200",
+				"to": "00:00:14,860"
+			},
+			"offsets": {
+				"from": 12200,
+				"to": 14860
+			},
+			"text": " el banco no quería dar un préstamo porque éramos emprendedores"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,860",
+				"to": "00:00:15,400"
+			},
+			"offsets": {
+				"from": 14860,
+				"to": 15400
+			},
+			"text": " y empresarios"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,400",
+				"to": "00:00:17,640"
+			},
+			"offsets": {
+				"from": 15400,
+				"to": 17640
+			},
+			"text": " y no teníamos todavía años de crédito en Estados Unidos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,180",
+				"to": "00:00:21,060"
+			},
+			"offsets": {
+				"from": 18180,
+				"to": 21060
+			},
+			"text": " Y él fue donde una financiera a pedirle dinero para la casa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,320",
+				"to": "00:00:23,180"
+			},
+			"offsets": {
+				"from": 21320,
+				"to": 23180
+			},
+			"text": " Y nos dijeron, bueno, pueden comprar una casa de tanto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,740",
+				"to": "00:00:25,640"
+			},
+			"offsets": {
+				"from": 23740,
+				"to": 25640
+			},
+			"text": " Y cuando él y yo vamos, no nos gustaba ninguna casa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,800",
+				"to": "00:00:27,040"
+			},
+			"offsets": {
+				"from": 25800,
+				"to": 27040
+			},
+			"text": " ya me hemos dicho, pues seguimos alquilados."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,840",
+				"to": "00:00:29,480"
+			},
+			"offsets": {
+				"from": 27840,
+				"to": 29480
+			},
+			"text": " Y él dijo, no, yo voy a ir al banco."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:32,580"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 32580
+			},
+			"text": " Le voy a traer más documentos para demostrarle nuestra solvencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,120",
+				"to": "00:00:35,820"
+			},
+			"offsets": {
+				"from": 33120,
+				"to": 35820
+			},
+			"text": " Y el banco casi nos da un millón más de crédito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,480",
+				"to": "00:00:38,970"
+			},
+			"offsets": {
+				"from": 36480,
+				"to": 38970
+			},
+			"text": " Pero él es el visionario que se atrevió a pensar que podíamos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,970",
+				"to": "00:00:39,500"
+			},
+			"offsets": {
+				"from": 38970,
+				"to": 39500
+			},
+			"text": " optar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,500",
+				"to": "00:00:41,140"
+			},
+			"offsets": {
+				"from": 39500,
+				"to": 41140
+			},
+			"text": " Yo decía, no te lo van a dar, José."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,420",
+				"to": "00:00:43,740"
+			},
+			"offsets": {
+				"from": 41420,
+				"to": 43740
+			},
+			"text": " O sea, es que no nos lo van a dar porque es que somos emprendedores"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,740",
+				"to": "00:00:45,580"
+			},
+			"offsets": {
+				"from": 43740,
+				"to": 45580
+			},
+			"text": " y da igual lo que facturemos, no estamos en mi sistema."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,260",
+				"to": "00:00:47,860"
+			},
+			"offsets": {
+				"from": 46260,
+				"to": 47860
+			},
+			"text": " Y él se atrevió a ver eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,080",
+				"to": "00:00:50,290"
+			},
+			"offsets": {
+				"from": 48080,
+				"to": 50290
+			},
+			"text": " Y lo mismo hizo, yo creo que a mí se me desbloqueó la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,290",
+				"to": "00:00:51,220"
+			},
+			"offsets": {
+				"from": 50290,
+				"to": 51220
+			},
+			"text": " mentalidad de verdad,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,340",
+				"to": "00:00:53,820"
+			},
+			"offsets": {
+				"from": 51340,
+				"to": 53820
+			},
+			"text": " de escasez se la erradiqué, cuando después de la pandemia"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,820",
+				"to": "00:00:56,560"
+			},
+			"offsets": {
+				"from": 53820,
+				"to": 56560
+			},
+			"text": " compramos un edificio, yo tengo un edificio en Miami,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,200",
+				"to": "00:00:59,980"
+			},
+			"offsets": {
+				"from": 57200,
+				"to": 59980
+			},
+			"text": " tengo planta y yo no me pago 500 dólares más"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,980",
+				"to": "00:01:01,480"
+			},
+			"offsets": {
+				"from": 59980,
+				"to": 61480
+			},
+			"text": " que una oficina pequeña en Brickell."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,920",
+				"to": "00:01:03,260"
+			},
+			"offsets": {
+				"from": 61920,
+				"to": 63260
+			},
+			"text": " O sea, yo venía de alquilado."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,160",
+				"to": "00:01:07,360"
+			},
+			"offsets": {
+				"from": 64160,
+				"to": 67360
+			},
+			"text": " Y esa es la mentalidad de abundancia y de visión que tiene"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,360",
+				"to": "00:01:07,720"
+			},
+			"offsets": {
+				"from": 67360,
+				"to": 67720
+			},
+			"text": " mi marido,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,080",
+				"to": "00:01:09,900"
+			},
+			"offsets": {
+				"from": 68080,
+				"to": 69900
+			},
+			"text": " que ya también ya me la transmitió."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,180",
+				"to": "00:01:12,360"
+			},
+			"offsets": {
+				"from": 70180,
+				"to": 72360
+			},
+			"text": " Porque yo decía, no, tú me di en tu mente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,620",
+				"to": "00:01:14,480"
+			},
+			"offsets": {
+				"from": 72620,
+				"to": 74480
+			},
+			"text": " es un edificio en el corazón de Miami,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,880",
+				"to": "00:01:16,900"
+			},
+			"offsets": {
+				"from": 74880,
+				"to": 76900
+			},
+			"text": " eso te va a costar un dinero alto, estás loca."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,420",
+				"to": "00:01:20,400"
+			},
+			"offsets": {
+				"from": 77420,
+				"to": 80400
+			},
+			"text": " Y literalmente pagamos 500 dólares más, ¿sabes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,400",
+				"to": "00:01:21,960"
+			},
+			"offsets": {
+				"from": 80400,
+				"to": 81960
+			},
+			"text": " O sea, la hipoteca versus la renta."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,020",
+				"to": "00:01:24,180"
+			},
+			"offsets": {
+				"from": 82020,
+				"to": 84180
+			},
+			"text": " Y tú dices, es que no tiene sentido absoluto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,780",
+				"to": "00:01:27,000"
+			},
+			"offsets": {
+				"from": 84780,
+				"to": 87000
+			},
+			"text": " Y ese edificio nos hizo expandirnos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,820",
+				"to": "00:01:28,440"
+			},
+			"offsets": {
+				"from": 87820,
+				"to": 88440
+			},
+			"text": " ¿Entiendes por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,500",
+				"to": "00:01:31,160"
+			},
+			"offsets": {
+				"from": 88500,
+				"to": 91160
+			},
+			"text": " Porque cuando tú quieres expandirte, tú tienes que crear"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,160",
+				"to": "00:01:31,600"
+			},
+			"offsets": {
+				"from": 91160,
+				"to": 91600
+			},
+			"text": " espacio."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,000",
+				"to": "00:01:34,500"
+			},
+			"offsets": {
+				"from": 92000,
+				"to": 94500
+			},
+			"text": " Tienes que aprender a renunciar, a desapegarte de cosas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,500",
+				"to": "00:01:34,860"
+			},
+			"offsets": {
+				"from": 94500,
+				"to": 94860
+			},
+			"text": " buenas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,980",
+				"to": "00:01:36,280"
+			},
+			"offsets": {
+				"from": 94980,
+				"to": 96280
+			},
+			"text": " para abrirte a mejores cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,420",
+				"to": "00:01:37,940"
+			},
+			"offsets": {
+				"from": 96420,
+				"to": 97940
+			},
+			"text": " Y eso es lo que la mayoría de gente no entiende,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,320",
+				"to": "00:01:42,220"
+			},
+			"offsets": {
+				"from": 98320,
+				"to": 102220
+			},
+			"text": " que la renuncia puede ser un catalizador de éxito y de aceleración"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,220",
+				"to": "00:01:42,780"
+			},
+			"offsets": {
+				"from": 102220,
+				"to": 102780
+			},
+			"text": " también."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,220",
+				"to": "00:01:45,240"
+			},
+			"offsets": {
+				"from": 103220,
+				"to": 105240
+			},
+			"text": " Entonces yo creo que cuando yo erradiqué la escasez,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,300",
+				"to": "00:01:46,540"
+			},
+			"offsets": {
+				"from": 105300,
+				"to": 106540
+			},
+			"text": " yo dije, pero espérate, aquí no hay techo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,020",
+				"to": "00:01:47,560"
+			},
+			"offsets": {
+				"from": 107020,
+				"to": 107560
+			},
+			"text": " Aquí no hay techo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,080",
+				"to": "00:01:49,080"
+			},
+			"offsets": {
+				"from": 108080,
+				"to": 109080
+			},
+			"text": " Señora, vamos a soñar en grande."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,180",
+				"to": "00:01:51,500"
+			},
+			"offsets": {
+				"from": 109180,
+				"to": 111500
+			},
+			"text": " Entonces ahora igual mis ideas no tienen ningún tipo de techo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,560",
+				"to": "00:01:53,440"
+			},
+			"offsets": {
+				"from": 111560,
+				"to": 113440
+			},
+			"text": " tú sabes que también estoy aprendiendo a manejarlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,000",
+				"to": "00:01:54,800"
+			},
+			"offsets": {
+				"from": 114000,
+				"to": 114800
+			},
+			"text": " Pero fue ese momento."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,920",
+				"to": "00:01:57,420"
+			},
+			"offsets": {
+				"from": 114920,
+				"to": 117420
+			},
+			"text": " Entonces yo te puedo decir que mi impulso,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,540",
+				"to": "00:02:00,900"
+			},
+			"offsets": {
+				"from": 117540,
+				"to": 120900
+			},
+			"text": " o sea, después de 21, 20, que vi todos esos cambios, ¿vale?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,520",
+				"to": "00:02:03,620"
+			},
+			"offsets": {
+				"from": 121520,
+				"to": 123620
+			},
+			"text": " Fue quitarme techos mentales."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,720",
+				"to": "00:02:05,540"
+			},
+			"offsets": {
+				"from": 123720,
+				"to": 125540
+			},
+			"text": " Entonces como nosotros lo trabajamos, es lo siguiente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,540",
+				"to": "00:02:08,390"
+			},
+			"offsets": {
+				"from": 125540,
+				"to": 128390
+			},
+			"text": " mi esposo y yo, en los negocios y en nuestro patrimonio"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,390",
+				"to": "00:02:09,200"
+			},
+			"offsets": {
+				"from": 128390,
+				"to": 129200
+			},
+			"text": " personal."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,980",
+				"to": "00:02:11,500"
+			},
+			"offsets": {
+				"from": 129980,
+				"to": 131500
+			},
+			"text": " Nosotros somos una goma elástica."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,440",
+				"to": "00:02:15,360"
+			},
+			"offsets": {
+				"from": 132440,
+				"to": 135360
+			},
+			"text": " Entonces, cuando la goma está aquí en tensión, ¿qué pasa?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,580",
+				"to": "00:02:18,510"
+			},
+			"offsets": {
+				"from": 135580,
+				"to": 138510
+			},
+			"text": " Lo más peligroso para un emprendedor es quedarse en la zona"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,510",
+				"to": "00:02:18,980"
+			},
+			"offsets": {
+				"from": 138510,
+				"to": 138980
+			},
+			"text": " de éxito"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,980",
+				"to": "00:02:19,960"
+			},
+			"offsets": {
+				"from": 138980,
+				"to": 139960
+			},
+			"text": " con la zona de confort."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,660",
+				"to": "00:02:22,700"
+			},
+			"offsets": {
+				"from": 140660,
+				"to": 142700
+			},
+			"text": " Te va bien, ¿para qué vas a hacer más?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,300",
+				"to": "00:02:25,450"
+			},
+			"offsets": {
+				"from": 143300,
+				"to": 145450
+			},
+			"text": " Es más, te comienzas a plantear cómo hacer lo mismo o más"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,450",
+				"to": "00:02:26,540"
+			},
+			"offsets": {
+				"from": 145450,
+				"to": 146540
+			},
+			"text": " con menos tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,860",
+				"to": "00:02:27,120"
+			},
+			"offsets": {
+				"from": 146860,
+				"to": 147120
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,540",
+				"to": "00:02:30,500"
+			},
+			"offsets": {
+				"from": 147540,
+				"to": 150500
+			},
+			"text": " Pero hay un peligro, que te puedes quedar sin innovar, sin"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,500",
+				"to": "00:02:31,660"
+			},
+			"offsets": {
+				"from": 150500,
+				"to": 151660
+			},
+			"text": " atreverte."
+		}
+	]
+}

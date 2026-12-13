@@ -1,0 +1,351 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,980"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3980
+			},
+			"text": " Yo vivía en una casa en donde habían tres escoltas fuera"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,980",
+				"to": "00:00:07,580"
+			},
+			"offsets": {
+				"from": 3980,
+				"to": 7580
+			},
+			"text": " cuidándonos, tenía chofer."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,740",
+				"to": "00:00:13,980"
+			},
+			"offsets": {
+				"from": 8740,
+				"to": 13980
+			},
+			"text": " Me mudaba cada tres meses o un año de diferentes escuelas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,140",
+				"to": "00:00:19,500"
+			},
+			"offsets": {
+				"from": 14140,
+				"to": 19500
+			},
+			"text": " Yo nunca... de hecho me costó mucho aprender números romanos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,180",
+				"to": "00:00:23,990"
+			},
+			"offsets": {
+				"from": 20180,
+				"to": 23990
+			},
+			"text": " Porque en Venezuela, cuando yo llego al sexto grado, ahí"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,990",
+				"to": "00:00:28,080"
+			},
+			"offsets": {
+				"from": 23990,
+				"to": 28080
+			},
+			"text": " nos enseñan todo a bolígrafo y nos enseñan números romanos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,080",
+				"to": "00:00:31,540"
+			},
+			"offsets": {
+				"from": 28080,
+				"to": 31540
+			},
+			"text": " Y parece cualquier cosa, pero cuando pasé de esa escuela a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,540",
+				"to": "00:00:34,100"
+			},
+			"offsets": {
+				"from": 31540,
+				"to": 34100
+			},
+			"text": " otra escuela, me costó mucho."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,340",
+				"to": "00:00:38,220"
+			},
+			"offsets": {
+				"from": 34340,
+				"to": 38220
+			},
+			"text": " Y me hacían mucho por eso, porque yo no escribía normal,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,220",
+				"to": "00:00:41,300"
+			},
+			"offsets": {
+				"from": 38220,
+				"to": 41300
+			},
+			"text": " porque escribía o cursiva o separado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,440",
+				"to": "00:00:42,800"
+			},
+			"offsets": {
+				"from": 41440,
+				"to": 42800
+			},
+			"text": " Entonces me hacían mucho por eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,680",
+				"to": "00:00:48,050"
+			},
+			"offsets": {
+				"from": 44680,
+				"to": 48050
+			},
+			"text": " Y cuando estás allí, que te toca salir, cuando mi mamá y mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,050",
+				"to": "00:00:50,040"
+			},
+			"offsets": {
+				"from": 48050,
+				"to": 50040
+			},
+			"text": " papá se divorcian,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,180",
+				"to": "00:00:54,060"
+			},
+			"offsets": {
+				"from": 51180,
+				"to": 54060
+			},
+			"text": " sí fue duro, porque entonces empiezas a ver la realidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,160",
+				"to": "00:00:59,960"
+			},
+			"offsets": {
+				"from": 56160,
+				"to": 59960
+			},
+			"text": " Te empiezas a enfrentar al mundo desde otra barrera."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,440",
+				"to": "00:01:00,800"
+			},
+			"offsets": {
+				"from": 60440,
+				"to": 60800
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,180",
+				"to": "00:01:04,740"
+			},
+			"offsets": {
+				"from": 62180,
+				"to": 64740
+			},
+			"text": " Porque ya no eres la niña protegida."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,640",
+				"to": "00:01:07,400"
+			},
+			"offsets": {
+				"from": 65640,
+				"to": 67400
+			},
+			"text": " La niña que debió haber sido perfecta."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,440",
+				"to": "00:01:10,680"
+			},
+			"offsets": {
+				"from": 67440,
+				"to": 70680
+			},
+			"text": " Y empiezas a cuestionarte, que fue lo que a mí me pasó."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,760",
+				"to": "00:01:13,000"
+			},
+			"offsets": {
+				"from": 70760,
+				"to": 73000
+			},
+			"text": " Empecé a cuestionarme quién soy yo realmente, más allá de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,000",
+				"to": "00:01:13,720"
+			},
+			"offsets": {
+				"from": 73000,
+				"to": 73720
+			},
+			"text": " mi mamá y mi papá."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,400",
+				"to": "00:01:17,760"
+			},
+			"offsets": {
+				"from": 74400,
+				"to": 77760
+			},
+			"text": " Porque siempre había sido la hija de este señor militar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,260",
+				"to": "00:01:24,140"
+			},
+			"offsets": {
+				"from": 80260,
+				"to": 84140
+			},
+			"text": " Sí me costó, porque no podía tener redes, no podía tener"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,140",
+				"to": "00:01:27,300"
+			},
+			"offsets": {
+				"from": 84140,
+				"to": 87300
+			},
+			"text": " amigos, más allá de los que tenían que ser mis amigos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,480",
+				"to": "00:01:31,860"
+			},
+			"offsets": {
+				"from": 89480,
+				"to": 91860
+			},
+			"text": " Me costó mucho aceptarme a mí misma también."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,940",
+				"to": "00:01:37,930"
+			},
+			"offsets": {
+				"from": 92940,
+				"to": 97930
+			},
+			"text": " El hecho de que me gustaran las niñas no fue una conversación"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,930",
+				"to": "00:01:40,900"
+			},
+			"offsets": {
+				"from": 97930,
+				"to": 100900
+			},
+			"text": " que yo tuve con mi mamá y mi papá."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,520",
+				"to": "00:01:46,370"
+			},
+			"offsets": {
+				"from": 102520,
+				"to": 106370
+			},
+			"text": " No la tuve no porque no quisiera, sino porque en el medio"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,370",
+				"to": "00:01:49,420"
+			},
+			"offsets": {
+				"from": 106370,
+				"to": 109420
+			},
+			"text": " en donde nos movíamos no era aceptable."
+		}
+	]
+}

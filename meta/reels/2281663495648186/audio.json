@@ -1,0 +1,109 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:06,170"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 6170
+			},
+			"text": " Así como hay viejos de 40 años, hay jóvenes de 90, mucho"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,170",
+				"to": "00:00:10,020"
+			},
+			"offsets": {
+				"from": 6170,
+				"to": 10020
+			},
+			"text": " tiene que ver con aquella circunstancia de tu propio cuerpo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,020",
+				"to": "00:00:14,390"
+			},
+			"offsets": {
+				"from": 10020,
+				"to": 14390
+			},
+			"text": " y de tu propia participación en la vida, por un lado, pero"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,390",
+				"to": "00:00:17,340"
+			},
+			"offsets": {
+				"from": 14390,
+				"to": 17340
+			},
+			"text": " por el otro tampoco estoy de acuerdo en que, ah no, si tú"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,340",
+				"to": "00:00:20,780"
+			},
+			"offsets": {
+				"from": 17340,
+				"to": 20780
+			},
+			"text": " eres súper positivo y todo funciona muy bien y muy lindo y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,780",
+				"to": "00:00:24,130"
+			},
+			"offsets": {
+				"from": 20780,
+				"to": 24130
+			},
+			"text": " todos corazoncitos y estoy feliz, eso tampoco hace un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,130",
+				"to": "00:00:26,600"
+			},
+			"offsets": {
+				"from": 24130,
+				"to": 26600
+			},
+			"text": " cambio, hay un trabajo que hacer."
+		}
+	]
+}

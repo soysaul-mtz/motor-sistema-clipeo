@@ -1,0 +1,637 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,320"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2320
+			},
+			"text": " Durante mucho tiempo estuve muy peleada con él."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,380",
+				"to": "00:00:04,040"
+			},
+			"offsets": {
+				"from": 3380,
+				"to": 4040
+			},
+			"text": " ¿Por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,960",
+				"to": "00:00:09,280"
+			},
+			"offsets": {
+				"from": 5960,
+				"to": 9280
+			},
+			"text": " Porque recuerdo que en Paz me puse a leer la Biblia"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,280",
+				"to": "00:00:11,940"
+			},
+			"offsets": {
+				"from": 9280,
+				"to": 11940
+			},
+			"text": " y lo que decía era muy hermoso,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,380",
+				"to": "00:00:16,040"
+			},
+			"offsets": {
+				"from": 12380,
+				"to": 16040
+			},
+			"text": " pero en otros versículos, en otros salmos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,960",
+				"to": "00:00:19,140"
+			},
+			"offsets": {
+				"from": 16960,
+				"to": 19140
+			},
+			"text": " no iba mucho con lo que yo era."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,040",
+				"to": "00:00:20,140"
+			},
+			"offsets": {
+				"from": 20040,
+				"to": 20140
+			},
+			"text": " ¿No?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,780",
+				"to": "00:00:21,260"
+			},
+			"offsets": {
+				"from": 20780,
+				"to": 21260
+			},
+			"text": " ¿Ejemplo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,720",
+				"to": "00:00:22,940"
+			},
+			"offsets": {
+				"from": 21720,
+				"to": 22940
+			},
+			"text": " Que me gustaran las chicas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,040",
+				"to": "00:00:26,680"
+			},
+			"offsets": {
+				"from": 25040,
+				"to": 26680
+			},
+			"text": " Todos los demás estaban alineados,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,680",
+				"to": "00:00:31,240"
+			},
+			"offsets": {
+				"from": 26680,
+				"to": 31240
+			},
+			"text": " pero solo eso, ya yo en ese momento cerré la Biblia"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,240",
+				"to": "00:00:32,880"
+			},
+			"offsets": {
+				"from": 31240,
+				"to": 32880
+			},
+			"text": " y dije, no soy merecedora de Dios."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,260",
+				"to": "00:00:35,140"
+			},
+			"offsets": {
+				"from": 33260,
+				"to": 35140
+			},
+			"text": " ¿Qué dice la Biblia de que te gustan las chicas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,020",
+				"to": "00:00:38,380"
+			},
+			"offsets": {
+				"from": 36020,
+				"to": 38380
+			},
+			"text": " Dice que el hombre se hizo para la mujer"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,380",
+				"to": "00:00:39,500"
+			},
+			"offsets": {
+				"from": 38380,
+				"to": 39500
+			},
+			"text": " y la mujer para el hombre."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,040",
+				"to": "00:00:43,240"
+			},
+			"offsets": {
+				"from": 41040,
+				"to": 43240
+			},
+			"text": " Y en ese momento dije, o sea, esto no va."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,320",
+				"to": "00:00:45,820"
+			},
+			"offsets": {
+				"from": 44320,
+				"to": 45820
+			},
+			"text": " O yo me arreglo o voy para el infierno."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,920",
+				"to": "00:00:49,940"
+			},
+			"offsets": {
+				"from": 47920,
+				"to": 49940
+			},
+			"text": " Y pasé como dos años peleada con Dios."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,240",
+				"to": "00:00:53,420"
+			},
+			"offsets": {
+				"from": 52240,
+				"to": 53420
+			},
+			"text": " Pero cuando lo entendí,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,780",
+				"to": "00:00:56,560"
+			},
+			"offsets": {
+				"from": 54780,
+				"to": 56560
+			},
+			"text": " entendí que Dios nunca nos abandona, Jorge."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,880",
+				"to": "00:00:58,560"
+			},
+			"offsets": {
+				"from": 56880,
+				"to": 58560
+			},
+			"text": " Somos nosotros los que nos alejamos de él."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,880",
+				"to": "00:01:01,750"
+			},
+			"offsets": {
+				"from": 59880,
+				"to": 61750
+			},
+			"text": " Y la verdad que en el momento en que volví a tener a Dios"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,750",
+				"to": "00:01:02,600"
+			},
+			"offsets": {
+				"from": 61750,
+				"to": 62600
+			},
+			"text": " en mi vida,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,540",
+				"to": "00:01:04,420"
+			},
+			"offsets": {
+				"from": 63540,
+				"to": 64420
+			},
+			"text": " todo se acomodó."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,140",
+				"to": "00:01:08,440"
+			},
+			"offsets": {
+				"from": 66140,
+				"to": 68440
+			},
+			"text": " Porque también empecé a rodearme de personas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,440",
+				"to": "00:01:12,220"
+			},
+			"offsets": {
+				"from": 68440,
+				"to": 72220
+			},
+			"text": " que te hacen ver que no solo eres eso,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,020",
+				"to": "00:01:14,300"
+			},
+			"offsets": {
+				"from": 73020,
+				"to": 74300
+			},
+			"text": " sino que puedes ser mucho más."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,520",
+				"to": "00:01:17,180"
+			},
+			"offsets": {
+				"from": 75520,
+				"to": 77180
+			},
+			"text": " Un corazón, una buena persona,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,300",
+				"to": "00:01:18,020"
+			},
+			"offsets": {
+				"from": 77300,
+				"to": 78020
+			},
+			"text": " ayudar a los demás,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,160",
+				"to": "00:01:19,900"
+			},
+			"offsets": {
+				"from": 78160,
+				"to": 79900
+			},
+			"text": " dar un mensaje que pueda salvar vidas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,900",
+				"to": "00:01:25,380"
+			},
+			"offsets": {
+				"from": 80900,
+				"to": 85380
+			},
+			"text": " Hay muchas cosas que la gente cree que por hacer millones"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,380",
+				"to": "00:01:26,900"
+			},
+			"offsets": {
+				"from": 85380,
+				"to": 86900
+			},
+			"text": " son especiales."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,900",
+				"to": "00:01:32,140"
+			},
+			"offsets": {
+				"from": 89900,
+				"to": 92140
+			},
+			"text": " Y no somos especiales, Jorge, esa es la verdad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,560",
+				"to": "00:01:34,200"
+			},
+			"offsets": {
+				"from": 93560,
+				"to": 94200
+			},
+			"text": " Somos humanos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,660",
+				"to": "00:01:35,540"
+			},
+			"offsets": {
+				"from": 94660,
+				"to": 95540
+			},
+			"text": " Incluso Jesús"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,540",
+				"to": "00:01:36,680"
+			},
+			"offsets": {
+				"from": 95540,
+				"to": 96680
+			},
+			"text": " era humano."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,300",
+				"to": "00:01:39,580"
+			},
+			"offsets": {
+				"from": 98300,
+				"to": 99580
+			},
+			"text": " Y a lo mejor no era especial,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,980",
+				"to": "00:01:41,460"
+			},
+			"offsets": {
+				"from": 99980,
+				"to": 101460
+			},
+			"text": " pero hacía cosas especiales."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,700",
+				"to": "00:01:42,020"
+			},
+			"offsets": {
+				"from": 101700,
+				"to": 102020
+			},
+			"text": " Amén."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,060",
+				"to": "00:01:45,040"
+			},
+			"offsets": {
+				"from": 103060,
+				"to": 105040
+			},
+			"text": " Tú haces cosas especiales."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,600",
+				"to": "00:01:48,560"
+			},
+			"offsets": {
+				"from": 106600,
+				"to": 108560
+			},
+			"text": " Muchos aquí hacemos cosas especiales."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,660",
+				"to": "00:01:49,560"
+			},
+			"offsets": {
+				"from": 108660,
+				"to": 109560
+			},
+			"text": " Pero no somos especiales,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,620",
+				"to": "00:01:50,260"
+			},
+			"offsets": {
+				"from": 109620,
+				"to": 110260
+			},
+			"text": " somos humanos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,120",
+				"to": "00:01:52,820"
+			},
+			"offsets": {
+				"from": 111120,
+				"to": 112820
+			},
+			"text": " Y tenemos un tiempo en este mundo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,080",
+				"to": "00:01:53,280"
+			},
+			"offsets": {
+				"from": 113080,
+				"to": 113280
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,320",
+				"to": "00:01:55,060"
+			},
+			"offsets": {
+				"from": 113320,
+				"to": 115060
+			},
+			"text": " Por eso tenemos que hacer cosas especiales."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,260",
+				"to": "00:01:56,960"
+			},
+			"offsets": {
+				"from": 115260,
+				"to": 116960
+			},
+			"text": " Y no hablo de hacer millones de que..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,960",
+				"to": "00:01:57,380"
+			},
+			"offsets": {
+				"from": 116960,
+				"to": 117380
+			},
+			"text": " No, no."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,600",
+				"to": "00:02:00,720"
+			},
+			"offsets": {
+				"from": 118600,
+				"to": 120720
+			},
+			"text": " ¿Cuántos corazones vas a recaudar para Dios?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,400",
+				"to": "00:02:03,600"
+			},
+			"offsets": {
+				"from": 122400,
+				"to": 123600
+			},
+			"text": " Eso es lo que quiere Dios."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,860",
+				"to": "00:02:08,360"
+			},
+			"offsets": {
+				"from": 126860,
+				"to": 128360
+			},
+			"text": " No se trata de cuántos millones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,520",
+				"to": "00:02:09,900"
+			},
+			"offsets": {
+				"from": 128520,
+				"to": 129900
+			},
+			"text": " se trata de cuántos corazones."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,460",
+				"to": "00:02:13,060"
+			},
+			"offsets": {
+				"from": 131460,
+				"to": 133060
+			},
+			"text": " ¿Cuántos corazones van a hacer el bien?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,600",
+				"to": "00:02:16,780"
+			},
+			"offsets": {
+				"from": 134600,
+				"to": 136780
+			},
+			"text": " ¿Cuántos corazones vas a ayudar"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,780",
+				"to": "00:02:18,160"
+			},
+			"offsets": {
+				"from": 136780,
+				"to": 138160
+			},
+			"text": " a que sigan cambiando vidas?"
+		}
+	]
+}

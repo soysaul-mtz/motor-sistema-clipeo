@@ -1,0 +1,725 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,000"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3000
+			},
+			"text": " ¿Cómo le haces para que tus hijos no tomen?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,140",
+				"to": "00:00:06,370"
+			},
+			"offsets": {
+				"from": 3140,
+				"to": 6370
+			},
+			"text": " Yo creo que sería el regalo más grande de los que tendría"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,370",
+				"to": "00:00:08,300"
+			},
+			"offsets": {
+				"from": 6370,
+				"to": 8300
+			},
+			"text": " yo en la vida, porque es algo que me preocupa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,420",
+				"to": "00:00:10,180"
+			},
+			"offsets": {
+				"from": 8420,
+				"to": 10180
+			},
+			"text": " Y yo también lo considero muy valioso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,700",
+				"to": "00:00:12,860"
+			},
+			"offsets": {
+				"from": 10700,
+				"to": 12860
+			},
+			"text": " Yo también lo considero muy valioso esta recomendación."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,000",
+				"to": "00:00:16,480"
+			},
+			"offsets": {
+				"from": 13000,
+				"to": 16480
+			},
+			"text": " Mira, Jorge, influye muchísimo el ejemplo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,460",
+				"to": "00:00:18,620"
+			},
+			"offsets": {
+				"from": 17460,
+				"to": 18620
+			},
+			"text": " Influye muchísimo el ejemplo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,100",
+				"to": "00:00:22,120"
+			},
+			"offsets": {
+				"from": 19100,
+				"to": 22120
+			},
+			"text": " Pero en el clan familiar existen momentos mágicos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,220",
+				"to": "00:00:24,980"
+			},
+			"offsets": {
+				"from": 22220,
+				"to": 24980
+			},
+			"text": " Es muy importante que tú detectes estos momentos mágicos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,800",
+				"to": "00:00:28,760"
+			},
+			"offsets": {
+				"from": 25800,
+				"to": 28760
+			},
+			"text": " Que no solamente tiene que ser la Navidad ni su cumpleaños."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,760",
+				"to": "00:00:32,800"
+			},
+			"offsets": {
+				"from": 28760,
+				"to": 32800
+			},
+			"text": " Es a la hora que comes, a la hora que abres un regalo, a la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,800",
+				"to": "00:00:35,620"
+			},
+			"offsets": {
+				"from": 32800,
+				"to": 35620
+			},
+			"text": " hora de dejarlos en la escuela."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,140",
+				"to": "00:00:40,070"
+			},
+			"offsets": {
+				"from": 36140,
+				"to": 40070
+			},
+			"text": " Tú tienes que detectar los momentos mágicos con tus hijos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,070",
+				"to": "00:00:46,860"
+			},
+			"offsets": {
+				"from": 40070,
+				"to": 46860
+			},
+			"text": " para decirles que cultural, que genéticamente, que hay un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,860",
+				"to": "00:00:48,340"
+			},
+			"offsets": {
+				"from": 46860,
+				"to": 48340
+			},
+			"text": " riesgo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,520",
+				"to": "00:00:50,980"
+			},
+			"offsets": {
+				"from": 48520,
+				"to": 50980
+			},
+			"text": " Porque tú sensibilizaste ese riesgo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,080",
+				"to": "00:00:53,500"
+			},
+			"offsets": {
+				"from": 51080,
+				"to": 53500
+			},
+			"text": " Yo les dije a mis hijos, ustedes extrañan los fujurujos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,300",
+				"to": "00:00:55,160"
+			},
+			"offsets": {
+				"from": 54300,
+				"to": 55160
+			},
+			"text": " No, pues no los conocemos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,160",
+				"to": "00:00:58,960"
+			},
+			"offsets": {
+				"from": 55160,
+				"to": 58960
+			},
+			"text": " Bueno, pues entonces tampoco conozcan el alcohol, porque"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,960",
+				"to": "00:01:03,170"
+			},
+			"offsets": {
+				"from": 58960,
+				"to": 63170
+			},
+			"text": " además, si el 50% de mis hijos, si uno de mis hijos sale y"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,170",
+				"to": "00:01:07,620"
+			},
+			"offsets": {
+				"from": 63170,
+				"to": 67620
+			},
+			"text": " tiene problemas con el alcohol, el 50% de mis hijos van a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,620",
+				"to": "00:01:09,700"
+			},
+			"offsets": {
+				"from": 67620,
+				"to": 69700
+			},
+			"text": " estar en un estado grave."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,420",
+				"to": "00:01:14,460"
+			},
+			"offsets": {
+				"from": 70420,
+				"to": 74460
+			},
+			"text": " Entonces, yo vengo de una familia donde mi papá tuvo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,460",
+				"to": "00:01:15,620"
+			},
+			"offsets": {
+				"from": 74460,
+				"to": 75620
+			},
+			"text": " problemas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,680",
+				"to": "00:01:18,140"
+			},
+			"offsets": {
+				"from": 76680,
+				"to": 78140
+			},
+			"text": " Muchos tíos tienen problemas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,840",
+				"to": "00:01:21,390"
+			},
+			"offsets": {
+				"from": 78840,
+				"to": 81390
+			},
+			"text": " Confluyen muchas familias que tienen problemas con el"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,390",
+				"to": "00:01:21,740"
+			},
+			"offsets": {
+				"from": 81390,
+				"to": 81740
+			},
+			"text": " alcohol."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,200",
+				"to": "00:01:23,780"
+			},
+			"offsets": {
+				"from": 82200,
+				"to": 83780
+			},
+			"text": " Yo tuve problemas con el alcohol."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,880",
+				"to": "00:01:26,630"
+			},
+			"offsets": {
+				"from": 83880,
+				"to": 86630
+			},
+			"text": " Yo no puedo decir de una manera romántica que yo dejé de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,630",
+				"to": "00:01:29,080"
+			},
+			"offsets": {
+				"from": 86630,
+				"to": 89080
+			},
+			"text": " tomar porque me veía muy bonito borracho."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,800",
+				"to": "00:01:33,620"
+			},
+			"offsets": {
+				"from": 89800,
+				"to": 93620
+			},
+			"text": " Y entonces traté de influir en mis hijos buscando esos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,620",
+				"to": "00:01:38,220"
+			},
+			"offsets": {
+				"from": 93620,
+				"to": 98220
+			},
+			"text": " momentos mágicos, predicando con el ejemplo y fundamentando"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,220",
+				"to": "00:01:42,140"
+			},
+			"offsets": {
+				"from": 98220,
+				"to": 102140
+			},
+			"text": " los riesgos, los riesgos que creían, que corren."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,780",
+				"to": "00:01:45,600"
+			},
+			"offsets": {
+				"from": 102780,
+				"to": 105600
+			},
+			"text": " Y si eso me lleva a evitarles una borrachera, mis hijos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,600",
+				"to": "00:01:48,900"
+			},
+			"offsets": {
+				"from": 105600,
+				"to": 108900
+			},
+			"text": " vale la pena que yo haga el esfuerzo por una sola."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,900",
+				"to": "00:01:53,110"
+			},
+			"offsets": {
+				"from": 108900,
+				"to": 113110
+			},
+			"text": " Y si eso me lleva a que tomen, ya que tengan mayor conciencia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,110",
+				"to": "00:01:56,380"
+			},
+			"offsets": {
+				"from": 113110,
+				"to": 116380
+			},
+			"text": " eso va a ser un logro extraordinario para mí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,540",
+				"to": "00:01:57,140"
+			},
+			"offsets": {
+				"from": 116540,
+				"to": 117140
+			},
+			"text": " ¿Sabes qué, Jorge?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,380",
+				"to": "00:01:57,980"
+			},
+			"offsets": {
+				"from": 117380,
+				"to": 117980
+			},
+			"text": " Lo logré."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,580",
+				"to": "00:01:59,540"
+			},
+			"offsets": {
+				"from": 118580,
+				"to": 119540
+			},
+			"text": " Lo logré."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,200",
+				"to": "00:02:02,880"
+			},
+			"offsets": {
+				"from": 120200,
+				"to": 122880
+			},
+			"text": " No es cosa que la consigas y te casaste con ella."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,020",
+				"to": "00:02:05,320"
+			},
+			"offsets": {
+				"from": 123020,
+				"to": 125320
+			},
+			"text": " No, las mujeres se conquistan permanentemente."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,400",
+				"to": "00:02:07,950"
+			},
+			"offsets": {
+				"from": 125400,
+				"to": 127950
+			},
+			"text": " El amor es estar siempre en camino, un camino que nunca"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,950",
+				"to": "00:02:09,760"
+			},
+			"offsets": {
+				"from": 127950,
+				"to": 129760
+			},
+			"text": " acaba, siempre capaz de emocionarnos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,900",
+				"to": "00:02:13,780"
+			},
+			"offsets": {
+				"from": 129900,
+				"to": 133780
+			},
+			"text": " Las mujeres siempre las tienes que conquistar."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,000",
+				"to": "00:02:16,100"
+			},
+			"offsets": {
+				"from": 134000,
+				"to": 136100
+			},
+			"text": " A las mujeres les gustan las flores y les gustan toda la"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,100",
+				"to": "00:02:16,560"
+			},
+			"offsets": {
+				"from": 136100,
+				"to": 136560
+			},
+			"text": " vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,760",
+				"to": "00:02:18,600"
+			},
+			"offsets": {
+				"from": 137760,
+				"to": 138600
+			},
+			"text": " No, un fin de semana."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,840",
+				"to": "00:02:21,120"
+			},
+			"offsets": {
+				"from": 139840,
+				"to": 141120
+			},
+			"text": " Qué buena está esa."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,360",
+				"to": "00:02:23,640"
+			},
+			"offsets": {
+				"from": 142360,
+				"to": 143640
+			},
+			"text": " ¿Cómo conquistas a tu mujer?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,060",
+				"to": "00:02:27,180"
+			},
+			"offsets": {
+				"from": 145060,
+				"to": 147180
+			},
+			"text": " Todos los días lo primero que le digo, ¡ah!"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,820",
+				"to": "00:02:29,940"
+			},
+			"offsets": {
+				"from": 147820,
+				"to": 149940
+			},
+			"text": " Cómo amaneciste bonito el día de hoy."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,940",
+				"to": "00:02:34,980"
+			},
+			"offsets": {
+				"from": 150940,
+				"to": 154980
+			},
+			"text": " Y puede que una vez no me lo quiera, pero es mejor decírselo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,980",
+				"to": "00:02:40,260"
+			},
+			"offsets": {
+				"from": 154980,
+				"to": 160260
+			},
+			"text": " porque estás alimentando algo que suma, algo que suma, algo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,260",
+				"to": "00:02:41,740"
+			},
+			"offsets": {
+				"from": 160260,
+				"to": 161740
+			},
+			"text": " que da valor."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,660",
+				"to": "00:02:45,860"
+			},
+			"offsets": {
+				"from": 162660,
+				"to": 165860
+			},
+			"text": " Tienes dos hijos, dos hijos, Alejandra y Arnoldo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,040",
+				"to": "00:02:49,500"
+			},
+			"offsets": {
+				"from": 166040,
+				"to": 169500
+			},
+			"text": " Ambos, 40 años, dices, están en los 40."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,520",
+				"to": "00:02:50,280"
+			},
+			"offsets": {
+				"from": 169520,
+				"to": 170280
+			},
+			"text": " A alrededor de los 40."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,540",
+				"to": "00:02:53,920"
+			},
+			"offsets": {
+				"from": 170540,
+				"to": 173920
+			},
+			"text": " Y no toman, no pistean, como decimos coloquialmente."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,380",
+				"to": "00:02:55,440"
+			},
+			"offsets": {
+				"from": 174380,
+				"to": 175440
+			},
+			"text": " No toman y son felices."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,660",
+				"to": "00:02:58,210"
+			},
+			"offsets": {
+				"from": 175660,
+				"to": 178210
+			},
+			"text": " Como un padre de familia que le interesa mucho, tengo dos"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,210",
+				"to": "00:03:01,310"
+			},
+			"offsets": {
+				"from": 178210,
+				"to": 181310
+			},
+			"text": " pequeñas, una de cinco y otra de dos, pues yo quisiera"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,310",
+				"to": "00:03:03,740"
+			},
+			"offsets": {
+				"from": 181310,
+				"to": 183740
+			},
+			"text": " aprender de ti cómo le hiciste."
+		}
+	]
+}

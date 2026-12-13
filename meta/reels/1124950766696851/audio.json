@@ -1,0 +1,131 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,000"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3000
+			},
+			"text": " Está determinado nuestro sueño también por el espacio en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,000",
+				"to": "00:00:05,300"
+			},
+			"offsets": {
+				"from": 3000,
+				"to": 5300
+			},
+			"text": " donde dormimos que sea completamente oscuro."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,960",
+				"to": "00:00:07,700"
+			},
+			"offsets": {
+				"from": 5960,
+				"to": 7700
+			},
+			"text": " Ok, oscuridad total."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,000",
+				"to": "00:00:09,780"
+			},
+			"offsets": {
+				"from": 8000,
+				"to": 9780
+			},
+			"text": " Que no alcances a ver la palma de tu mano."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,780",
+				"to": "00:00:13,840"
+			},
+			"offsets": {
+				"from": 9780,
+				"to": 13840
+			},
+			"text": " Si todavía la alcanzas a ver, síguele chambeando para que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,840",
+				"to": "00:00:16,480"
+			},
+			"offsets": {
+				"from": 13840,
+				"to": 16480
+			},
+			"text": " tu espacio esté con cortina opaca,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,960",
+				"to": "00:00:20,190"
+			},
+			"offsets": {
+				"from": 16960,
+				"to": 20190
+			},
+			"text": " que tapes los foquitos, quita el celular de al lado, todo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,190",
+				"to": "00:00:22,300"
+			},
+			"offsets": {
+				"from": 20190,
+				"to": 22300
+			},
+			"text": " para que pueda ser oscuro."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,500",
+				"to": "00:00:26,580"
+			},
+			"offsets": {
+				"from": 22500,
+				"to": 26580
+			},
+			"text": " Fresco, es el siguiente punto, y silencioso."
+		}
+	]
+}

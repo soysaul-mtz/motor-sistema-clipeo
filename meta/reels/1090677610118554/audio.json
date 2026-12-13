@@ -1,0 +1,241 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,350"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2350
+			},
+			"text": " La humildad es el primer paso, porque la humildad hace creer"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,350",
+				"to": "00:00:03,320"
+			},
+			"offsets": {
+				"from": 2350,
+				"to": 3320
+			},
+			"text": " que eres el fregonazo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,300",
+				"to": "00:00:06,070"
+			},
+			"offsets": {
+				"from": 4300,
+				"to": 6070
+			},
+			"text": " Y que si ya te crees el fregonazo, pues ya te cerraste las"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,070",
+				"to": "00:00:08,060"
+			},
+			"offsets": {
+				"from": 6070,
+				"to": 8060
+			},
+			"text": " puertas a aprender y a crecer, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,340",
+				"to": "00:00:10,780"
+			},
+			"offsets": {
+				"from": 8340,
+				"to": 10780
+			},
+			"text": " Olvídate, pues no voy a ir con Jorge como yo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,320",
+				"to": "00:00:13,750"
+			},
+			"offsets": {
+				"from": 11320,
+				"to": 13750
+			},
+			"text": " Y yo lo tuve mucho. A ver, tú en tu libro, ahorita lo vamos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,750",
+				"to": "00:00:15,340"
+			},
+			"offsets": {
+				"from": 13750,
+				"to": 15340
+			},
+			"text": " a hablar, te hablé mucho de la reputación."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,920",
+				"to": "00:00:17,320"
+			},
+			"offsets": {
+				"from": 15920,
+				"to": 17320
+			},
+			"text": " Que lo sigo cuidando demasiado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,800",
+				"to": "00:00:20,130"
+			},
+			"offsets": {
+				"from": 17800,
+				"to": 20130
+			},
+			"text": " Pero también yo tenía mucha parte también de ego. Era reputación"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,130",
+				"to": "00:00:21,000"
+			},
+			"offsets": {
+				"from": 20130,
+				"to": 21000
+			},
+			"text": " con ego mezclado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,960",
+				"to": "00:00:24,570"
+			},
+			"offsets": {
+				"from": 21960,
+				"to": 24570
+			},
+			"text": " Y ese ego, puede ser que por mi hijo, por mi esposa, por"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,570",
+				"to": "00:00:27,160"
+			},
+			"offsets": {
+				"from": 24570,
+				"to": 27160
+			},
+			"text": " todo, pues se ha ido desvaneciendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,280",
+				"to": "00:00:30,530"
+			},
+			"offsets": {
+				"from": 28280,
+				"to": 30530
+			},
+			"text": " Yo en lo personal reconocí que quiero mejorar como ser"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,530",
+				"to": "00:00:33,810"
+			},
+			"offsets": {
+				"from": 30530,
+				"to": 33810
+			},
+			"text": " humano, tener una vida más simple, poder cooperar más con"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,810",
+				"to": "00:00:34,900"
+			},
+			"offsets": {
+				"from": 33810,
+				"to": 34900
+			},
+			"text": " más personas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,060",
+				"to": "00:00:37,300"
+			},
+			"offsets": {
+				"from": 35060,
+				"to": 37300
+			},
+			"text": " Entonces, eso también ha hecho crecer, pues que el domine,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,300",
+				"to": "00:00:38,460"
+			},
+			"offsets": {
+				"from": 37300,
+				"to": 38460
+			},
+			"text": " empecé a bajarle ese ego."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,000",
+				"to": "00:00:41,820"
+			},
+			"offsets": {
+				"from": 39000,
+				"to": 41820
+			},
+			"text": " Y que ojo, el ego siempre está retándote, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,060",
+				"to": "00:00:42,640"
+			},
+			"offsets": {
+				"from": 42060,
+				"to": 42640
+			},
+			"text": " Queriendo salir."
+		}
+	]
+}

@@ -1,0 +1,1528 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,030"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4030
+			},
+			"text": " vehículos, pero hay caminos. ¿Qué le dices entonces? Y la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,030",
+				"to": "00:00:05,080"
+			},
+			"offsets": {
+				"from": 4030,
+				"to": 5080
+			},
+			"text": " gente siempre contesta esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,180",
+				"to": "00:00:08,100"
+			},
+			"offsets": {
+				"from": 5180,
+				"to": 8100
+			},
+			"text": " ¿Cómo quieren que ahorre si yo voy al día? ¿Cómo quieren"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,100",
+				"to": "00:00:09,500"
+			},
+			"offsets": {
+				"from": 8100,
+				"to": 9500
+			},
+			"text": " que ahorre si yo gano el mínimo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,500",
+				"to": "00:00:10,840"
+			},
+			"offsets": {
+				"from": 9500,
+				"to": 10840
+			},
+			"text": " Si ya me alcanza para lo que haga."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,500",
+				"to": "00:00:15,780"
+			},
+			"offsets": {
+				"from": 11500,
+				"to": 15780
+			},
+			"text": " Este es mi rey. Le llaman... ¿Cómo? ¿White chicken you?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,120",
+				"to": "00:00:20,190"
+			},
+			"offsets": {
+				"from": 17120,
+				"to": 20190
+			},
+			"text": " Están hablando otro idioma, son de otro mundo. Y digo, no,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,190",
+				"to": "00:00:21,200"
+			},
+			"offsets": {
+				"from": 20190,
+				"to": 21200
+			},
+			"text": " no va por ahí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,360",
+				"to": "00:00:24,710"
+			},
+			"offsets": {
+				"from": 21360,
+				"to": 24710
+			},
+			"text": " Entonces la pregunta ahora sí es, ¿cómo se le hace para"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,710",
+				"to": "00:00:28,000"
+			},
+			"offsets": {
+				"from": 24710,
+				"to": 28000
+			},
+			"text": " alguien que gana estas cantidades tan pequeñas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,000",
+				"to": "00:00:31,290"
+			},
+			"offsets": {
+				"from": 28000,
+				"to": 31290
+			},
+			"text": " para poder ver una ruta o un vehículo para tener libertad"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,290",
+				"to": "00:00:33,080"
+			},
+			"offsets": {
+				"from": 31290,
+				"to": 33080
+			},
+			"text": " financiera? ¿Por dónde empiezo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,520",
+				"to": "00:00:39,250"
+			},
+			"offsets": {
+				"from": 33520,
+				"to": 39250
+			},
+			"text": " En el 2019, Jorge, yo estaba en Orlando, Florida con John"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,250",
+				"to": "00:00:41,140"
+			},
+			"offsets": {
+				"from": 39250,
+				"to": 41140
+			},
+			"text": " Maxwell en un evento"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,140",
+				"to": "00:00:44,430"
+			},
+			"offsets": {
+				"from": 41140,
+				"to": 44430
+			},
+			"text": " y conocí a un polaco, a un general polaco que iba a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,430",
+				"to": "00:00:46,880"
+			},
+			"offsets": {
+				"from": 44430,
+				"to": 46880
+			},
+			"text": " certificarse con John Maxwell."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,000",
+				"to": "00:00:51,630"
+			},
+			"offsets": {
+				"from": 47000,
+				"to": 51630
+			},
+			"text": " Nos sentamos en la cena y la conversación, él me preguntaba"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,630",
+				"to": "00:00:54,160"
+			},
+			"offsets": {
+				"from": 51630,
+				"to": 54160
+			},
+			"text": " algo que me causó mucha intriga"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,160",
+				"to": "00:00:56,800"
+			},
+			"offsets": {
+				"from": 54160,
+				"to": 56800
+			},
+			"text": " y me dijo, ¿qué es lo más importante para el crecimiento?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,800",
+				"to": "00:00:58,220"
+			},
+			"offsets": {
+				"from": 56800,
+				"to": 58220
+			},
+			"text": " Porque empezamos a hablar un poco de la historia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,020",
+				"to": "00:01:01,740"
+			},
+			"offsets": {
+				"from": 59020,
+				"to": 61740
+			},
+			"text": " Y yo le dije, the most important thing to grow is the"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,740",
+				"to": "00:01:02,620"
+			},
+			"offsets": {
+				"from": 61740,
+				"to": 62620
+			},
+			"text": " environment."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,980",
+				"to": "00:01:04,040"
+			},
+			"offsets": {
+				"from": 62980,
+				"to": 64040
+			},
+			"text": " Y empezamos a hablar sobre eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,480",
+				"to": "00:01:07,830"
+			},
+			"offsets": {
+				"from": 64480,
+				"to": 67830
+			},
+			"text": " Lo más importante para el crecimiento es el ambiente en"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,830",
+				"to": "00:01:09,100"
+			},
+			"offsets": {
+				"from": 67830,
+				"to": 69100
+			},
+			"text": " donde yo estoy."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,520",
+				"to": "00:01:11,920"
+			},
+			"offsets": {
+				"from": 69520,
+				"to": 71920
+			},
+			"text": " Y me encanta contar la historia de la flor de loto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,080",
+				"to": "00:01:15,780"
+			},
+			"offsets": {
+				"from": 72080,
+				"to": 75780
+			},
+			"text": " La flor de loto es una flor que nace del lodo, del barro,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,780",
+				"to": "00:01:16,980"
+			},
+			"offsets": {
+				"from": 75780,
+				"to": 76980
+			},
+			"text": " de la tierra."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,460",
+				"to": "00:01:21,790"
+			},
+			"offsets": {
+				"from": 77460,
+				"to": 81790
+			},
+			"text": " Pero, ¿cuántas millones de especies de flores hay y cuántas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,790",
+				"to": "00:01:23,260"
+			},
+			"offsets": {
+				"from": 81790,
+				"to": 83260
+			},
+			"text": " nacen en el lodo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,140",
+				"to": "00:01:25,700"
+			},
+			"offsets": {
+				"from": 84140,
+				"to": 85700
+			},
+			"text": " Una, la flor de loto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,100",
+				"to": "00:01:28,640"
+			},
+			"offsets": {
+				"from": 86100,
+				"to": 88640
+			},
+			"text": " Entonces, si tú quieres empezar a ganar más y en el"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,640",
+				"to": "00:01:30,720"
+			},
+			"offsets": {
+				"from": 88640,
+				"to": 90720
+			},
+			"text": " ambiente y el entorno en el que estás"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,720",
+				"to": "00:01:33,210"
+			},
+			"offsets": {
+				"from": 90720,
+				"to": 93210
+			},
+			"text": " no son personas que hablan de dinero, porque hablar de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,210",
+				"to": "00:01:33,940"
+			},
+			"offsets": {
+				"from": 93210,
+				"to": 93940
+			},
+			"text": " dinero es tabú."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,320",
+				"to": "00:01:36,810"
+			},
+			"offsets": {
+				"from": 94320,
+				"to": 96810
+			},
+			"text": " Por eso estos temas son como tan molestos para muchas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,810",
+				"to": "00:01:37,280"
+			},
+			"offsets": {
+				"from": 96810,
+				"to": 97280
+			},
+			"text": " personas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,420",
+				"to": "00:01:39,260"
+			},
+			"offsets": {
+				"from": 97420,
+				"to": 99260
+			},
+			"text": " Me acuerdo que yo hice uno en TikTok, se volvió viral."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,740",
+				"to": "00:01:42,180"
+			},
+			"offsets": {
+				"from": 99740,
+				"to": 102180
+			},
+			"text": " 300 mil reproducciones en dos, tres horas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,680",
+				"to": "00:01:46,780"
+			},
+			"offsets": {
+				"from": 102680,
+				"to": 106780
+			},
+			"text": " Y luego de eso empiezan a responder comentarios como, ah, ¿cómo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,780",
+				"to": "00:01:47,980"
+			},
+			"offsets": {
+				"from": 106780,
+				"to": 107980
+			},
+			"text": " quieres que ganemos dinero?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,080",
+				"to": "00:01:49,520"
+			},
+			"offsets": {
+				"from": 108080,
+				"to": 109520
+			},
+			"text": " Algo muy como lo que estábamos hablando."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,640",
+				"to": "00:01:51,420"
+			},
+			"offsets": {
+				"from": 109640,
+				"to": 111420
+			},
+			"text": " Ah, pero no, pues habló el ricachón."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,540",
+				"to": "00:01:52,440"
+			},
+			"offsets": {
+				"from": 111540,
+				"to": 112440
+			},
+			"text": " Ah, habló el millonario."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,520",
+				"to": "00:01:53,460"
+			},
+			"offsets": {
+				"from": 112520,
+				"to": 113460
+			},
+			"text": " Ah, no, pero..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,460",
+				"to": "00:01:56,070"
+			},
+			"offsets": {
+				"from": 113460,
+				"to": 116070
+			},
+			"text": " Y era muy interesante desde la energía en la que lo estaban"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,070",
+				"to": "00:01:56,740"
+			},
+			"offsets": {
+				"from": 116070,
+				"to": 116740
+			},
+			"text": " haciendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,920",
+				"to": "00:02:00,040"
+			},
+			"offsets": {
+				"from": 116920,
+				"to": 120040
+			},
+			"text": " Pero si mi entorno no son personas que están buscando ganar"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,040",
+				"to": "00:02:03,440"
+			},
+			"offsets": {
+				"from": 120040,
+				"to": 123440
+			},
+			"text": " más, mantener más e invertir más,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,700",
+				"to": "00:02:05,700"
+			},
+			"offsets": {
+				"from": 123700,
+				"to": 125700
+			},
+			"text": " ¿yo cómo voy a ser una persona de esas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,000",
+				"to": "00:02:08,990"
+			},
+			"offsets": {
+				"from": 126000,
+				"to": 128990
+			},
+			"text": " Al final, a mí me encanta una frase y es, el que anda entre"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,990",
+				"to": "00:02:10,700"
+			},
+			"offsets": {
+				"from": 128990,
+				"to": 130700
+			},
+			"text": " la miel, algo se le pega."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,200",
+				"to": "00:02:13,150"
+			},
+			"offsets": {
+				"from": 131200,
+				"to": 133150
+			},
+			"text": " Y si yo estoy con personas que están buscando ganar más, yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,150",
+				"to": "00:02:13,960"
+			},
+			"offsets": {
+				"from": 133150,
+				"to": 133960
+			},
+			"text": " voy a ganar más."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,040",
+				"to": "00:02:15,860"
+			},
+			"offsets": {
+				"from": 134040,
+				"to": 135860
+			},
+			"text": " Entonces, lo primero es el ambiente."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,040",
+				"to": "00:02:16,860"
+			},
+			"offsets": {
+				"from": 136040,
+				"to": 136860
+			},
+			"text": " ¿Quieres ganar más?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,200",
+				"to": "00:02:19,660"
+			},
+			"offsets": {
+				"from": 137200,
+				"to": 139660
+			},
+			"text": " Tienes que empezar a hacerte amigo de personas que ganan"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,660",
+				"to": "00:02:19,900"
+			},
+			"offsets": {
+				"from": 139660,
+				"to": 139900
+			},
+			"text": " más."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,900",
+				"to": "00:02:22,580"
+			},
+			"offsets": {
+				"from": 139900,
+				"to": 142580
+			},
+			"text": " No que sean empresarios, ni que sean independientes, ni"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,580",
+				"to": "00:02:24,740"
+			},
+			"offsets": {
+				"from": 142580,
+				"to": 144740
+			},
+			"text": " artistas, ni tienen que ser millonarios."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,840",
+				"to": "00:02:25,820"
+			},
+			"offsets": {
+				"from": 144840,
+				"to": 145820
+			},
+			"text": " ¿Quieres ganar un poquito más?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,300",
+				"to": "00:02:29,460"
+			},
+			"offsets": {
+				"from": 146300,
+				"to": 149460
+			},
+			"text": " Hazte amigo de amigos tuyos que ganen un poquito más."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,700",
+				"to": "00:02:30,540"
+			},
+			"offsets": {
+				"from": 149700,
+				"to": 150540
+			},
+			"text": " Yo no tengo amigos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,780",
+				"to": "00:02:33,100"
+			},
+			"offsets": {
+				"from": 150780,
+				"to": 153100
+			},
+			"text": " Bueno, pues busca personas que ganen un poquito más."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,180",
+				"to": "00:02:36,860"
+			},
+			"offsets": {
+				"from": 153180,
+				"to": 156860
+			},
+			"text": " Si tú ganas mil dólares mensuales y te haces amigo, no, doscientos"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,860",
+				"to": "00:02:38,080"
+			},
+			"offsets": {
+				"from": 156860,
+				"to": 158080
+			},
+			"text": " dólares mensuales"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,080",
+				"to": "00:02:41,220"
+			},
+			"offsets": {
+				"from": 158080,
+				"to": 161220
+			},
+			"text": " y te haces amigo de personas que ganan quinientos, pues vas"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,220",
+				"to": "00:02:42,640"
+			},
+			"offsets": {
+				"from": 161220,
+				"to": 162640
+			},
+			"text": " a empezar a entender"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,640",
+				"to": "00:02:48,920"
+			},
+			"offsets": {
+				"from": 162640,
+				"to": 168920
+			},
+			"text": " cómo piensan, cómo hablan, cómo sienten y cómo actúan."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:48,920",
+				"to": "00:02:50,180"
+			},
+			"offsets": {
+				"from": 168920,
+				"to": 170180
+			},
+			"text": " Ahí empezaría yo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,820",
+				"to": "00:02:55,520"
+			},
+			"offsets": {
+				"from": 170820,
+				"to": 175520
+			},
+			"text": " Y si estoy en una colonia pobre donde todos somos pobres, ¿de"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,520",
+				"to": "00:02:56,240"
+			},
+			"offsets": {
+				"from": 175520,
+				"to": 176240
+			},
+			"text": " quién me hago amigo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:56,360",
+				"to": "00:02:58,700"
+			},
+			"offsets": {
+				"from": 176360,
+				"to": 178700
+			},
+			"text": " ¿Cómo le hago para buscar ese ambiente?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,540",
+				"to": "00:03:02,030"
+			},
+			"offsets": {
+				"from": 179540,
+				"to": 182030
+			},
+			"text": " Normalmente este tipo de colonias, que me parece bien"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,030",
+				"to": "00:03:04,980"
+			},
+			"offsets": {
+				"from": 182030,
+				"to": 184980
+			},
+			"text": " interesante, no tiene..."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:04,980",
+				"to": "00:03:06,440"
+			},
+			"offsets": {
+				"from": 184980,
+				"to": 186440
+			},
+			"text": " Y es algo que pasa, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,440",
+				"to": "00:03:09,480"
+			},
+			"offsets": {
+				"from": 186440,
+				"to": 189480
+			},
+			"text": " La educación en este tipo de espacios es demasiado retante."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:09,920",
+				"to": "00:03:12,420"
+			},
+			"offsets": {
+				"from": 189920,
+				"to": 192420
+			},
+			"text": " O sea, en estos espacios la educación de calidad no es la"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,420",
+				"to": "00:03:13,040"
+			},
+			"offsets": {
+				"from": 192420,
+				"to": 193040
+			},
+			"text": " mejor."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,340",
+				"to": "00:03:15,840"
+			},
+			"offsets": {
+				"from": 193340,
+				"to": 195840
+			},
+			"text": " Ahora, si tú estás escuchando este podcast y de casualidad"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:15,840",
+				"to": "00:03:17,240"
+			},
+			"offsets": {
+				"from": 195840,
+				"to": 197240
+			},
+			"text": " estás en uno de esos espacios,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:17,960",
+				"to": "00:03:18,620"
+			},
+			"offsets": {
+				"from": 197960,
+				"to": 198620
+			},
+			"text": " piensa algo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:18,760",
+				"to": "00:03:21,770"
+			},
+			"offsets": {
+				"from": 198760,
+				"to": 201770
+			},
+			"text": " Y es que en la colonia donde tú hay, donde tú estás, donde"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:21,770",
+				"to": "00:03:22,480"
+			},
+			"offsets": {
+				"from": 201770,
+				"to": 202480
+			},
+			"text": " tú vives,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:23,080",
+				"to": "00:03:25,060"
+			},
+			"offsets": {
+				"from": 203080,
+				"to": 205060
+			},
+			"text": " siempre hay una persona que gana más."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:25,600",
+				"to": "00:03:25,700"
+			},
+			"offsets": {
+				"from": 205600,
+				"to": 205700
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:26,080",
+				"to": "00:03:27,520"
+			},
+			"offsets": {
+				"from": 206080,
+				"to": 207520
+			},
+			"text": " Siempre, no importa cuál."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:27,760",
+				"to": "00:03:29,830"
+			},
+			"offsets": {
+				"from": 207760,
+				"to": 209830
+			},
+			"text": " No, pero el que gana más también gana muy poquito a comparación"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:29,830",
+				"to": "00:03:30,400"
+			},
+			"offsets": {
+				"from": 209830,
+				"to": 210400
+			},
+			"text": " de..."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:30,400",
+				"to": "00:03:32,140"
+			},
+			"offsets": {
+				"from": 210400,
+				"to": 212140
+			},
+			"text": " No importa, hay alguien que gana más."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:32,380",
+				"to": "00:03:34,820"
+			},
+			"offsets": {
+				"from": 212380,
+				"to": 214820
+			},
+			"text": " Y si hay alguien que gana más, hay que preguntarse, ¿por"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:34,820",
+				"to": "00:03:35,420"
+			},
+			"offsets": {
+				"from": 214820,
+				"to": 215420
+			},
+			"text": " qué gana más?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:35,480",
+				"to": "00:03:37,340"
+			},
+			"offsets": {
+				"from": 215480,
+				"to": 217340
+			},
+			"text": " Yo me acuerdo cuando yo estaba creciendo, nosotros crecimos..."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:37,900",
+				"to": "00:03:40,980"
+			},
+			"offsets": {
+				"from": 217900,
+				"to": 220980
+			},
+			"text": " Yo nazco en Bogotá, pero crecimos en una ciudad cerca a Bogotá,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:41,020",
+				"to": "00:03:44,410"
+			},
+			"offsets": {
+				"from": 221020,
+				"to": 224410
+			},
+			"text": " en un pueblo pequeño, una provincia pequeña, de menos de 25.000"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:44,410",
+				"to": "00:03:45,240"
+			},
+			"offsets": {
+				"from": 224410,
+				"to": 225240
+			},
+			"text": " habitantes."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:45,720",
+				"to": "00:03:47,340"
+			},
+			"offsets": {
+				"from": 225720,
+				"to": 227340
+			},
+			"text": " Y era muy chistoso ver esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:47,800",
+				"to": "00:03:49,960"
+			},
+			"offsets": {
+				"from": 227800,
+				"to": 229960
+			},
+			"text": " Sin embargo, había personas que no tenían estudios,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:50,760",
+				"to": "00:03:53,860"
+			},
+			"offsets": {
+				"from": 230760,
+				"to": 233860
+			},
+			"text": " que ni siquiera habían terminado la primaria,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:54,280",
+				"to": "00:03:56,100"
+			},
+			"offsets": {
+				"from": 234280,
+				"to": 236100
+			},
+			"text": " y se habían dedicado a hacer negocios."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:56,260",
+				"to": "00:04:00,400"
+			},
+			"offsets": {
+				"from": 236260,
+				"to": 240400
+			},
+			"text": " Y eran personas que hoy generaban al mes lo que muchas"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:00,400",
+				"to": "00:04:03,240"
+			},
+			"offsets": {
+				"from": 240400,
+				"to": 243240
+			},
+			"text": " personas generan al año en el pueblo."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:03,240",
+				"to": "00:04:07,190"
+			},
+			"offsets": {
+				"from": 243240,
+				"to": 247190
+			},
+			"text": " Que era un pueblo pequeño, humilde, pero había ese tipo de"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:07,190",
+				"to": "00:04:07,900"
+			},
+			"offsets": {
+				"from": 247190,
+				"to": 247900
+			},
+			"text": " personas."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:08,200",
+				"to": "00:04:11,190"
+			},
+			"offsets": {
+				"from": 248200,
+				"to": 251190
+			},
+			"text": " No importa en qué colonia tú estás, hay alguien que gana"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:11,190",
+				"to": "00:04:12,000"
+			},
+			"offsets": {
+				"from": 251190,
+				"to": 252000
+			},
+			"text": " más que tú."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:12,360",
+				"to": "00:04:15,000"
+			},
+			"offsets": {
+				"from": 252360,
+				"to": 255000
+			},
+			"text": " Si tú hoy eres el que más gana en esa colonia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:15,480",
+				"to": "00:04:18,960"
+			},
+			"offsets": {
+				"from": 255480,
+				"to": 258960
+			},
+			"text": " pues tú probablemente ganas más en esa colonia por dos razones."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:19,140",
+				"to": "00:04:21,540"
+			},
+			"offsets": {
+				"from": 259140,
+				"to": 261540
+			},
+			"text": " Una, estás haciendo negocios con las personas de la colonia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:21,920",
+				"to": "00:04:24,540"
+			},
+			"offsets": {
+				"from": 261920,
+				"to": 264540
+			},
+			"text": " y este tipo de negocios se hace aportándoles y sirviéndoles"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:24,540",
+				"to": "00:04:25,140"
+			},
+			"offsets": {
+				"from": 264540,
+				"to": 265140
+			},
+			"text": " en algo."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:25,240",
+				"to": "00:04:27,480"
+			},
+			"offsets": {
+				"from": 265240,
+				"to": 267480
+			},
+			"text": " Si tú les sirves en algo, ganas más."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:27,480",
+				"to": "00:04:29,650"
+			},
+			"offsets": {
+				"from": 267480,
+				"to": 269650
+			},
+			"text": " Por ejemplo, muchas veces en este tipo de espacios, que lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:29,650",
+				"to": "00:04:30,140"
+			},
+			"offsets": {
+				"from": 269650,
+				"to": 270140
+			},
+			"text": " he visto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:30,520",
+				"to": "00:04:34,040"
+			},
+			"offsets": {
+				"from": 270520,
+				"to": 274040
+			},
+			"text": " el que tiene la tienda de barrio, el que tiene un establecimiento"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:34,040",
+				"to": "00:04:34,840"
+			},
+			"offsets": {
+				"from": 274040,
+				"to": 274840
+			},
+			"text": " de víveres,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:35,180",
+				"to": "00:04:36,360"
+			},
+			"offsets": {
+				"from": 275180,
+				"to": 276360
+			},
+			"text": " generalmente tienen dinero."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:36,520",
+				"to": "00:04:39,670"
+			},
+			"offsets": {
+				"from": 276520,
+				"to": 279670
+			},
+			"text": " ¿Por qué? Porque provee un servicio a toda la colonia que"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:39,670",
+				"to": "00:04:40,660"
+			},
+			"offsets": {
+				"from": 279670,
+				"to": 280660
+			},
+			"text": " la mayoría de las personas no."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:40,740",
+				"to": "00:04:42,420"
+			},
+			"offsets": {
+				"from": 280740,
+				"to": 282420
+			},
+			"text": " Quieres ganar más, tienes que aportar más."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:42,700",
+				"to": "00:04:44,440"
+			},
+			"offsets": {
+				"from": 282700,
+				"to": 284440
+			},
+			"text": " ¿Qué aportas más? Lo que la gente necesita."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:45,040",
+				"to": "00:04:47,530"
+			},
+			"offsets": {
+				"from": 285040,
+				"to": 287530
+			},
+			"text": " Entonces, o eres porque eres alguien que aporta valor"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:47,530",
+				"to": "00:04:48,480"
+			},
+			"offsets": {
+				"from": 287530,
+				"to": 288480
+			},
+			"text": " dentro de la colonia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:48,620",
+				"to": "00:04:49,300"
+			},
+			"offsets": {
+				"from": 288620,
+				"to": 289300
+			},
+			"text": " por eso ganas más."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:49,440",
+				"to": "00:04:53,780"
+			},
+			"offsets": {
+				"from": 289440,
+				"to": 293780
+			},
+			"text": " O dos, es porque tienes un empleo en otro lugar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:53,900",
+				"to": "00:04:56,780"
+			},
+			"offsets": {
+				"from": 293900,
+				"to": 296780
+			},
+			"text": " en otra empresa, en otra colonia, en donde hay personas que"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:56,780",
+				"to": "00:04:57,520"
+			},
+			"offsets": {
+				"from": 296780,
+				"to": 297520
+			},
+			"text": " ganan más que tú."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:58,020",
+				"to": "00:05:00,490"
+			},
+			"offsets": {
+				"from": 298020,
+				"to": 300490
+			},
+			"text": " Y ahí, yo tengo que conectar con alguien que gane más que"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:00,490",
+				"to": "00:05:00,720"
+			},
+			"offsets": {
+				"from": 300490,
+				"to": 300720
+			},
+			"text": " yo."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:00,820",
+				"to": "00:05:03,140"
+			},
+			"offsets": {
+				"from": 300820,
+				"to": 303140
+			},
+			"text": " ¿Quieres ganar más? Conecta con alguien que gana más que tú."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:03,200",
+				"to": "00:05:05,900"
+			},
+			"offsets": {
+				"from": 303200,
+				"to": 305900
+			},
+			"text": " Porque si alguien ya lo hizo, yo también puedo hacerlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:06,200",
+				"to": "00:05:08,690"
+			},
+			"offsets": {
+				"from": 306200,
+				"to": 308690
+			},
+			"text": " Pero si nadie lo ha hecho, porque también eso es lo que yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:08,690",
+				"to": "00:05:08,860"
+			},
+			"offsets": {
+				"from": 308690,
+				"to": 308860
+			},
+			"text": " creo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:08,920",
+				"to": "00:05:10,640"
+			},
+			"offsets": {
+				"from": 308920,
+				"to": 310640
+			},
+			"text": " no, pero es que es muy difícil, nadie lo ha hecho."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:11,080",
+				"to": "00:05:12,740"
+			},
+			"offsets": {
+				"from": 311080,
+				"to": 312740
+			},
+			"text": " Si nadie lo ha hecho, Jorge, yo me repito,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:13,260",
+				"to": "00:05:14,420"
+			},
+			"offsets": {
+				"from": 313260,
+				"to": 314420
+			},
+			"text": " yo voy a ser el primero."
+		}
+	]
+}

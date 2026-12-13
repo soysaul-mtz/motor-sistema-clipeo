@@ -1,0 +1,208 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,500"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1500
+			},
+			"text": " ¿Poco a poco fuiste perdiendo movilidad?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,940",
+				"to": "00:00:04,400"
+			},
+			"offsets": {
+				"from": 1940,
+				"to": 4400
+			},
+			"text": " Poco a poco, casi imperceptiblemente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,640",
+				"to": "00:00:08,380"
+			},
+			"offsets": {
+				"from": 4640,
+				"to": 8380
+			},
+			"text": " Te podría decir que ha sido tan imperceptible para mí"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,380",
+				"to": "00:00:10,920"
+			},
+			"offsets": {
+				"from": 8380,
+				"to": 10920
+			},
+			"text": " que no sé cuándo dejé de poder comer solo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,240",
+				"to": "00:00:14,060"
+			},
+			"offsets": {
+				"from": 11240,
+				"to": 14060
+			},
+			"text": " Un día simplemente ya no alcancé, ya sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,240",
+				"to": "00:00:16,740"
+			},
+			"offsets": {
+				"from": 14240,
+				"to": 16740
+			},
+			"text": " ¿Estar tú comiendo de pronto al día siguiente?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,000",
+				"to": "00:00:17,340"
+			},
+			"offsets": {
+				"from": 17000,
+				"to": 17340
+			},
+			"text": " Ya no."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,600",
+				"to": "00:00:18,760"
+			},
+			"offsets": {
+				"from": 17600,
+				"to": 18760
+			},
+			"text": " ¿Hoy no tienes movilidad en tu cuerpo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,080",
+				"to": "00:00:19,840"
+			},
+			"offsets": {
+				"from": 19080,
+				"to": 19840
+			},
+			"text": " Muy poca."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,040",
+				"to": "00:00:22,860"
+			},
+			"offsets": {
+				"from": 20040,
+				"to": 22860
+			},
+			"text": " Ya me puedo parar, también puedo caminar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,860",
+				"to": "00:00:25,400"
+			},
+			"offsets": {
+				"from": 22860,
+				"to": 25400
+			},
+			"text": " solo en pisos planos por seguridad"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,400",
+				"to": "00:00:28,500"
+			},
+			"offsets": {
+				"from": 25400,
+				"to": 28500
+			},
+			"text": " y sinceramente trato de caminar lo más que pueda."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,500",
+				"to": "00:00:31,680"
+			},
+			"offsets": {
+				"from": 28500,
+				"to": 31680
+			},
+			"text": " Tuve un fisioterapeuta que me dijo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,680",
+				"to": "00:00:36,160"
+			},
+			"offsets": {
+				"from": 31680,
+				"to": 36160
+			},
+			"text": " si te rindes en la última lucha de dejar de caminar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,160",
+				"to": "00:00:39,460"
+			},
+			"offsets": {
+				"from": 36160,
+				"to": 39460
+			},
+			"text": " estás a nada por lo que he visto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,580",
+				"to": "00:00:41,340"
+			},
+			"offsets": {
+				"from": 39580,
+				"to": 41340
+			},
+			"text": " He tratado de no rendirme en eso."
+		}
+	]
+}

@@ -1,0 +1,901 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,900"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2900
+			},
+			"text": " Puedes hacer un millón de dólares con mil fans verdaderos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,080",
+				"to": "00:00:05,040"
+			},
+			"offsets": {
+				"from": 3080,
+				"to": 5040
+			},
+			"text": " que te compren todo, el ticket, etc."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,000",
+				"to": "00:00:09,000"
+			},
+			"offsets": {
+				"from": 6000,
+				"to": 9000
+			},
+			"text": " No necesitas tanta audiencia, lo que necesitas es una audiencia"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,000",
+				"to": "00:00:09,520"
+			},
+			"offsets": {
+				"from": 9000,
+				"to": 9520
+			},
+			"text": " recurrente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,520",
+				"to": "00:00:11,160"
+			},
+			"offsets": {
+				"from": 9520,
+				"to": 11160
+			},
+			"text": " que sea tu cliente ideal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,160",
+				"to": "00:00:15,840"
+			},
+			"offsets": {
+				"from": 12160,
+				"to": 15840
+			},
+			"text": " Si tu canal ahorita está perdiendo esa audiencia o no tiene"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,840",
+				"to": "00:00:16,960"
+			},
+			"offsets": {
+				"from": 15840,
+				"to": 16960
+			},
+			"text": " un porcentaje bueno,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,600",
+				"to": "00:00:18,980"
+			},
+			"offsets": {
+				"from": 17600,
+				"to": 18980
+			},
+			"text": " nos habla de la salud del canal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,200",
+				"to": "00:00:19,980"
+			},
+			"offsets": {
+				"from": 19200,
+				"to": 19980
+			},
+			"text": " Eso casi nadie lo mira."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,580",
+				"to": "00:00:23,080"
+			},
+			"offsets": {
+				"from": 20580,
+				"to": 23080
+			},
+			"text": " RPM y la composición de la audiencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,300",
+				"to": "00:00:25,860"
+			},
+			"offsets": {
+				"from": 23300,
+				"to": 25860
+			},
+			"text": " Después están los demográficos de la audiencia comparado"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,860",
+				"to": "00:00:26,740"
+			},
+			"offsets": {
+				"from": 25860,
+				"to": 26740
+			},
+			"text": " con mi ticket."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,740",
+				"to": "00:00:30,360"
+			},
+			"offsets": {
+				"from": 26740,
+				"to": 30360
+			},
+			"text": " Si tú tienes, dime tu cliente ideal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,420",
+				"to": "00:00:36,460"
+			},
+			"offsets": {
+				"from": 31420,
+				"to": 36460
+			},
+			"text": " Mi cliente ideal es el emprendedor o empresario no sofisticado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,920",
+				"to": "00:00:39,200"
+			},
+			"offsets": {
+				"from": 36920,
+				"to": 39200
+			},
+			"text": " El street smart, el perdón."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,740",
+				"to": "00:00:41,760"
+			},
+			"offsets": {
+				"from": 39740,
+				"to": 41760
+			},
+			"text": " Hay dos tipos de emprendedores, lo tenemos muy claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,900",
+				"to": "00:00:43,480"
+			},
+			"offsets": {
+				"from": 41900,
+				"to": 43480
+			},
+			"text": " El book smart y el street smart."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,660",
+				"to": "00:00:44,740"
+			},
+			"offsets": {
+				"from": 43660,
+				"to": 44740
+			},
+			"text": " El que se hizo en la calle."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,200",
+				"to": "00:00:46,240"
+			},
+			"offsets": {
+				"from": 45200,
+				"to": 46240
+			},
+			"text": " Yo conecto con él."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,620",
+				"to": "00:00:48,280"
+			},
+			"offsets": {
+				"from": 46620,
+				"to": 48280
+			},
+			"text": " El sofisticado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,280",
+				"to": "00:00:48,780"
+			},
+			"offsets": {
+				"from": 48280,
+				"to": 48780
+			},
+			"text": " Es hombre o mujer."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,780",
+				"to": "00:00:50,860"
+			},
+			"offsets": {
+				"from": 49780,
+				"to": 50860
+			},
+			"text": " ¿Qué porcentajes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,160",
+				"to": "00:00:53,280"
+			},
+			"offsets": {
+				"from": 51160,
+				"to": 53280
+			},
+			"text": " Si tuvieras tu comprador, ¿qué más te compra?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,480",
+				"to": "00:00:54,060"
+			},
+			"offsets": {
+				"from": 53480,
+				"to": 54060
+			},
+			"text": " ¿Hombres o mujeres?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,640",
+				"to": "00:00:56,680"
+			},
+			"offsets": {
+				"from": 54640,
+				"to": 56680
+			},
+			"text": " 60% mujeres, más o menos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,320",
+				"to": "00:00:57,800"
+			},
+			"offsets": {
+				"from": 57320,
+				"to": 57800
+			},
+			"text": " 40%."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,520",
+				"to": "00:00:59,220"
+			},
+			"offsets": {
+				"from": 58520,
+				"to": 59220
+			},
+			"text": " ¿De qué país?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,220",
+				"to": "00:01:04,180"
+			},
+			"offsets": {
+				"from": 59220,
+				"to": 64180
+			},
+			"text": " Si conecto con el sofisticado, pero muy poco."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,300",
+				"to": "00:01:07,870"
+			},
+			"offsets": {
+				"from": 64300,
+				"to": 67870
+			},
+			"text": " Por mi lenguaje, por cómo hablo, por mi historia, conecto"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,870",
+				"to": "00:01:09,820"
+			},
+			"offsets": {
+				"from": 67870,
+				"to": 69820
+			},
+			"text": " más con el que se construyó."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,820",
+				"to": "00:01:09,880"
+			},
+			"offsets": {
+				"from": 69820,
+				"to": 69880
+			},
+			"text": " ¿De qué países?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,080",
+				"to": "00:01:12,060"
+			},
+			"offsets": {
+				"from": 71080,
+				"to": 72060
+			},
+			"text": " México, número uno."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,240",
+				"to": "00:01:13,400"
+			},
+			"offsets": {
+				"from": 72240,
+				"to": 73400
+			},
+			"text": " Segundo, Estados Unidos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,620",
+				"to": "00:01:14,480"
+			},
+			"offsets": {
+				"from": 73620,
+				"to": 74480
+			},
+			"text": " Tercero, Colombia."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,720",
+				"to": "00:01:16,180"
+			},
+			"offsets": {
+				"from": 74720,
+				"to": 76180
+			},
+			"text": " ¿Y después de qué edad?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,560",
+				"to": "00:01:17,140"
+			},
+			"offsets": {
+				"from": 76560,
+				"to": 77140
+			},
+			"text": " ¿De qué edad?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,380",
+				"to": "00:01:19,620"
+			},
+			"offsets": {
+				"from": 77380,
+				"to": 79620
+			},
+			"text": " Las estadísticas están muy marcadas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,840",
+				"to": "00:01:20,800"
+			},
+			"offsets": {
+				"from": 79840,
+				"to": 80800
+			},
+			"text": " Pero mira compradores."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,980",
+				"to": "00:01:21,620"
+			},
+			"offsets": {
+				"from": 80980,
+				"to": 81620
+			},
+			"text": " No mires el canal."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,420",
+				"to": "00:01:24,910"
+			},
+			"offsets": {
+				"from": 82420,
+				"to": 84910
+			},
+			"text": " O sea, lo que me importa es replicar al comprador ideal y"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,910",
+				"to": "00:01:27,280"
+			},
+			"offsets": {
+				"from": 84910,
+				"to": 87280
+			},
+			"text": " traer ese a mi audiencia porque mi negocio..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,420",
+				"to": "00:01:29,460"
+			},
+			"offsets": {
+				"from": 88420,
+				"to": 89460
+			},
+			"text": " 40, 60 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,140",
+				"to": "00:01:30,540"
+			},
+			"offsets": {
+				"from": 90140,
+				"to": 90540
+			},
+			"text": " Perfecto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,540",
+				"to": "00:01:31,240"
+			},
+			"offsets": {
+				"from": 90540,
+				"to": 91240
+			},
+			"text": " Chavos rucos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,240",
+				"to": "00:01:36,010"
+			},
+			"offsets": {
+				"from": 91240,
+				"to": 96010
+			},
+			"text": " Entonces, lo que tienes que hacer es mirar tu canal como un"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,010",
+				"to": "00:01:39,520"
+			},
+			"offsets": {
+				"from": 96010,
+				"to": 99520
+			},
+			"text": " canal de adquisición de clientes y lo que quieres es que te"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,520",
+				"to": "00:01:40,760"
+			},
+			"offsets": {
+				"from": 99520,
+				"to": 100760
+			},
+			"text": " replique al cliente ideal."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,760",
+				"to": "00:01:44,470"
+			},
+			"offsets": {
+				"from": 100760,
+				"to": 104470
+			},
+			"text": " Un ejemplo, mi canal, yo tenía el camino de hacerlo viral"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,470",
+				"to": "00:01:48,260"
+			},
+			"offsets": {
+				"from": 104470,
+				"to": 108260
+			},
+			"text": " con newsjacking, que es tomar una noticia viral, es traer"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,260",
+				"to": "00:01:49,940"
+			},
+			"offsets": {
+				"from": 108260,
+				"to": 109940
+			},
+			"text": " audiencias grandes."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,840",
+				"to": "00:01:53,950"
+			},
+			"offsets": {
+				"from": 110840,
+				"to": 113950
+			},
+			"text": " Yo tomé la decisión consciente de solo traer contenido para"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,950",
+				"to": "00:01:58,560"
+			},
+			"offsets": {
+				"from": 113950,
+				"to": 118560
+			},
+			"text": " mi cliente ideal, que yo ya sabía que podía tener éxito conmigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,760",
+				"to": "00:01:59,480"
+			},
+			"offsets": {
+				"from": 118760,
+				"to": 119480
+			},
+			"text": " Ahí te detengo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,700",
+				"to": "00:02:02,130"
+			},
+			"offsets": {
+				"from": 119700,
+				"to": 122130
+			},
+			"text": " Voy a compartirles una pepita muy importante a ustedes que"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,130",
+				"to": "00:02:03,380"
+			},
+			"offsets": {
+				"from": 122130,
+				"to": 123380
+			},
+			"text": " nos están escuchando."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,380",
+				"to": "00:02:06,180"
+			},
+			"offsets": {
+				"from": 123380,
+				"to": 126180
+			},
+			"text": " Bueno, voy a poner de ejemplo el error más grande que cometí"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,180",
+				"to": "00:02:08,900"
+			},
+			"offsets": {
+				"from": 126180,
+				"to": 128900
+			},
+			"text": " en estos seis años que tengo haciendo contenido y que vamos"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,900",
+				"to": "00:02:10,020"
+			},
+			"offsets": {
+				"from": 128900,
+				"to": 130020
+			},
+			"text": " a cambiar un poco."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,880",
+				"to": "00:02:13,620"
+			},
+			"offsets": {
+				"from": 130880,
+				"to": 133620
+			},
+			"text": " Lo que nos está queriendo decir es nosotros tenemos un"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,620",
+				"to": "00:02:16,880"
+			},
+			"offsets": {
+				"from": 133620,
+				"to": 136880
+			},
+			"text": " canal con casi dos millones de suscriptores."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,280",
+				"to": "00:02:19,440"
+			},
+			"offsets": {
+				"from": 137280,
+				"to": 139440
+			},
+			"text": " Hemos subido más de 540 episodios."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,980",
+				"to": "00:02:22,320"
+			},
+			"offsets": {
+				"from": 139980,
+				"to": 142320
+			},
+			"text": " Tardamos hasta el 125 que pegara."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,320",
+				"to": "00:02:27,090"
+			},
+			"offsets": {
+				"from": 142320,
+				"to": 147090
+			},
+			"text": " Cuando pegó, nos volvimos prisioneros del algoritmo y yo empecé"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,090",
+				"to": "00:02:31,140"
+			},
+			"offsets": {
+				"from": 147090,
+				"to": 151140
+			},
+			"text": " a hacer podcast basado en lo que les gusta a ustedes."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,880",
+				"to": "00:02:36,150"
+			},
+			"offsets": {
+				"from": 151880,
+				"to": 156150
+			},
+			"text": " Entendimos palabras claves como abundancia y traíamos"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,150",
+				"to": "00:02:39,440"
+			},
+			"offsets": {
+				"from": 156150,
+				"to": 159440
+			},
+			"text": " personas que sabías que iba a ser viral."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,760",
+				"to": "00:02:43,040"
+			},
+			"offsets": {
+				"from": 159760,
+				"to": 163040
+			},
+			"text": " Entonces, como se vuelve un modelo de monetización, había"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,040",
+				"to": "00:02:47,520"
+			},
+			"offsets": {
+				"from": 163040,
+				"to": 167520
+			},
+			"text": " algunos temas que a mí me apasiona, pero mi equipo de monetización"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,520",
+				"to": "00:02:50,500"
+			},
+			"offsets": {
+				"from": 167520,
+				"to": 170500
+			},
+			"text": " decía no, porque eso no da vistas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,960",
+				"to": "00:02:51,880"
+			},
+			"offsets": {
+				"from": 170960,
+				"to": 171880
+			},
+			"text": " Y les voy a dar un dato."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,360",
+				"to": "00:02:55,080"
+			},
+			"offsets": {
+				"from": 172360,
+				"to": 175080
+			},
+			"text": " Ustedes saben que yo conozco al 90 por ciento de la industria."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,540",
+				"to": "00:02:58,040"
+			},
+			"offsets": {
+				"from": 175540,
+				"to": 178040
+			},
+			"text": " El 90 por ciento de la industria es prisionera del algoritmo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,540",
+				"to": "00:03:01,690"
+			},
+			"offsets": {
+				"from": 178540,
+				"to": 181690
+			},
+			"text": " Sube lo que va a dar clics, lo que va a dar clics, lo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,690",
+				"to": "00:03:04,980"
+			},
+			"offsets": {
+				"from": 181690,
+				"to": 184980
+			},
+			"text": " va a dar vistas, porque es un gran modelo de monetización."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:05,640",
+				"to": "00:03:07,980"
+			},
+			"offsets": {
+				"from": 185640,
+				"to": 187980
+			},
+			"text": " Hoy nos hemos dado cuenta que si el cliente no es el cliente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,980",
+				"to": "00:03:10,580"
+			},
+			"offsets": {
+				"from": 187980,
+				"to": 190580
+			},
+			"text": " el producto no es la producto, la transformación no es la"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,580",
+				"to": "00:03:11,400"
+			},
+			"offsets": {
+				"from": 190580,
+				"to": 191400
+			},
+			"text": " transformación."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:11,520",
+				"to": "00:03:13,060"
+			},
+			"offsets": {
+				"from": 191520,
+				"to": 193060
+			},
+			"text": " Entonces eso quiero mirar."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,320",
+				"to": "00:03:14,520"
+			},
+			"offsets": {
+				"from": 193320,
+				"to": 194520
+			},
+			"text": " Me tomó seis años entenderlo."
+		}
+	]
+}

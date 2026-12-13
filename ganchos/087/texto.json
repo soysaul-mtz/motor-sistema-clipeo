@@ -1,0 +1,37 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 1.0,
+  "texto": "¿Qué alimentos?"
+ },
+ {
+  "ini": 1.0,
+  "fin": 2.0,
+  "texto": "Sube en la testosterona y..."
+ },
+ {
+  "ini": 2.0,
+  "fin": 5.0,
+  "texto": "¿Cómo sabes que te iba a preguntar eso, Natalie?"
+ },
+ {
+  "ini": 5.0,
+  "fin": 7.0,
+  "texto": "¿Eres bruja o qué te pasa?"
+ },
+ {
+  "ini": 7.0,
+  "fin": 8.0,
+  "texto": "Sí soy."
+ },
+ {
+  "ini": 8.0,
+  "fin": 13.0,
+  "texto": "La verdad es que la maca, la maca es una raíz peruana."
+ },
+ {
+  "ini": 13.0,
+  "fin": 15.0,
+  "texto": "¿No has visto que dicen el afrodisimil..."
+ }
+]

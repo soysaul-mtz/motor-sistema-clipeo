@@ -1,0 +1,637 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,470"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2470
+			},
+			"text": " ¿Qué crees que están haciendo muchos padres o qué error"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,470",
+				"to": "00:00:03,540"
+			},
+			"offsets": {
+				"from": 2470,
+				"to": 3540
+			},
+			"text": " cometemos como papá?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,080",
+				"to": "00:00:07,380"
+			},
+			"offsets": {
+				"from": 4080,
+				"to": 7380
+			},
+			"text": " Que queremos el mejor futuro para nuestros hijos, porque"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,380",
+				"to": "00:00:09,120"
+			},
+			"offsets": {
+				"from": 7380,
+				"to": 9120
+			},
+			"text": " queremos lo mejor para nuestros hijos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,360",
+				"to": "00:00:14,220"
+			},
+			"offsets": {
+				"from": 12360,
+				"to": 14220
+			},
+			"text": " Desde mi punto de vida, Jorge, y creo que es algo que ha abarcado"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,220",
+				"to": "00:00:16,080"
+			},
+			"offsets": {
+				"from": 14220,
+				"to": 16080
+			},
+			"text": " toda la conferencia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,340",
+				"to": "00:00:18,160"
+			},
+			"offsets": {
+				"from": 17340,
+				"to": 18160
+			},
+			"text": " resolverles la vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,660",
+				"to": "00:00:21,340"
+			},
+			"offsets": {
+				"from": 19660,
+				"to": 21340
+			},
+			"text": " No dejarlos vivir la suya."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,800",
+				"to": "00:00:22,900"
+			},
+			"offsets": {
+				"from": 21800,
+				"to": 22900
+			},
+			"text": " No dejarlos cagarle."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,960",
+				"to": "00:00:26,500"
+			},
+			"offsets": {
+				"from": 23960,
+				"to": 26500
+			},
+			"text": " Es el mayor problema que está pasando hoy con los jóvenes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,840",
+				"to": "00:00:30,380"
+			},
+			"offsets": {
+				"from": 26840,
+				"to": 30380
+			},
+			"text": " Diego, pero tu propuesta, fíjate que yo lo que más quiero"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,380",
+				"to": "00:00:32,620"
+			},
+			"offsets": {
+				"from": 30380,
+				"to": 32620
+			},
+			"text": " es proteger a mis hijas del fracaso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,340",
+				"to": "00:00:34,400"
+			},
+			"offsets": {
+				"from": 33340,
+				"to": 34400
+			},
+			"text": " Y tú dices lo contrario."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,040",
+				"to": "00:00:36,980"
+			},
+			"offsets": {
+				"from": 35040,
+				"to": 36980
+			},
+			"text": " No, deja que fracasen. ¿Es correcto?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,140",
+				"to": "00:00:37,800"
+			},
+			"offsets": {
+				"from": 37140,
+				"to": 37800
+			},
+			"text": " Es correcto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,120",
+				"to": "00:00:38,460"
+			},
+			"offsets": {
+				"from": 38120,
+				"to": 38460
+			},
+			"text": " ¿Por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,560",
+				"to": "00:00:40,220"
+			},
+			"offsets": {
+				"from": 39560,
+				"to": 40220
+			},
+			"text": " Es muy simple."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,060",
+				"to": "00:00:44,700"
+			},
+			"offsets": {
+				"from": 42060,
+				"to": 44700
+			},
+			"text": " Cuando tú fracasabas, entiendo que tú tuviste muchos fracasos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,700",
+				"to": "00:00:45,740"
+			},
+			"offsets": {
+				"from": 44700,
+				"to": 45740
+			},
+			"text": " en tu vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,680",
+				"to": "00:00:47,580"
+			},
+			"offsets": {
+				"from": 46680,
+				"to": 47580
+			},
+			"text": " ¿Quién vino a rescatarte?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,040",
+				"to": "00:00:48,300"
+			},
+			"offsets": {
+				"from": 48040,
+				"to": 48300
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,700",
+				"to": "00:00:49,700"
+			},
+			"offsets": {
+				"from": 48700,
+				"to": 49700
+			},
+			"text": " ¿Alguien vino a rescatarte?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,280",
+				"to": "00:00:50,640"
+			},
+			"offsets": {
+				"from": 50280,
+				"to": 50640
+			},
+			"text": " No."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,880",
+				"to": "00:00:53,900"
+			},
+			"offsets": {
+				"from": 51880,
+				"to": 53900
+			},
+			"text": " ¿Por qué alguien tendría que venir a rescatar a tus hijas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,900",
+				"to": "00:00:54,540"
+			},
+			"offsets": {
+				"from": 53900,
+				"to": 54540
+			},
+			"text": " Jorge?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,040",
+				"to": "00:00:57,940"
+			},
+			"offsets": {
+				"from": 56040,
+				"to": 57940
+			},
+			"text": " Pues porque ahora tienen quien los rescate."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,580",
+				"to": "00:01:02,080"
+			},
+			"offsets": {
+				"from": 59580,
+				"to": 62080
+			},
+			"text": " ¿Y tú crees que si alguien te hubiera rescatado a ti en tu"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,080",
+				"to": "00:01:02,920"
+			},
+			"offsets": {
+				"from": 62080,
+				"to": 62920
+			},
+			"text": " momento,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,240",
+				"to": "00:01:05,680"
+			},
+			"offsets": {
+				"from": 64240,
+				"to": 65680
+			},
+			"text": " estarías donde estás hoy?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,960",
+				"to": "00:01:08,120"
+			},
+			"offsets": {
+				"from": 66960,
+				"to": 68120
+			},
+			"text": " No, no estaría aquí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,720",
+				"to": "00:01:09,160"
+			},
+			"offsets": {
+				"from": 68720,
+				"to": 69160
+			},
+			"text": " Exactamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,900",
+				"to": "00:01:10,320"
+			},
+			"offsets": {
+				"from": 69900,
+				"to": 70320
+			},
+			"text": " Porque estarías..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,320",
+				"to": "00:01:12,820"
+			},
+			"offsets": {
+				"from": 70320,
+				"to": 72820
+			},
+			"text": " Pero es que uno no quiere que sus hijas sufran porque..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,820",
+				"to": "00:01:16,500"
+			},
+			"offsets": {
+				"from": 74820,
+				"to": 76500
+			},
+			"text": " Tiene todo el sentido del mundo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,760",
+				"to": "00:01:17,140"
+			},
+			"offsets": {
+				"from": 76760,
+				"to": 77140
+			},
+			"text": " ¿Por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,300",
+				"to": "00:01:18,380"
+			},
+			"offsets": {
+				"from": 77300,
+				"to": 78380
+			},
+			"text": " Porque tú sufriste."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,560",
+				"to": "00:01:18,780"
+			},
+			"offsets": {
+				"from": 78560,
+				"to": 78780
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,920",
+				"to": "00:01:19,580"
+			},
+			"offsets": {
+				"from": 78920,
+				"to": 79580
+			},
+			"text": " Estoy de acuerdo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,580",
+				"to": "00:01:24,040"
+			},
+			"offsets": {
+				"from": 80580,
+				"to": 84040
+			},
+			"text": " Pero si tú quieres que tus hijas tengan éxito y, sobre todo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,040",
+				"to": "00:01:27,550"
+			},
+			"offsets": {
+				"from": 84040,
+				"to": 87550
+			},
+			"text": " estén en paz y con felicidad de que ellas pueden construir"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,550",
+				"to": "00:01:29,960"
+			},
+			"offsets": {
+				"from": 87550,
+				"to": 89960
+			},
+			"text": " cosas con sus propias manos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,260",
+				"to": "00:01:34,600"
+			},
+			"offsets": {
+				"from": 91260,
+				"to": 94600
+			},
+			"text": " la única manera de hacerlo es dejarlas cagadas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,220",
+				"to": "00:01:35,460"
+			},
+			"offsets": {
+				"from": 95220,
+				"to": 95460
+			},
+			"text": " ¿Sí?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,000",
+				"to": "00:01:37,820"
+			},
+			"offsets": {
+				"from": 96000,
+				"to": 97820
+			},
+			"text": " Y créeme, sé que no es fácil para ti."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,240",
+				"to": "00:01:41,760"
+			},
+			"offsets": {
+				"from": 98240,
+				"to": 101760
+			},
+			"text": " O sea, va a haber días donde tus hijas estén llorando en la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,760",
+				"to": "00:01:44,110"
+			},
+			"offsets": {
+				"from": 101760,
+				"to": 104110
+			},
+			"text": " cama y lo único que puedas hacer sea escuchar desde la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,110",
+				"to": "00:01:45,460"
+			},
+			"offsets": {
+				"from": 104110,
+				"to": 105460
+			},
+			"text": " puerta como le están haciendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,800",
+				"to": "00:01:49,700"
+			},
+			"offsets": {
+				"from": 105800,
+				"to": 109700
+			},
+			"text": " Lo que hacen muchos papás es entrar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,980",
+				"to": "00:01:50,420"
+			},
+			"offsets": {
+				"from": 109980,
+				"to": 110420
+			},
+			"text": " ¿Qué te pasó?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,660",
+				"to": "00:01:51,160"
+			},
+			"offsets": {
+				"from": 110660,
+				"to": 111160
+			},
+			"text": " ¿Qué puedo hacer?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,400",
+				"to": "00:01:52,040"
+			},
+			"offsets": {
+				"from": 111400,
+				"to": 112040
+			},
+			"text": " Etcétera, etcétera."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,420",
+				"to": "00:01:54,880"
+			},
+			"offsets": {
+				"from": 113420,
+				"to": 114880
+			},
+			"text": " No tienes que hacer eso, Jorge."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,840",
+				"to": "00:01:56,680"
+			},
+			"offsets": {
+				"from": 115840,
+				"to": 116680
+			},
+			"text": " De ninguna manera."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,480",
+				"to": "00:02:01,200"
+			},
+			"offsets": {
+				"from": 117480,
+				"to": 121200
+			},
+			"text": " Deja a tu hija sufrir sus propias batallas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,580",
+				"to": "00:02:02,900"
+			},
+			"offsets": {
+				"from": 121580,
+				"to": 122900
+			},
+			"text": " Es la única manera en que voy a crecer."
+		}
+	]
+}

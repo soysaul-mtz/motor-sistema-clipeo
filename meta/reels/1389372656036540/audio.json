@@ -1,0 +1,395 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,700"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1700
+			},
+			"text": " hoy pegar una entrevista en YouTube"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,700",
+				"to": "00:00:03,280"
+			},
+			"offsets": {
+				"from": 1700,
+				"to": 3280
+			},
+			"text": " de un millón de vistas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,280",
+				"to": "00:00:06,160"
+			},
+			"offsets": {
+				"from": 3280,
+				"to": 6160
+			},
+			"text": " ya es una locura, es dificilísimo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,160",
+				"to": "00:00:08,340"
+			},
+			"offsets": {
+				"from": 6160,
+				"to": 8340
+			},
+			"text": " es más complejo, hay más gente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,340",
+				"to": "00:00:09,480"
+			},
+			"offsets": {
+				"from": 8340,
+				"to": 9480
+			},
+			"text": " a ver, tú te vas a acordar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,480",
+				"to": "00:00:10,780"
+			},
+			"offsets": {
+				"from": 9480,
+				"to": 10780
+			},
+			"text": " acuérdate en pandemia"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,780",
+				"to": "00:00:14,060"
+			},
+			"offsets": {
+				"from": 10780,
+				"to": 14060
+			},
+			"text": " yo lo que hiciera, a ver, yo agarraba mi celular"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,060",
+				"to": "00:00:15,900"
+			},
+			"offsets": {
+				"from": 14060,
+				"to": 15900
+			},
+			"text": " y hacía un videíto y le editaba yo ahí mismo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,900",
+				"to": "00:00:17,480"
+			},
+			"offsets": {
+				"from": 15900,
+				"to": 17480
+			},
+			"text": " muy chafa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,480",
+				"to": "00:00:20,220"
+			},
+			"offsets": {
+				"from": 17480,
+				"to": 20220
+			},
+			"text": " malas tomas, no había micrófono sin audio"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,220",
+				"to": "00:00:21,860"
+			},
+			"offsets": {
+				"from": 20220,
+				"to": 21860
+			},
+			"text": " y cualquiera"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,860",
+				"to": "00:00:23,540"
+			},
+			"offsets": {
+				"from": 21860,
+				"to": 23540
+			},
+			"text": " llegaba a 300 mil, cualquiera"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,540",
+				"to": "00:00:24,560"
+			},
+			"offsets": {
+				"from": 23540,
+				"to": 24560
+			},
+			"text": " o sea, era el que subiera"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,560",
+				"to": "00:00:27,760"
+			},
+			"offsets": {
+				"from": 24560,
+				"to": 27760
+			},
+			"text": " en TikTok yo hablé una vez contigo y dijimos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,760",
+				"to": "00:00:30,080"
+			},
+			"offsets": {
+				"from": 27760,
+				"to": 30080
+			},
+			"text": " con que subas uno diario"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,080",
+				"to": "00:00:32,040"
+			},
+			"offsets": {
+				"from": 30080,
+				"to": 32040
+			},
+			"text": " más o menos bien hecho"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,040",
+				"to": "00:00:34,340"
+			},
+			"offsets": {
+				"from": 32040,
+				"to": 34340
+			},
+			"text": " vas a llegar al millón de seguidores, con eso"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,340",
+				"to": "00:00:35,760"
+			},
+			"offsets": {
+				"from": 34340,
+				"to": 35760
+			},
+			"text": " y era real"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,760",
+				"to": "00:00:38,560"
+			},
+			"offsets": {
+				"from": 35760,
+				"to": 38560
+			},
+			"text": " y lo hablamos, porque cuando llegue más gente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,560",
+				"to": "00:00:40,240"
+			},
+			"offsets": {
+				"from": 38560,
+				"to": 40240
+			},
+			"text": " va a haber más contenido y pues vas a competir"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,240",
+				"to": "00:00:42,320"
+			},
+			"offsets": {
+				"from": 40240,
+				"to": 42320
+			},
+			"text": " y ya pasó, ya estamos en esa etapa que hablábamos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,320",
+				"to": "00:00:44,520"
+			},
+			"offsets": {
+				"from": 42320,
+				"to": 44520
+			},
+			"text": " hace 5 años, yo me acuerdo que un video"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,520",
+				"to": "00:00:46,400"
+			},
+			"offsets": {
+				"from": 44520,
+				"to": 46400
+			},
+			"text": " te super pegó, que te lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,400",
+				"to": "00:00:47,440"
+			},
+			"offsets": {
+				"from": 46400,
+				"to": 47440
+			},
+			"text": " copió todo mundo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,440",
+				"to": "00:00:50,100"
+			},
+			"offsets": {
+				"from": 47440,
+				"to": 50100
+			},
+			"text": " yo lo vi, el de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,100",
+				"to": "00:00:52,060"
+			},
+			"offsets": {
+				"from": 50100,
+				"to": 52060
+			},
+			"text": " fiesta de 15 años"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,060",
+				"to": "00:00:54,100"
+			},
+			"offsets": {
+				"from": 52060,
+				"to": 54100
+			},
+			"text": " ¿recuerdas? ese fue mi primer video viral"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,100",
+				"to": "00:00:56,440"
+			},
+			"offsets": {
+				"from": 54100,
+				"to": 56440
+			},
+			"text": " estaba mal editado con un pinche"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,440",
+				"to": "00:00:58,740"
+			},
+			"offsets": {
+				"from": 56440,
+				"to": 58740
+			},
+			"text": " de este rojo, rosa, no sé qué color era"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,740",
+				"to": "00:00:59,600"
+			},
+			"offsets": {
+				"from": 58740,
+				"to": 59600
+			},
+			"text": " una cosa así"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,600",
+				"to": "00:01:01,520"
+			},
+			"offsets": {
+				"from": 59600,
+				"to": 61520
+			},
+			"text": " andabas como en una terraza"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,520",
+				"to": "00:01:03,120"
+			},
+			"offsets": {
+				"from": 61520,
+				"to": 63120
+			},
+			"text": " tenía mal sonido"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,120",
+				"to": "00:01:03,340"
+			},
+			"offsets": {
+				"from": 63120,
+				"to": 63340
+			},
+			"text": " ahora"
+		}
+	]
+}

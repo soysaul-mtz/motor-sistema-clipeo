@@ -1,0 +1,263 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,260"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2260
+			},
+			"text": " A ver, los que no sepan que es un Ponzi, un Ponzi es un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,260",
+				"to": "00:00:04,720"
+			},
+			"offsets": {
+				"from": 2260,
+				"to": 4720
+			},
+			"text": " esquema en el que yo invito a Jorge y le digo, te voy a dar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,720",
+				"to": "00:00:08,620"
+			},
+			"offsets": {
+				"from": 4720,
+				"to": 8620
+			},
+			"text": " 10% mensual, me das un millón de pesos, y si te lo doy, te"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,620",
+				"to": "00:00:11,450"
+			},
+			"offsets": {
+				"from": 8620,
+				"to": 11450
+			},
+			"text": " lo pago, pero te lo pago porque llegó otro que me dio otro"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,450",
+				"to": "00:00:14,450"
+			},
+			"offsets": {
+				"from": 11450,
+				"to": 14450
+			},
+			"text": " millón y con eso te voy pagando, entonces mientras entren"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,450",
+				"to": "00:00:17,290"
+			},
+			"offsets": {
+				"from": 14450,
+				"to": 17290
+			},
+			"text": " nuevos inversores con esa lana, yo le voy pagando a todos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,290",
+				"to": "00:00:18,200"
+			},
+			"offsets": {
+				"from": 17290,
+				"to": 18200
+			},
+			"text": " ¿me explico?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,840",
+				"to": "00:00:21,480"
+			},
+			"offsets": {
+				"from": 18840,
+				"to": 21480
+			},
+			"text": " Entonces en un esquema de Ponzi siempre tienen que estar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,480",
+				"to": "00:00:24,350"
+			},
+			"offsets": {
+				"from": 21480,
+				"to": 24350
+			},
+			"text": " entrando nuevos inversionistas, porque si no entran, hay"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,350",
+				"to": "00:00:27,270"
+			},
+			"offsets": {
+				"from": 24350,
+				"to": 27270
+			},
+			"text": " dos cosas que los truenan, si dejan entrar inversionistas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,270",
+				"to": "00:00:30,050"
+			},
+			"offsets": {
+				"from": 27270,
+				"to": 30050
+			},
+			"text": " pues ya no tengo lana con que repartir, o si mucha gente pide"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,050",
+				"to": "00:00:32,500"
+			},
+			"offsets": {
+				"from": 30050,
+				"to": 32500
+			},
+			"text": " su lana simultáneamente, pues ¿de dónde?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,020",
+				"to": "00:00:35,910"
+			},
+			"offsets": {
+				"from": 33020,
+				"to": 35910
+			},
+			"text": " Porque no invierten en nada, o sea, esa lana que tú me diste,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,910",
+				"to": "00:00:39,110"
+			},
+			"offsets": {
+				"from": 35910,
+				"to": 39110
+			},
+			"text": " no la invertí en nada, solo la utilizo para pagar, o sea,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,110",
+				"to": "00:00:42,310"
+			},
+			"offsets": {
+				"from": 39110,
+				"to": 42310
+			},
+			"text": " no se está creando nueva riqueza, solo se está utilizando"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,310",
+				"to": "00:00:44,200"
+			},
+			"offsets": {
+				"from": 42310,
+				"to": 44200
+			},
+			"text": " para pagar rendimientos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,340",
+				"to": "00:00:47,590"
+			},
+			"offsets": {
+				"from": 44340,
+				"to": 47590
+			},
+			"text": " Entonces, ¿por qué puede durar un año, dos años, cinco años?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,590",
+				"to": "00:00:50,600"
+			},
+			"offsets": {
+				"from": 47590,
+				"to": 50600
+			},
+			"text": " Pues porque mientras sigan entrando puede durar 20 años,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,600",
+				"to": "00:00:53,900"
+			},
+			"offsets": {
+				"from": 50600,
+				"to": 53900
+			},
+			"text": " pero con Bernie Madoff en el 2008 mucha gente pidió su lana,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,900",
+				"to": "00:00:56,490"
+			},
+			"offsets": {
+				"from": 53900,
+				"to": 56490
+			},
+			"text": " pues esa lana ya no existía, ya se había repartido, no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,490",
+				"to": "00:00:59,100"
+			},
+			"offsets": {
+				"from": 56490,
+				"to": 59100
+			},
+			"text": " había, entonces todo el mundo se dio cuenta."
+		}
+	]
+}

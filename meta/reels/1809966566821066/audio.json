@@ -1,0 +1,472 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,380"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2380
+			},
+			"text": " No tienes que convencer a nadie. Si les gusta, te lo van a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,380",
+				"to": "00:00:02,720"
+			},
+			"offsets": {
+				"from": 2380,
+				"to": 2720
+			},
+			"text": " comprar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,840",
+				"to": "00:00:04,990"
+			},
+			"offsets": {
+				"from": 2840,
+				"to": 4990
+			},
+			"text": " Por eso son estas cuatro palabras que es lucir, mostrar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,990",
+				"to": "00:00:06,040"
+			},
+			"offsets": {
+				"from": 4990,
+				"to": 6040
+			},
+			"text": " compartir y publicar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,280",
+				"to": "00:00:08,790"
+			},
+			"offsets": {
+				"from": 6280,
+				"to": 8790
+			},
+			"text": " La de lucir, obviamente yo siempre les digo, mira, se puede"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,790",
+				"to": "00:00:10,580"
+			},
+			"offsets": {
+				"from": 8790,
+				"to": 10580
+			},
+			"text": " ver muy bonito en tu muestrario,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,720",
+				"to": "00:00:12,720"
+			},
+			"offsets": {
+				"from": 10720,
+				"to": 12720
+			},
+			"text": " pero unos aretes te van a ver mucho más bonitos puestos y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,720",
+				"to": "00:00:14,700"
+			},
+			"offsets": {
+				"from": 12720,
+				"to": 14700
+			},
+			"text": " tú vas a ser el mejor aparador que una pieza pueda tener."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,820",
+				"to": "00:00:15,000"
+			},
+			"offsets": {
+				"from": 14820,
+				"to": 15000
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,180",
+				"to": "00:00:17,630"
+			},
+			"offsets": {
+				"from": 15180,
+				"to": 17630
+			},
+			"text": " O sea, van las doñas ahí o las señoras, van a alguna reunión,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,630",
+				"to": "00:00:18,920"
+			},
+			"offsets": {
+				"from": 17630,
+				"to": 18920
+			},
+			"text": " alguna reunión social."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,140",
+				"to": "00:00:21,640"
+			},
+			"offsets": {
+				"from": 19140,
+				"to": 21640
+			},
+			"text": " Pues yo les digo, siempre tienen que traer por lo menos de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,640",
+				"to": "00:00:23,240"
+			},
+			"offsets": {
+				"from": 21640,
+				"to": 23240
+			},
+			"text": " 7 a 15 piezas puestas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,320",
+				"to": "00:00:25,050"
+			},
+			"offsets": {
+				"from": 23320,
+				"to": 25050
+			},
+			"text": " Entonces se ponen varios collares, se ponen sus aretes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,050",
+				"to": "00:00:25,440"
+			},
+			"offsets": {
+				"from": 25050,
+				"to": 25440
+			},
+			"text": " pulseras."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,540",
+				"to": "00:00:26,100"
+			},
+			"offsets": {
+				"from": 25540,
+				"to": 26100
+			},
+			"text": " Ah, qué padre."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,100",
+				"to": "00:00:28,230"
+			},
+			"offsets": {
+				"from": 26100,
+				"to": 28230
+			},
+			"text": " Y ellas mismas de repente, puedes traer a lo mejor las mismas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,230",
+				"to": "00:00:29,340"
+			},
+			"offsets": {
+				"from": 28230,
+				"to": 29340
+			},
+			"text": " pulseras que traes puestas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,480",
+				"to": "00:00:30,560"
+			},
+			"offsets": {
+				"from": 29480,
+				"to": 30560
+			},
+			"text": " te las traes en tu muestrario."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,720",
+				"to": "00:00:32,680"
+			},
+			"offsets": {
+				"from": 30720,
+				"to": 32680
+			},
+			"text": " La persona con la que estás enfrente te dice, no, yo quiero"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,680",
+				"to": "00:00:33,340"
+			},
+			"offsets": {
+				"from": 32680,
+				"to": 33340
+			},
+			"text": " que traes puesto tú,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,460",
+				"to": "00:00:36,300"
+			},
+			"offsets": {
+				"from": 33460,
+				"to": 36300
+			},
+			"text": " porque se ve mucho mejor puesto que nada más en el muestrario,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,300",
+				"to": "00:00:36,680"
+			},
+			"offsets": {
+				"from": 36300,
+				"to": 36680
+			},
+			"text": " ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,760",
+				"to": "00:00:38,290"
+			},
+			"offsets": {
+				"from": 36760,
+				"to": 38290
+			},
+			"text": " Entonces, como les digo, no tienes que tener experiencia en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,290",
+				"to": "00:00:38,620"
+			},
+			"offsets": {
+				"from": 38290,
+				"to": 38620
+			},
+			"text": " mente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,700",
+				"to": "00:00:41,040"
+			},
+			"offsets": {
+				"from": 38700,
+				"to": 41040
+			},
+			"text": " El chiste es que salgas, que lo uses, que muestres."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,280",
+				"to": "00:00:43,040"
+			},
+			"offsets": {
+				"from": 41280,
+				"to": 43040
+			},
+			"text": " Lo único que tienes que hacer es sacar tu muestrario,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,180",
+				"to": "00:00:45,900"
+			},
+			"offsets": {
+				"from": 43180,
+				"to": 45900
+			},
+			"text": " que a veces ya ves que los mexicanos somos muy ingeniosos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,900",
+				"to": "00:00:47,080"
+			},
+			"offsets": {
+				"from": 45900,
+				"to": 47080
+			},
+			"text": " para muchas cosas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,240",
+				"to": "00:00:48,240"
+			},
+			"offsets": {
+				"from": 47240,
+				"to": 48240
+			},
+			"text": " pero también la pena, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,240",
+				"to": "00:00:50,280"
+			},
+			"offsets": {
+				"from": 48240,
+				"to": 50280
+			},
+			"text": " La pena es algo que siempre pega mucho."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,420",
+				"to": "00:00:52,150"
+			},
+			"offsets": {
+				"from": 50420,
+				"to": 52150
+			},
+			"text": " Pues, ¿qué van a pensar de mí si ven que han ido vendiendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,150",
+				"to": "00:00:52,840"
+			},
+			"offsets": {
+				"from": 52150,
+				"to": 52840
+			},
+			"text": " fierritos, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,920",
+				"to": "00:00:53,560"
+			},
+			"offsets": {
+				"from": 52920,
+				"to": 53560
+			},
+			"text": " Dependiendo contigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,560",
+				"to": "00:00:55,690"
+			},
+			"offsets": {
+				"from": 53560,
+				"to": 55690
+			},
+			"text": " Tenemos de todos los estratos sociales y mucha gente es que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,690",
+				"to": "00:00:57,400"
+			},
+			"offsets": {
+				"from": 55690,
+				"to": 57400
+			},
+			"text": " me da pena sacar y decir que cuesta tanto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,580",
+				"to": "00:00:59,560"
+			},
+			"offsets": {
+				"from": 57580,
+				"to": 59560
+			},
+			"text": " Te digo, lo único que tienes que hacer es saca tu muestrario,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,560",
+				"to": "00:01:00,360"
+			},
+			"offsets": {
+				"from": 59560,
+				"to": 60360
+			},
+			"text": " ponlo que lo vean."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,520",
+				"to": "00:01:01,820"
+			},
+			"offsets": {
+				"from": 60520,
+				"to": 61820
+			},
+			"text": " No tienes que convencer a nadie."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,980",
+				"to": "00:01:03,000"
+			},
+			"offsets": {
+				"from": 61980,
+				"to": 63000
+			},
+			"text": " Si les gusta, te lo van a comprar."
+		}
+	]
+}

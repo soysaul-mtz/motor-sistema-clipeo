@@ -1,0 +1,2496 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,980"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2980
+			},
+			"text": " Se dice que échale ganas y todo mundo nos puede ir bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,200",
+				"to": "00:00:06,600"
+			},
+			"offsets": {
+				"from": 3200,
+				"to": 6600
+			},
+			"text": " Sí, pero depende de cómo naces y como tú a veces lo comentas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,580",
+				"to": "00:00:10,120"
+			},
+			"offsets": {
+				"from": 7580,
+				"to": 10120
+			},
+			"text": " a veces naces en modo difícil en la vida o modo más fácil"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,120",
+				"to": "00:00:11,560"
+			},
+			"offsets": {
+				"from": 10120,
+				"to": 11560
+			},
+			"text": " y se influye en muchas circunstancias."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,720",
+				"to": "00:00:13,960"
+			},
+			"offsets": {
+				"from": 11720,
+				"to": 13960
+			},
+			"text": " Y una de esas es el tema mental."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,820",
+				"to": "00:00:17,140"
+			},
+			"offsets": {
+				"from": 14820,
+				"to": 17140
+			},
+			"text": " Yo crecí en una colonia humilde aquí en la Consti"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,140",
+				"to": "00:00:20,580"
+			},
+			"offsets": {
+				"from": 17140,
+				"to": 20580
+			},
+			"text": " y nunca me había dado cuenta que realmente fuera de que no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,580",
+				"to": "00:00:21,180"
+			},
+			"offsets": {
+				"from": 20580,
+				"to": 21180
+			},
+			"text": " tuvieras dinero"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,180",
+				"to": "00:00:23,440"
+			},
+			"offsets": {
+				"from": 21180,
+				"to": 23440
+			},
+			"text": " o acceso a ciertas escuelas, hay un tema mental"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,440",
+				"to": "00:00:27,260"
+			},
+			"offsets": {
+				"from": 23440,
+				"to": 27260
+			},
+			"text": " que creces con muchas limitantes que te transmiten tus papás,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,260",
+				"to": "00:00:29,830"
+			},
+			"offsets": {
+				"from": 27260,
+				"to": 29830
+			},
+			"text": " tus vecinos, no por mala onda porque es lo que ellos ven de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,830",
+				"to": "00:00:30,360"
+			},
+			"offsets": {
+				"from": 29830,
+				"to": 30360
+			},
+			"text": " la vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,960",
+				"to": "00:00:33,440"
+			},
+			"offsets": {
+				"from": 30960,
+				"to": 33440
+			},
+			"text": " Entonces el limitante te hace creer que todo es difícil"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,440",
+				"to": "00:00:36,040"
+			},
+			"offsets": {
+				"from": 33440,
+				"to": 36040
+			},
+			"text": " y yo siempre la he tenido, siempre he tenido un techo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,040",
+				"to": "00:00:38,240"
+			},
+			"offsets": {
+				"from": 36040,
+				"to": 38240
+			},
+			"text": " y ese techo se trasladaba de repente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,200",
+				"to": "00:00:41,380"
+			},
+			"offsets": {
+				"from": 39200,
+				"to": 41380
+			},
+			"text": " Cuando me empezó a ir bien, iba a una fiesta, no sé,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,520",
+				"to": "00:00:43,780"
+			},
+			"offsets": {
+				"from": 41520,
+				"to": 43780
+			},
+			"text": " que me invitaban y que había gente de lana y me sentía"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,780",
+				"to": "00:00:44,160"
+			},
+			"offsets": {
+				"from": 43780,
+				"to": 44160
+			},
+			"text": " menos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,580",
+				"to": "00:00:46,780"
+			},
+			"offsets": {
+				"from": 44580,
+				"to": 46780
+			},
+			"text": " me sentí incómodo y es tu cerebro"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,780",
+				"to": "00:00:50,220"
+			},
+			"offsets": {
+				"from": 46780,
+				"to": 50220
+			},
+			"text": " porque tú no comiviste con gente exitosa ni con gente de lana"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,220",
+				"to": "00:00:52,700"
+			},
+			"offsets": {
+				"from": 50220,
+				"to": 52700
+			},
+			"text": " entonces tiendes a sentirte posiblemente menos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,700",
+				"to": "00:00:56,540"
+			},
+			"offsets": {
+				"from": 53700,
+				"to": 56540
+			},
+			"text": " Y lo fui rompiendo, o sea, ¿qué me ha servido?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,260",
+				"to": "00:01:01,430"
+			},
+			"offsets": {
+				"from": 57260,
+				"to": 61430
+			},
+			"text": " Pues retarme, te voy a poner otra y me voy a abrir cosas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,430",
+				"to": "00:01:02,360"
+			},
+			"offsets": {
+				"from": 61430,
+				"to": 62360
+			},
+			"text": " que a veces no lo he hecho"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,360",
+				"to": "00:01:05,720"
+			},
+			"offsets": {
+				"from": 62360,
+				"to": 65720
+			},
+			"text": " por no ponerte más vulnerable, pero te voy a comentar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,780",
+				"to": "00:01:08,280"
+			},
+			"offsets": {
+				"from": 65780,
+				"to": 68280
+			},
+			"text": " cuando me metí al IPADEC, la escuela de negocios de la UP,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,500",
+				"to": "00:01:09,740"
+			},
+			"offsets": {
+				"from": 68500,
+				"to": 69740
+			},
+			"text": " que es una escuela muy importante,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,460",
+				"to": "00:01:13,170"
+			},
+			"offsets": {
+				"from": 70460,
+				"to": 73170
+			},
+			"text": " yo recuerdo que cuando entraba traía miedo, eso fue hace 10"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,170",
+				"to": "00:01:13,360"
+			},
+			"offsets": {
+				"from": 73170,
+				"to": 73360
+			},
+			"text": " años,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,160",
+				"to": "00:01:14,880"
+			},
+			"offsets": {
+				"from": 74160,
+				"to": 74880
+			},
+			"text": " ya me iba bien,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,320",
+				"to": "00:01:18,160"
+			},
+			"offsets": {
+				"from": 76320,
+				"to": 78160
+			},
+			"text": " pero yo sabía que no venía de una familia de lana y nada"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,160",
+				"to": "00:01:20,810"
+			},
+			"offsets": {
+				"from": 78160,
+				"to": 80810
+			},
+			"text": " y decía, pues ahí van a ir puros hijos de tal familia y tal"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,810",
+				"to": "00:01:21,320"
+			},
+			"offsets": {
+				"from": 80810,
+				"to": 81320
+			},
+			"text": " familia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,320",
+				"to": "00:01:22,920"
+			},
+			"offsets": {
+				"from": 81320,
+				"to": 82920
+			},
+			"text": " y yo me sentía menos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,920",
+				"to": "00:01:24,420"
+			},
+			"offsets": {
+				"from": 82920,
+				"to": 84420
+			},
+			"text": " y llegué"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,420",
+				"to": "00:01:29,390"
+			},
+			"offsets": {
+				"from": 84420,
+				"to": 89390
+			},
+			"text": " y eso me sirvió mucho, el retarte, o sea, pude no haberme"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,390",
+				"to": "00:01:29,780"
+			},
+			"offsets": {
+				"from": 89390,
+				"to": 89780
+			},
+			"text": " metido"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,780",
+				"to": "00:01:34,220"
+			},
+			"offsets": {
+				"from": 89780,
+				"to": 94220
+			},
+			"text": " y el retarme ahí me di cuenta y los vi, dije,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,400",
+				"to": "00:01:37,260"
+			},
+			"offsets": {
+				"from": 95400,
+				"to": 97260
+			},
+			"text": " yo soy más capaz que muchísimos de aquí, o sea,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,920",
+				"to": "00:01:39,700"
+			},
+			"offsets": {
+				"from": 97920,
+				"to": 99700
+			},
+			"text": " eso me rompió una barrera de sentirme menos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,700",
+				"to": "00:01:41,620"
+			},
+			"offsets": {
+				"from": 99700,
+				"to": 101620
+			},
+			"text": " y creer que esa gente tenía otras capacidades."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,420",
+				"to": "00:01:44,460"
+			},
+			"offsets": {
+				"from": 102420,
+				"to": 104460
+			},
+			"text": " Muy cañón, y al revés, conocí también,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,960",
+				"to": "00:01:48,070"
+			},
+			"offsets": {
+				"from": 104960,
+				"to": 108070
+			},
+			"text": " yo antes sí tenía mucho la contra de la gente que ya había"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,070",
+				"to": "00:01:48,600"
+			},
+			"offsets": {
+				"from": 108070,
+				"to": 108600
+			},
+			"text": " le dado lana,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,720",
+				"to": "00:01:48,900"
+			},
+			"offsets": {
+				"from": 108720,
+				"to": 108900
+			},
+			"text": " ¿sabes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,960",
+				"to": "00:01:49,980"
+			},
+			"offsets": {
+				"from": 108960,
+				"to": 109980
+			},
+			"text": " Los hacía así como menos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,680",
+				"to": "00:01:51,980"
+			},
+			"offsets": {
+				"from": 110680,
+				"to": 111980
+			},
+			"text": " soy más del que lo hizo desde cero,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,400",
+				"to": "00:01:53,060"
+			},
+			"offsets": {
+				"from": 112400,
+				"to": 113060
+			},
+			"text": " pues me di cuenta que no,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,120",
+				"to": "00:01:55,260"
+			},
+			"offsets": {
+				"from": 113120,
+				"to": 115260
+			},
+			"text": " que hay gente muy buena, muy educada de lana,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,440",
+				"to": "00:01:56,600"
+			},
+			"offsets": {
+				"from": 115440,
+				"to": 116600
+			},
+			"text": " ahí lo aprendí en el IPADEC,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,600",
+				"to": "00:01:57,980"
+			},
+			"offsets": {
+				"from": 116600,
+				"to": 117980
+			},
+			"text": " que ayuda mucho a la gente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,100",
+				"to": "00:01:59,960"
+			},
+			"offsets": {
+				"from": 118100,
+				"to": 119960
+			},
+			"text": " estaba la hija de Marisa, que es buena amiga Inés,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,680",
+				"to": "00:02:02,200"
+			},
+			"offsets": {
+				"from": 120680,
+				"to": 122200
+			},
+			"text": " y vi que era toda madre, le iba bien,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,280",
+				"to": "00:02:03,120"
+			},
+			"offsets": {
+				"from": 122280,
+				"to": 123120
+			},
+			"text": " y trabajador, y dije, no,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,160",
+				"to": "00:02:05,780"
+			},
+			"offsets": {
+				"from": 123160,
+				"to": 125780
+			},
+			"text": " hay gente que igual ya nacieron un poco mejor,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,780",
+				"to": "00:02:07,780"
+			},
+			"offsets": {
+				"from": 125780,
+				"to": 127780
+			},
+			"text": " con más posibilidades económicas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,860",
+				"to": "00:02:10,220"
+			},
+			"offsets": {
+				"from": 128860,
+				"to": 130220
+			},
+			"text": " y que son buenos y que ayudan y que crecen,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,320",
+				"to": "00:02:12,440"
+			},
+			"offsets": {
+				"from": 130320,
+				"to": 132440
+			},
+			"text": " entonces me fui cambiando y rompí esa barrera,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,020",
+				"to": "00:02:14,820"
+			},
+			"offsets": {
+				"from": 133020,
+				"to": 134820
+			},
+			"text": " y ahí conocí a un amigo que se llama Juan Pablo Mejía,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,280",
+				"to": "00:02:16,580"
+			},
+			"offsets": {
+				"from": 135280,
+				"to": 136580
+			},
+			"text": " que es de los socios de Cien Ladrillos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,660",
+				"to": "00:02:17,260"
+			},
+			"offsets": {
+				"from": 136660,
+				"to": 137260
+			},
+			"text": " de Yo te presto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,320",
+				"to": "00:02:18,280"
+			},
+			"offsets": {
+				"from": 137320,
+				"to": 138280
+			},
+			"text": " empresas muy reconocidas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,200",
+				"to": "00:02:19,680"
+			},
+			"offsets": {
+				"from": 139200,
+				"to": 139680
+			},
+			"text": " y esta es otra,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,780",
+				"to": "00:02:21,500"
+			},
+			"offsets": {
+				"from": 139780,
+				"to": 141500
+			},
+			"text": " yo ya hacía placitas, fíjate, chiquitas ahí,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,680",
+				"to": "00:02:24,920"
+			},
+			"offsets": {
+				"from": 141680,
+				"to": 144920
+			},
+			"text": " y él en una comida me dijo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,820",
+				"to": "00:02:27,380"
+			},
+			"offsets": {
+				"from": 145820,
+				"to": 147380
+			},
+			"text": " ¿por qué tienes tantos años haciendo placitas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,900",
+				"to": "00:02:29,480"
+			},
+			"offsets": {
+				"from": 147900,
+				"to": 149480
+			},
+			"text": " Yo veo que tú tienes mucha capacidad,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,600",
+				"to": "00:02:32,600"
+			},
+			"offsets": {
+				"from": 150600,
+				"to": 152600
+			},
+			"text": " ¿por qué no has hecho edificios?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,600",
+				"to": "00:02:33,280"
+			},
+			"offsets": {
+				"from": 152600,
+				"to": 153280
+			},
+			"text": " ¿por qué no empiezas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,580",
+				"to": "00:02:36,860"
+			},
+			"offsets": {
+				"from": 154580,
+				"to": 156860
+			},
+			"text": " Y él me cambió mi vida y mi visión,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,980",
+				"to": "00:02:38,600"
+			},
+			"offsets": {
+				"from": 156980,
+				"to": 158600
+			},
+			"text": " o sea, él en ese punto en específico,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,660",
+				"to": "00:02:40,480"
+			},
+			"offsets": {
+				"from": 159660,
+				"to": 160480
+			},
+			"text": " me rompió una barrera,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,920",
+				"to": "00:02:41,400"
+			},
+			"offsets": {
+				"from": 160920,
+				"to": 161400
+			},
+			"text": " él lo sabe,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,200",
+				"to": "00:02:43,740"
+			},
+			"offsets": {
+				"from": 162200,
+				"to": 163740
+			},
+			"text": " hasta en mi libro lo escribí,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,440",
+				"to": "00:02:46,040"
+			},
+			"offsets": {
+				"from": 164440,
+				"to": 166040
+			},
+			"text": " pero él me rompió una barrera,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,120",
+				"to": "00:02:46,480"
+			},
+			"offsets": {
+				"from": 166120,
+				"to": 166480
+			},
+			"text": " ¿pero por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,540",
+				"to": "00:02:48,240"
+			},
+			"offsets": {
+				"from": 166540,
+				"to": 168240
+			},
+			"text": " Porque también yo siento que tomé el reto"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:48,240",
+				"to": "00:02:49,660"
+			},
+			"offsets": {
+				"from": 168240,
+				"to": 169660
+			},
+			"text": " de meterme en esa escuela que me daba miedo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,320",
+				"to": "00:02:51,220"
+			},
+			"offsets": {
+				"from": 170320,
+				"to": 171220
+			},
+			"text": " ahí conocí a Juan Pablo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:51,320",
+				"to": "00:02:52,800"
+			},
+			"offsets": {
+				"from": 171320,
+				"to": 172800
+			},
+			"text": " gente que igual no estaba en mi círculo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,940",
+				"to": "00:02:53,180"
+			},
+			"offsets": {
+				"from": 172940,
+				"to": 173180
+			},
+			"text": " ¿sí sabes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,860",
+				"to": "00:02:56,400"
+			},
+			"offsets": {
+				"from": 174860,
+				"to": 176400
+			},
+			"text": " Y él, gente buena,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:56,500",
+				"to": "00:02:57,780"
+			},
+			"offsets": {
+				"from": 176500,
+				"to": 177780
+			},
+			"text": " pues me ayudó a romper otra barrera,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,460",
+				"to": "00:02:59,220"
+			},
+			"offsets": {
+				"from": 178460,
+				"to": 179220
+			},
+			"text": " entonces a mí me ha servido"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,220",
+				"to": "00:03:01,100"
+			},
+			"offsets": {
+				"from": 179220,
+				"to": 181100
+			},
+			"text": " cambiarme de círculos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,100",
+				"to": "00:03:03,300"
+			},
+			"offsets": {
+				"from": 181100,
+				"to": 183300
+			},
+			"text": " o sea, obviamente tenés a tus amigos de la infancia y todo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:03,400",
+				"to": "00:03:03,960"
+			},
+			"offsets": {
+				"from": 183400,
+				"to": 183960
+			},
+			"text": " pero rétate,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:04,840",
+				"to": "00:03:06,020"
+			},
+			"offsets": {
+				"from": 184840,
+				"to": 186020
+			},
+			"text": " o sea, lo que siempre te dicen,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,120",
+				"to": "00:03:06,640"
+			},
+			"offsets": {
+				"from": 186120,
+				"to": 186640
+			},
+			"text": " pues es que es real,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,720",
+				"to": "00:03:07,280"
+			},
+			"offsets": {
+				"from": 186720,
+				"to": 187280
+			},
+			"text": " aquí yo lo aprendí,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,380",
+				"to": "00:03:08,940"
+			},
+			"offsets": {
+				"from": 187380,
+				"to": 188940
+			},
+			"text": " que nos hacen más inteligentes en la mesa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:09,000",
+				"to": "00:03:10,800"
+			},
+			"offsets": {
+				"from": 189000,
+				"to": 190800
+			},
+			"text": " que realmente te retes"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,800",
+				"to": "00:03:12,000"
+			},
+			"offsets": {
+				"from": 190800,
+				"to": 192000
+			},
+			"text": " y veas gente más capaz que tú,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,080",
+				"to": "00:03:13,740"
+			},
+			"offsets": {
+				"from": 192080,
+				"to": 193740
+			},
+			"text": " que agarres tu ego y lo domines,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:14,300",
+				"to": "00:03:15,860"
+			},
+			"offsets": {
+				"from": 194300,
+				"to": 195860
+			},
+			"text": " y aunque sabes que son más fregones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:15,960",
+				"to": "00:03:16,600"
+			},
+			"offsets": {
+				"from": 195960,
+				"to": 196600
+			},
+			"text": " pues qué bueno,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,700",
+				"to": "00:03:17,420"
+			},
+			"offsets": {
+				"from": 196700,
+				"to": 197420
+			},
+			"text": " y aprende de ellos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:18,040",
+				"to": "00:03:19,000"
+			},
+			"offsets": {
+				"from": 198040,
+				"to": 199000
+			},
+			"text": " y esa gente si es buena,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:19,060",
+				"to": "00:03:20,060"
+			},
+			"offsets": {
+				"from": 199060,
+				"to": 200060
+			},
+			"text": " te va a ayudar a ser mejor,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:20,160",
+				"to": "00:03:21,600"
+			},
+			"offsets": {
+				"from": 200160,
+				"to": 201600
+			},
+			"text": " y a mí Juan Pablo me ayudó a crecer,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:22,360",
+				"to": "00:03:23,120"
+			},
+			"offsets": {
+				"from": 202360,
+				"to": 203120
+			},
+			"text": " y a librarme,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:23,500",
+				"to": "00:03:24,500"
+			},
+			"offsets": {
+				"from": 203500,
+				"to": 204500
+			},
+			"text": " y eso es lo que he estado haciendo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:25,400",
+				"to": "00:03:26,240"
+			},
+			"offsets": {
+				"from": 205400,
+				"to": 206240
+			},
+			"text": " en los hoteles,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:26,580",
+				"to": "00:03:28,420"
+			},
+			"offsets": {
+				"from": 206580,
+				"to": 208420
+			},
+			"text": " oye, pues busqué al que era el presidente de la asesor"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:28,420",
+				"to": "00:03:28,840"
+			},
+			"offsets": {
+				"from": 208420,
+				"to": 208840
+			},
+			"text": " hotelera,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:29,840",
+				"to": "00:03:30,620"
+			},
+			"offsets": {
+				"from": 209840,
+				"to": 210620
+			},
+			"text": " Juan Carlos Mondragón,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:30,660",
+				"to": "00:03:31,320"
+			},
+			"offsets": {
+				"from": 210660,
+				"to": 211320
+			},
+			"text": " que ya estuvo en tu podcast,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:31,460",
+				"to": "00:03:32,100"
+			},
+			"offsets": {
+				"from": 211460,
+				"to": 212100
+			},
+			"text": " vean a su capítulo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:32,520",
+				"to": "00:03:33,360"
+			},
+			"offsets": {
+				"from": 212520,
+				"to": 213360
+			},
+			"text": " es un tipazo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:34,040",
+				"to": "00:03:35,600"
+			},
+			"offsets": {
+				"from": 214040,
+				"to": 215600
+			},
+			"text": " pues tiene toda su vida en la hotelería,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:35,680",
+				"to": "00:03:36,480"
+			},
+			"offsets": {
+				"from": 215680,
+				"to": 216480
+			},
+			"text": " quiero aprender de él,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:37,160",
+				"to": "00:03:38,460"
+			},
+			"offsets": {
+				"from": 217160,
+				"to": 218460
+			},
+			"text": " es un tema también de humildad,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:38,660",
+				"to": "00:03:39,920"
+			},
+			"offsets": {
+				"from": 218660,
+				"to": 219920
+			},
+			"text": " que tú lo has hablado mucho en tus podcasts,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:40,000",
+				"to": "00:03:40,940"
+			},
+			"offsets": {
+				"from": 220000,
+				"to": 220940
+			},
+			"text": " un tema de humildad de,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:42,260",
+				"to": "00:03:42,900"
+			},
+			"offsets": {
+				"from": 222260,
+				"to": 222900
+			},
+			"text": " no sé todo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,080",
+				"to": "00:03:44,040"
+			},
+			"offsets": {
+				"from": 223080,
+				"to": 224040
+			},
+			"text": " y me falta demasiado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:44,140",
+				"to": "00:03:44,980"
+			},
+			"offsets": {
+				"from": 224140,
+				"to": 224980
+			},
+			"text": " pues busca a los mejores,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:45,080",
+				"to": "00:03:45,780"
+			},
+			"offsets": {
+				"from": 225080,
+				"to": 225780
+			},
+			"text": " y aprende de ellos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:45,860",
+				"to": "00:03:48,680"
+			},
+			"offsets": {
+				"from": 225860,
+				"to": 228680
+			},
+			"text": " y esa gente me ha roto mis barreras,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:49,940",
+				"to": "00:03:51,120"
+			},
+			"offsets": {
+				"from": 229940,
+				"to": 231120
+			},
+			"text": " viajar me ha roto mis barreras,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:51,220",
+				"to": "00:03:52,720"
+			},
+			"offsets": {
+				"from": 231220,
+				"to": 232720
+			},
+			"text": " porque cuando voy y voy a Nueva York,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:53,280",
+				"to": "00:03:53,440"
+			},
+			"offsets": {
+				"from": 233280,
+				"to": 233440
+			},
+			"text": " dices,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:53,540",
+				"to": "00:03:54,480"
+			},
+			"offsets": {
+				"from": 233540,
+				"to": 234480
+			},
+			"text": " lo que yo estoy haciendo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:55,000",
+				"to": "00:03:56,320"
+			},
+			"offsets": {
+				"from": 235000,
+				"to": 236320
+			},
+			"text": " aunque es el más grande de Guadalajara,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:56,360",
+				"to": "00:03:57,380"
+			},
+			"offsets": {
+				"from": 236360,
+				"to": 237380
+			},
+			"text": " sigue siendo microscópico,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:57,440",
+				"to": "00:03:58,440"
+			},
+			"offsets": {
+				"from": 237440,
+				"to": 238440
+			},
+			"text": " cuando ves empresarios de allá,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:58,540",
+				"to": "00:03:59,320"
+			},
+			"offsets": {
+				"from": 238540,
+				"to": 239320
+			},
+			"text": " y lo que están construyendo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:59,740",
+				"to": "00:04:00,560"
+			},
+			"offsets": {
+				"from": 239740,
+				"to": 240560
+			},
+			"text": " y te reubica,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:01,220",
+				"to": "00:04:01,780"
+			},
+			"offsets": {
+				"from": 241220,
+				"to": 241780
+			},
+			"text": " no eres nadie,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:01,920",
+				"to": "00:04:02,620"
+			},
+			"offsets": {
+				"from": 241920,
+				"to": 242620
+			},
+			"text": " tienes mucho por crecer,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:02,720",
+				"to": "00:04:03,400"
+			},
+			"offsets": {
+				"from": 242720,
+				"to": 243400
+			},
+			"text": " sigue aprendiendo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:03,920",
+				"to": "00:04:04,740"
+			},
+			"offsets": {
+				"from": 243920,
+				"to": 244740
+			},
+			"text": " y te rompe barreras,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:04,860",
+				"to": "00:04:06,420"
+			},
+			"offsets": {
+				"from": 244860,
+				"to": 246420
+			},
+			"text": " todavía hay mucho por crecer,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:06,500",
+				"to": "00:04:07,360"
+			},
+			"offsets": {
+				"from": 246500,
+				"to": 247360
+			},
+			"text": " si llegas a un buen hotel,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:08,120",
+				"to": "00:04:09,120"
+			},
+			"offsets": {
+				"from": 248120,
+				"to": 249120
+			},
+			"text": " yo cuando llego a buenos hoteles,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:10,800",
+				"to": "00:04:11,620"
+			},
+			"offsets": {
+				"from": 250800,
+				"to": 251620
+			},
+			"text": " quiero que entiendan que,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:11,860",
+				"to": "00:04:12,620"
+			},
+			"offsets": {
+				"from": 251860,
+				"to": 252620
+			},
+			"text": " porque eso nadie lo dice,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:12,900",
+				"to": "00:04:13,980"
+			},
+			"offsets": {
+				"from": 252900,
+				"to": 253980
+			},
+			"text": " yo aunque ya tenía lana,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:14,040",
+				"to": "00:04:14,940"
+			},
+			"offsets": {
+				"from": 254040,
+				"to": 254940
+			},
+			"text": " me sentía incómodo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:15,080",
+				"to": "00:04:15,840"
+			},
+			"offsets": {
+				"from": 255080,
+				"to": 255840
+			},
+			"text": " me sentía menos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:16,860",
+				"to": "00:04:17,600"
+			},
+			"offsets": {
+				"from": 256860,
+				"to": 257600
+			},
+			"text": " hasta de esas veces,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:17,740",
+				"to": "00:04:18,260"
+			},
+			"offsets": {
+				"from": 257740,
+				"to": 258260
+			},
+			"text": " que entras,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:18,400",
+				"to": "00:04:19,660"
+			},
+			"offsets": {
+				"from": 258400,
+				"to": 259660
+			},
+			"text": " o sales de una tienda de lujo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:19,740",
+				"to": "00:04:20,820"
+			},
+			"offsets": {
+				"from": 259740,
+				"to": 260820
+			},
+			"text": " y como que te das hasta miedo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:20,900",
+				"to": "00:04:22,560"
+			},
+			"offsets": {
+				"from": 260900,
+				"to": 262560
+			},
+			"text": " de que te vayan a decir algo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:22,700",
+				"to": "00:04:23,320"
+			},
+			"offsets": {
+				"from": 262700,
+				"to": 263320
+			},
+			"text": " si me ha pasado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:23,540",
+				"to": "00:04:23,940"
+			},
+			"offsets": {
+				"from": 263540,
+				"to": 263940
+			},
+			"text": " si claro,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:25,040",
+				"to": "00:04:25,540"
+			},
+			"offsets": {
+				"from": 265040,
+				"to": 265540
+			},
+			"text": " la mente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:25,680",
+				"to": "00:04:26,120"
+			},
+			"offsets": {
+				"from": 265680,
+				"to": 266120
+			},
+			"text": " y lo sientes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:26,240",
+				"to": "00:04:27,320"
+			},
+			"offsets": {
+				"from": 266240,
+				"to": 267320
+			},
+			"text": " porque tú nunca viviste en eso,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:27,600",
+				"to": "00:04:28,180"
+			},
+			"offsets": {
+				"from": 267600,
+				"to": 268180
+			},
+			"text": " yo me acuerdo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:28,560",
+				"to": "00:04:28,840"
+			},
+			"offsets": {
+				"from": 268560,
+				"to": 268840
+			},
+			"text": " BMW,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:29,140",
+				"to": "00:04:29,940"
+			},
+			"offsets": {
+				"from": 269140,
+				"to": 269940
+			},
+			"text": " yo no conocí un BMW,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:30,460",
+				"to": "00:04:31,400"
+			},
+			"offsets": {
+				"from": 270460,
+				"to": 271400
+			},
+			"text": " yo vi a un chavo que tenía uno,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:31,460",
+				"to": "00:04:32,540"
+			},
+			"offsets": {
+				"from": 271460,
+				"to": 272540
+			},
+			"text": " y lo veía así como raro,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:33,680",
+				"to": "00:04:34,460"
+			},
+			"offsets": {
+				"from": 273680,
+				"to": 274460
+			},
+			"text": " digo reuniones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:34,740",
+				"to": "00:04:35,120"
+			},
+			"offsets": {
+				"from": 274740,
+				"to": 275120
+			},
+			"text": " hoteles,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:35,340",
+				"to": "00:04:35,920"
+			},
+			"offsets": {
+				"from": 275340,
+				"to": 275920
+			},
+			"text": " tiendas de lujo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:35,980",
+				"to": "00:04:37,700"
+			},
+			"offsets": {
+				"from": 275980,
+				"to": 277700
+			},
+			"text": " y siempre estaba ese ratoncito,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:37,780",
+				"to": "00:04:38,600"
+			},
+			"offsets": {
+				"from": 277780,
+				"to": 278600
+			},
+			"text": " que te iba a sentir menos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:39,000",
+				"to": "00:04:39,640"
+			},
+			"offsets": {
+				"from": 279000,
+				"to": 279640
+			},
+			"text": " y como lo rompes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:39,740",
+				"to": "00:04:40,880"
+			},
+			"offsets": {
+				"from": 279740,
+				"to": 280880
+			},
+			"text": " pues yendo a esos lugares,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:41,060",
+				"to": "00:04:41,540"
+			},
+			"offsets": {
+				"from": 281060,
+				"to": 281540
+			},
+			"text": " conviviendo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:41,800",
+				"to": "00:04:42,320"
+			},
+			"offsets": {
+				"from": 281800,
+				"to": 282320
+			},
+			"text": " retándote,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:42,400",
+				"to": "00:04:42,920"
+			},
+			"offsets": {
+				"from": 282400,
+				"to": 282920
+			},
+			"text": " retándote,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:43,620",
+				"to": "00:04:44,340"
+			},
+			"offsets": {
+				"from": 283620,
+				"to": 284340
+			},
+			"text": " y no es que me importa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:44,460",
+				"to": "00:04:44,600"
+			},
+			"offsets": {
+				"from": 284460,
+				"to": 284600
+			},
+			"text": " a mí no,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:44,720",
+				"to": "00:04:45,020"
+			},
+			"offsets": {
+				"from": 284720,
+				"to": 285020
+			},
+			"text": " la verdad,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:45,080",
+				"to": "00:04:46,000"
+			},
+			"offsets": {
+				"from": 285080,
+				"to": 286000
+			},
+			"text": " cada vez los lujos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:46,100",
+				"to": "00:04:46,940"
+			},
+			"offsets": {
+				"from": 286100,
+				"to": 286940
+			},
+			"text": " yo el reloj que tengo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:46,980",
+				"to": "00:04:47,760"
+			},
+			"offsets": {
+				"from": 286980,
+				"to": 287760
+			},
+			"text": " es porque me lo regalaron,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:48,000",
+				"to": "00:04:49,060"
+			},
+			"offsets": {
+				"from": 288000,
+				"to": 289060
+			},
+			"text": " cada vez me importan menos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:49,960",
+				"to": "00:04:50,900"
+			},
+			"offsets": {
+				"from": 289960,
+				"to": 290900
+			},
+			"text": " pero pues mínimo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:51,100",
+				"to": "00:04:52,000"
+			},
+			"offsets": {
+				"from": 291100,
+				"to": 292000
+			},
+			"text": " hay que romper el miedo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:52,100",
+				"to": "00:04:52,700"
+			},
+			"offsets": {
+				"from": 292100,
+				"to": 292700
+			},
+			"text": " de que no esa gente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:52,780",
+				"to": "00:04:53,300"
+			},
+			"offsets": {
+				"from": 292780,
+				"to": 293300
+			},
+			"text": " que tiene lana,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:53,380",
+				"to": "00:04:53,720"
+			},
+			"offsets": {
+				"from": 293380,
+				"to": 293720
+			},
+			"text": " o esa gente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:53,800",
+				"to": "00:04:54,700"
+			},
+			"offsets": {
+				"from": 293800,
+				"to": 294700
+			},
+			"text": " que nació en familias de lana,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:54,760",
+				"to": "00:04:55,520"
+			},
+			"offsets": {
+				"from": 294760,
+				"to": 295520
+			},
+			"text": " son mejores que tú,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:55,840",
+				"to": "00:04:56,760"
+			},
+			"offsets": {
+				"from": 295840,
+				"to": 296760
+			},
+			"text": " y te lo digo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:56,860",
+				"to": "00:04:56,960"
+			},
+			"offsets": {
+				"from": 296860,
+				"to": 296960
+			},
+			"text": " no,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:57,020",
+				"to": "00:04:57,520"
+			},
+			"offsets": {
+				"from": 297020,
+				"to": 297520
+			},
+			"text": " no es cierto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:58,520",
+				"to": "00:04:59,280"
+			},
+			"offsets": {
+				"from": 298520,
+				"to": 299280
+			},
+			"text": " pero si no lo vives,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:59,340",
+				"to": "00:04:59,880"
+			},
+			"offsets": {
+				"from": 299340,
+				"to": 299880
+			},
+			"text": " no lo vas a aprender,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:00,040",
+				"to": "00:05:00,160"
+			},
+			"offsets": {
+				"from": 300040,
+				"to": 300160
+			},
+			"text": " entonces,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:00,280",
+				"to": "00:05:01,920"
+			},
+			"offsets": {
+				"from": 300280,
+				"to": 301920
+			},
+			"text": " eso creo que es lo que más me ha ayudado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:02,960",
+				"to": "00:05:04,040"
+			},
+			"offsets": {
+				"from": 302960,
+				"to": 304040
+			},
+			"text": " pues a desenvolverme y crecer,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:04,080",
+				"to": "00:05:05,160"
+			},
+			"offsets": {
+				"from": 304080,
+				"to": 305160
+			},
+			"text": " a no tener miedo a crecer,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:05,240",
+				"to": "00:05:06,020"
+			},
+			"offsets": {
+				"from": 305240,
+				"to": 306020
+			},
+			"text": " a llegar a otras ligas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:06,680",
+				"to": "00:05:07,120"
+			},
+			"offsets": {
+				"from": 306680,
+				"to": 307120
+			},
+			"text": " yo puedo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:07,320",
+				"to": "00:05:08,020"
+			},
+			"offsets": {
+				"from": 307320,
+				"to": 308020
+			},
+			"text": " he visto esa gente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:08,180",
+				"to": "00:05:08,820"
+			},
+			"offsets": {
+				"from": 308180,
+				"to": 308820
+			},
+			"text": " he convido con esa gente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:08,920",
+				"to": "00:05:09,520"
+			},
+			"offsets": {
+				"from": 308920,
+				"to": 309520
+			},
+			"text": " y yo sé que puedo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:09,580",
+				"to": "00:05:09,880"
+			},
+			"offsets": {
+				"from": 309580,
+				"to": 309880
+			},
+			"text": " si sabes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:10,420",
+				"to": "00:05:11,320"
+			},
+			"offsets": {
+				"from": 310420,
+				"to": 311320
+			},
+			"text": " y gente como Juan Pablo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:11,960",
+				"to": "00:05:12,640"
+			},
+			"offsets": {
+				"from": 311960,
+				"to": 312640
+			},
+			"text": " que son gente buena,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:12,700",
+				"to": "00:05:13,760"
+			},
+			"offsets": {
+				"from": 312700,
+				"to": 313760
+			},
+			"text": " y gente que ha sido muy exitosa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:14,100",
+				"to": "00:05:14,680"
+			},
+			"offsets": {
+				"from": 314100,
+				"to": 314680
+			},
+			"text": " gente como tú,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:15,820",
+				"to": "00:05:16,420"
+			},
+			"offsets": {
+				"from": 315820,
+				"to": 316420
+			},
+			"text": " que yo vengo aquí,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:16,480",
+				"to": "00:05:16,540"
+			},
+			"offsets": {
+				"from": 316480,
+				"to": 316540
+			},
+			"text": " oye,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:16,600",
+				"to": "00:05:17,600"
+			},
+			"offsets": {
+				"from": 316600,
+				"to": 317600
+			},
+			"text": " quiero crecer en redes sociales,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:17,740",
+				"to": "00:05:19,420"
+			},
+			"offsets": {
+				"from": 317740,
+				"to": 319420
+			},
+			"text": " quiero crecer en mi estructura,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:19,480",
+				"to": "00:05:20,200"
+			},
+			"offsets": {
+				"from": 319480,
+				"to": 320200
+			},
+			"text": " de academia y todo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:20,620",
+				"to": "00:05:20,740"
+			},
+			"offsets": {
+				"from": 320620,
+				"to": 320740
+			},
+			"text": " oye,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:20,780",
+				"to": "00:05:21,380"
+			},
+			"offsets": {
+				"from": 320780,
+				"to": 321380
+			},
+			"text": " pues voy con Jorge,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:21,480",
+				"to": "00:05:22,220"
+			},
+			"offsets": {
+				"from": 321480,
+				"to": 322220
+			},
+			"text": " le he ido súper bien,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:23,020",
+				"to": "00:05:24,080"
+			},
+			"offsets": {
+				"from": 323020,
+				"to": 324080
+			},
+			"text": " y si es gente buena como tú,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:24,200",
+				"to": "00:05:24,600"
+			},
+			"offsets": {
+				"from": 324200,
+				"to": 324600
+			},
+			"text": " se abren,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:25,320",
+				"to": "00:05:26,180"
+			},
+			"offsets": {
+				"from": 325320,
+				"to": 326180
+			},
+			"text": " hay gente que no es tan buena,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:26,600",
+				"to": "00:05:27,820"
+			},
+			"offsets": {
+				"from": 326600,
+				"to": 327820
+			},
+			"text": " hay gente que se lo quiere quedar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:28,040",
+				"to": "00:05:29,360"
+			},
+			"offsets": {
+				"from": 328040,
+				"to": 329360
+			},
+			"text": " y me tocó en redes también,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:29,500",
+				"to": "00:05:29,560"
+			},
+			"offsets": {
+				"from": 329500,
+				"to": 329560
+			},
+			"text": " o sea,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:29,620",
+				"to": "00:05:30,420"
+			},
+			"offsets": {
+				"from": 329620,
+				"to": 330420
+			},
+			"text": " gente exitosa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:31,220",
+				"to": "00:05:31,840"
+			},
+			"offsets": {
+				"from": 331220,
+				"to": 331840
+			},
+			"text": " que me caen bien,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:31,960",
+				"to": "00:05:32,700"
+			},
+			"offsets": {
+				"from": 331960,
+				"to": 332700
+			},
+			"text": " pero que igual no son,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:33,820",
+				"to": "00:05:34,860"
+			},
+			"offsets": {
+				"from": 333820,
+				"to": 334860
+			},
+			"text": " no son tan abiertos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:34,880",
+				"to": "00:05:35,820"
+			},
+			"offsets": {
+				"from": 334880,
+				"to": 335820
+			},
+			"text": " o no quieren ayudar tanto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:35,880",
+				"to": "00:05:36,340"
+			},
+			"offsets": {
+				"from": 335880,
+				"to": 336340
+			},
+			"text": " y está bien,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:37,100",
+				"to": "00:05:37,560"
+			},
+			"offsets": {
+				"from": 337100,
+				"to": 337560
+			},
+			"text": " pero pues bueno,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:37,880",
+				"to": "00:05:39,180"
+			},
+			"offsets": {
+				"from": 337880,
+				"to": 339180
+			},
+			"text": " creo que retarte,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:39,280",
+				"to": "00:05:40,400"
+			},
+			"offsets": {
+				"from": 339280,
+				"to": 340400
+			},
+			"text": " encontrar a la gente correcta,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:40,460",
+				"to": "00:05:41,160"
+			},
+			"offsets": {
+				"from": 340460,
+				"to": 341160
+			},
+			"text": " para que te rete,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:41,760",
+				"to": "00:05:42,740"
+			},
+			"offsets": {
+				"from": 341760,
+				"to": 342740
+			},
+			"text": " y que sea gente buena,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:42,860",
+				"to": "00:05:43,520"
+			},
+			"offsets": {
+				"from": 342860,
+				"to": 343520
+			},
+			"text": " que te ayude."
+		}
+	]
+}

@@ -1,0 +1,560 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,210"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2210
+			},
+			"text": " Hay una realidad y es que la universidad se está quedando"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,210",
+				"to": "00:00:04,320"
+			},
+			"offsets": {
+				"from": 2210,
+				"to": 4320
+			},
+			"text": " muy atrás, en todo aspecto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,140",
+				"to": "00:00:07,160"
+			},
+			"offsets": {
+				"from": 5140,
+				"to": 7160
+			},
+			"text": " El mundo avanza más rápido de lo que cualquier humano"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,160",
+				"to": "00:00:11,680"
+			},
+			"offsets": {
+				"from": 7160,
+				"to": 11680
+			},
+			"text": " podría detectar y las universidades avanzan muy lento."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,260",
+				"to": "00:00:14,120"
+			},
+			"offsets": {
+				"from": 12260,
+				"to": 14120
+			},
+			"text": " Siguen enseñando, te voy a poner un ejemplo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,040",
+				"to": "00:00:16,960"
+			},
+			"offsets": {
+				"from": 16040,
+				"to": 16960
+			},
+			"text": " Mi hermano estudió marketing."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,840",
+				"to": "00:00:18,040"
+			},
+			"offsets": {
+				"from": 17840,
+				"to": 18040
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,220",
+				"to": "00:00:19,740"
+			},
+			"offsets": {
+				"from": 18220,
+				"to": 19740
+			},
+			"text": " Marketing, ¿qué te deberían enseñar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,020",
+				"to": "00:00:22,500"
+			},
+			"offsets": {
+				"from": 20020,
+				"to": 22500
+			},
+			"text": " Ok, entras a una empresa, ¿cómo le consigo clientes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,640",
+				"to": "00:00:26,950"
+			},
+			"offsets": {
+				"from": 23640,
+				"to": 26950
+			},
+			"text": " Mi hermano, ¿no le enseñaron a pautar anuncios, a hacer"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,950",
+				"to": "00:00:27,480"
+			},
+			"offsets": {
+				"from": 26950,
+				"to": 27480
+			},
+			"text": " contenido?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,600",
+				"to": "00:00:29,080"
+			},
+			"offsets": {
+				"from": 28600,
+				"to": 29080
+			},
+			"text": " No."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,080",
+				"to": "00:00:30,580"
+			},
+			"offsets": {
+				"from": 29080,
+				"to": 30580
+			},
+			"text": " Hablar uno a uno con los clientes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,660",
+				"to": "00:00:30,840"
+			},
+			"offsets": {
+				"from": 30660,
+				"to": 30840
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,860",
+				"to": "00:00:34,780"
+			},
+			"offsets": {
+				"from": 32860,
+				"to": 34780
+			},
+			"text": " Entonces, ¿qué le enseñaron durante cinco años?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,400",
+				"to": "00:00:38,360"
+			},
+			"offsets": {
+				"from": 37400,
+				"to": 38360
+			},
+			"text": " Absolutamente nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,980",
+				"to": "00:00:40,900"
+			},
+			"offsets": {
+				"from": 38980,
+				"to": 40900
+			},
+			"text": " Yo tengo muchos chavos de aquí de marketing que acaban de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,900",
+				"to": "00:00:42,820"
+			},
+			"offsets": {
+				"from": 40900,
+				"to": 42820
+			},
+			"text": " terminar, no voy a decir las carreras,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,020",
+				"to": "00:00:46,490"
+			},
+			"offsets": {
+				"from": 44020,
+				"to": 46490
+			},
+			"text": " pero han terminado la carrera de marketing, de negocios y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,490",
+				"to": "00:00:47,800"
+			},
+			"offsets": {
+				"from": 46490,
+				"to": 47800
+			},
+			"text": " no saben pautar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,300",
+				"to": "00:00:48,700"
+			},
+			"offsets": {
+				"from": 48300,
+				"to": 48700
+			},
+			"text": " Exactamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,760",
+				"to": "00:00:49,440"
+			},
+			"offsets": {
+				"from": 48760,
+				"to": 49440
+			},
+			"text": " O sea, no saben pautar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,280",
+				"to": "00:00:52,840"
+			},
+			"offsets": {
+				"from": 50280,
+				"to": 52840
+			},
+			"text": " Pautar es una de las competencias más importantes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,880",
+				"to": "00:00:55,480"
+			},
+			"offsets": {
+				"from": 53880,
+				"to": 55480
+			},
+			"text": " Entonces, ¿qué le están enseñando?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,160",
+				"to": "00:01:02,500"
+			},
+			"offsets": {
+				"from": 58160,
+				"to": 62500
+			},
+			"text": " Para mí, las únicas excepciones para sí entrar a la universidad,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,500",
+				"to": "00:01:04,100"
+			},
+			"offsets": {
+				"from": 62500,
+				"to": 64100
+			},
+			"text": " y esto se los digo a todos en casa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,040",
+				"to": "00:01:07,350"
+			},
+			"offsets": {
+				"from": 65040,
+				"to": 67350
+			},
+			"text": " si su hijo no quiere estudiar una de estas tres carreras,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,350",
+				"to": "00:01:10,960"
+			},
+			"offsets": {
+				"from": 67350,
+				"to": 70960
+			},
+			"text": " les diría que mejor les ayuden a empezar un negocio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,660",
+				"to": "00:01:14,480"
+			},
+			"offsets": {
+				"from": 71660,
+				"to": 74480
+			},
+			"text": " que es ser doctor, ser abogado, un tema de construcción."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,140",
+				"to": "00:01:18,450"
+			},
+			"offsets": {
+				"from": 75140,
+				"to": 78450
+			},
+			"text": " Si uno es una de esas tres, creo que la universidad es más"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,450",
+				"to": "00:01:20,440"
+			},
+			"offsets": {
+				"from": 78450,
+				"to": 80440
+			},
+			"text": " un estorbo que una aportación."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,820",
+				"to": "00:01:23,060"
+			},
+			"offsets": {
+				"from": 80820,
+				"to": 83060
+			},
+			"text": " Su hijo puede aprender muchísimas más cosas en línea, su"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,060",
+				"to": "00:01:25,960"
+			},
+			"offsets": {
+				"from": 83060,
+				"to": 85960
+			},
+			"text": " hijo puede aprender muchas más cosas en cursos, en YouTube,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,960",
+				"to": "00:01:28,880"
+			},
+			"offsets": {
+				"from": 85960,
+				"to": 88880
+			},
+			"text": " en cualquier otro lado que en la universidad, y sobre todo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,880",
+				"to": "00:01:30,500"
+			},
+			"offsets": {
+				"from": 88880,
+				"to": 90500
+			},
+			"text": " por el precio que cuesta."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,940",
+				"to": "00:01:33,800"
+			},
+			"offsets": {
+				"from": 91940,
+				"to": 93800
+			},
+			"text": " ¿Por qué esas carreras las excluyes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,420",
+				"to": "00:01:39,010"
+			},
+			"offsets": {
+				"from": 94420,
+				"to": 99010
+			},
+			"text": " ¿Por qué? Porque no es completamente necesario tener un"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,010",
+				"to": "00:01:42,960"
+			},
+			"offsets": {
+				"from": 99010,
+				"to": 102960
+			},
+			"text": " papel que avale que puedes operar gente."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,100",
+				"to": "00:01:45,910"
+			},
+			"offsets": {
+				"from": 103100,
+				"to": 105910
+			},
+			"text": " Es completamente necesario que tengas un papel que avale"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,910",
+				"to": "00:01:48,220"
+			},
+			"offsets": {
+				"from": 105910,
+				"to": 108220
+			},
+			"text": " que puedes dictaminar asuntos legales."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,460",
+				"to": "00:01:50,760"
+			},
+			"offsets": {
+				"from": 108460,
+				"to": 110760
+			},
+			"text": " Y es completamente necesario que tengas un papel que avale"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,760",
+				"to": "00:01:52,060"
+			},
+			"offsets": {
+				"from": 110760,
+				"to": 112060
+			},
+			"text": " que puedes construir cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,440",
+				"to": "00:01:54,930"
+			},
+			"offsets": {
+				"from": 112440,
+				"to": 114930
+			},
+			"text": " Si no fuera por eso, pues yo creo que podría haber cursos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,930",
+				"to": "00:01:57,500"
+			},
+			"offsets": {
+				"from": 114930,
+				"to": 117500
+			},
+			"text": " perfectamente de cómo operar gente en línea."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,040",
+				"to": "00:01:59,400"
+			},
+			"offsets": {
+				"from": 118040,
+				"to": 119400
+			},
+			"text": " Pero no es posible hoy en día."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,680",
+				"to": "00:02:01,860"
+			},
+			"offsets": {
+				"from": 119680,
+				"to": 121860
+			},
+			"text": " Pero si uno es una de esas tres carreras, es muy fácil"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,860",
+				"to": "00:02:04,180"
+			},
+			"offsets": {
+				"from": 121860,
+				"to": 124180
+			},
+			"text": " empezar un negocio hoy en día."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,080",
+				"to": "00:02:05,440"
+			},
+			"offsets": {
+				"from": 125080,
+				"to": 125440
+			},
+			"text": " Demasiado."
+		}
+	]
+}

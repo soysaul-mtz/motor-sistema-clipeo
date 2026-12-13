@@ -1,0 +1,219 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,020"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3020
+			},
+			"text": " Esta emprendedora empezó desde su casa con una idea simple,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,020",
+				"to": "00:00:04,560"
+			},
+			"offsets": {
+				"from": 3020,
+				"to": 4560
+			},
+			"text": " pero extremadamente vendible."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,960",
+				"to": "00:00:08,270"
+			},
+			"offsets": {
+				"from": 4960,
+				"to": 8270
+			},
+			"text": " Son cajas que al abrirse despliegan chocolates, dulces,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,270",
+				"to": "00:00:10,600"
+			},
+			"offsets": {
+				"from": 8270,
+				"to": 10600
+			},
+			"text": " fotos y pequeños mensajes sorpresa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,600",
+				"to": "00:00:13,920"
+			},
+			"offsets": {
+				"from": 10600,
+				"to": 13920
+			},
+			"text": " que convierten un regalo común en una experiencia emocional."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,040",
+				"to": "00:00:16,830"
+			},
+			"offsets": {
+				"from": 14040,
+				"to": 16830
+			},
+			"text": " Y ahí está la clave. No venden una caja, venden el momento"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,830",
+				"to": "00:00:17,680"
+			},
+			"offsets": {
+				"from": 16830,
+				"to": 17680
+			},
+			"text": " de sorpresa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,840",
+				"to": "00:00:20,680"
+			},
+			"offsets": {
+				"from": 17840,
+				"to": 20680
+			},
+			"text": " El producto es fácil de fabricar, con cartón, pegamento y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,680",
+				"to": "00:00:21,520"
+			},
+			"offsets": {
+				"from": 20680,
+				"to": 21520
+			},
+			"text": " creatividad,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,980",
+				"to": "00:00:24,580"
+			},
+			"offsets": {
+				"from": 21980,
+				"to": 24580
+			},
+			"text": " pero el valor percibido es altísimo porque está pensado"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,580",
+				"to": "00:00:25,720"
+			},
+			"offsets": {
+				"from": 24580,
+				"to": 25720
+			},
+			"text": " para cumpleaños,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,940",
+				"to": "00:00:29,320"
+			},
+			"offsets": {
+				"from": 25940,
+				"to": 29320
+			},
+			"text": " bodas, aniversarios y fechas especiales durante todo el año."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,320",
+				"to": "00:00:32,290"
+			},
+			"offsets": {
+				"from": 29320,
+				"to": 32290
+			},
+			"text": " Además, el proceso de armado es tan visual que los videos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,290",
+				"to": "00:00:34,320"
+			},
+			"offsets": {
+				"from": 32290,
+				"to": 34320
+			},
+			"text": " se vuelven virales en redes sociales"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,320",
+				"to": "00:00:38,000"
+			},
+			"offsets": {
+				"from": 34320,
+				"to": 38000
+			},
+			"text": " y generan pedidos constantes sin necesidad de tienda física."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,160",
+				"to": "00:00:40,650"
+			},
+			"offsets": {
+				"from": 38160,
+				"to": 40650
+			},
+			"text": " Es un negocio creativo, de baja inversión inicial y con"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,650",
+				"to": "00:00:42,800"
+			},
+			"offsets": {
+				"from": 40650,
+				"to": 42800
+			},
+			"text": " demanda permanente si se presenta bien."
+		}
+	]
+}

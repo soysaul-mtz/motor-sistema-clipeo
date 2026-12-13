@@ -1,0 +1,27 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 4.7,
+  "texto": "Menos de 20 años, los niños van a tener más del 50% miopía."
+ },
+ {
+  "ini": 4.7,
+  "fin": 11.3,
+  "texto": "Traemos una epidemia, no sólo en problemas articulares en los niños que están todo el día así."
+ },
+ {
+  "ini": 11.3,
+  "fin": 13.7,
+  "texto": "Sí, el famoso, ¿no?"
+ },
+ {
+  "ini": 13.7,
+  "fin": 14.2,
+  "texto": "Sí."
+ },
+ {
+  "ini": 14.2,
+  "fin": 15.0,
+  "texto": "Neck pain."
+ }
+]

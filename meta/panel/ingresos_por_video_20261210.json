@@ -1,0 +1,1405 @@
+{
+ "leido": "2026-12-10",
+ "fuente": "Meta Business Suite > Estadísticas > ficha de cada video (object_insights)",
+ "videos": [
+  {
+   "nombre": "131s Fui al barrio de los millonari",
+   "titulo": "Fui al barrio de los millonarios",
+   "post_id": "1201786112192441",
+   "dur_s": 130.9,
+   "vistas": 101300.0,
+   "minutos": 40440,
+   "usd": 12.11,
+   "usd_por_1000_min": 0.299,
+   "usd_por_1000_vistas": 0.12,
+   "prom": "26 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "321s Por qué todos se enamoran de J",
+   "titulo": "Por qué todos se enamoran de Japón",
+   "post_id": "1206975691673483",
+   "dur_s": 321.258,
+   "vistas": 8600.0,
+   "minutos": 6000,
+   "usd": 1.48,
+   "usd_por_1000_min": 0.247,
+   "usd_por_1000_vistas": 0.172,
+   "prom": "47 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "254s Mi hijo veía por la nariz",
+   "titulo": "Mi hijo veía por la nariz",
+   "post_id": "1187903950247324",
+   "dur_s": 253.504,
+   "vistas": 31600.0,
+   "minutos": 24060,
+   "usd": 5.83,
+   "usd_por_1000_min": 0.242,
+   "usd_por_1000_vistas": 0.184,
+   "prom": "51 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "EQ Ser disciplinado vale más qu",
+   "titulo": "Ser disciplinado vale más que ser inteligente",
+   "post_id": "1206975715006814",
+   "dur_s": 343.402,
+   "vistas": 340300.0,
+   "minutos": 257460,
+   "usd": 59.76,
+   "usd_por_1000_min": 0.232,
+   "usd_por_1000_vistas": 0.176,
+   "prom": "50 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "144s Se viene una crisis",
+   "titulo": "Se viene una crisis",
+   "post_id": "1184458477258538",
+   "dur_s": 143.8,
+   "vistas": 9700.0,
+   "minutos": 4440,
+   "usd": 1.03,
+   "usd_por_1000_min": 0.232,
+   "usd_por_1000_vistas": 0.106,
+   "prom": "31 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "73s No le pidas dinero a Dios",
+   "titulo": "No le pidas dinero a Dios",
+   "post_id": "1199593615745024",
+   "dur_s": 73.4,
+   "vistas": 32100.0,
+   "minutos": 9720,
+   "usd": 2.21,
+   "usd_por_1000_min": 0.227,
+   "usd_por_1000_vistas": 0.069,
+   "prom": "20 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "298s La niña que vio a su mamá co",
+   "titulo": "La niña que vio a su mamá con los ojos tapados",
+   "post_id": "1187903933580659",
+   "dur_s": 298.389,
+   "vistas": 19300.0,
+   "minutos": 9900,
+   "usd": 2.2,
+   "usd_por_1000_min": 0.222,
+   "usd_por_1000_vistas": 0.114,
+   "prom": "33 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "201s Me alejé de mi papá porque era",
+   "titulo": "Me alejé de mi papá porque era muy negativo #podcast #motivacion #superacionpersonal",
+   "post_id": "1192173823153670",
+   "dur_s": 201.35,
+   "vistas": 16400.0,
+   "minutos": 7620,
+   "usd": 1.68,
+   "usd_por_1000_min": 0.22,
+   "usd_por_1000_vistas": 0.102,
+   "prom": "30 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "EQ La mayor mentira sobre Japón",
+   "titulo": "La mayor mentira sobre Japón",
+   "post_id": "1206975695006816",
+   "dur_s": 518.826,
+   "vistas": 31500.0,
+   "minutos": 36780,
+   "usd": 7.89,
+   "usd_por_1000_min": 0.215,
+   "usd_por_1000_vistas": 0.25,
+   "prom": "1 min 20 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "282s Fui hombre en mi otra vida",
+   "titulo": "Fui hombre en mi otra vida",
+   "post_id": "1187903936913992",
+   "dur_s": 282.389,
+   "vistas": 7900.0,
+   "minutos": 4320,
+   "usd": 0.93,
+   "usd_por_1000_min": 0.215,
+   "usd_por_1000_vistas": 0.118,
+   "prom": "36 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "196s Fracasé a los 50 y empecé de c",
+   "titulo": "Fracasé a los 50 y empecé de cero en redes",
+   "post_id": "1192063589831360",
+   "dur_s": 195.683,
+   "vistas": 163700.0,
+   "minutos": 59160,
+   "usd": 12.57,
+   "usd_por_1000_min": 0.212,
+   "usd_por_1000_vistas": 0.077,
+   "prom": "23 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "165s Los celulares van a desaparece",
+   "titulo": "Los celulares van a desaparecer",
+   "post_id": "1184458503925202",
+   "dur_s": 164.768,
+   "vistas": 246900.0,
+   "minutos": 144180,
+   "usd": 30.01,
+   "usd_por_1000_min": 0.208,
+   "usd_por_1000_vistas": 0.122,
+   "prom": "38 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "221s Quieren apagar la luz del plan",
+   "titulo": "Quieren apagar la luz del planeta",
+   "post_id": "1184458483925204",
+   "dur_s": 220.937,
+   "vistas": 1500000.0,
+   "minutos": 862680,
+   "usd": 178.06,
+   "usd_por_1000_min": 0.206,
+   "usd_por_1000_vistas": 0.119,
+   "prom": "39 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "333s Le decían la enanita del circ",
+   "titulo": "Le decían la enanita del circo",
+   "post_id": "1187903960247323",
+   "dur_s": 332.97,
+   "vistas": 12900.0,
+   "minutos": 6120,
+   "usd": 1.25,
+   "usd_por_1000_min": 0.204,
+   "usd_por_1000_vistas": 0.097,
+   "prom": "31 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "150s Estos trabajos nunca los va a ",
+   "titulo": "Estos trabajos nunca los va a reemplazar la IA",
+   "post_id": "1184458490591870",
+   "dur_s": 150.255,
+   "vistas": 23600.0,
+   "minutos": 11700,
+   "usd": 2.37,
+   "usd_por_1000_min": 0.203,
+   "usd_por_1000_vistas": 0.1,
+   "prom": "33 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "236s ¿Qué le pasó a Jacobo Grinbe",
+   "titulo": "¿Qué le pasó a Jacobo Grinberg?",
+   "post_id": "1187903940247325",
+   "dur_s": 235.754,
+   "vistas": 86900.0,
+   "minutos": 49200,
+   "usd": 9.95,
+   "usd_por_1000_min": 0.202,
+   "usd_por_1000_vistas": 0.114,
+   "prom": "37 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "212s Tengo 36 empleados que no exis",
+   "titulo": "Tengo 36 empleados que no existen",
+   "post_id": "1184458473925205",
+   "dur_s": 212.299,
+   "vistas": 10600.0,
+   "minutos": 4380,
+   "usd": 0.85,
+   "usd_por_1000_min": 0.194,
+   "usd_por_1000_vistas": 0.08,
+   "prom": "27 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "352s Si Jesús no es Dios, ¿Entonces",
+   "titulo": "Si Jesús no es Dios, ¿Entonces qué es?",
+   "post_id": "1180148044356248",
+   "dur_s": 352.384,
+   "vistas": 1200000.0,
+   "minutos": 834360,
+   "usd": 160.09,
+   "usd_por_1000_min": 0.192,
+   "usd_por_1000_vistas": 0.133,
+   "prom": "47 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "514s La técnica para ver sin usar ",
+   "titulo": "La técnica para ver sin usar tus ojos",
+   "post_id": "1187903943580658",
+   "dur_s": 514.133,
+   "vistas": 2000000.0,
+   "minutos": 2263800,
+   "usd": 430.97,
+   "usd_por_1000_min": 0.19,
+   "usd_por_1000_vistas": 0.215,
+   "prom": "1 min 14 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "EQ Así se valora el dinero en J",
+   "titulo": "Así se valora el dinero en Japón",
+   "post_id": "1206975705006815",
+   "dur_s": 443.37,
+   "vistas": 19000.0,
+   "minutos": 17820,
+   "usd": 3.34,
+   "usd_por_1000_min": 0.187,
+   "usd_por_1000_vistas": 0.176,
+   "prom": "1 min 2 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "CLIP 3",
+   "titulo": "La ciencia ya demostró que Dios existe",
+   "post_id": "1201567512214301",
+   "dur_s": 418.911,
+   "vistas": 96100.0,
+   "minutos": 97200,
+   "usd": 18.07,
+   "usd_por_1000_min": 0.186,
+   "usd_por_1000_vistas": 0.188,
+   "prom": "1 min 8 s",
+   "nuestro": true
+  },
+  {
+   "nombre": "419s La ciencia inventó a la Iglesi",
+   "titulo": "La ciencia inventó a la Iglesia",
+   "post_id": "1180148754356177",
+   "dur_s": 418.88,
+   "vistas": 745300.0,
+   "minutos": 685380,
+   "usd": 127.8,
+   "usd_por_1000_min": 0.186,
+   "usd_por_1000_vistas": 0.171,
+   "prom": "1 min 1 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "EQ Si ya nadie te corrige estás",
+   "titulo": "Si ya nadie te corrige estás mal",
+   "post_id": "1206975701673482",
+   "dur_s": 474.112,
+   "vistas": 98400.0,
+   "minutos": 131880,
+   "usd": 23.32,
+   "usd_por_1000_min": 0.177,
+   "usd_por_1000_vistas": 0.237,
+   "prom": "1 min 31 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "523s No se puede ser feliz y no cre",
+   "titulo": "No se puede ser feliz y no creer en Dios",
+   "post_id": "1180149211022798",
+   "dur_s": 522.965,
+   "vistas": 386300.0,
+   "minutos": 415260,
+   "usd": 72.56,
+   "usd_por_1000_min": 0.175,
+   "usd_por_1000_vistas": 0.188,
+   "prom": "1 min 12 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "469s Así se llega al infierno",
+   "titulo": "Así se llega al infierno",
+   "post_id": "1180149011022818",
+   "dur_s": 468.842,
+   "vistas": 2700000.0,
+   "minutos": 3113820,
+   "usd": 540.46,
+   "usd_por_1000_min": 0.174,
+   "usd_por_1000_vistas": 0.2,
+   "prom": "1 min 18 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "370s ¿Por qué existen los ateos?",
+   "titulo": "¿Por qué existen los ateos?",
+   "post_id": "1180148407689545",
+   "dur_s": 369.6,
+   "vistas": 457500.0,
+   "minutos": 339540,
+   "usd": 58.33,
+   "usd_por_1000_min": 0.172,
+   "usd_por_1000_vistas": 0.127,
+   "prom": "49 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "363s El agnóstico es un ateo cobard",
+   "titulo": "El agnóstico es un ateo cobarde",
+   "post_id": "1180148214356231",
+   "dur_s": 363.221,
+   "vistas": 1100000.0,
+   "minutos": 900540,
+   "usd": 152.28,
+   "usd_por_1000_min": 0.169,
+   "usd_por_1000_vistas": 0.138,
+   "prom": "53 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "589s El código samurái que salió de",
+   "titulo": "El código samurái que salió de la Biblia",
+   "post_id": "1206975678340151",
+   "dur_s": 589.056,
+   "vistas": 7900.0,
+   "minutos": 7560,
+   "usd": 1.28,
+   "usd_por_1000_min": 0.169,
+   "usd_por_1000_vistas": 0.162,
+   "prom": "1 min 2 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "EQ No sigan juntos solo por los",
+   "titulo": "No sigan juntos solo por los hijos",
+   "post_id": "1206975688340150",
+   "dur_s": 425.728,
+   "vistas": 226500.0,
+   "minutos": 113880,
+   "usd": 15.31,
+   "usd_por_1000_min": 0.134,
+   "usd_por_1000_vistas": 0.068,
+   "prom": "33 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "66s Mi esposa es mi camino al ciel",
+   "titulo": "Mi esposa es mi camino al cielo",
+   "post_id": "1180147611022958",
+   "dur_s": 66.261,
+   "vistas": 306100.0,
+   "minutos": 110700,
+   "usd": 6.96,
+   "usd_por_1000_min": 0.063,
+   "usd_por_1000_vistas": 0.023,
+   "prom": "25 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "REEL 1",
+   "titulo": "Si eres padre esta es tu única tarea",
+   "post_id": "1201567495547636",
+   "dur_s": 82.711,
+   "vistas": 61300.0,
+   "minutos": 21960,
+   "usd": 1.29,
+   "usd_por_1000_min": 0.059,
+   "usd_por_1000_vistas": 0.021,
+   "prom": "25 s",
+   "nuestro": true
+  },
+  {
+   "nombre": "65s ¿Jesús tenía ángel de la guard",
+   "titulo": "¿Jesús tenía ángel de la guarda?",
+   "post_id": "1180147637689622",
+   "dur_s": 64.597,
+   "vistas": 30100.0,
+   "minutos": 12300,
+   "usd": 0.73,
+   "usd_por_1000_min": 0.059,
+   "usd_por_1000_vistas": 0.024,
+   "prom": "30 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "CLIP 6",
+   "titulo": "Sus enemigos confirmaron los milagros de Jesús",
+   "post_id": "1201567488880970",
+   "dur_s": 219.911,
+   "vistas": 36800.0,
+   "minutos": 25860,
+   "usd": 1.51,
+   "usd_por_1000_min": 0.058,
+   "usd_por_1000_vistas": 0.041,
+   "prom": "47 s",
+   "nuestro": true
+  },
+  {
+   "nombre": "REEL 2",
+   "titulo": "Lo que a los curas no les gusta decirte",
+   "post_id": "1201567568880962",
+   "dur_s": 59.211,
+   "vistas": 190100.0,
+   "minutos": 68340,
+   "usd": 3.96,
+   "usd_por_1000_min": 0.058,
+   "usd_por_1000_vistas": 0.021,
+   "prom": "27 s",
+   "nuestro": true
+  },
+  {
+   "nombre": "REEL 5",
+   "titulo": "La pregunta de la que depende tu alma",
+   "post_id": "1201567458880973",
+   "dur_s": 106.811,
+   "vistas": 38800.0,
+   "minutos": 18060,
+   "usd": 1.05,
+   "usd_por_1000_min": 0.058,
+   "usd_por_1000_vistas": 0.027,
+   "prom": "32 s",
+   "nuestro": true
+  },
+  {
+   "nombre": "CLIP 2",
+   "titulo": "La prueba más grande de que Jesús es",
+   "post_id": "1201567465547639",
+   "dur_s": 351.445,
+   "vistas": 361400.0,
+   "minutos": 318420,
+   "usd": 18.46,
+   "usd_por_1000_min": 0.058,
+   "usd_por_1000_vistas": 0.051,
+   "prom": "59 s",
+   "nuestro": true
+  },
+  {
+   "nombre": "CLIP 5",
+   "titulo": "Le pedí 3 cosas a Dios y no me escuchó",
+   "post_id": "1201567462214306",
+   "dur_s": 358.411,
+   "vistas": 73800.0,
+   "minutos": 87240,
+   "usd": 4.88,
+   "usd_por_1000_min": 0.056,
+   "usd_por_1000_vistas": 0.066,
+   "prom": "1 min 23 s",
+   "nuestro": true
+  },
+  {
+   "nombre": "56s Ninguna otra religión te prome",
+   "titulo": "Ninguna otra religión te promete esto",
+   "post_id": "1180147631022956",
+   "dur_s": 55.509,
+   "vistas": 33200.0,
+   "minutos": 8400,
+   "usd": 0.46,
+   "usd_por_1000_min": 0.055,
+   "usd_por_1000_vistas": 0.014,
+   "prom": "18 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "REEL 6",
+   "titulo": "Quiero creer en Dios y no puedo",
+   "post_id": "1201567482214304",
+   "dur_s": 111.845,
+   "vistas": 18400.0,
+   "minutos": 9180,
+   "usd": 0.5,
+   "usd_por_1000_min": 0.054,
+   "usd_por_1000_vistas": 0.027,
+   "prom": "34 s",
+   "nuestro": true
+  },
+  {
+   "nombre": "REEL 4",
+   "titulo": "Lo que ninguna otra religión te promete",
+   "post_id": "1201567502214302",
+   "dur_s": 43.512,
+   "vistas": 27000.0,
+   "minutos": 6660,
+   "usd": 0.36,
+   "usd_por_1000_min": 0.054,
+   "usd_por_1000_vistas": 0.013,
+   "prom": "18 s",
+   "nuestro": true
+  },
+  {
+   "nombre": "CLIP 1",
+   "titulo": "Estamos viviendo el fin de los tiempos",
+   "post_id": "1201567492214303",
+   "dur_s": 347.611,
+   "vistas": 93700.0,
+   "minutos": 80100,
+   "usd": 4.29,
+   "usd_por_1000_min": 0.054,
+   "usd_por_1000_vistas": 0.046,
+   "prom": "57 s",
+   "nuestro": true
+  },
+  {
+   "nombre": "CLIP 4",
+   "titulo": "Si no perdonas no puedes ser feliz",
+   "post_id": "1201567468880972",
+   "dur_s": 384.145,
+   "vistas": 91500.0,
+   "minutos": 80100,
+   "usd": 4.15,
+   "usd_por_1000_min": 0.052,
+   "usd_por_1000_vistas": 0.045,
+   "prom": "59 s",
+   "nuestro": true
+  },
+  {
+   "nombre": "REEL 3",
+   "titulo": "Por qué la luz viaja a 300 mil km por segundo",
+   "post_id": "1201567485547637",
+   "dur_s": 102.711,
+   "vistas": 35800.0,
+   "minutos": 17520,
+   "usd": 0.85,
+   "usd_por_1000_min": 0.049,
+   "usd_por_1000_vistas": 0.024,
+   "prom": "33 s",
+   "nuestro": true
+  },
+  {
+   "nombre": "EQ Así educan los japoneses a s",
+   "titulo": "Así educan los japoneses a sus hijos",
+   "post_id": "1206975711673481",
+   "dur_s": 78.506,
+   "vistas": 26800.0,
+   "minutos": 10860,
+   "usd": 0.5,
+   "usd_por_1000_min": 0.046,
+   "usd_por_1000_vistas": 0.019,
+   "prom": "27 s",
+   "nuestro": false
+  },
+  {
+   "nombre": "53s Dios le devolvió la pierna a u",
+   "titulo": "Dios le devolvió la pierna a un hombre",
+   "post_id": "1180147617689624",
+   "dur_s": 52.885,
+   "vistas": 44700.0,
+   "minutos": 10740,
+   "usd": 0.48,
+   "usd_por_1000_min": 0.045,
+   "usd_por_1000_vistas": 0.011,
+   "prom": "16 s",
+   "nuestro": false
+  }
+ ],
+ "por_dia": {
+  "REEL 6": {
+   "fechas": [
+    1796198400,
+    1796284800,
+    1796371200,
+    1796457600,
+    1796544000,
+    1796630400,
+    1796716800,
+    1796803200,
+    1796889600
+   ],
+   "acum": [
+    0.0440415,
+    0.14041091,
+    0.21996928,
+    0.29676808,
+    0.37679629,
+    0.43164517,
+    0.47285326,
+    0.50085733,
+    0.50465393
+   ],
+   "fuente": [
+    "19.5%",
+    "80.2%",
+    "0.3%"
+   ],
+   "pais": [
+    "Mexico (MX)",
+    "4,255",
+    "United States (US)",
+    "944",
+    "Colombia (CO)",
+    "859",
+    "Argentina (AR)",
+    "492",
+    "Spain (ES)",
+    "432"
+   ],
+   "sexo": [
+    "Mujeres",
+    "52.2%",
+    "Hombres",
+    "46.7%",
+    "Personalizado",
+    "1.1%"
+   ]
+  },
+  "REEL 4": {
+   "fechas": [
+    1796198400,
+    1796284800,
+    1796371200,
+    1796457600,
+    1796544000,
+    1796630400,
+    1796716800,
+    1796803200,
+    1796889600
+   ],
+   "acum": [
+    0.04027829,
+    0.1237285,
+    0.17679843,
+    0.23124818,
+    0.26731153,
+    0.30599965,
+    0.33202242,
+    0.35589699,
+    0.36140107
+   ],
+   "fuente": [
+    "17.1%",
+    "81.4%",
+    "1.5%"
+   ],
+   "pais": [
+    "Mexico (MX)",
+    "5,402",
+    "United States (US)",
+    "1,722",
+    "Colombia (CO)",
+    "1,372",
+    "Argentina (AR)",
+    "822",
+    "Spain (ES)",
+    "654"
+   ],
+   "sexo": [
+    "Mujeres",
+    "48.6%",
+    "Hombres",
+    "50.5%",
+    "Personalizado",
+    "0.9%"
+   ]
+  },
+  "CLIP 6": {
+   "fechas": [
+    1796198400,
+    1796284800,
+    1796371200,
+    1796457600,
+    1796544000,
+    1796630400,
+    1796716800,
+    1796803200,
+    1796889600
+   ],
+   "acum": [
+    0.19200864,
+    0.52887449,
+    0.87114177,
+    1.08139052,
+    1.20032635,
+    1.30196089,
+    1.41177468,
+    1.48208925,
+    1.50509896
+   ],
+   "fuente": [
+    "15.6%",
+    "84.1%",
+    "0.3%"
+   ],
+   "pais": [
+    "Mexico (MX)",
+    "8,734",
+    "United States (US)",
+    "2,310",
+    "Colombia (CO)",
+    "2,227",
+    "Argentina (AR)",
+    "1,347",
+    "Spain (ES)",
+    "987"
+   ],
+   "sexo": [
+    "Mujeres",
+    "39.3%",
+    "Hombres",
+    "59.7%",
+    "Personalizado",
+    "1%"
+   ]
+  },
+  "CLIP 3": {
+   "fechas": [
+    1796198400,
+    1796284800,
+    1796371200,
+    1796457600,
+    1796544000,
+    1796630400,
+    1796716800,
+    1796803200,
+    1796889600
+   ],
+   "acum": [
+    1.1776865,
+    6.14561603,
+    7.7841856,
+    8.93451789,
+    10.36949174,
+    12.61391046,
+    15.5483663,
+    17.4957955,
+    18.06541007
+   ],
+   "fuente": [
+    "11.7%",
+    "85.5%",
+    "2.9%"
+   ],
+   "pais": [
+    "Mexico (MX)",
+    "20,900",
+    "United States (US)",
+    "6,611",
+    "Colombia (CO)",
+    "5,359",
+    "Argentina (AR)",
+    "3,042",
+    "Peru (PE)",
+    "3,008"
+   ],
+   "sexo": [
+    "Mujeres",
+    "25.2%",
+    "Hombres",
+    "73.8%",
+    "Personalizado",
+    "1%"
+   ]
+  },
+  "REEL 2": {
+   "fechas": [
+    1796198400,
+    1796284800,
+    1796371200,
+    1796457600,
+    1796544000,
+    1796630400,
+    1796716800,
+    1796803200,
+    1796889600
+   ],
+   "acum": [
+    0.38266977,
+    2.39931836,
+    3.76269382,
+    3.88031204,
+    3.91698219,
+    3.93635017,
+    3.9513807,
+    3.96122455,
+    3.96405514
+   ],
+   "fuente": [
+    "13.9%",
+    "84.2%",
+    "1.9%"
+   ],
+   "pais": [
+    "Mexico (MX)",
+    "39,662",
+    "United States (US)",
+    "11,936",
+    "Colombia (CO)",
+    "8,180",
+    "Argentina (AR)",
+    "6,676",
+    "Spain (ES)",
+    "5,186"
+   ],
+   "sexo": [
+    "Mujeres",
+    "51.2%",
+    "Hombres",
+    "47.9%",
+    "Personalizado",
+    "0.9%"
+   ]
+  },
+  "REEL 5": {
+   "fechas": [
+    1796198400,
+    1796284800,
+    1796371200,
+    1796457600,
+    1796544000,
+    1796630400,
+    1796716800,
+    1796803200,
+    1796889600
+   ],
+   "acum": [
+    0.04850888,
+    0.22778003,
+    0.46745415,
+    0.67526318,
+    0.80744366,
+    0.89340461,
+    0.95578395,
+    1.01873478,
+    1.04630176
+   ],
+   "fuente": [
+    "17.7%",
+    "81.5%",
+    "0.8%"
+   ],
+   "pais": [
+    "Mexico (MX)",
+    "8,542",
+    "United States (US)",
+    "2,514",
+    "Colombia (CO)",
+    "2,175",
+    "Spain (ES)",
+    "1,299",
+    "Argentina (AR)",
+    "1,287"
+   ],
+   "sexo": [
+    "Mujeres",
+    "53.9%",
+    "Hombres",
+    "45.1%",
+    "Personalizado",
+    "1%"
+   ]
+  },
+  "CLIP 4": {
+   "fechas": [
+    1796198400,
+    1796284800,
+    1796371200,
+    1796457600,
+    1796544000,
+    1796630400,
+    1796716800,
+    1796803200,
+    1796889600
+   ],
+   "acum": [
+    0.05748193,
+    1.50652891,
+    2.58195179,
+    3.10283381,
+    3.41484637,
+    3.68992792,
+    3.92312368,
+    4.10083284,
+    4.14890024
+   ],
+   "fuente": [
+    "16.3%",
+    "82.9%",
+    "0.8%"
+   ],
+   "pais": [
+    "Mexico (MX)",
+    "20,477",
+    "United States (US)",
+    "6,015",
+    "Colombia (CO)",
+    "4,654",
+    "Argentina (AR)",
+    "2,433",
+    "Peru (PE)",
+    "1,829"
+   ],
+   "sexo": [
+    "Mujeres",
+    "63.3%",
+    "Hombres",
+    "35.9%",
+    "Personalizado",
+    "0.8%"
+   ]
+  },
+  "CLIP 5": {
+   "fechas": [
+    1796198400,
+    1796284800,
+    1796371200,
+    1796457600,
+    1796544000,
+    1796630400,
+    1796716800,
+    1796803200,
+    1796889600
+   ],
+   "acum": [
+    0.1347427,
+    1.8568451,
+    3.10606234,
+    3.76542326,
+    4.08759209,
+    4.35199656,
+    4.50686846,
+    4.80405034,
+    4.88205506
+   ],
+   "fuente": [
+    "21.1%",
+    "78.1%",
+    "0.8%"
+   ],
+   "pais": [
+    "Mexico (MX)",
+    "26,627",
+    "United States (US)",
+    "6,213",
+    "Colombia (CO)",
+    "2,273",
+    "Argentina (AR)",
+    "978",
+    "Peru (PE)",
+    "861"
+   ],
+   "sexo": [
+    "Mujeres",
+    "68.2%",
+    "Hombres",
+    "30.8%",
+    "Personalizado",
+    "1%"
+   ]
+  },
+  "REEL 1": {
+   "fechas": [
+    1796198400,
+    1796284800,
+    1796371200,
+    1796457600,
+    1796544000,
+    1796630400,
+    1796716800,
+    1796803200,
+    1796889600
+   ],
+   "acum": [
+    0.03617242,
+    0.49775149,
+    0.6493292,
+    0.77447505,
+    0.86036842,
+    1.05375177,
+    1.16977845,
+    1.25514231,
+    1.29440688
+   ],
+   "fuente": [
+    "18.7%",
+    "79.3%",
+    "2.0%"
+   ],
+   "pais": [
+    "Mexico (MX)",
+    "14,084",
+    "United States (US)",
+    "3,719",
+    "Colombia (CO)",
+    "2,871",
+    "Peru (PE)",
+    "1,471",
+    "Argentina (AR)",
+    "1,273"
+   ],
+   "sexo": [
+    "Mujeres",
+    "63.2%",
+    "Hombres",
+    "35.6%",
+    "Personalizado",
+    "1.2%"
+   ]
+  },
+  "CLIP 2": {
+   "fechas": [
+    1796198400,
+    1796284800,
+    1796371200,
+    1796457600,
+    1796544000,
+    1796630400,
+    1796716800,
+    1796803200,
+    1796889600
+   ],
+   "acum": [
+    3.22063514,
+    12.24652116,
+    15.25587307,
+    16.56697393,
+    17.13926199,
+    17.62386807,
+    18.06139073,
+    18.37803744,
+    18.45797765
+   ],
+   "fuente": [
+    "11.9%",
+    "86.8%",
+    "1.3%"
+   ],
+   "pais": [
+    "Mexico (MX)",
+    "97,648",
+    "United States (US)",
+    "27,843",
+    "Colombia (CO)",
+    "19,173",
+    "Argentina (AR)",
+    "9,968",
+    "Peru (PE)",
+    "7,520"
+   ],
+   "sexo": [
+    "Mujeres",
+    "44.6%",
+    "Hombres",
+    "54.5%",
+    "Personalizado",
+    "0.9%"
+   ]
+  },
+  "REEL 3": {
+   "fechas": [
+    1796198400,
+    1796284800,
+    1796371200,
+    1796457600,
+    1796544000,
+    1796630400,
+    1796716800,
+    1796803200,
+    1796889600
+   ],
+   "acum": [
+    0.03269388,
+    0.15322093,
+    0.22378883,
+    0.30320104,
+    0.43601016,
+    0.63894648,
+    0.76145324,
+    0.83296178,
+    0.84825575
+   ],
+   "fuente": [
+    "11.7%",
+    "87.1%",
+    "1.2%"
+   ],
+   "pais": [
+    "Mexico (MX)",
+    "6,948",
+    "Colombia (CO)",
+    "2,169",
+    "Argentina (AR)",
+    "1,618",
+    "Spain (ES)",
+    "1,614",
+    "United States (US)",
+    "1,504"
+   ],
+   "sexo": [
+    "Mujeres",
+    "15.1%",
+    "Hombres",
+    "83.6%",
+    "Personalizado",
+    "1.3%"
+   ]
+  },
+  "CLIP 1": {
+   "fechas": [
+    1796198400,
+    1796284800,
+    1796371200,
+    1796457600,
+    1796544000,
+    1796630400,
+    1796716800,
+    1796803200,
+    1796889600
+   ],
+   "acum": [
+    0.71102632,
+    1.96332819,
+    2.69336639,
+    3.08005382,
+    3.39872176,
+    3.71309818,
+    4.01160536,
+    4.23163374,
+    4.29184457
+   ],
+   "fuente": [
+    "15.4%",
+    "84.2%",
+    "0.4%"
+   ],
+   "pais": [
+    "Mexico (MX)",
+    "22,784",
+    "United States (US)",
+    "5,952",
+    "Colombia (CO)",
+    "5,229",
+    "Argentina (AR)",
+    "2,892",
+    "Peru (PE)",
+    "2,049"
+   ],
+   "sexo": [
+    "Mujeres",
+    "46.1%",
+    "Hombres",
+    "53.1%",
+    "Personalizado",
+    "0.8%"
+   ]
+  },
+  "EQ Ser disciplinado vale más qu": {
+   "fechas": [
+    1796716800,
+    1796803200,
+    1796889600
+   ],
+   "acum": [
+    17.20700947,
+    54.78866011,
+    59.75943694
+   ],
+   "fuente": [
+    "17.4%",
+    "82.1%",
+    "0.5%"
+   ],
+   "pais": [
+    "Mexico (MX)",
+    "99,655",
+    "United States (US)",
+    "24,524",
+    "Colombia (CO)",
+    "18,397",
+    "Peru (PE)",
+    "10,314",
+    "Ecuador (EC)",
+    "6,814"
+   ],
+   "sexo": [
+    "Mujeres",
+    "44.9%",
+    "Hombres",
+    "54.2%",
+    "Personalizado",
+    "0.9%"
+   ]
+  },
+  "EQ No sigan juntos solo por los": {
+   "fechas": [
+    1796716800,
+    1796803200,
+    1796889600
+   ],
+   "acum": [
+    0.76422998,
+    9.31278251,
+    15.31496121
+   ],
+   "fuente": [
+    "13.3%",
+    "86.4%",
+    "0.3%"
+   ],
+   "pais": [
+    "Mexico (MX)",
+    "40,939",
+    "Colombia (CO)",
+    "20,308",
+    "Peru (PE)",
+    "9,499",
+    "United States (US)",
+    "7,281",
+    "Ecuador (EC)",
+    "5,431"
+   ],
+   "sexo": [
+    "Mujeres",
+    "78.8%",
+    "Hombres",
+    "20.4%",
+    "Personalizado",
+    "0.8%"
+   ]
+  },
+  "EQ Si ya nadie te corrige estás": {
+   "fechas": [
+    1796716800,
+    1796803200,
+    1796889600
+   ],
+   "acum": [
+    0.41053864,
+    17.96966291,
+    23.31603377
+   ],
+   "fuente": [
+    "21.4%",
+    "78.2%",
+    "0.3%"
+   ],
+   "pais": [
+    "Mexico (MX)",
+    "32,407",
+    "United States (US)",
+    "7,195",
+    "Colombia (CO)",
+    "6,977",
+    "Peru (PE)",
+    "2,675",
+    "Ecuador (EC)",
+    "1,765"
+   ],
+   "sexo": [
+    "Mujeres",
+    "52.9%",
+    "Hombres",
+    "46.1%",
+    "Personalizado",
+    "1%"
+   ]
+  },
+  "EQ La mayor mentira sobre Japón": {
+   "fechas": [
+    1796630400,
+    1796716800,
+    1796803200,
+    1796889600
+   ],
+   "acum": [
+    0.26496258,
+    3.73901737,
+    6.64847268,
+    7.89212295
+   ],
+   "fuente": [
+    "16.2%",
+    "83.5%",
+    "0.4%"
+   ],
+   "pais": [
+    "Mexico (MX)",
+    "6,216",
+    "Japan (JP)",
+    "2,440",
+    "Peru (PE)",
+    "1,922",
+    "United States (US)",
+    "1,464",
+    "Argentina (AR)",
+    "956"
+   ],
+   "sexo": [
+    "Mujeres",
+    "57.8%",
+    "Hombres",
+    "41%",
+    "Personalizado",
+    "1.2%"
+   ]
+  },
+  "EQ Así educan los japoneses a s": {
+   "fechas": [
+    1796716800,
+    1796803200,
+    1796889600
+   ],
+   "acum": [
+    0.15421079,
+    0.42375187,
+    0.50193035
+   ],
+   "fuente": [
+    "22.1%",
+    "77.7%",
+    "0.2%"
+   ],
+   "pais": [
+    "Mexico (MX)",
+    "5,010",
+    "Colombia (CO)",
+    "2,728",
+    "United States (US)",
+    "1,075",
+    "Peru (PE)",
+    "1,060",
+    "Ecuador (EC)",
+    "473"
+   ],
+   "sexo": [
+    "Mujeres",
+    "77.5%",
+    "Hombres",
+    "21.6%",
+    "Personalizado",
+    "0.9%"
+   ]
+  },
+  "EQ Así se valora el dinero en J": {
+   "fechas": [
+    1796716800,
+    1796803200,
+    1796889600
+   ],
+   "acum": [
+    1.28967751,
+    2.4746187,
+    3.34044749
+   ],
+   "fuente": [
+    "31.6%",
+    "68.1%",
+    "0.4%"
+   ],
+   "pais": [
+    "Mexico (MX)",
+    "4,175",
+    "Colombia (CO)",
+    "1,021",
+    "United States (US)",
+    "992",
+    "Peru (PE)",
+    "763",
+    "Japan (JP)",
+    "599"
+   ],
+   "sexo": [
+    "Mujeres",
+    "53.3%",
+    "Hombres",
+    "45.8%",
+    "Personalizado",
+    "0.9%"
+   ]
+  }
+ }
+}

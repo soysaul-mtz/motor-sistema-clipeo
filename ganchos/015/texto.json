@@ -1,0 +1,27 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 3.4,
+  "texto": "¿Qué es lo que más hace que el ser humano viva más años? Tú y yo queremos vivir 100 años."
+ },
+ {
+  "ini": 3.4,
+  "fin": 4.2,
+  "texto": "Yo quiero vivir 100 años."
+ },
+ {
+  "ini": 4.2,
+  "fin": 5.6,
+  "texto": "Ok, ¿qué es? ¿Es la comida? No."
+ },
+ {
+  "ini": 5.6,
+  "fin": 11.6,
+  "texto": "Lo que hace que el ser humano viva y es el estudio más de 74 años de Harvard que acaba de salir, es las conexiones."
+ },
+ {
+  "ini": 11.6,
+  "fin": 14.6,
+  "texto": "Tener buenas redes de apoyo, buenos amigos para desahogarte."
+ }
+]

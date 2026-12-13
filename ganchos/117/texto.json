@@ -1,0 +1,32 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 3.0,
+  "texto": "Levantarse a las 8 de la mañana es de pobres."
+ },
+ {
+  "ini": 3.0,
+  "fin": 4.0,
+  "texto": "Sí."
+ },
+ {
+  "ini": 4.0,
+  "fin": 8.0,
+  "texto": "Porque hay personas que ya son exitosas y que se pueden dar el lujo de dormir 12 horas."
+ },
+ {
+  "ini": 8.0,
+  "fin": 9.5,
+  "texto": "Y hay personas hechas, ¿no?"
+ },
+ {
+  "ini": 9.5,
+  "fin": 12.5,
+  "texto": "El truco, amigo, está en dormir en ciclos de sueño."
+ },
+ {
+  "ini": 12.5,
+  "fin": 15.0,
+  "texto": "Lo que te dicen es que el ser humano necesita..."
+ }
+]

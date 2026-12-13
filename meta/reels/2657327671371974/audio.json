@@ -1,0 +1,868 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,720"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1720
+			},
+			"text": " El que vende y no administra termina mal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,780",
+				"to": "00:00:05,420"
+			},
+			"offsets": {
+				"from": 2780,
+				"to": 5420
+			},
+			"text": " Vende, vende, vende, gana comisiones, gasta la plata, adiós."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,280",
+				"to": "00:00:09,040"
+			},
+			"offsets": {
+				"from": 6280,
+				"to": 9040
+			},
+			"text": " El buen administrador pienso que tiene la ventaja"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,040",
+				"to": "00:00:12,060"
+			},
+			"offsets": {
+				"from": 9040,
+				"to": 12060
+			},
+			"text": " de que no interesa si es mucho dinero o poco dinero,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,160",
+				"to": "00:00:14,960"
+			},
+			"offsets": {
+				"from": 12160,
+				"to": 14960
+			},
+			"text": " va a tener buena administración, siempre va a tener,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,960",
+				"to": "00:00:20,820"
+			},
+			"offsets": {
+				"from": 15960,
+				"to": 20820
+			},
+			"text": " va acumulando, es un hábito positivo, me parece."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,160",
+				"to": "00:00:22,540"
+			},
+			"offsets": {
+				"from": 21160,
+				"to": 22540
+			},
+			"text": " Ahorita que me preguntaba de las preguntas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,320",
+				"to": "00:00:25,160"
+			},
+			"offsets": {
+				"from": 23320,
+				"to": 25160
+			},
+			"text": " a todo el mundo le dice ahorra, ahorra, ahorra."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,100",
+				"to": "00:00:28,380"
+			},
+			"offsets": {
+				"from": 26100,
+				"to": 28380
+			},
+			"text": " Si tú le preguntas a Mark Zuckerberg, a Jeff Bezos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,380",
+				"to": "00:00:30,660"
+			},
+			"offsets": {
+				"from": 28380,
+				"to": 30660
+			},
+			"text": " esta gente que dice ¿cómo está la cuenta de ahorros?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,240",
+				"to": "00:00:33,100"
+			},
+			"offsets": {
+				"from": 31240,
+				"to": 33100
+			},
+			"text": " Se van a reír, o sea, no tienen cuenta de ahorros,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,220",
+				"to": "00:00:36,640"
+			},
+			"offsets": {
+				"from": 33220,
+				"to": 36640
+			},
+			"text": " tienen unas megafortunas en sus acciones y sus inversiones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,640",
+				"to": "00:00:36,800"
+			},
+			"offsets": {
+				"from": 36640,
+				"to": 36800
+			},
+			"text": " ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,900",
+				"to": "00:00:41,100"
+			},
+			"offsets": {
+				"from": 37900,
+				"to": 41100
+			},
+			"text": " Pero sí son buenos administradores, o han conseguido buenos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,100",
+				"to": "00:00:41,940"
+			},
+			"offsets": {
+				"from": 41100,
+				"to": 41940
+			},
+			"text": " administradores"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,940",
+				"to": "00:00:45,240"
+			},
+			"offsets": {
+				"from": 41940,
+				"to": 45240
+			},
+			"text": " que les han permitido llevar esas empresas de cero a trillones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,240",
+				"to": "00:00:45,740"
+			},
+			"offsets": {
+				"from": 45240,
+				"to": 45740
+			},
+			"text": " básicamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,980",
+				"to": "00:00:50,940"
+			},
+			"offsets": {
+				"from": 45980,
+				"to": 50940
+			},
+			"text": " Lo mismo Elon Musk, muy seguramente ese consejo de no cometas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,940",
+				"to": "00:00:51,380"
+			},
+			"offsets": {
+				"from": 50940,
+				"to": 51380
+			},
+			"text": " errores,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,600",
+				"to": "00:00:55,820"
+			},
+			"offsets": {
+				"from": 51600,
+				"to": 55820
+			},
+			"text": " al se le estallaron tres cohetes, el cuarto casi no le alcanza,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,820",
+				"to": "00:00:59,500"
+			},
+			"offsets": {
+				"from": 55820,
+				"to": 59500
+			},
+			"text": " y ahora pues ha llegado al trillón, aunque ahora está menos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,640",
+				"to": "00:01:05,490"
+			},
+			"offsets": {
+				"from": 60640,
+				"to": 65490
+			},
+			"text": " Pero uno se equivoca, es decir, a veces toma decisiones que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,490",
+				"to": "00:01:06,900"
+			},
+			"offsets": {
+				"from": 65490,
+				"to": 66900
+			},
+			"text": " no son correctas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,020",
+				"to": "00:01:09,540"
+			},
+			"offsets": {
+				"from": 67020,
+				"to": 69540
+			},
+			"text": " por eso es, a mí me gusta tanto lo de la bolsa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,600",
+				"to": "00:01:12,940"
+			},
+			"offsets": {
+				"from": 69600,
+				"to": 72940
+			},
+			"text": " porque recientemente, por ejemplo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,220",
+				"to": "00:01:15,880"
+			},
+			"offsets": {
+				"from": 73220,
+				"to": 75880
+			},
+			"text": " si no se habían dado dos o tres o cuatro inversiones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,160",
+				"to": "00:01:20,820"
+			},
+			"offsets": {
+				"from": 76160,
+				"to": 80820
+			},
+			"text": " y me mandaste una de Apple, ¿no?, que dio 20 veces."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,520",
+				"to": "00:01:24,020"
+			},
+			"offsets": {
+				"from": 81520,
+				"to": 84020
+			},
+			"text": " Entonces esas 20 borran las tres o cuatro que te equivocaste,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,160",
+				"to": "00:01:27,130"
+			},
+			"offsets": {
+				"from": 84160,
+				"to": 87130
+			},
+			"text": " ahí está la recompensa, o la acción de Microsoft, que subió"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,130",
+				"to": "00:01:28,000"
+			},
+			"offsets": {
+				"from": 87130,
+				"to": 88000
+			},
+			"text": " bastante,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,040",
+				"to": "00:01:30,140"
+			},
+			"offsets": {
+				"from": 89040,
+				"to": 90140
+			},
+			"text": " y te borra los errores."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,220",
+				"to": "00:01:33,730"
+			},
+			"offsets": {
+				"from": 90220,
+				"to": 93730
+			},
+			"text": " O sea, así cometas errores, si eres un inversionista, sales"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,730",
+				"to": "00:01:34,660"
+			},
+			"offsets": {
+				"from": 93730,
+				"to": 94660
+			},
+			"text": " positivo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,920",
+				"to": "00:01:38,740"
+			},
+			"offsets": {
+				"from": 95920,
+				"to": 98740
+			},
+			"text": " Entonces, a veces el miedo es el que priva a la gente de no"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,740",
+				"to": "00:01:39,380"
+			},
+			"offsets": {
+				"from": 98740,
+				"to": 99380
+			},
+			"text": " invertir,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,140",
+				"to": "00:01:41,880"
+			},
+			"offsets": {
+				"from": 100140,
+				"to": 101880
+			},
+			"text": " o de no aprender esa técnica."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,280",
+				"to": "00:01:44,920"
+			},
+			"offsets": {
+				"from": 102280,
+				"to": 104920
+			},
+			"text": " O sea, yo he aprendido algo sobre el deporte y las inversiones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,920",
+				"to": "00:01:47,680"
+			},
+			"offsets": {
+				"from": 105920,
+				"to": 107680
+			},
+			"text": " la diferencia no está en el estado físico,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,800",
+				"to": "00:01:48,960"
+			},
+			"offsets": {
+				"from": 107800,
+				"to": 108960
+			},
+			"text": " la diferencia no está en la mente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,080",
+				"to": "00:01:51,180"
+			},
+			"offsets": {
+				"from": 109080,
+				"to": 111180
+			},
+			"text": " la diferencia está en la técnica, la técnica."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,320",
+				"to": "00:01:53,600"
+			},
+			"offsets": {
+				"from": 111320,
+				"to": 113600
+			},
+			"text": " O sea, si tú tienes la técnica correcta,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,600",
+				"to": "00:01:56,760"
+			},
+			"offsets": {
+				"from": 114600,
+				"to": 116760
+			},
+			"text": " así de pronto no seas el super atleta,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,720",
+				"to": "00:01:59,480"
+			},
+			"offsets": {
+				"from": 117720,
+				"to": 119480
+			},
+			"text": " puedes poner al oponente en problemas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,540",
+				"to": "00:02:00,960"
+			},
+			"offsets": {
+				"from": 119540,
+				"to": 120960
+			},
+			"text": " porque tiene buena técnica."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,100",
+				"to": "00:02:03,200"
+			},
+			"offsets": {
+				"from": 121100,
+				"to": 123200
+			},
+			"text": " En basquetbol se llaman los fundamentales, básicamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,520",
+				"to": "00:02:07,200"
+			},
+			"offsets": {
+				"from": 123520,
+				"to": 127200
+			},
+			"text": " Cuando tienes los fundamentales, estás por encima,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,020",
+				"to": "00:02:11,300"
+			},
+			"offsets": {
+				"from": 128020,
+				"to": 131300
+			},
+			"text": " porque estás jugando con la mente y con la parte física."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,980",
+				"to": "00:02:15,900"
+			},
+			"offsets": {
+				"from": 131980,
+				"to": 135900
+			},
+			"text": " Entonces, para mí, lo que yo me he encargado y me he enfocado"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,900",
+				"to": "00:02:16,680"
+			},
+			"offsets": {
+				"from": 135900,
+				"to": 136680
+			},
+			"text": " mucho es,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,220",
+				"to": "00:02:18,900"
+			},
+			"offsets": {
+				"from": 137220,
+				"to": 138900
+			},
+			"text": " a través de la educación financiera,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,180",
+				"to": "00:02:22,920"
+			},
+			"offsets": {
+				"from": 140180,
+				"to": 142920
+			},
+			"text": " convertirme en un muy buen mayordomo con el dinero."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,960",
+				"to": "00:02:24,300"
+			},
+			"offsets": {
+				"from": 142960,
+				"to": 144300
+			},
+			"text": " ¿Y uno cómo sabe si es buen mayordomo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,380",
+				"to": "00:02:25,600"
+			},
+			"offsets": {
+				"from": 144380,
+				"to": 145600
+			},
+			"text": " Entonces, empezamos la pregunta."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,560",
+				"to": "00:02:27,620"
+			},
+			"offsets": {
+				"from": 146560,
+				"to": 147620
+			},
+			"text": " ¿Cuántas propiedades tienes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,840",
+				"to": "00:02:28,760"
+			},
+			"offsets": {
+				"from": 147840,
+				"to": 148760
+			},
+			"text": " ¿Cuántas acciones tienes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,960",
+				"to": "00:02:30,400"
+			},
+			"offsets": {
+				"from": 148960,
+				"to": 150400
+			},
+			"text": " ¿Cuánto oro y cuánta plata tienes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,100",
+				"to": "00:02:32,920"
+			},
+			"offsets": {
+				"from": 151100,
+				"to": 152920
+			},
+			"text": " ¿Cuántos ingresos pasivos tienes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,100",
+				"to": "00:02:35,660"
+			},
+			"offsets": {
+				"from": 153100,
+				"to": 155660
+			},
+			"text": " Y si tu negocio, y tú eres libre financieramente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,300",
+				"to": "00:02:39,360"
+			},
+			"offsets": {
+				"from": 156300,
+				"to": 159360
+			},
+			"text": " y si tu negocio para ahora, ¿qué pasaría con tu finanza?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,440",
+				"to": "00:02:41,120"
+			},
+			"offsets": {
+				"from": 159440,
+				"to": 161120
+			},
+			"text": " Básicamente, entonces uno dice, no, estoy cubierto."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,240",
+				"to": "00:02:41,880"
+			},
+			"offsets": {
+				"from": 161240,
+				"to": 161880
+			},
+			"text": " Ok, listo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,060",
+				"to": "00:02:44,820"
+			},
+			"offsets": {
+				"from": 163060,
+				"to": 164820
+			},
+			"text": " La parte de la administración está bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,720",
+				"to": "00:02:47,060"
+			},
+			"offsets": {
+				"from": 165720,
+				"to": 167060
+			},
+			"text": " Y en la parte de la inversión,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,300",
+				"to": "00:02:49,020"
+			},
+			"offsets": {
+				"from": 167300,
+				"to": 169020
+			},
+			"text": " saber de inversiones es importantísimo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,160",
+				"to": "00:02:54,680"
+			},
+			"offsets": {
+				"from": 169160,
+				"to": 174680
+			},
+			"text": " porque cuando una persona de pronto pierde su negocio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,840",
+				"to": "00:03:00,100"
+			},
+			"offsets": {
+				"from": 175840,
+				"to": 180100
+			},
+			"text": " si sabe invertir, realmente nunca se va a poder decir que"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:00,100",
+				"to": "00:03:04,240"
+			},
+			"offsets": {
+				"from": 180100,
+				"to": 184240
+			},
+			"text": " está lo opuesto a estar opulento,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:04,720",
+				"to": "00:03:06,380"
+			},
+			"offsets": {
+				"from": 184720,
+				"to": 186380
+			},
+			"text": " o rico, o libre,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,480",
+				"to": "00:03:09,260"
+			},
+			"offsets": {
+				"from": 186480,
+				"to": 189260
+			},
+			"text": " porque el inversionista siempre va a tener una siguiente"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:09,260",
+				"to": "00:03:10,160"
+			},
+			"offsets": {
+				"from": 189260,
+				"to": 190160
+			},
+			"text": " oportunidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,960",
+				"to": "00:03:12,540"
+			},
+			"offsets": {
+				"from": 190960,
+				"to": 192540
+			},
+			"text": " Y eso fue lo que pasó, por ejemplo, en abril,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,300",
+				"to": "00:03:16,040"
+			},
+			"offsets": {
+				"from": 193300,
+				"to": 196040
+			},
+			"text": " lo que pasó recientemente entre junio y julio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,300",
+				"to": "00:03:20,300"
+			},
+			"offsets": {
+				"from": 196300,
+				"to": 200300
+			},
+			"text": " básicamente, que varias acciones subieron nuevamente"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:20,300",
+				"to": "00:03:22,640"
+			},
+			"offsets": {
+				"from": 200300,
+				"to": 202640
+			},
+			"text": " y dieron grandes rentabilidades."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:22,820",
+				"to": "00:03:25,820"
+			},
+			"offsets": {
+				"from": 202820,
+				"to": 205820
+			},
+			"text": " De hecho, con caídas, Tesla cayó muy fuerte."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:27,060",
+				"to": "00:03:29,760"
+			},
+			"offsets": {
+				"from": 207060,
+				"to": 209760
+			},
+			"text": " Y es simplemente como saber qué botón oprimir."
+		}
+	]
+}

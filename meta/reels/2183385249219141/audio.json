@@ -1,0 +1,131 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,200"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1200
+			},
+			"text": " ¿Youtube es la nueva televisión?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,460",
+				"to": "00:00:07,460"
+			},
+			"offsets": {
+				"from": 1460,
+				"to": 7460
+			},
+			"text": " Claro. Este mes, en el mes que estamos, entre 13 y 14% de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,460",
+				"to": "00:00:10,180"
+			},
+			"offsets": {
+				"from": 7460,
+				"to": 10180
+			},
+			"text": " todo el consumo de la televisión americana es YouTube."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,760",
+				"to": "00:00:13,390"
+			},
+			"offsets": {
+				"from": 10760,
+				"to": 13390
+			},
+			"text": " En nuestros países, en Colombia y México, todavía no,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,390",
+				"to": "00:00:16,960"
+			},
+			"offsets": {
+				"from": 13390,
+				"to": 16960
+			},
+			"text": " porque todavía hay una televisión tradicional muy grande,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,760",
+				"to": "00:00:20,220"
+			},
+			"offsets": {
+				"from": 17760,
+				"to": 20220
+			},
+			"text": " pero lo que más crece es el streaming y el que más crece de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,220",
+				"to": "00:00:21,000"
+			},
+			"offsets": {
+				"from": 20220,
+				"to": 21000
+			},
+			"text": " todos modos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,120",
+				"to": "00:00:23,120"
+			},
+			"offsets": {
+				"from": 21120,
+				"to": 23120
+			},
+			"text": " Por eso también se dice que YouTube es la empresa de medios"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,120",
+				"to": "00:00:24,120"
+			},
+			"offsets": {
+				"from": 23120,
+				"to": 24120
+			},
+			"text": " más grande del mundo."
+		}
+	]
+}

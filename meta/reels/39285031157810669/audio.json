@@ -1,0 +1,307 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,680"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3680
+			},
+			"text": " Dormir bien tiene muchos criterios y sí los tenemos que desglosar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,680",
+				"to": "00:00:07,150"
+			},
+			"offsets": {
+				"from": 3680,
+				"to": 7150
+			},
+			"text": " porque una persona no nada más duerme bien cuando duerme 7"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,150",
+				"to": "00:00:08,560"
+			},
+			"offsets": {
+				"from": 7150,
+				"to": 8560
+			},
+			"text": " o 8 horas completas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,660",
+				"to": "00:00:11,640"
+			},
+			"offsets": {
+				"from": 8660,
+				"to": 11640
+			},
+			"text": " Una cosa es la cantidad y otra cosa es la calidad de ese"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,640",
+				"to": "00:00:12,000"
+			},
+			"offsets": {
+				"from": 11640,
+				"to": 12000
+			},
+			"text": " sueño"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,000",
+				"to": "00:00:15,000"
+			},
+			"offsets": {
+				"from": 12000,
+				"to": 15000
+			},
+			"text": " porque cuántas personas no duermen esas 8 horas y se levantan"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,000",
+				"to": "00:00:15,960"
+			},
+			"offsets": {
+				"from": 15000,
+				"to": 15960
+			},
+			"text": " todavía cansados"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,960",
+				"to": "00:00:19,040"
+			},
+			"offsets": {
+				"from": 15960,
+				"to": 19040
+			},
+			"text": " o me dicen necesito café para tener energía suficiente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,040",
+				"to": "00:00:21,800"
+			},
+			"offsets": {
+				"from": 19040,
+				"to": 21800
+			},
+			"text": " o simplemente no fue igual de restaurativo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,960",
+				"to": "00:00:24,540"
+			},
+			"offsets": {
+				"from": 21960,
+				"to": 24540
+			},
+			"text": " Entonces yo te diría que una buena calidad de sueño,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,860",
+				"to": "00:00:27,850"
+			},
+			"offsets": {
+				"from": 24860,
+				"to": 27850
+			},
+			"text": " un buen sueño depende de la cantidad que para la mayor"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,850",
+				"to": "00:00:28,920"
+			},
+			"offsets": {
+				"from": 27850,
+				"to": 28920
+			},
+			"text": " parte de la gente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,920",
+				"to": "00:00:32,440"
+			},
+			"offsets": {
+				"from": 28920,
+				"to": 32440
+			},
+			"text": " hablo entre 7 y 9 horas y cada quien distinto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,620",
+				"to": "00:00:34,460"
+			},
+			"offsets": {
+				"from": 32620,
+				"to": 34460
+			},
+			"text": " Puede ser que 15 minutos hacen la diferencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,620",
+				"to": "00:00:38,800"
+			},
+			"offsets": {
+				"from": 34620,
+				"to": 38800
+			},
+			"text": " Yo sé que si duermo 7 horas y media estoy muy bien"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,800",
+				"to": "00:00:41,000"
+			},
+			"offsets": {
+				"from": 38800,
+				"to": 41000
+			},
+			"text": " pero con 7 horas y cuarto no funciona igual."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,800",
+				"to": "00:00:46,260"
+			},
+			"offsets": {
+				"from": 41800,
+				"to": 46260
+			},
+			"text": " Y la calidad es que te despiertes solo de forma espontánea,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,360",
+				"to": "00:00:48,580"
+			},
+			"offsets": {
+				"from": 46360,
+				"to": 48580
+			},
+			"text": " no con la alarma despertándote cada vez en la mañana,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,100",
+				"to": "00:00:51,340"
+			},
+			"offsets": {
+				"from": 49100,
+				"to": 51340
+			},
+			"text": " que puedas echar a andar tu día sin necesidad de ninguna"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,340",
+				"to": "00:00:52,020"
+			},
+			"offsets": {
+				"from": 51340,
+				"to": 52020
+			},
+			"text": " sustancia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,120",
+				"to": "00:00:55,280"
+			},
+			"offsets": {
+				"from": 52120,
+				"to": 55280
+			},
+			"text": " que aguantes el día completo y que no estés colapsando a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,280",
+				"to": "00:00:56,480"
+			},
+			"offsets": {
+				"from": 55280,
+				"to": 56480
+			},
+			"text": " las 5 de la tarde"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,480",
+				"to": "00:01:01,280"
+			},
+			"offsets": {
+				"from": 56480,
+				"to": 61280
+			},
+			"text": " y lo consideres suficiente este sueño para poder hacer"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,280",
+				"to": "00:01:02,200"
+			},
+			"offsets": {
+				"from": 61280,
+				"to": 62200
+			},
+			"text": " todas tus actividades."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,340",
+				"to": "00:01:03,500"
+			},
+			"offsets": {
+				"from": 62340,
+				"to": 63500
+			},
+			"text": " Es bastante subjetivo."
+		}
+	]
+}

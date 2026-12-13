@@ -1,0 +1,307 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,720"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1720
+			},
+			"text": " ¿Qué pasa en ese momento, Ovar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,800",
+				"to": "00:00:03,580"
+			},
+			"offsets": {
+				"from": 1800,
+				"to": 3580
+			},
+			"text": " O sea, ¿qué pasa con tu familia?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,720",
+				"to": "00:00:04,880"
+			},
+			"offsets": {
+				"from": 3720,
+				"to": 4880
+			},
+			"text": " ¿Qué pasa con tus amigos?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,120",
+				"to": "00:00:07,040"
+			},
+			"offsets": {
+				"from": 5120,
+				"to": 7040
+			},
+			"text": " O sea, bueno, ahí te va."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,240",
+				"to": "00:00:07,800"
+			},
+			"offsets": {
+				"from": 7240,
+				"to": 7800
+			},
+			"text": " ¿Qué haces?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,100",
+				"to": "00:00:08,720"
+			},
+			"offsets": {
+				"from": 8100,
+				"to": 8720
+			},
+			"text": " Te quiebras."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,340",
+				"to": "00:00:10,680"
+			},
+			"offsets": {
+				"from": 9340,
+				"to": 10680
+			},
+			"text": " Te quiebras por completo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,780",
+				"to": "00:00:16,960"
+			},
+			"offsets": {
+				"from": 12780,
+				"to": 16960
+			},
+			"text": " Yo contaba con unos negocios en Corpus Christi."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,640",
+				"to": "00:00:18,580"
+			},
+			"offsets": {
+				"from": 17640,
+				"to": 18580
+			},
+			"text": " Tenía unos casinos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,420",
+				"to": "00:00:24,060"
+			},
+			"offsets": {
+				"from": 19420,
+				"to": 24060
+			},
+			"text": " Yo perdí socios, amigos, oportunidades."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,060",
+				"to": "00:00:27,220"
+			},
+			"offsets": {
+				"from": 24060,
+				"to": 27220
+			},
+			"text": " Perdí mis contratos de tres películas que tenía que hacer."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,380",
+				"to": "00:00:29,760"
+			},
+			"offsets": {
+				"from": 27380,
+				"to": 29760
+			},
+			"text": " Yo, de hecho, me hice viral saliendo llorando, diciendo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,240",
+				"to": "00:00:32,040"
+			},
+			"offsets": {
+				"from": 30240,
+				"to": 32040
+			},
+			"text": " perdí contratos, perdí amistades."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,620",
+				"to": "00:00:35,260"
+			},
+			"offsets": {
+				"from": 32620,
+				"to": 35260
+			},
+			"text": " Y la gente, como no me conocían, me enostaban."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,440",
+				"to": "00:00:36,720"
+			},
+			"offsets": {
+				"from": 35440,
+				"to": 36720
+			},
+			"text": " Me decían, tú eres un mitómano."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,140",
+				"to": "00:00:38,140"
+			},
+			"offsets": {
+				"from": 37140,
+				"to": 38140
+			},
+			"text": " ¿Tú qué vas a ser actor?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,220",
+				"to": "00:00:41,120"
+			},
+			"offsets": {
+				"from": 38220,
+				"to": 41120
+			},
+			"text": " Yo engordé 60 kilos a raíz de eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,280",
+				"to": "00:00:42,220"
+			},
+			"offsets": {
+				"from": 41280,
+				"to": 42220
+			},
+			"text": " ¿60 kilos?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,420",
+				"to": "00:00:45,560"
+			},
+			"offsets": {
+				"from": 42420,
+				"to": 45560
+			},
+			"text": " Me explica mi psicóloga que es por el miedo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,920",
+				"to": "00:00:48,860"
+			},
+			"offsets": {
+				"from": 45920,
+				"to": 48860
+			},
+			"text": " donde el subconsciente le pide a tu cuerpo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,780",
+				"to": "00:00:54,020"
+			},
+			"offsets": {
+				"from": 49780,
+				"to": 54020
+			},
+			"text": " consumir mayor cantidad de calorías"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,020",
+				"to": "00:00:57,860"
+			},
+			"offsets": {
+				"from": 54020,
+				"to": 57860
+			},
+			"text": " para proteger tus órganos vitales de grasa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,180",
+				"to": "00:00:59,300"
+			},
+			"offsets": {
+				"from": 58180,
+				"to": 59300
+			},
+			"text": " para proteger."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,140",
+				"to": "00:01:04,040"
+			},
+			"offsets": {
+				"from": 60140,
+				"to": 64040
+			},
+			"text": " Entonces, pues la difamación completamente me destruyó"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,040",
+				"to": "00:01:07,940"
+			},
+			"offsets": {
+				"from": 64040,
+				"to": 67940
+			},
+			"text": " mentalmente, psicológicamente y físicamente."
+		}
+	]
+}

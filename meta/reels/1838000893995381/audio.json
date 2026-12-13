@@ -1,0 +1,395 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,150"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4150
+			},
+			"text": " Cuando trascendemos nuestra mente, como Luis, como mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,150",
+				"to": "00:00:05,800"
+			},
+			"offsets": {
+				"from": 4150,
+				"to": 5800
+			},
+			"text": " hermano Diego que tiene síndrome de Down,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,160",
+				"to": "00:00:08,660"
+			},
+			"offsets": {
+				"from": 6160,
+				"to": 8660
+			},
+			"text": " entonces la gente empieza a decir, wow, si hay un camino,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,660",
+				"to": "00:00:09,840"
+			},
+			"offsets": {
+				"from": 8660,
+				"to": 9840
+			},
+			"text": " si puedo ser feliz."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,580",
+				"to": "00:00:13,510"
+			},
+			"offsets": {
+				"from": 10580,
+				"to": 13510
+			},
+			"text": " Y me pasó que tuve una fábrica de tamales para personas con"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,510",
+				"to": "00:00:16,300"
+			},
+			"offsets": {
+				"from": 13510,
+				"to": 16300
+			},
+			"text": " síndrome de Down del 2000 al 2007"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,300",
+				"to": "00:00:19,660"
+			},
+			"offsets": {
+				"from": 16300,
+				"to": 19660
+			},
+			"text": " y trabajé con más de 40 personas con síndrome de Down todos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,660",
+				"to": "00:00:20,400"
+			},
+			"offsets": {
+				"from": 19660,
+				"to": 20400
+			},
+			"text": " los días."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,520",
+				"to": "00:00:22,340"
+			},
+			"offsets": {
+				"from": 20520,
+				"to": 22340
+			},
+			"text": " Se llamaban Tamales Down y se las ha ido de México."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,060",
+				"to": "00:00:25,970"
+			},
+			"offsets": {
+				"from": 23060,
+				"to": 25970
+			},
+			"text": " Veníamos 40 mil tamales mensuales y les enseñábamos a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,970",
+				"to": "00:00:26,640"
+			},
+			"offsets": {
+				"from": 25970,
+				"to": 26640
+			},
+			"text": " trabajar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,640",
+				"to": "00:00:30,810"
+			},
+			"offsets": {
+				"from": 26640,
+				"to": 30810
+			},
+			"text": " y los tratábamos como adultos conscientes, no como retrasados"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,810",
+				"to": "00:00:31,560"
+			},
+			"offsets": {
+				"from": 30810,
+				"to": 31560
+			},
+			"text": " mentales."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,060",
+				"to": "00:00:33,380"
+			},
+			"offsets": {
+				"from": 32060,
+				"to": 33380
+			},
+			"text": " Y no sabes las experiencias."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,500",
+				"to": "00:00:35,820"
+			},
+			"offsets": {
+				"from": 33500,
+				"to": 35820
+			},
+			"text": " O sea, los chavos iban a trabajar enfermos y le decían, wow,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,820",
+				"to": "00:00:36,900"
+			},
+			"offsets": {
+				"from": 35820,
+				"to": 36900
+			},
+			"text": " ¿por qué vienes a trabajar enfermo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,500",
+				"to": "00:00:39,220"
+			},
+			"offsets": {
+				"from": 37500,
+				"to": 39220
+			},
+			"text": " Porque no se quiere quedar en la casa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,600",
+				"to": "00:00:41,890"
+			},
+			"offsets": {
+				"from": 39600,
+				"to": 41890
+			},
+			"text": " O sea, prefiere venir a trabajar contigo que quedarse en mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,890",
+				"to": "00:00:42,740"
+			},
+			"offsets": {
+				"from": 41890,
+				"to": 42740
+			},
+			"text": " casa enfermo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,940",
+				"to": "00:00:46,850"
+			},
+			"offsets": {
+				"from": 43940,
+				"to": 46850
+			},
+			"text": " Conocí ya más de 40, 50 muchachos y muchachas con síndrome"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,850",
+				"to": "00:00:47,400"
+			},
+			"offsets": {
+				"from": 46850,
+				"to": 47400
+			},
+			"text": " de Down"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,400",
+				"to": "00:00:51,120"
+			},
+			"offsets": {
+				"from": 47400,
+				"to": 51120
+			},
+			"text": " y ahí dije, el mundo necesita la sinergia, necesitamos la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,120",
+				"to": "00:00:53,440"
+			},
+			"offsets": {
+				"from": 51120,
+				"to": 53440
+			},
+			"text": " integración y no la segregación."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,580",
+				"to": "00:00:55,870"
+			},
+			"offsets": {
+				"from": 53580,
+				"to": 55870
+			},
+			"text": " O sea, no necesitamos más, sino necesitamos un poquito"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,870",
+				"to": "00:00:56,180"
+			},
+			"offsets": {
+				"from": 55870,
+				"to": 56180
+			},
+			"text": " menos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,960",
+				"to": "00:00:58,910"
+			},
+			"offsets": {
+				"from": 56960,
+				"to": 58910
+			},
+			"text": " Y entonces ahí fue cuando yo empecé justamente el estudio"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,910",
+				"to": "00:01:00,680"
+			},
+			"offsets": {
+				"from": 58910,
+				"to": 60680
+			},
+			"text": " del desarrollo de la conciencia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,800",
+				"to": "00:01:01,680"
+			},
+			"offsets": {
+				"from": 60800,
+				"to": 61680
+			},
+			"text": " el desarrollo espiritual."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,260",
+				"to": "00:01:05,520"
+			},
+			"offsets": {
+				"from": 62260,
+				"to": 65520
+			},
+			"text": " Empecé a entender y decía, claro, muchos de los maestros"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,520",
+				"to": "00:01:07,840"
+			},
+			"offsets": {
+				"from": 65520,
+				"to": 67840
+			},
+			"text": " enseñan sus métodos, ¿sabes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,260",
+				"to": "00:01:10,380"
+			},
+			"offsets": {
+				"from": 68260,
+				"to": 70380
+			},
+			"text": " Pero no me enseñan cómo cambiar yo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,000",
+				"to": "00:01:13,660"
+			},
+			"offsets": {
+				"from": 71000,
+				"to": 73660
+			},
+			"text": " O sea, no cómo seguirte a ti, sino cómo cambiar yo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,900",
+				"to": "00:01:16,240"
+			},
+			"offsets": {
+				"from": 73900,
+				"to": 76240
+			},
+			"text": " Y eso, por eso empecé a trabajar a través de los códigos."
+		}
+	]
+}

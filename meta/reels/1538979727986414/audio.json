@@ -1,0 +1,912 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,380"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4380
+			},
+			"text": " Yo estaba en la ducha, me estaba bañando, no tenía, estaba"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,380",
+				"to": "00:00:05,740"
+			},
+			"offsets": {
+				"from": 4380,
+				"to": 5740
+			},
+			"text": " durmiendo en un sofá"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,740",
+				"to": "00:00:11,690"
+			},
+			"offsets": {
+				"from": 5740,
+				"to": 11690
+			},
+			"text": " y ya yo venía yendo a la iglesia, acercándome a Dios, pero"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,690",
+				"to": "00:00:15,540"
+			},
+			"offsets": {
+				"from": 11690,
+				"to": 15540
+			},
+			"text": " como que seguía pensando en otras cosas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,740",
+				"to": "00:00:20,930"
+			},
+			"offsets": {
+				"from": 15740,
+				"to": 20930
+			},
+			"text": " como que todo dependía de mí y sentía miedo todo el tiempo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,930",
+				"to": "00:00:24,700"
+			},
+			"offsets": {
+				"from": 20930,
+				"to": 24700
+			},
+			"text": " con las cosas que me podían suceder o no."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,980",
+				"to": "00:00:27,960"
+			},
+			"offsets": {
+				"from": 25980,
+				"to": 27960
+			},
+			"text": " Y me di cuenta que lo que me hacía falta era confiar en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,960",
+				"to": "00:00:28,560"
+			},
+			"offsets": {
+				"from": 27960,
+				"to": 28560
+			},
+			"text": " Dios."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,560",
+				"to": "00:00:32,720"
+			},
+			"offsets": {
+				"from": 28560,
+				"to": 32720
+			},
+			"text": " Ese día salí de bañarme, me arrodillé en el piso llorando y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,720",
+				"to": "00:00:36,140"
+			},
+			"offsets": {
+				"from": 32720,
+				"to": 36140
+			},
+			"text": " tuve una conversación con Dios espectacular"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,140",
+				"to": "00:00:40,400"
+			},
+			"offsets": {
+				"from": 36140,
+				"to": 40400
+			},
+			"text": " y sentí como Él me dijo que no tenga miedo, no tengas miedo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,000",
+				"to": "00:00:43,550"
+			},
+			"offsets": {
+				"from": 41000,
+				"to": 43550
+			},
+			"text": " Y ese día mi vida cambió, fue un día antes del día que me"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,550",
+				"to": "00:00:45,740"
+			},
+			"offsets": {
+				"from": 43550,
+				"to": 45740
+			},
+			"text": " bañara y otro después de esa ducha."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,000",
+				"to": "00:00:50,240"
+			},
+			"offsets": {
+				"from": 47000,
+				"to": 50240
+			},
+			"text": " Salí y saqué una tarjeta de crédito y saqué mi apartamento"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,240",
+				"to": "00:00:52,180"
+			},
+			"offsets": {
+				"from": 50240,
+				"to": 52180
+			},
+			"text": " con tarjeta de crédito,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,580",
+				"to": "00:00:54,120"
+			},
+			"offsets": {
+				"from": 52580,
+				"to": 54120
+			},
+			"text": " porque acá te toca pagar tres meses."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,120",
+				"to": "00:00:57,920"
+			},
+			"offsets": {
+				"from": 54120,
+				"to": 57920
+			},
+			"text": " Saqué mi tarjeta de crédito, pagué los tres meses, no sabía"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,920",
+				"to": "00:00:59,900"
+			},
+			"offsets": {
+				"from": 57920,
+				"to": 59900
+			},
+			"text": " cómo iba a pagar el siguiente mes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,140",
+				"to": "00:01:01,860"
+			},
+			"offsets": {
+				"from": 60140,
+				"to": 61860
+			},
+			"text": " pero no me alcanzaba tampoco."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,600",
+				"to": "00:01:04,570"
+			},
+			"offsets": {
+				"from": 62600,
+				"to": 64570
+			},
+			"text": " Y sin embargo yo tenía el dinero en mi cuenta para ayudarle"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,570",
+				"to": "00:01:05,160"
+			},
+			"offsets": {
+				"from": 64570,
+				"to": 65160
+			},
+			"text": " a mi mamá,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,260",
+				"to": "00:01:08,340"
+			},
+			"offsets": {
+				"from": 65260,
+				"to": 68340
+			},
+			"text": " porque eso sí, de toda mi infancia había mi mamá trabajar"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,340",
+				"to": "00:01:09,500"
+			},
+			"offsets": {
+				"from": 68340,
+				"to": 69500
+			},
+			"text": " tan duro por dinero"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,500",
+				"to": "00:01:11,760"
+			},
+			"offsets": {
+				"from": 69500,
+				"to": 71760
+			},
+			"text": " que yo decía no quiero volver a ver a mi mamá en esa"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,760",
+				"to": "00:01:13,700"
+			},
+			"offsets": {
+				"from": 71760,
+				"to": 73700
+			},
+			"text": " situación y ella nunca va a volver a pasar necesidades."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,700",
+				"to": "00:01:16,460"
+			},
+			"offsets": {
+				"from": 73700,
+				"to": 76460
+			},
+			"text": " Yo las puedo pasar, ella no, esa era mi mentalidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,840",
+				"to": "00:01:20,630"
+			},
+			"offsets": {
+				"from": 77840,
+				"to": 80630
+			},
+			"text": " Y esa fue la época en la que más me acerqué a Dios, lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,630",
+				"to": "00:01:22,740"
+			},
+			"offsets": {
+				"from": 80630,
+				"to": 82740
+			},
+			"text": " encontré a Él, encontré también mi propósito,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,900",
+				"to": "00:01:25,030"
+			},
+			"offsets": {
+				"from": 82900,
+				"to": 85030
+			},
+			"text": " que ha sido con las redes sociales porque comprendí que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,030",
+				"to": "00:01:27,600"
+			},
+			"offsets": {
+				"from": 85030,
+				"to": 87600
+			},
+			"text": " entre más trabajaba menos dinero veía que debía haber un"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,600",
+				"to": "00:01:28,120"
+			},
+			"offsets": {
+				"from": 87600,
+				"to": 88120
+			},
+			"text": " vehículo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,600",
+				"to": "00:01:31,660"
+			},
+			"offsets": {
+				"from": 88600,
+				"to": 91660
+			},
+			"text": " Me empecé a cuestionar y siento que cuando tú empiezas a cuestionarte"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,660",
+				"to": "00:01:34,340"
+			},
+			"offsets": {
+				"from": 91660,
+				"to": 94340
+			},
+			"text": " es porque Dios te está preparando"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,340",
+				"to": "00:01:36,590"
+			},
+			"offsets": {
+				"from": 94340,
+				"to": 96590
+			},
+			"text": " y ya está teniéndote en una base sólida en la que te dice"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,590",
+				"to": "00:01:38,340"
+			},
+			"offsets": {
+				"from": 96590,
+				"to": 98340
+			},
+			"text": " ahora es momento de que abras los ojos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,940",
+				"to": "00:01:41,770"
+			},
+			"offsets": {
+				"from": 98940,
+				"to": 101770
+			},
+			"text": " Hay algo más grande que lo que estás haciendo, hay algo más"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,770",
+				"to": "00:01:42,340"
+			},
+			"offsets": {
+				"from": 101770,
+				"to": 102340
+			},
+			"text": " grande,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,480",
+				"to": "00:01:44,540"
+			},
+			"offsets": {
+				"from": 102480,
+				"to": 104540
+			},
+			"text": " pero Él no te lo va a dar si tú no estás preparado para eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,820",
+				"to": "00:01:46,940"
+			},
+			"offsets": {
+				"from": 104820,
+				"to": 106940
+			},
+			"text": " Y tú tienes que demostrar que estás lista para eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,440",
+				"to": "00:01:51,250"
+			},
+			"offsets": {
+				"from": 108440,
+				"to": 111250
+			},
+			"text": " Empecé a impartir en la parte de redes sociales, lo hice yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,250",
+				"to": "00:01:52,480"
+			},
+			"offsets": {
+				"from": 111250,
+				"to": 112480
+			},
+			"text": " misma como afiliada,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,760",
+				"to": "00:01:56,030"
+			},
+			"offsets": {
+				"from": 112760,
+				"to": 116030
+			},
+			"text": " me apalanqué del producto de alguien más porque no tenía"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,030",
+				"to": "00:01:58,080"
+			},
+			"offsets": {
+				"from": 116030,
+				"to": 118080
+			},
+			"text": " sistemas, tecnología ni nada de eso,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,320",
+				"to": "00:02:02,270"
+			},
+			"offsets": {
+				"from": 118320,
+				"to": 122270
+			},
+			"text": " pero sabía crear contenido y le compré un curso, un curso"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,270",
+				"to": "00:02:05,180"
+			},
+			"offsets": {
+				"from": 122270,
+				"to": 125180
+			},
+			"text": " no, una mentoría completa a Gary Vee,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,260",
+				"to": "00:02:09,780"
+			},
+			"offsets": {
+				"from": 125260,
+				"to": 129780
+			},
+			"text": " que es un súper duro en marketing digital de inglés y con"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,780",
+				"to": "00:02:13,630"
+			},
+			"offsets": {
+				"from": 129780,
+				"to": 133630
+			},
+			"text": " él empecé a aprender todo lo que era la creación de"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,630",
+				"to": "00:02:13,900"
+			},
+			"offsets": {
+				"from": 133630,
+				"to": 133900
+			},
+			"text": " contenido,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,060",
+				"to": "00:02:17,000"
+			},
+			"offsets": {
+				"from": 134060,
+				"to": 137000
+			},
+			"text": " la marca, productos digitales."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,420",
+				"to": "00:02:20,290"
+			},
+			"offsets": {
+				"from": 137420,
+				"to": 140290
+			},
+			"text": " Entonces había un compañero mío que yo conocía que tenía un"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,290",
+				"to": "00:02:21,760"
+			},
+			"offsets": {
+				"from": 140290,
+				"to": 141760
+			},
+			"text": " producto high ticket,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,480",
+				"to": "00:02:24,550"
+			},
+			"offsets": {
+				"from": 142480,
+				"to": 144550
+			},
+			"text": " pero a él no le gusta crear contenido y estábamos en una"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,550",
+				"to": "00:02:26,600"
+			},
+			"offsets": {
+				"from": 144550,
+				"to": 146600
+			},
+			"text": " cena y él se estaba quejando de eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,600",
+				"to": "00:02:28,840"
+			},
+			"offsets": {
+				"from": 146600,
+				"to": 148840
+			},
+			"text": " Ay, no, no puedo ir porque tengo que ir a grabar, no sé qué."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,440",
+				"to": "00:02:31,760"
+			},
+			"offsets": {
+				"from": 149440,
+				"to": 151760
+			},
+			"text": " Entonces yo le dije, mira, yo sé grabar contenido."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,520",
+				"to": "00:02:36,450"
+			},
+			"offsets": {
+				"from": 153520,
+				"to": 156450
+			},
+			"text": " ¿Por qué no me das una comisión por las ventas que yo te"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,450",
+				"to": "00:02:37,340"
+			},
+			"offsets": {
+				"from": 156450,
+				"to": 157340
+			},
+			"text": " haga?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,160",
+				"to": "00:02:40,580"
+			},
+			"offsets": {
+				"from": 158160,
+				"to": 160580
+			},
+			"text": " Lo peor que puede pasar es que no te funcione."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,200",
+				"to": "00:02:42,300"
+			},
+			"offsets": {
+				"from": 161200,
+				"to": 162300
+			},
+			"text": " Si te funciona, me pagas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,500",
+				"to": "00:02:43,520"
+			},
+			"offsets": {
+				"from": 162500,
+				"to": 163520
+			},
+			"text": " Y si no, no pierdes nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,740",
+				"to": "00:02:47,340"
+			},
+			"offsets": {
+				"from": 164740,
+				"to": 167340
+			},
+			"text": " En un mes tenía 80 mil seguidores en una cuenta de TikTok"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,340",
+				"to": "00:02:49,880"
+			},
+			"offsets": {
+				"from": 167340,
+				"to": 169880
+			},
+			"text": " y ya había generado mis primeros 4 mil dólares en los"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,880",
+				"to": "00:02:52,380"
+			},
+			"offsets": {
+				"from": 169880,
+				"to": 172380
+			},
+			"text": " primeros 15 días de haber creado contenido."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,380",
+				"to": "00:02:55,320"
+			},
+			"offsets": {
+				"from": 172380,
+				"to": 175320
+			},
+			"text": " Una cuenta completamente viral con el producto de alguien"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,320",
+				"to": "00:02:55,720"
+			},
+			"offsets": {
+				"from": 175320,
+				"to": 175720
+			},
+			"text": " más."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:56,600",
+				"to": "00:03:00,480"
+			},
+			"offsets": {
+				"from": 176600,
+				"to": 180480
+			},
+			"text": " 4 mil dólares a mí me tomaban mes y medio probablemente."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,760",
+				"to": "00:03:04,300"
+			},
+			"offsets": {
+				"from": 181760,
+				"to": 184300
+			},
+			"text": " Teniendo cuatro empleos sin poder respirar, sin poder ir al"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:04,300",
+				"to": "00:03:05,860"
+			},
+			"offsets": {
+				"from": 184300,
+				"to": 185860
+			},
+			"text": " gimnasio, sin poder hacerme las uñas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,000",
+				"to": "00:03:08,780"
+			},
+			"offsets": {
+				"from": 186000,
+				"to": 188780
+			},
+			"text": " sin hacerme el pelo, sin tener tiempo para mí."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:09,240",
+				"to": "00:03:12,620"
+			},
+			"offsets": {
+				"from": 189240,
+				"to": 192620
+			},
+			"text": " Entonces empecé a darme cuenta que había un nuevo mundo en"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,620",
+				"to": "00:03:14,560"
+			},
+			"offsets": {
+				"from": 192620,
+				"to": 194560
+			},
+			"text": " el que yo todavía no había abierto los ojos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:14,680",
+				"to": "00:03:17,220"
+			},
+			"offsets": {
+				"from": 194680,
+				"to": 197220
+			},
+			"text": " que yo quería conocer y estaba convencida de que podía"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:17,220",
+				"to": "00:03:17,800"
+			},
+			"offsets": {
+				"from": 197220,
+				"to": 197800
+			},
+			"text": " hacerlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:18,680",
+				"to": "00:03:20,860"
+			},
+			"offsets": {
+				"from": 198680,
+				"to": 200860
+			},
+			"text": " Pero antes de llegar a ese mundo tenía que trabajar en mí,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:21,180",
+				"to": "00:03:23,560"
+			},
+			"offsets": {
+				"from": 201180,
+				"to": 203560
+			},
+			"text": " en todos los aspectos de mi vida, en los traumas que uno"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:23,560",
+				"to": "00:03:25,640"
+			},
+			"offsets": {
+				"from": 203560,
+				"to": 205640
+			},
+			"text": " tiene desde su infancia, en el pasado"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:25,640",
+				"to": "00:03:28,840"
+			},
+			"offsets": {
+				"from": 205640,
+				"to": 208840
+			},
+			"text": " y en amarlos, respetarlos y en construirte en la persona"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:28,840",
+				"to": "00:03:29,560"
+			},
+			"offsets": {
+				"from": 208840,
+				"to": 209560
+			},
+			"text": " que eres,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:29,800",
+				"to": "00:03:31,930"
+			},
+			"offsets": {
+				"from": 209800,
+				"to": 211930
+			},
+			"text": " que tienes que convertirte para poder ser merecedora de"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:31,930",
+				"to": "00:03:32,520"
+			},
+			"offsets": {
+				"from": 211930,
+				"to": 212520
+			},
+			"text": " todo eso."
+		}
+	]
+}

@@ -1,0 +1,615 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,700"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3700
+			},
+			"text": " O sea, ¿un video con 10 mil vistas puede dejar más dinero"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,700",
+				"to": "00:00:05,160"
+			},
+			"offsets": {
+				"from": 3700,
+				"to": 5160
+			},
+			"text": " que un video con un millón de vistas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,380",
+				"to": "00:00:05,560"
+			},
+			"offsets": {
+				"from": 5380,
+				"to": 5560
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,180",
+				"to": "00:00:06,620"
+			},
+			"offsets": {
+				"from": 6180,
+				"to": 6620
+			},
+			"text": " Fundaméntamelo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,160",
+				"to": "00:00:10,220"
+			},
+			"offsets": {
+				"from": 7160,
+				"to": 10220
+			},
+			"text": " Porque finalmente está en el modelo de monetización y lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,220",
+				"to": "00:00:11,280"
+			},
+			"offsets": {
+				"from": 10220,
+				"to": 11280
+			},
+			"text": " que tú mides."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,500",
+				"to": "00:00:14,580"
+			},
+			"offsets": {
+				"from": 11500,
+				"to": 14580
+			},
+			"text": " Si yo uno de un millón de vistas, mi modelo es AdSense y me"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,580",
+				"to": "00:00:15,800"
+			},
+			"offsets": {
+				"from": 14580,
+				"to": 15800
+			},
+			"text": " paga dos dólares,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,800",
+				"to": "00:00:17,700"
+			},
+			"offsets": {
+				"from": 15800,
+				"to": 17700
+			},
+			"text": " pero en el otro, ¿qué es lo que le pasó a Hermoso?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,840",
+				"to": "00:00:20,680"
+			},
+			"offsets": {
+				"from": 17840,
+				"to": 20680
+			},
+			"text": " Yo lo he visto, ahorita te voy a poner un ejemplo americano."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,500",
+				"to": "00:00:23,000"
+			},
+			"offsets": {
+				"from": 21500,
+				"to": 23000
+			},
+			"text": " ¿Y qué le pasó en el modelo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,960",
+				"to": "00:00:28,760"
+			},
+			"offsets": {
+				"from": 23960,
+				"to": 28760
+			},
+			"text": " Yo traigo en un canal contenido muy profundo que le interesa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,860",
+				"to": "00:00:30,520"
+			},
+			"offsets": {
+				"from": 28860,
+				"to": 30520
+			},
+			"text": " Es que finalmente es una pirámide."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,620",
+				"to": "00:00:33,440"
+			},
+			"offsets": {
+				"from": 30620,
+				"to": 33440
+			},
+			"text": " Yo tengo gente aquí que ve curiosidad, pero el director de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,440",
+				"to": "00:00:34,820"
+			},
+			"offsets": {
+				"from": 33440,
+				"to": 34820
+			},
+			"text": " empresa van a ser poquitos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,020",
+				"to": "00:00:37,760"
+			},
+			"offsets": {
+				"from": 35020,
+				"to": 37760
+			},
+			"text": " Tu audiencia de mayor calidad o tu comprador del ticket más"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,760",
+				"to": "00:00:39,500"
+			},
+			"offsets": {
+				"from": 37760,
+				"to": 39500
+			},
+			"text": " alto no son muchos, son pocos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,540",
+				"to": "00:00:43,700"
+			},
+			"offsets": {
+				"from": 40540,
+				"to": 43700
+			},
+			"text": " Finalmente el contenido a estas personas es lo que interesa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,700",
+				"to": "00:00:44,260"
+			},
+			"offsets": {
+				"from": 43700,
+				"to": 44260
+			},
+			"text": " más."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,960",
+				"to": "00:00:47,690"
+			},
+			"offsets": {
+				"from": 44960,
+				"to": 47690
+			},
+			"text": " Entonces no es raro que hay canales pequeños que monetizan"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,690",
+				"to": "00:00:49,720"
+			},
+			"offsets": {
+				"from": 47690,
+				"to": 49720
+			},
+			"text": " mejor que un canal de un millón."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,280",
+				"to": "00:00:52,780"
+			},
+			"offsets": {
+				"from": 50280,
+				"to": 52780
+			},
+			"text": " Yo lo veo todo el tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,580",
+				"to": "00:00:56,850"
+			},
+			"offsets": {
+				"from": 53580,
+				"to": 56850
+			},
+			"text": " ¿Qué tiene que pasar para que una persona vea un video en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,850",
+				"to": "00:00:59,080"
+			},
+			"offsets": {
+				"from": 56850,
+				"to": 59080
+			},
+			"text": " YouTube y pase de ver un video a decir"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,080",
+				"to": "00:01:02,510"
+			},
+			"offsets": {
+				"from": 59080,
+				"to": 62510
+			},
+			"text": " esta persona sabe, esta es la autoridad, a esta persona"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,510",
+				"to": "00:01:03,720"
+			},
+			"offsets": {
+				"from": 62510,
+				"to": 63720
+			},
+			"text": " quiero comprar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,120",
+				"to": "00:01:07,270"
+			},
+			"offsets": {
+				"from": 64120,
+				"to": 67270
+			},
+			"text": " Puede ser esto de 4711, que vea contenido largo, que yo te"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,270",
+				"to": "00:01:08,740"
+			},
+			"offsets": {
+				"from": 67270,
+				"to": 68740
+			},
+			"text": " vea varias veces, etc."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,280",
+				"to": "00:01:12,370"
+			},
+			"offsets": {
+				"from": 69280,
+				"to": 72370
+			},
+			"text": " Ahora, Caleb Ralston, nadie lo conocía, lo conocíamos todos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,370",
+				"to": "00:01:13,860"
+			},
+			"offsets": {
+				"from": 72370,
+				"to": 73860
+			},
+			"text": " los fans de marketing,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,920",
+				"to": "00:01:18,650"
+			},
+			"offsets": {
+				"from": 73920,
+				"to": 78650
+			},
+			"text": " pero hice este video de altísima autoridad de seis horas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,650",
+				"to": "00:01:22,830"
+			},
+			"offsets": {
+				"from": 78650,
+				"to": 82830
+			},
+			"text": " que se volvió de culto y nadie lo conocía fuera de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,830",
+				"to": "00:01:26,800"
+			},
+			"offsets": {
+				"from": 82830,
+				"to": 86800
+			},
+			"text": " marketing y ha vendido lo que quiere con ese video."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,960",
+				"to": "00:01:29,570"
+			},
+			"offsets": {
+				"from": 86960,
+				"to": 89570
+			},
+			"text": " Es un video diferente, completamente personal,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,570",
+				"to": "00:01:33,120"
+			},
+			"offsets": {
+				"from": 89570,
+				"to": 93120
+			},
+			"text": " completamente diferente, no tiene efectos especiales, pero"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,120",
+				"to": "00:01:34,380"
+			},
+			"offsets": {
+				"from": 93120,
+				"to": 94380
+			},
+			"text": " el hombre destila."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,840",
+				"to": "00:01:35,040"
+			},
+			"offsets": {
+				"from": 94840,
+				"to": 95040
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,260",
+				"to": "00:01:40,630"
+			},
+			"offsets": {
+				"from": 95260,
+				"to": 100630
+			},
+			"text": " Mira, yo he medido en un canal, yo mido todo y todo lo medimos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,630",
+				"to": "00:01:46,050"
+			},
+			"offsets": {
+				"from": 100630,
+				"to": 106050
+			},
+			"text": " todo hacemos experimentos controlados, porque miramos de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,050",
+				"to": "00:01:46,620"
+			},
+			"offsets": {
+				"from": 106050,
+				"to": 106620
+			},
+			"text": " esa forma."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,620",
+				"to": "00:01:50,300"
+			},
+			"offsets": {
+				"from": 106620,
+				"to": 110300
+			},
+			"text": " O sea, el valor que tenemos nosotros es que como vemos tantos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,300",
+				"to": "00:01:54,240"
+			},
+			"offsets": {
+				"from": 110300,
+				"to": 114240
+			},
+			"text": " canales, vemos patrones y podemos ver, esto funcionó acá."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,280",
+				"to": "00:01:58,250"
+			},
+			"offsets": {
+				"from": 115280,
+				"to": 118250
+			},
+			"text": " Me contrató un escritor muy famoso de Estados Unidos, ultra"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,250",
+				"to": "00:01:59,040"
+			},
+			"offsets": {
+				"from": 118250,
+				"to": 119040
+			},
+			"text": " famoso."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,540",
+				"to": "00:02:04,790"
+			},
+			"offsets": {
+				"from": 120540,
+				"to": 124790
+			},
+			"text": " Y su equipo nos dice, tenemos estos videos y vamos a meterle"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,790",
+				"to": "00:02:07,800"
+			},
+			"offsets": {
+				"from": 124790,
+				"to": 127800
+			},
+			"text": " tracking a todos los videos de ventas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,420",
+				"to": "00:02:11,280"
+			},
+			"offsets": {
+				"from": 128420,
+				"to": 131280
+			},
+			"text": " Y su equipo nos clasificaba por vistas los videos y yo le"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,280",
+				"to": "00:02:15,320"
+			},
+			"offsets": {
+				"from": 131280,
+				"to": 135320
+			},
+			"text": " decía, es que no, tu tema es que vendas tu curso o tu libro."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,600",
+				"to": "00:02:17,620"
+			},
+			"offsets": {
+				"from": 135600,
+				"to": 137620
+			},
+			"text": " O sea, no son las vistas, son esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,680",
+				"to": "00:02:22,570"
+			},
+			"offsets": {
+				"from": 138680,
+				"to": 142570
+			},
+			"text": " Descubrimos que tenía, no sé, 10 videos que tenían muchas vistas"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,570",
+				"to": "00:02:27,380"
+			},
+			"offsets": {
+				"from": 142570,
+				"to": 147380
+			},
+			"text": " y su equipo había desperdiciado un video que tenía menos vistas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,700",
+				"to": "00:02:32,290"
+			},
+			"offsets": {
+				"from": 147700,
+				"to": 152290
+			},
+			"text": " El video de menos vistas era, le podían atribuir 60% de las"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,290",
+				"to": "00:02:34,340"
+			},
+			"offsets": {
+				"from": 152290,
+				"to": 154340
+			},
+			"text": " ventas de todo el canal."
+		}
+	]
+}

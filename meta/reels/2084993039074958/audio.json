@@ -1,0 +1,549 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,430"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3430
+			},
+			"text": " Y yo pienso que una persona, un inversionista sabio, se ve"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,430",
+				"to": "00:00:05,220"
+			},
+			"offsets": {
+				"from": 3430,
+				"to": 5220
+			},
+			"text": " en el tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,940",
+				"to": "00:00:10,200"
+			},
+			"offsets": {
+				"from": 5940,
+				"to": 10200
+			},
+			"text": " Yo hay cosas y proyectos y muchas cosas que de hecho estoy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,200",
+				"to": "00:00:11,900"
+			},
+			"offsets": {
+				"from": 10200,
+				"to": 11900
+			},
+			"text": " terminando ahora,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,660",
+				"to": "00:00:14,160"
+			},
+			"offsets": {
+				"from": 12660,
+				"to": 14160
+			},
+			"text": " que he venido pagando por años."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,980",
+				"to": "00:00:17,840"
+			},
+			"offsets": {
+				"from": 14980,
+				"to": 17840
+			},
+			"text": " Entonces, cuando yo vengo pagando algo por años, estoy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,840",
+				"to": "00:00:19,940"
+			},
+			"offsets": {
+				"from": 17840,
+				"to": 19940
+			},
+			"text": " pensando en el largo plazo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,940",
+				"to": "00:00:24,820"
+			},
+			"offsets": {
+				"from": 19940,
+				"to": 24820
+			},
+			"text": " No que este negocio, que le pongo toda la plata, que me"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,820",
+				"to": "00:00:27,380"
+			},
+			"offsets": {
+				"from": 24820,
+				"to": 27380
+			},
+			"text": " tiene que dar dinero la próxima semana,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,460",
+				"to": "00:00:29,360"
+			},
+			"offsets": {
+				"from": 27460,
+				"to": 29360
+			},
+			"text": " porque es que las empresas son como un niño."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,500",
+				"to": "00:00:32,920"
+			},
+			"offsets": {
+				"from": 30500,
+				"to": 32920
+			},
+			"text": " Mira el cambio que tuvo tu hijita en un año solamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,700",
+				"to": "00:00:36,210"
+			},
+			"offsets": {
+				"from": 33700,
+				"to": 36210
+			},
+			"text": " ¿Qué tal tú bravo con ella todos los años anteriores porque"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,210",
+				"to": "00:00:39,380"
+			},
+			"offsets": {
+				"from": 36210,
+				"to": 39380
+			},
+			"text": " de pronto no estaba cumpliendo tus expectativas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,140",
+				"to": "00:00:41,500"
+			},
+			"offsets": {
+				"from": 40140,
+				"to": 41500
+			},
+			"text": " Entonces, hay que darle tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,180",
+				"to": "00:00:45,540"
+			},
+			"offsets": {
+				"from": 42180,
+				"to": 45540
+			},
+			"text": " Las empresas son como niños, que uno les va alimentando,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,540",
+				"to": "00:00:47,100"
+			},
+			"offsets": {
+				"from": 45540,
+				"to": 47100
+			},
+			"text": " les va alimentando,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,100",
+				"to": "00:00:50,520"
+			},
+			"offsets": {
+				"from": 47100,
+				"to": 50520
+			},
+			"text": " no se ve el resultado, sigue alimentando, sigue."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,640",
+				"to": "00:00:55,690"
+			},
+			"offsets": {
+				"from": 51640,
+				"to": 55690
+			},
+			"text": " Y tiene uno que, por ejemplo, ahora de pronto es diferente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,690",
+				"to": "00:00:56,380"
+			},
+			"offsets": {
+				"from": 55690,
+				"to": 56380
+			},
+			"text": " todo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,080",
+				"to": "00:01:02,040"
+			},
+			"offsets": {
+				"from": 57080,
+				"to": 62040
+			},
+			"text": " pero si yo me voy atrás en el seminario, eran unos salones"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,040",
+				"to": "00:01:04,800"
+			},
+			"offsets": {
+				"from": 62040,
+				"to": 64800
+			},
+			"text": " chiquitos, así como tus conferencias antes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,460",
+				"to": "00:01:09,450"
+			},
+			"offsets": {
+				"from": 65460,
+				"to": 69450
+			},
+			"text": " teníamos que cargar los equipos de sonido y armar la cosa y"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,450",
+				"to": "00:01:10,600"
+			},
+			"offsets": {
+				"from": 69450,
+				"to": 70600
+			},
+			"text": " esto y lo otro."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,780",
+				"to": "00:01:15,450"
+			},
+			"offsets": {
+				"from": 71780,
+				"to": 75450
+			},
+			"text": " Y todo en su momento, el libro que ahora es bestseller, me"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,450",
+				"to": "00:01:17,840"
+			},
+			"offsets": {
+				"from": 75450,
+				"to": 77840
+			},
+			"text": " tocó volverlo a hacer como 30 veces."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,780",
+				"to": "00:01:21,760"
+			},
+			"offsets": {
+				"from": 78780,
+				"to": 81760
+			},
+			"text": " Cada vez que lo iba a terminar, me tocaba devolverme."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,120",
+				"to": "00:01:28,530"
+			},
+			"offsets": {
+				"from": 83120,
+				"to": 88530
+			},
+			"text": " Lleva 10 años de bestseller número uno, pero fue como hacer"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,530",
+				"to": "00:01:30,300"
+			},
+			"offsets": {
+				"from": 88530,
+				"to": 90300
+			},
+			"text": " la película de tiburón."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,480",
+				"to": "00:01:32,780"
+			},
+			"offsets": {
+				"from": 90480,
+				"to": 92780
+			},
+			"text": " Es una cosa dificilísima, el primer libro."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,780",
+				"to": "00:01:35,840"
+			},
+			"offsets": {
+				"from": 93780,
+				"to": 95840
+			},
+			"text": " Ya el segundo fue más fácil, el tercero fue más fácil."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,080",
+				"to": "00:01:40,070"
+			},
+			"offsets": {
+				"from": 96080,
+				"to": 100070
+			},
+			"text": " Y la expansión, cómo se fue dando, pero todo es en el"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,070",
+				"to": "00:01:40,840"
+			},
+			"offsets": {
+				"from": 100070,
+				"to": 100840
+			},
+			"text": " tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,060",
+				"to": "00:01:45,030"
+			},
+			"offsets": {
+				"from": 101060,
+				"to": 105030
+			},
+			"text": " Si yo pienso que todo es para ver el resultado la próxima"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,030",
+				"to": "00:01:45,360"
+			},
+			"offsets": {
+				"from": 105030,
+				"to": 105360
+			},
+			"text": " semana,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,800",
+				"to": "00:01:48,070"
+			},
+			"offsets": {
+				"from": 105800,
+				"to": 108070
+			},
+			"text": " entonces nunca vas a hacer nada, porque siempre te vas a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,070",
+				"to": "00:01:49,920"
+			},
+			"offsets": {
+				"from": 108070,
+				"to": 109920
+			},
+			"text": " devolver pensando que estás haciendo algo mal"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,920",
+				"to": "00:01:53,000"
+			},
+			"offsets": {
+				"from": 109920,
+				"to": 113000
+			},
+			"text": " y lo que está mal es la mentalidad de corto plazo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,520",
+				"to": "00:01:57,940"
+			},
+			"offsets": {
+				"from": 113520,
+				"to": 117940
+			},
+			"text": " O sea que yo tengo un plan, tengo sueños, tengo esperanzas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,080",
+				"to": "00:02:02,590"
+			},
+			"offsets": {
+				"from": 118080,
+				"to": 122590
+			},
+			"text": " siempre estoy pensando cómo hacer las cosas mejor y lo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,590",
+				"to": "00:02:03,620"
+			},
+			"offsets": {
+				"from": 122590,
+				"to": 123620
+			},
+			"text": " está funcionando bien,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,760",
+				"to": "00:02:06,520"
+			},
+			"offsets": {
+				"from": 123760,
+				"to": 126520
+			},
+			"text": " simplemente me enfoco en hacerlo funcionar mejor."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,860",
+				"to": "00:02:10,200"
+			},
+			"offsets": {
+				"from": 127860,
+				"to": 130200
+			},
+			"text": " Pero hay una cosa que aquí es clave, querido Jorge,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,280",
+				"to": "00:02:13,610"
+			},
+			"offsets": {
+				"from": 130280,
+				"to": 133610
+			},
+			"text": " y es que no distraerse y no meterse en 50 cosas al mismo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,610",
+				"to": "00:02:14,340"
+			},
+			"offsets": {
+				"from": 133610,
+				"to": 134340
+			},
+			"text": " tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,500",
+				"to": "00:02:16,240"
+			},
+			"offsets": {
+				"from": 134500,
+				"to": 136240
+			},
+			"text": " Yo estoy muy enfocado en el mercado."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,460",
+				"to": "00:02:19,730"
+			},
+			"offsets": {
+				"from": 137460,
+				"to": 139730
+			},
+			"text": " Sigo haciendo mi estrategia de propiedad raíz cada vez"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,730",
+				"to": "00:02:20,380"
+			},
+			"offsets": {
+				"from": 139730,
+				"to": 140380
+			},
+			"text": " mejor."
+		}
+	]
+}

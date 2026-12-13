@@ -1,0 +1,450 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:05,120"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 5120
+			},
+			"text": " Sí, y creo que todos tenemos ese miedo de perder, de hacer"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,120",
+				"to": "00:00:10,560"
+			},
+			"offsets": {
+				"from": 5120,
+				"to": 10560
+			},
+			"text": " negocios, pero yo creo que el riesgo calculado no es 100%"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,560",
+				"to": "00:00:17,280"
+			},
+			"offsets": {
+				"from": 10560,
+				"to": 17280
+			},
+			"text": " garantizado, pero si tienes estrategias, si tienes pórpolas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,280",
+				"to": "00:00:21,480"
+			},
+			"offsets": {
+				"from": 17280,
+				"to": 21480
+			},
+			"text": " si tienes data, o sea, que dicta que esa propiedad pueden"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,480",
+				"to": "00:00:26,700"
+			},
+			"offsets": {
+				"from": 21480,
+				"to": 26700
+			},
+			"text": " ganar un 20 o un 30%, yo creo que ahí ya el camino está un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,700",
+				"to": "00:00:27,860"
+			},
+			"offsets": {
+				"from": 26700,
+				"to": 27860
+			},
+			"text": " poco más fácil."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,860",
+				"to": "00:00:31,460"
+			},
+			"offsets": {
+				"from": 27860,
+				"to": 31460
+			},
+			"text": " El miedo no se va a terminar, porque pues yo he hecho un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,460",
+				"to": "00:00:35,380"
+			},
+			"offsets": {
+				"from": 31460,
+				"to": 35380
+			},
+			"text": " montón de flits y todavía me da miedo en algunos, pero creo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,380",
+				"to": "00:00:39,300"
+			},
+			"offsets": {
+				"from": 35380,
+				"to": 39300
+			},
+			"text": " que lo importante es igual, la educación, entender cómo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,300",
+				"to": "00:00:42,000"
+			},
+			"offsets": {
+				"from": 39300,
+				"to": 42000
+			},
+			"text": " funciona y pues calcular el riesgo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,720",
+				"to": "00:00:46,510"
+			},
+			"offsets": {
+				"from": 42720,
+				"to": 46510
+			},
+			"text": " Sí, yo complementando lo que dices, yo cómo evalúo mis posiciones"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,510",
+				"to": "00:00:49,940"
+			},
+			"offsets": {
+				"from": 46510,
+				"to": 49940
+			},
+			"text": " a la hora de invertir, para mí es una fórmula de tres pasos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,940",
+				"to": "00:00:53,560"
+			},
+			"offsets": {
+				"from": 49940,
+				"to": 53560
+			},
+			"text": " es simple, sencilla, primero es información, conocimiento,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,560",
+				"to": "00:00:57,950"
+			},
+			"offsets": {
+				"from": 53560,
+				"to": 57950
+			},
+			"text": " información, información, no me meto en cosas que yo no entiendo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,950",
+				"to": "00:00:59,180"
+			},
+			"offsets": {
+				"from": 57950,
+				"to": 59180
+			},
+			"text": " es lo que tú chaste."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,180",
+				"to": "00:01:02,300"
+			},
+			"offsets": {
+				"from": 59180,
+				"to": 62300
+			},
+			"text": " A no llegar y darte dinero, primero es, yo necesito"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,300",
+				"to": "00:01:05,890"
+			},
+			"offsets": {
+				"from": 62300,
+				"to": 65890
+			},
+			"text": " entender, ya que lo entiendo y me hace sentido, digo, ok,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,890",
+				"to": "00:01:09,350"
+			},
+			"offsets": {
+				"from": 65890,
+				"to": 69350
+			},
+			"text": " no voy a volver un especialista, no es mi alia, mi segundo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,350",
+				"to": "00:01:12,240"
+			},
+			"offsets": {
+				"from": 69350,
+				"to": 72240
+			},
+			"text": " paso es persona, con quién lo voy a hacer."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,840",
+				"to": "00:01:15,720"
+			},
+			"offsets": {
+				"from": 72840,
+				"to": 75720
+			},
+			"text": " Cuánta lana le voy a meter a cuál persona, eso es para mí,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,720",
+				"to": "00:01:18,780"
+			},
+			"offsets": {
+				"from": 75720,
+				"to": 78780
+			},
+			"text": " ahorita te preguntaba yo, digo, oye, estoy comprando una"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,780",
+				"to": "00:01:22,480"
+			},
+			"offsets": {
+				"from": 78780,
+				"to": 82480
+			},
+			"text": " casa, voy a arreglar modelada, en este precio o en este"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,480",
+				"to": "00:01:24,740"
+			},
+			"offsets": {
+				"from": 82480,
+				"to": 84740
+			},
+			"text": " precio, ¿qué es lo que tú harías?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,840",
+				"to": "00:01:27,480"
+			},
+			"offsets": {
+				"from": 84840,
+				"to": 87480
+			},
+			"text": " Hazle un consejo, yo confío en la persona, me dices esto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,480",
+				"to": "00:01:30,340"
+			},
+			"offsets": {
+				"from": 87480,
+				"to": 90340
+			},
+			"text": " ya se me reestructuró, ya sé qué es lo que yo he comenzado."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,840",
+				"to": "00:01:34,660"
+			},
+			"offsets": {
+				"from": 90840,
+				"to": 94660
+			},
+			"text": " Y el tercer punto, es ser consciente que cuando nos metemos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,660",
+				"to": "00:01:38,380"
+			},
+			"offsets": {
+				"from": 94660,
+				"to": 98380
+			},
+			"text": " a invertir, siempre hay riesgo, mire tu riesgo, mire tu"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,380",
+				"to": "00:01:42,850"
+			},
+			"offsets": {
+				"from": 98380,
+				"to": 102850
+			},
+			"text": " riesgo, pero de lo que hay menos riesgo, con las propiedades,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,850",
+				"to": "00:01:46,220"
+			},
+			"offsets": {
+				"from": 102850,
+				"to": 106220
+			},
+			"text": " es la parte precisamente de las propiedades."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,220",
+				"to": "00:01:49,730"
+			},
+			"offsets": {
+				"from": 106220,
+				"to": 109730
+			},
+			"text": " Claro, sí, sí, viene de raíces, lo dices que ha sido, a más"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,730",
+				"to": "00:01:53,930"
+			},
+			"offsets": {
+				"from": 109730,
+				"to": 113930
+			},
+			"text": " de 100 años han venido invirtiendo, ¿no?, en Estados Unidos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,930",
+				"to": "00:01:57,250"
+			},
+			"offsets": {
+				"from": 113930,
+				"to": 117250
+			},
+			"text": " en propiedades, ha sido, sigue siendo y va a ser una de las"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,250",
+				"to": "00:02:00,820"
+			},
+			"offsets": {
+				"from": 117250,
+				"to": 120820
+			},
+			"text": " mejores opciones para poder crecer tu dinero, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,240",
+				"to": "00:02:04,890"
+			},
+			"offsets": {
+				"from": 121240,
+				"to": 124890
+			},
+			"text": " ¿Por qué? Porque el mercado viene y raíces es un mercado cíclico,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,890",
+				"to": "00:02:07,800"
+			},
+			"offsets": {
+				"from": 124890,
+				"to": 127800
+			},
+			"text": " o sea, sube y baja, pero usualmente sube."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,960",
+				"to": "00:02:12,070"
+			},
+			"offsets": {
+				"from": 128960,
+				"to": 132070
+			},
+			"text": " Ahorita que estaba platicando, en Chicago, la propiedad en"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,070",
+				"to": "00:02:14,040"
+			},
+			"offsets": {
+				"from": 132070,
+				"to": 134040
+			},
+			"text": " el último año ha subido."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,220",
+				"to": "00:02:17,220"
+			},
+			"offsets": {
+				"from": 136220,
+				"to": 137220
+			},
+			"text": " Gracias."
+		}
+	]
+}

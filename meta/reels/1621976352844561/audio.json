@@ -1,0 +1,549 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,070"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3070
+			},
+			"text": " Yo diría que por lo menos alguien que está haciendo fix and"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,070",
+				"to": "00:00:05,960"
+			},
+			"offsets": {
+				"from": 3070,
+				"to": 5960
+			},
+			"text": " flip que hiciera por lo menos cinco fix and flips."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,460",
+				"to": "00:00:08,640"
+			},
+			"offsets": {
+				"from": 6460,
+				"to": 8640
+			},
+			"text": " Porque te va a ver mejor para algunos bancos, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,640",
+				"to": "00:00:11,570"
+			},
+			"offsets": {
+				"from": 8640,
+				"to": 11570
+			},
+			"text": " Para hacernos la construcción estamos hablando de un paso"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,570",
+				"to": "00:00:13,020"
+			},
+			"offsets": {
+				"from": 11570,
+				"to": 13020
+			},
+			"text": " un poco más grande, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,900",
+				"to": "00:00:19,560"
+			},
+			"offsets": {
+				"from": 13900,
+				"to": 19560
+			},
+			"text": " Y no correr, tratar de aprender lo básico de fix and flip."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,340",
+				"to": "00:00:23,490"
+			},
+			"offsets": {
+				"from": 20340,
+				"to": 23490
+			},
+			"text": " Y te digo, el inversionista que ahora sí que se mueve la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,490",
+				"to": "00:00:25,280"
+			},
+			"offsets": {
+				"from": 23490,
+				"to": 25280
+			},
+			"text": " nueva construcción."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,400",
+				"to": "00:00:28,840"
+			},
+			"offsets": {
+				"from": 25400,
+				"to": 28840
+			},
+			"text": " Hay un inversionista que ya compró cinco propiedades dañadas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,840",
+				"to": "00:00:31,420"
+			},
+			"offsets": {
+				"from": 28840,
+				"to": 31420
+			},
+			"text": " y que ya le metió cien mil dólares y que dice,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,860",
+				"to": "00:00:34,260"
+			},
+			"offsets": {
+				"from": 31860,
+				"to": 34260
+			},
+			"text": " ¿para qué gano casas viejas cuando puedo obtener nueva"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,260",
+				"to": "00:00:35,280"
+			},
+			"offsets": {
+				"from": 34260,
+				"to": 35280
+			},
+			"text": " construcción?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,520",
+				"to": "00:00:38,360"
+			},
+			"offsets": {
+				"from": 35520,
+				"to": 38360
+			},
+			"text": " Pero yo diría que tengas un poco más, o sea, por lo menos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,360",
+				"to": "00:00:40,380"
+			},
+			"offsets": {
+				"from": 38360,
+				"to": 40380
+			},
+			"text": " cinco propiedades fix and flip."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,280",
+				"to": "00:00:43,400"
+			},
+			"offsets": {
+				"from": 41280,
+				"to": 43400
+			},
+			"text": " No por tanto por la experiencia para el tacto, sino la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,400",
+				"to": "00:00:44,900"
+			},
+			"offsets": {
+				"from": 43400,
+				"to": 44900
+			},
+			"text": " experiencia para ti."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,480",
+				"to": "00:00:52,300"
+			},
+			"offsets": {
+				"from": 45480,
+				"to": 52300
+			},
+			"text": " Que hayas pasado varias etapas donde vayan aprendiendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,300",
+				"to": "00:00:54,980"
+			},
+			"offsets": {
+				"from": 52300,
+				"to": 54980
+			},
+			"text": " Yo he hecho más de cien y todavía tengo problemas, ¿sabes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,400",
+				"to": "00:00:58,140"
+			},
+			"offsets": {
+				"from": 55400,
+				"to": 58140
+			},
+			"text": " Entonces, y ya después de eso, entonces, ¿sabes qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,200",
+				"to": "00:01:00,790"
+			},
+			"offsets": {
+				"from": 58200,
+				"to": 60790
+			},
+			"text": " Ya estoy listo con la nueva construcción porque es otro rollo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,790",
+				"to": "00:01:01,100"
+			},
+			"offsets": {
+				"from": 60790,
+				"to": 61100
+			},
+			"text": " ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,420",
+				"to": "00:01:05,850"
+			},
+			"offsets": {
+				"from": 61420,
+				"to": 65850
+			},
+			"text": " Ahora, si van a entrar en el negocio de edificios comerciales"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,850",
+				"to": "00:01:06,780"
+			},
+			"offsets": {
+				"from": 65850,
+				"to": 66780
+			},
+			"text": " grandes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,440",
+				"to": "00:01:12,430"
+			},
+			"offsets": {
+				"from": 67440,
+				"to": 72430
+			},
+			"text": " muchos bancos no tienen el apetito para 20, 30 unidades si"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,430",
+				"to": "00:01:14,720"
+			},
+			"offsets": {
+				"from": 72430,
+				"to": 74720
+			},
+			"text": " tú no traes suficiente capital."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,040",
+				"to": "00:01:18,300"
+			},
+			"offsets": {
+				"from": 75040,
+				"to": 78300
+			},
+			"text": " Sí, entonces yo lo que recomendaría a alguien que esté crezando"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,300",
+				"to": "00:01:20,280"
+			},
+			"offsets": {
+				"from": 78300,
+				"to": 80280
+			},
+			"text": " fix and flip, nueva construcción,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,040",
+				"to": "00:01:24,750"
+			},
+			"offsets": {
+				"from": 81040,
+				"to": 84750
+			},
+			"text": " en multiunidades, cinco o ocho unidades, en donde los bancos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,750",
+				"to": "00:01:26,980"
+			},
+			"offsets": {
+				"from": 84750,
+				"to": 86980
+			},
+			"text": " todavía se sienten confortables"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,980",
+				"to": "00:01:31,050"
+			},
+			"offsets": {
+				"from": 86980,
+				"to": 91050
+			},
+			"text": " a prestar sin W2, sin decod paxel, pero sí tiene que traer"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,050",
+				"to": "00:01:32,700"
+			},
+			"offsets": {
+				"from": 91050,
+				"to": 92700
+			},
+			"text": " 12 meses de reserva."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,780",
+				"to": "00:01:37,220"
+			},
+			"offsets": {
+				"from": 92780,
+				"to": 97220
+			},
+			"text": " O sea que, cuando estás comprando un edificio de medio millón"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,220",
+				"to": "00:01:38,240"
+			},
+			"offsets": {
+				"from": 97220,
+				"to": 98240
+			},
+			"text": " de dólares,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,700",
+				"to": "00:01:42,470"
+			},
+			"offsets": {
+				"from": 98700,
+				"to": 102470
+			},
+			"text": " tu pago puede ser 3,000, 4,000 dólares y todavía tienes que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,470",
+				"to": "00:01:44,460"
+			},
+			"offsets": {
+				"from": 102470,
+				"to": 104460
+			},
+			"text": " tener 12 meses de pago."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,580",
+				"to": "00:01:48,760"
+			},
+			"offsets": {
+				"from": 104580,
+				"to": 108760
+			},
+			"text": " O sea, tienes que tener otros 40,000 dólares extra para soportar"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,760",
+				"to": "00:01:49,020"
+			},
+			"offsets": {
+				"from": 108760,
+				"to": 109020
+			},
+			"text": " eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,360",
+				"to": "00:01:50,640"
+			},
+			"offsets": {
+				"from": 109360,
+				"to": 110640
+			},
+			"text": " Y no mucha gente está ahí todavía."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,160",
+				"to": "00:01:54,100"
+			},
+			"offsets": {
+				"from": 111160,
+				"to": 114100
+			},
+			"text": " Entonces, yo le digo a mi gente que estamos empezando a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,100",
+				"to": "00:01:55,280"
+			},
+			"offsets": {
+				"from": 114100,
+				"to": 115280
+			},
+			"text": " hacer fix and flip."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,020",
+				"to": "00:01:57,980"
+			},
+			"offsets": {
+				"from": 116020,
+				"to": 117980
+			},
+			"text": " Enfócate en casas pequeñas por el momento."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,660",
+				"to": "00:02:00,780"
+			},
+			"offsets": {
+				"from": 118660,
+				"to": 120780
+			},
+			"text": " Haz lo que tengas que hacer, ciclo, casita."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,340",
+				"to": "00:02:06,090"
+			},
+			"offsets": {
+				"from": 121340,
+				"to": 126090
+			},
+			"text": " Y ve, ahora sí, caminando hacia ese nuevo, ahora sí que ese"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,090",
+				"to": "00:02:07,980"
+			},
+			"offsets": {
+				"from": 126090,
+				"to": 127980
+			},
+			"text": " nuevo horizonte que es la nueva construcción."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,460",
+				"to": "00:02:09,420"
+			},
+			"offsets": {
+				"from": 128460,
+				"to": 129420
+			},
+			"text": " Pero poco a poco, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,480",
+				"to": "00:02:12,830"
+			},
+			"offsets": {
+				"from": 129480,
+				"to": 132830
+			},
+			"text": " O sea, aprieta un poquito más y cuando domines una cosa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,830",
+				"to": "00:02:13,740"
+			},
+			"offsets": {
+				"from": 132830,
+				"to": 133740
+			},
+			"text": " pasa nada."
+		}
+	]
+}

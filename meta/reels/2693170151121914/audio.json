@@ -1,0 +1,164 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,940"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1940
+			},
+			"text": " ¿Qué haces cuando la vida te pone en situaciones que no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,940",
+				"to": "00:00:02,700"
+			},
+			"offsets": {
+				"from": 1940,
+				"to": 2700
+			},
+			"text": " puedes controlar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,920",
+				"to": "00:00:06,790"
+			},
+			"offsets": {
+				"from": 3920,
+				"to": 6790
+			},
+			"text": " Suelte y confío, suelte y confío, suelte y confío. Dios te"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,790",
+				"to": "00:00:07,400"
+			},
+			"offsets": {
+				"from": 6790,
+				"to": 7400
+			},
+			"text": " lo entrego."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,440",
+				"to": "00:00:11,310"
+			},
+			"offsets": {
+				"from": 8440,
+				"to": 11310
+			},
+			"text": " Si en esas cosas donde no sabes a dónde salir corriendo, o"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,310",
+				"to": "00:00:13,560"
+			},
+			"offsets": {
+				"from": 11310,
+				"to": 13560
+			},
+			"text": " sea, no tienes otra, Jorge."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,920",
+				"to": "00:00:17,420"
+			},
+			"offsets": {
+				"from": 13920,
+				"to": 17420
+			},
+			"text": " O sea, porque ya sabes que preocuparte no funciona, sufrir"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,420",
+				"to": "00:00:18,880"
+			},
+			"offsets": {
+				"from": 17420,
+				"to": 18880
+			},
+			"text": " no funciona, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,340",
+				"to": "00:00:21,870"
+			},
+			"offsets": {
+				"from": 19340,
+				"to": 21870
+			},
+			"text": " O sea, lo hemos probado todos. Entonces, ¿por qué no probar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,870",
+				"to": "00:00:22,340"
+			},
+			"offsets": {
+				"from": 21870,
+				"to": 22340
+			},
+			"text": " soltar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,540",
+				"to": "00:00:27,120"
+			},
+			"offsets": {
+				"from": 22540,
+				"to": 27120
+			},
+			"text": " ¿Por qué no probar entregar una parte tuya que sabe mejor?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:59,980"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 59980
+			},
+			"text": " Gracias por ver el video."
+		}
+	]
+}

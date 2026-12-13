@@ -1,0 +1,758 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:05,660"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 5660
+			},
+			"text": " ¿Tú dices que el enamoramiento puede durar muchos más años?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,680",
+				"to": "00:00:07,100"
+			},
+			"offsets": {
+				"from": 5680,
+				"to": 7100
+			},
+			"text": " Yo lo he visto en terapia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,420",
+				"to": "00:00:09,760"
+			},
+			"offsets": {
+				"from": 7420,
+				"to": 9760
+			},
+			"text": " Fíjate, todo el mundo dice que el enamoramiento dura tres"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,760",
+				"to": "00:00:11,060"
+			},
+			"offsets": {
+				"from": 9760,
+				"to": 11060
+			},
+			"text": " años y después ya es amor."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,400",
+				"to": "00:00:14,840"
+			},
+			"offsets": {
+				"from": 11400,
+				"to": 14840
+			},
+			"text": " Y después del amor a veces se acaba y se convierte en costumbre,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,840",
+				"to": "00:00:18,220"
+			},
+			"offsets": {
+				"from": 14840,
+				"to": 18220
+			},
+			"text": " en cariño, en codependencia y muchas cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,300",
+				"to": "00:00:23,850"
+			},
+			"offsets": {
+				"from": 19300,
+				"to": 23850
+			},
+			"text": " No, créeme que por experiencia en terapia he visto parejas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,850",
+				"to": "00:00:27,480"
+			},
+			"offsets": {
+				"from": 23850,
+				"to": 27480
+			},
+			"text": " de 80 años de vida, 60 de casados,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,480",
+				"to": "00:00:30,740"
+			},
+			"offsets": {
+				"from": 27480,
+				"to": 30740
+			},
+			"text": " y siguen enamoradísimos y se siguen amando."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,220",
+				"to": "00:00:32,400"
+			},
+			"offsets": {
+				"from": 31220,
+				"to": 32400
+			},
+			"text": " Entonces sí se puede."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,560",
+				"to": "00:00:34,320"
+			},
+			"offsets": {
+				"from": 32560,
+				"to": 34320
+			},
+			"text": " No es cierto que dura tres años nada más."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,040",
+				"to": "00:00:36,780"
+			},
+			"offsets": {
+				"from": 35040,
+				"to": 36780
+			},
+			"text": " Entonces debe haber todos estos elementos de los que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,780",
+				"to": "00:00:37,480"
+			},
+			"offsets": {
+				"from": 36780,
+				"to": 37480
+			},
+			"text": " estamos hablando."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,060",
+				"to": "00:00:38,820"
+			},
+			"offsets": {
+				"from": 38060,
+				"to": 38820
+			},
+			"text": " Amor de entrada."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,020",
+				"to": "00:00:39,560"
+			},
+			"offsets": {
+				"from": 39020,
+				"to": 39560
+			},
+			"text": " Primer pilar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,980",
+				"to": "00:00:40,500"
+			},
+			"offsets": {
+				"from": 39980,
+				"to": 40500
+			},
+			"text": " Respeto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,940",
+				"to": "00:00:41,620"
+			},
+			"offsets": {
+				"from": 40940,
+				"to": 41620
+			},
+			"text": " Es el número dos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,500",
+				"to": "00:00:46,940"
+			},
+			"offsets": {
+				"from": 42500,
+				"to": 46940
+			},
+			"text": " Si no hay un respeto real, no va a haber nada tampoco."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,560",
+				"to": "00:00:47,960"
+			},
+			"offsets": {
+				"from": 47560,
+				"to": 47960
+			},
+			"text": " Tres."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,560",
+				"to": "00:00:49,700"
+			},
+			"offsets": {
+				"from": 48560,
+				"to": 49700
+			},
+			"text": " Comunicación, pero efectiva."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,800",
+				"to": "00:00:51,240"
+			},
+			"offsets": {
+				"from": 49800,
+				"to": 51240
+			},
+			"text": " O sea, una comunicación real también."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,700",
+				"to": "00:00:55,000"
+			},
+			"offsets": {
+				"from": 51700,
+				"to": 55000
+			},
+			"text": " No es el WhatsApp de, ¿qué hacemos al ratito?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,000",
+				"to": "00:00:59,020"
+			},
+			"offsets": {
+				"from": 55000,
+				"to": 59020
+			},
+			"text": " No, no, es una comunicación de cómo estás, cómo te sientes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,020",
+				"to": "00:01:00,780"
+			},
+			"offsets": {
+				"from": 59020,
+				"to": 60780
+			},
+			"text": " por qué te veo triste."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,980",
+				"to": "00:01:02,260"
+			},
+			"offsets": {
+				"from": 60980,
+				"to": 62260
+			},
+			"text": " O sea, directo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,360",
+				"to": "00:01:03,920"
+			},
+			"offsets": {
+				"from": 63360,
+				"to": 63920
+			},
+			"text": " Cuatro."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,720",
+				"to": "00:01:05,240"
+			},
+			"offsets": {
+				"from": 64720,
+				"to": 65240
+			},
+			"text": " Confianza."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,620",
+				"to": "00:01:09,760"
+			},
+			"offsets": {
+				"from": 66620,
+				"to": 69760
+			},
+			"text": " Creo que una pareja sin confianza está destinada a fracasar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,380",
+				"to": "00:01:11,480"
+			},
+			"offsets": {
+				"from": 70380,
+				"to": 71480
+			},
+			"text": " Debe haber mucha confianza."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,300",
+				"to": "00:01:12,740"
+			},
+			"offsets": {
+				"from": 72300,
+				"to": 72740
+			},
+			"text": " Cinco."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,620",
+				"to": "00:01:15,060"
+			},
+			"offsets": {
+				"from": 74620,
+				"to": 75060
+			},
+			"text": " Lealtad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,540",
+				"to": "00:01:18,720"
+			},
+			"offsets": {
+				"from": 76540,
+				"to": 78720
+			},
+			"text": " Y aquí hay un tema muy interesante."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,300",
+				"to": "00:01:21,960"
+			},
+			"offsets": {
+				"from": 79300,
+				"to": 81960
+			},
+			"text": " Lealtad no quiere decir fidelidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,660",
+				"to": "00:01:24,910"
+			},
+			"offsets": {
+				"from": 82660,
+				"to": 84910
+			},
+			"text": " Y ahorita vamos, si quieres, lo desmenuzamos después,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,910",
+				"to": "00:01:26,480"
+			},
+			"offsets": {
+				"from": 84910,
+				"to": 86480
+			},
+			"text": " porque fidelidad para mí no existe."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,640",
+				"to": "00:01:27,580"
+			},
+			"offsets": {
+				"from": 86640,
+				"to": 87580
+			},
+			"text": " Para mí existe la lealtad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,920",
+				"to": "00:01:31,630"
+			},
+			"offsets": {
+				"from": 87920,
+				"to": 91630
+			},
+			"text": " Para mí la fidelidad es algo que creó el ser humano, la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,630",
+				"to": "00:01:34,880"
+			},
+			"offsets": {
+				"from": 91630,
+				"to": 94880
+			},
+			"text": " religión, la sociedad, para ciertos fines."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,480",
+				"to": "00:01:37,930"
+			},
+			"offsets": {
+				"from": 95480,
+				"to": 97930
+			},
+			"text": " Pero para mí una persona leal, obviamente no te va a ser"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,930",
+				"to": "00:01:39,780"
+			},
+			"offsets": {
+				"from": 97930,
+				"to": 99780
+			},
+			"text": " infiel, porque es leal a ti."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,180",
+				"to": "00:01:40,440"
+			},
+			"offsets": {
+				"from": 100180,
+				"to": 100440
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,480",
+				"to": "00:01:43,640"
+			},
+			"offsets": {
+				"from": 100480,
+				"to": 103640
+			},
+			"text": " Pero cuánta persona es fiel porque prometieron en el altar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,640",
+				"to": "00:01:46,640"
+			},
+			"offsets": {
+				"from": 103640,
+				"to": 106640
+			},
+			"text": " pero no quieren ser fieles, ya desean a alguien más, etc."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,980",
+				"to": "00:01:48,540"
+			},
+			"offsets": {
+				"from": 106980,
+				"to": 108540
+			},
+			"text": " Entonces yo creo que es un tema de lealtad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,000",
+				"to": "00:01:51,420"
+			},
+			"offsets": {
+				"from": 109000,
+				"to": 111420
+			},
+			"text": " Después nos vamos al seis, que es uno bien bonito, que es"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,420",
+				"to": "00:01:52,280"
+			},
+			"offsets": {
+				"from": 111420,
+				"to": 112280
+			},
+			"text": " la libertad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,580",
+				"to": "00:01:53,940"
+			},
+			"offsets": {
+				"from": 113580,
+				"to": 113940
+			},
+			"text": " Libertad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,160",
+				"to": "00:01:57,280"
+			},
+			"offsets": {
+				"from": 115160,
+				"to": 117280
+			},
+			"text": " Que obviamente la libertad conlleva algo que se llama"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,280",
+				"to": "00:01:58,400"
+			},
+			"offsets": {
+				"from": 117280,
+				"to": 118400
+			},
+			"text": " compromiso, ¿verdad?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,400",
+				"to": "00:01:59,020"
+			},
+			"offsets": {
+				"from": 118400,
+				"to": 119020
+			},
+			"text": " Y lealtad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,120",
+				"to": "00:02:00,900"
+			},
+			"offsets": {
+				"from": 119120,
+				"to": 120900
+			},
+			"text": " Esos dos van ahí metidos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,240",
+				"to": "00:02:02,180"
+			},
+			"offsets": {
+				"from": 121240,
+				"to": 122180
+			},
+			"text": " Pero es una libertad."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,500",
+				"to": "00:02:04,540"
+			},
+			"offsets": {
+				"from": 122500,
+				"to": 124540
+			},
+			"text": " Y aquí se hizo muy viral un video que subí hace poco."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,380",
+				"to": "00:02:08,260"
+			},
+			"offsets": {
+				"from": 125380,
+				"to": 128260
+			},
+			"text": " Que decía, mi esposa es libre y yo soy libre."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,000",
+				"to": "00:02:09,260"
+			},
+			"offsets": {
+				"from": 129000,
+				"to": 129260
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,080",
+				"to": "00:02:13,320"
+			},
+			"offsets": {
+				"from": 130080,
+				"to": 133320
+			},
+			"text": " Pero nos encanta compartir entre nosotros."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,640",
+				"to": "00:02:15,960"
+			},
+			"offsets": {
+				"from": 133640,
+				"to": 135960
+			},
+			"text": " Ser libre no significa que andemos con alguien más."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,060",
+				"to": "00:02:17,320"
+			},
+			"offsets": {
+				"from": 136060,
+				"to": 137320
+			},
+			"text": " No significa libertinaje."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,680",
+				"to": "00:02:19,700"
+			},
+			"offsets": {
+				"from": 137680,
+				"to": 139700
+			},
+			"text": " Ser libre no significa que no me interese lo que haga."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,180",
+				"to": "00:02:22,030"
+			},
+			"offsets": {
+				"from": 140180,
+				"to": 142030
+			},
+			"text": " Simplemente que ella no necesita mi permiso para irse a"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,030",
+				"to": "00:02:22,840"
+			},
+			"offsets": {
+				"from": 142030,
+				"to": 142840
+			},
+			"text": " tomar un café."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,300",
+				"to": "00:02:25,840"
+			},
+			"offsets": {
+				"from": 143300,
+				"to": 145840
+			},
+			"text": " Que yo no necesito su permiso para actuar de tal manera."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,200",
+				"to": "00:02:27,800"
+			},
+			"offsets": {
+				"from": 146200,
+				"to": 147800
+			},
+			"text": " Entonces la libertad debe estar en la pareja."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,260",
+				"to": "00:02:30,720"
+			},
+			"offsets": {
+				"from": 148260,
+				"to": 150720
+			},
+			"text": " Cuando tú te casas o cuando estás en pareja no la pierdes."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,840",
+				"to": "00:02:33,020"
+			},
+			"offsets": {
+				"from": 151840,
+				"to": 153020
+			},
+			"text": " Adquieres un compromiso."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,220",
+				"to": "00:02:34,360"
+			},
+			"offsets": {
+				"from": 153220,
+				"to": 154360
+			},
+			"text": " Pero tú sigues siendo libre."
+		}
+	]
+}

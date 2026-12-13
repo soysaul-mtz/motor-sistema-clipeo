@@ -1,0 +1,1462 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,780"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3780
+			},
+			"text": " Yo vivo con mucha pasión esto, y empezaba a ver que la aflicción"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,780",
+				"to": "00:00:04,380"
+			},
+			"offsets": {
+				"from": 3780,
+				"to": 4380
+			},
+			"text": " con mi esposa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,540",
+				"to": "00:00:06,460"
+			},
+			"offsets": {
+				"from": 4540,
+				"to": 6460
+			},
+			"text": " estábamos muy chavos, era muy fuerte."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,260",
+				"to": "00:00:11,780"
+			},
+			"offsets": {
+				"from": 8260,
+				"to": 11780
+			},
+			"text": " Empezaba uno a pensar, bueno, a ver, yo me casé, muy chavo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,780",
+				"to": "00:00:13,060"
+			},
+			"offsets": {
+				"from": 11780,
+				"to": 13060
+			},
+			"text": " muy joven, 20 años,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,120",
+				"to": "00:00:15,870"
+			},
+			"offsets": {
+				"from": 13120,
+				"to": 15870
+			},
+			"text": " 20 años con mi esposa, y sin niño de compromiso, y la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,870",
+				"to": "00:00:19,280"
+			},
+			"offsets": {
+				"from": 15870,
+				"to": 19280
+			},
+			"text": " verdad es que de repente digo, a ver."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,500",
+				"to": "00:00:20,600"
+			},
+			"offsets": {
+				"from": 19500,
+				"to": 20600
+			},
+			"text": " Por gusto te gastamos 20 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,620",
+				"to": "00:00:21,140"
+			},
+			"offsets": {
+				"from": 20620,
+				"to": 21140
+			},
+			"text": " Exacto, por gusto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,780",
+				"to": "00:00:25,300"
+			},
+			"offsets": {
+				"from": 21780,
+				"to": 25300
+			},
+			"text": " Digo, porque en mi chamba me va mal, en mi casa también va"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,300",
+				"to": "00:00:26,860"
+			},
+			"offsets": {
+				"from": 25300,
+				"to": 26860
+			},
+			"text": " a estar mal, no."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,480",
+				"to": "00:00:29,220"
+			},
+			"offsets": {
+				"from": 27480,
+				"to": 29220
+			},
+			"text": " Yo tengo que hacer una separación completamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,220",
+				"to": "00:00:31,700"
+			},
+			"offsets": {
+				"from": 29220,
+				"to": 31700
+			},
+			"text": " Cuando voy a mi trabajo, ese es mi trabajo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,080",
+				"to": "00:00:34,180"
+			},
+			"offsets": {
+				"from": 32080,
+				"to": 34180
+			},
+			"text": " Cuando salgo de mi trabajo, los problemas de ella, ahí se"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,180",
+				"to": "00:00:34,720"
+			},
+			"offsets": {
+				"from": 34180,
+				"to": 34720
+			},
+			"text": " quedan."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,020",
+				"to": "00:00:37,660"
+			},
+			"offsets": {
+				"from": 35020,
+				"to": 37660
+			},
+			"text": " Y voy a los problemas de mi casa, o a estar bien en mi casa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,160",
+				"to": "00:00:41,290"
+			},
+			"offsets": {
+				"from": 38160,
+				"to": 41290
+			},
+			"text": " Si yo llego perdido a mi casa, mi familia no tiene la culpa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,290",
+				"to": "00:00:43,300"
+			},
+			"offsets": {
+				"from": 41290,
+				"to": 43300
+			},
+			"text": " de lo que a mí me gusta hacer."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,120",
+				"to": "00:00:48,040"
+			},
+			"offsets": {
+				"from": 44120,
+				"to": 48040
+			},
+			"text": " Al contrario, están ahí, recibiéndome, pues, consternados,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,040",
+				"to": "00:00:48,520"
+			},
+			"offsets": {
+				"from": 48040,
+				"to": 48520
+			},
+			"text": " porque también,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,660",
+				"to": "00:00:51,020"
+			},
+			"offsets": {
+				"from": 48660,
+				"to": 51020
+			},
+			"text": " porque saben que perdí, porque saben que puedo estar molesto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,540",
+				"to": "00:00:52,340"
+			},
+			"offsets": {
+				"from": 51540,
+				"to": 52340
+			},
+			"text": " Entonces, se paran muy bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,080",
+				"to": "00:00:56,320"
+			},
+			"offsets": {
+				"from": 53080,
+				"to": 56320
+			},
+			"text": " Llego a mi casa y están ahí, en mi casa se juntan, o hoy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,320",
+				"to": "00:00:57,480"
+			},
+			"offsets": {
+				"from": 56320,
+				"to": 57480
+			},
+			"text": " somos locales,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,480",
+				"to": "00:01:00,230"
+			},
+			"offsets": {
+				"from": 57480,
+				"to": 60230
+			},
+			"text": " en tu casa en México, estamos cerca del estadio, vamos a la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,230",
+				"to": "00:01:00,660"
+			},
+			"offsets": {
+				"from": 60230,
+				"to": 60660
+			},
+			"text": " casa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,720",
+				"to": "00:01:03,720"
+			},
+			"offsets": {
+				"from": 60720,
+				"to": 63720
+			},
+			"text": " y ya está la familia, ya están mis hijas, ya hoy los maridos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,720",
+				"to": "00:01:05,560"
+			},
+			"offsets": {
+				"from": 63720,
+				"to": 65560
+			},
+			"text": " mis nietos, de repente amigos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,100",
+				"to": "00:01:07,320"
+			},
+			"offsets": {
+				"from": 66100,
+				"to": 67320
+			},
+			"text": " y de repente vamos a cenar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,620",
+				"to": "00:01:09,820"
+			},
+			"offsets": {
+				"from": 67620,
+				"to": 69820
+			},
+			"text": " Y yo entiendo que a veces vengo del partido de derrota,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,960",
+				"to": "00:01:11,660"
+			},
+			"offsets": {
+				"from": 69960,
+				"to": 71660
+			},
+			"text": " pero tampoco tengo que sacrificarlos a ellos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,040",
+				"to": "00:01:14,770"
+			},
+			"offsets": {
+				"from": 72040,
+				"to": 74770
+			},
+			"text": " de que no podamos cenar, no estar en la casa, porque yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,770",
+				"to": "00:01:15,000"
+			},
+			"offsets": {
+				"from": 74770,
+				"to": 75000
+			},
+			"text": " perdí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,200",
+				"to": "00:01:16,860"
+			},
+			"offsets": {
+				"from": 75200,
+				"to": 76860
+			},
+			"text": " No, váyanse todos de su casa, yo perdí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,360",
+				"to": "00:01:18,560"
+			},
+			"offsets": {
+				"from": 77360,
+				"to": 78560
+			},
+			"text": " Porque eso es lo que tienes que separar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,780",
+				"to": "00:01:22,370"
+			},
+			"offsets": {
+				"from": 78780,
+				"to": 82370
+			},
+			"text": " La vida de un ser humano sigue, no hay vuelta de hoja de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,370",
+				"to": "00:01:23,020"
+			},
+			"offsets": {
+				"from": 82370,
+				"to": 83020
+			},
+			"text": " decir,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,420",
+				"to": "00:01:24,640"
+			},
+			"offsets": {
+				"from": 83420,
+				"to": 84640
+			},
+			"text": " no, yo soy futbolista de 24 horas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,680",
+				"to": "00:01:26,720"
+			},
+			"offsets": {
+				"from": 84680,
+				"to": 86720
+			},
+			"text": " Claro que soy futbolista de 24 horas, pero también soy un"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,720",
+				"to": "00:01:27,620"
+			},
+			"offsets": {
+				"from": 86720,
+				"to": 87620
+			},
+			"text": " ser humano de 24 horas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,040",
+				"to": "00:01:31,890"
+			},
+			"offsets": {
+				"from": 88040,
+				"to": 91890
+			},
+			"text": " y tengo que empezar a separar mi dolor, mi tristeza, mi molestia"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,890",
+				"to": "00:01:32,580"
+			},
+			"offsets": {
+				"from": 91890,
+				"to": 92580
+			},
+			"text": " por el fútbol,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,820",
+				"to": "00:01:34,400"
+			},
+			"offsets": {
+				"from": 92820,
+				"to": 94400
+			},
+			"text": " y la parte de mi familia."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,580",
+				"to": "00:01:36,980"
+			},
+			"offsets": {
+				"from": 94580,
+				"to": 96980
+			},
+			"text": " Entonces, desde joven empecé con eso y dije, no,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,660",
+				"to": "00:01:39,800"
+			},
+			"offsets": {
+				"from": 97660,
+				"to": 99800
+			},
+			"text": " mis problemas delicados, de mi casa, cuando yo ya voy para"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,800",
+				"to": "00:01:40,460"
+			},
+			"offsets": {
+				"from": 99800,
+				"to": 100460
+			},
+			"text": " mi entrenamiento,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,540",
+				"to": "00:01:41,500"
+			},
+			"offsets": {
+				"from": 100540,
+				"to": 101500
+			},
+			"text": " ahí se quedan en mi casa."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,920",
+				"to": "00:01:44,040"
+			},
+			"offsets": {
+				"from": 101920,
+				"to": 104040
+			},
+			"text": " Y de la puerta del entrenamiento para allá no entran."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,680",
+				"to": "00:01:46,420"
+			},
+			"offsets": {
+				"from": 104680,
+				"to": 106420
+			},
+			"text": " Porque no voy a tener problemas acá y acá, porque entonces"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,420",
+				"to": "00:01:47,080"
+			},
+			"offsets": {
+				"from": 106420,
+				"to": 107080
+			},
+			"text": " no resuelvo nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,600",
+				"to": "00:01:49,360"
+			},
+			"offsets": {
+				"from": 107600,
+				"to": 109360
+			},
+			"text": " Resuelvo los problemas de acá estando bien acá."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,980",
+				"to": "00:01:51,700"
+			},
+			"offsets": {
+				"from": 109980,
+				"to": 111700
+			},
+			"text": " Y resuelvo los problemas de acá estando bien acá."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,800",
+				"to": "00:01:53,160"
+			},
+			"offsets": {
+				"from": 111800,
+				"to": 113160
+			},
+			"text": " Y si estoy bien en las dos partes, qué bueno."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,240",
+				"to": "00:01:54,680"
+			},
+			"offsets": {
+				"from": 113240,
+				"to": 114680
+			},
+			"text": " Pero si tengo problemas en las dos partes, peor."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,320",
+				"to": "00:01:56,160"
+			},
+			"offsets": {
+				"from": 115320,
+				"to": 116160
+			},
+			"text": " No resuelves nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,040",
+				"to": "00:02:01,250"
+			},
+			"offsets": {
+				"from": 117040,
+				"to": 121250
+			},
+			"text": " Entonces, mejor separo muy bien esas partes y trato de"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,250",
+				"to": "00:02:03,680"
+			},
+			"offsets": {
+				"from": 121250,
+				"to": 123680
+			},
+			"text": " disfrutar lo mejor de cada una"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,680",
+				"to": "00:02:05,630"
+			},
+			"offsets": {
+				"from": 123680,
+				"to": 125630
+			},
+			"text": " y arreglar lo que tenga que arreglar en cualquiera de las"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,630",
+				"to": "00:02:06,080"
+			},
+			"offsets": {
+				"from": 125630,
+				"to": 126080
+			},
+			"text": " dos partes."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,640",
+				"to": "00:02:07,740"
+			},
+			"offsets": {
+				"from": 126640,
+				"to": 127740
+			},
+			"text": " ¿Cuánto tiempo tienes casado?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,380",
+				"to": "00:02:09,960"
+			},
+			"offsets": {
+				"from": 128380,
+				"to": 129960
+			},
+			"text": " Voy a cumplir 38 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,520",
+				"to": "00:02:11,200"
+			},
+			"offsets": {
+				"from": 130520,
+				"to": 131200
+			},
+			"text": " ¿38 años?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,260",
+				"to": "00:02:12,660"
+			},
+			"offsets": {
+				"from": 131260,
+				"to": 132660
+			},
+			"text": " En el 1088 me casé."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,940",
+				"to": "00:02:13,540"
+			},
+			"offsets": {
+				"from": 132940,
+				"to": 133540
+			},
+			"text": " ¿Cuántos hijos tienes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,740",
+				"to": "00:02:15,420"
+			},
+			"offsets": {
+				"from": 133740,
+				"to": 135420
+			},
+			"text": " Voy a cumplir 36, 36 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,480",
+				"to": "00:02:18,140"
+			},
+			"offsets": {
+				"from": 135480,
+				"to": 138140
+			},
+			"text": " No, 38 años cumplí ahora en julio."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,380",
+				"to": "00:02:19,220"
+			},
+			"offsets": {
+				"from": 138380,
+				"to": 139220
+			},
+			"text": " Tengo dos hijas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,200",
+				"to": "00:02:21,380"
+			},
+			"offsets": {
+				"from": 140200,
+				"to": 141380
+			},
+			"text": " Dos hijas y dos nietos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,520",
+				"to": "00:02:22,340"
+			},
+			"offsets": {
+				"from": 141520,
+				"to": 142340
+			},
+			"text": " Uno para cada uno."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,400",
+				"to": "00:02:24,900"
+			},
+			"offsets": {
+				"from": 143400,
+				"to": 144900
+			},
+			"text": " Yo quisiera tener más nietos, pero ellas no quisieron."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,040",
+				"to": "00:02:25,280"
+			},
+			"offsets": {
+				"from": 145040,
+				"to": 145280
+			},
+			"text": " Pero bueno."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,400",
+				"to": "00:02:26,160"
+			},
+			"offsets": {
+				"from": 145400,
+				"to": 146160
+			},
+			"text": " Oye, hermano querido."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,960",
+				"to": "00:02:29,860"
+			},
+			"offsets": {
+				"from": 146960,
+				"to": 149860
+			},
+			"text": " ¿Cuál es tu mejor consejo para mantenerte 38 años casado?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,280",
+				"to": "00:02:33,980"
+			},
+			"offsets": {
+				"from": 150280,
+				"to": 153980
+			},
+			"text": " Pues mira, es que no tendría yo el consejo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,180",
+				"to": "00:02:37,250"
+			},
+			"offsets": {
+				"from": 154180,
+				"to": 157250
+			},
+			"text": " Yo más bien, como todas las parejas, hemos tenido nuestros"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,250",
+				"to": "00:02:37,960"
+			},
+			"offsets": {
+				"from": 157250,
+				"to": 157960
+			},
+			"text": " buenos momentos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,080",
+				"to": "00:02:39,700"
+			},
+			"offsets": {
+				"from": 158080,
+				"to": 159700
+			},
+			"text": " nuestros malos momentos, nuestros altibajos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,100",
+				"to": "00:02:41,260"
+			},
+			"offsets": {
+				"from": 160100,
+				"to": 161260
+			},
+			"text": " Pero yo creo que es la vida de pareja."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,380",
+				"to": "00:02:41,920"
+			},
+			"offsets": {
+				"from": 161380,
+				"to": 161920
+			},
+			"text": " Así debe ser."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,000",
+				"to": "00:02:43,780"
+			},
+			"offsets": {
+				"from": 162000,
+				"to": 163780
+			},
+			"text": " Si fuera toda color rosa, sería aburridísima."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,040",
+				"to": "00:02:46,390"
+			},
+			"offsets": {
+				"from": 164040,
+				"to": 166390
+			},
+			"text": " Y si fuera todo pleitos, a los dos años, a quien iríamos"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,390",
+				"to": "00:02:46,960"
+			},
+			"offsets": {
+				"from": 166390,
+				"to": 166960
+			},
+			"text": " por su casa."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,440",
+				"to": "00:02:48,540"
+			},
+			"offsets": {
+				"from": 167440,
+				"to": 168540
+			},
+			"text": " Yo creo que ella tiene su forma de ser."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:48,580",
+				"to": "00:02:49,180"
+			},
+			"offsets": {
+				"from": 168580,
+				"to": 169180
+			},
+			"text": " Yo tengo la mía."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,620",
+				"to": "00:02:52,060"
+			},
+			"offsets": {
+				"from": 169620,
+				"to": 172060
+			},
+			"text": " Pero reitero, no es que yo dé el mejor consejo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,060",
+				"to": "00:02:55,000"
+			},
+			"offsets": {
+				"from": 172060,
+				"to": 175000
+			},
+			"text": " Yo más bien digo, hay que preguntarle a mi familia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,200",
+				"to": "00:02:59,360"
+			},
+			"offsets": {
+				"from": 175200,
+				"to": 179360
+			},
+			"text": " cómo se han mantenido a mi lado con todas las perspectivas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,460",
+				"to": "00:03:00,660"
+			},
+			"offsets": {
+				"from": 179460,
+				"to": 180660
+			},
+			"text": " con todos los cambios que he tenido."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:00,840",
+				"to": "00:03:03,750"
+			},
+			"offsets": {
+				"from": 180840,
+				"to": 183750
+			},
+			"text": " Porque yo he estado en México, en Guadalajara, en Cancún,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:03,750",
+				"to": "00:03:04,640"
+			},
+			"offsets": {
+				"from": 183750,
+				"to": 184640
+			},
+			"text": " en Veracruz,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:04,720",
+				"to": "00:03:08,440"
+			},
+			"offsets": {
+				"from": 184720,
+				"to": 188440
+			},
+			"text": " en Monterrey, en Costa Rica, en Tijuana."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:09,000",
+				"to": "00:03:10,780"
+			},
+			"offsets": {
+				"from": 189000,
+				"to": 190780
+			},
+			"text": " Entonces, vamos de aquí para allá."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,920",
+				"to": "00:03:12,900"
+			},
+			"offsets": {
+				"from": 190920,
+				"to": 192900
+			},
+			"text": " De repente, mi esposa dice, es que me he cambiado 40 veces"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,900",
+				"to": "00:03:13,320"
+			},
+			"offsets": {
+				"from": 192900,
+				"to": 193320
+			},
+			"text": " de casa."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,380",
+				"to": "00:03:15,120"
+			},
+			"offsets": {
+				"from": 193380,
+				"to": 195120
+			},
+			"text": " Eso te iba a preguntar, ¿cuántas veces has cambiado de casa?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:15,620",
+				"to": "00:03:17,420"
+			},
+			"offsets": {
+				"from": 195620,
+				"to": 197420
+			},
+			"text": " Como 40, 30 y tantas veces de casa."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:17,620",
+				"to": "00:03:19,990"
+			},
+			"offsets": {
+				"from": 197620,
+				"to": 199990
+			},
+			"text": " Y no porque, a partir de México, tú vas en un departamento,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:19,990",
+				"to": "00:03:20,520"
+			},
+			"offsets": {
+				"from": 199990,
+				"to": 200520
+			},
+			"text": " compras casa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:20,600",
+				"to": "00:03:21,060"
+			},
+			"offsets": {
+				"from": 200600,
+				"to": 201060
+			},
+			"text": " pues te cambias."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:21,160",
+				"to": "00:03:22,060"
+			},
+			"offsets": {
+				"from": 201160,
+				"to": 202060
+			},
+			"text": " Y es un cambio de casa."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:22,720",
+				"to": "00:03:23,760"
+			},
+			"offsets": {
+				"from": 202720,
+				"to": 203760
+			},
+			"text": " Y esa es de las buenas, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:23,760",
+				"to": "00:03:24,580"
+			},
+			"offsets": {
+				"from": 203760,
+				"to": 204580
+			},
+			"text": " De departamento de casa."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:24,720",
+				"to": "00:03:26,040"
+			},
+			"offsets": {
+				"from": 204720,
+				"to": 206040
+			},
+			"text": " Pero de repente, estás en tu casa un año."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:26,300",
+				"to": "00:03:28,920"
+			},
+			"offsets": {
+				"from": 206300,
+				"to": 208920
+			},
+			"text": " Ya no estoy aquí, ahora me voy a Monterrey un año o dos."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:29,560",
+				"to": "00:03:31,300"
+			},
+			"offsets": {
+				"from": 209560,
+				"to": 211300
+			},
+			"text": " Y de repente, ya no estás en Monterrey, ahora te vas a Tijuana."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:31,640",
+				"to": "00:03:32,660"
+			},
+			"offsets": {
+				"from": 211640,
+				"to": 212660
+			},
+			"text": " Y de repente, regresas a Monterrey."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:33,140",
+				"to": "00:03:34,840"
+			},
+			"offsets": {
+				"from": 213140,
+				"to": 214840
+			},
+			"text": " Y de repente, te vas, no, de repente, al DF."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:34,980",
+				"to": "00:03:37,020"
+			},
+			"offsets": {
+				"from": 214980,
+				"to": 217020
+			},
+			"text": " Y no, de repente, otra vez, ahora te vas a Costa Rica."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:37,020",
+				"to": "00:03:43,300"
+			},
+			"offsets": {
+				"from": 217020,
+				"to": 223300
+			},
+			"text": " Entonces, es un cambiadero de vida que es, la verdad,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,460",
+				"to": "00:03:46,210"
+			},
+			"offsets": {
+				"from": 223460,
+				"to": 226210
+			},
+			"text": " es aguantar que la familia te pueda estar apoyando y te"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:46,210",
+				"to": "00:03:46,720"
+			},
+			"offsets": {
+				"from": 226210,
+				"to": 226720
+			},
+			"text": " puede estar contigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:46,840",
+				"to": "00:03:49,760"
+			},
+			"offsets": {
+				"from": 226840,
+				"to": 229760
+			},
+			"text": " Porque la mujer te mantiene derecho a decir, ¿sabes qué no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:49,800",
+				"to": "00:03:52,060"
+			},
+			"offsets": {
+				"from": 229800,
+				"to": 232060
+			},
+			"text": " Ya, hasta aquí, ya, llégale tú, ya."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:52,660",
+				"to": "00:03:53,480"
+			},
+			"offsets": {
+				"from": 232660,
+				"to": 233480
+			},
+			"text": " Está apoyado en todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:53,800",
+				"to": "00:03:56,360"
+			},
+			"offsets": {
+				"from": 233800,
+				"to": 236360
+			},
+			"text": " Entonces, han estado ahí, ahora sí que digo mis mujeres,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:56,480",
+				"to": "00:04:00,000"
+			},
+			"offsets": {
+				"from": 236480,
+				"to": 240000
+			},
+			"text": " porque tengo tres, dos mis hijas y mi mujer y mi madre, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:00,000",
+				"to": "00:04:02,140"
+			},
+			"offsets": {
+				"from": 240000,
+				"to": 242140
+			},
+			"text": " Y al final, cuando está ahí, entonces, me han apoyado."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:02,140",
+				"to": "00:04:05,710"
+			},
+			"offsets": {
+				"from": 242140,
+				"to": 245710
+			},
+			"text": " Entonces, estoy en Costa Rica, estuve un año y vine dos"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:05,710",
+				"to": "00:04:06,740"
+			},
+			"offsets": {
+				"from": 245710,
+				"to": 246740
+			},
+			"text": " veces a México"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:06,740",
+				"to": "00:04:09,460"
+			},
+			"offsets": {
+				"from": 246740,
+				"to": 249460
+			},
+			"text": " a ver a mi madre y ya está una señora grande."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:09,580",
+				"to": "00:04:12,420"
+			},
+			"offsets": {
+				"from": 249580,
+				"to": 252420
+			},
+			"text": " Entonces, también esa bronca, estar hablándonos por teléfono,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:12,540",
+				"to": "00:04:15,290"
+			},
+			"offsets": {
+				"from": 252540,
+				"to": 255290
+			},
+			"text": " estar bien, el teléfono y las videollamadas lo hacen más"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:15,290",
+				"to": "00:04:15,780"
+			},
+			"offsets": {
+				"from": 255290,
+				"to": 255780
+			},
+			"text": " sencillo."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:15,840",
+				"to": "00:04:17,820"
+			},
+			"offsets": {
+				"from": 255840,
+				"to": 257820
+			},
+			"text": " Pero no es lo mismo estar haciendo una videollamada"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:17,820",
+				"to": "00:04:20,580"
+			},
+			"offsets": {
+				"from": 257820,
+				"to": 260580
+			},
+			"text": " que estar viendo a tu ser querido ahí con él,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:20,760",
+				"to": "00:04:22,600"
+			},
+			"offsets": {
+				"from": 260760,
+				"to": 262600
+			},
+			"text": " tocándolo y sintiéndolo cómo está, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:22,960",
+				"to": "00:04:24,680"
+			},
+			"offsets": {
+				"from": 262960,
+				"to": 264680
+			},
+			"text": " Entonces, eso es parte de lo que yo siempre he dicho."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:25,080",
+				"to": "00:04:27,830"
+			},
+			"offsets": {
+				"from": 265080,
+				"to": 267830
+			},
+			"text": " Si estoy hasta ahorita vigente es porque la familia me ha"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:27,830",
+				"to": "00:04:28,140"
+			},
+			"offsets": {
+				"from": 267830,
+				"to": 268140
+			},
+			"text": " apoyado"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:28,140",
+				"to": "00:04:29,740"
+			},
+			"offsets": {
+				"from": 268140,
+				"to": 269740
+			},
+			"text": " en lo que a mí me gusta hacer."
+		}
+	]
+}

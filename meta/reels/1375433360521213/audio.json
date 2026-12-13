@@ -1,0 +1,571 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,280"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2280
+			},
+			"text": " ¿Cómo se usa correctamente una tarjeta de crédito?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,620",
+				"to": "00:00:05,540"
+			},
+			"offsets": {
+				"from": 2620,
+				"to": 5540
+			},
+			"text": " Piensas que la tarjeta de crédito es una extensión de tu sueldo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,540",
+				"to": "00:00:06,780"
+			},
+			"offsets": {
+				"from": 5540,
+				"to": 6780
+			},
+			"text": " que te están pagando."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,100",
+				"to": "00:00:07,240"
+			},
+			"offsets": {
+				"from": 7100,
+				"to": 7240
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,660",
+				"to": "00:00:11,690"
+			},
+			"offsets": {
+				"from": 7660,
+				"to": 11690
+			},
+			"text": " O sea, te pagan, es un decir, 5, 10, 15, 20 mil pesos, y te"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,690",
+				"to": "00:00:13,240"
+			},
+			"offsets": {
+				"from": 11690,
+				"to": 13240
+			},
+			"text": " dan una tarjeta de 50,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,400",
+				"to": "00:00:18,480"
+			},
+			"offsets": {
+				"from": 13400,
+				"to": 18480
+			},
+			"text": " dices, ah, tengo 50 más los 10, 15 que me pagan, tengo 65."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,760",
+				"to": "00:00:20,120"
+			},
+			"offsets": {
+				"from": 18760,
+				"to": 20120
+			},
+			"text": " Ok, me voy a gastar 65."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,420",
+				"to": "00:00:20,660"
+			},
+			"offsets": {
+				"from": 20420,
+				"to": 20660
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,880",
+				"to": "00:00:23,100"
+			},
+			"offsets": {
+				"from": 20880,
+				"to": 23100
+			},
+			"text": " ¿Y dónde sacas los otros 50 para pagar el siguiente mes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,940",
+				"to": "00:00:28,470"
+			},
+			"offsets": {
+				"from": 23940,
+				"to": 28470
+			},
+			"text": " Creo que la tarjeta de crédito se usa exclusivamente para"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,470",
+				"to": "00:00:33,120"
+			},
+			"offsets": {
+				"from": 28470,
+				"to": 33120
+			},
+			"text": " financiarte 50 días sobre tu recurso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,580",
+				"to": "00:00:34,520"
+			},
+			"offsets": {
+				"from": 33580,
+				"to": 34520
+			},
+			"text": " ¿Por qué 50 días?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,140",
+				"to": "00:00:39,610"
+			},
+			"offsets": {
+				"from": 35140,
+				"to": 39610
+			},
+			"text": " Porque si hacen un corte, te dan los 30 días naturales del"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,610",
+				"to": "00:00:39,680"
+			},
+			"offsets": {
+				"from": 39610,
+				"to": 39680
+			},
+			"text": " mes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,680",
+				"to": "00:00:44,510"
+			},
+			"offsets": {
+				"from": 39680,
+				"to": 44510
+			},
+			"text": " y tienes el corte los primeros 5, 10 días, donde ya te da"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,510",
+				"to": "00:00:47,920"
+			},
+			"offsets": {
+				"from": 44510,
+				"to": 47920
+			},
+			"text": " la fecha de pago posterior a tu fecha de corte."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,200",
+				"to": "00:00:52,040"
+			},
+			"offsets": {
+				"from": 48200,
+				"to": 52040
+			},
+			"text": " Entonces tienes más o menos unos 50 días para financiar esa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,040",
+				"to": "00:00:53,460"
+			},
+			"offsets": {
+				"from": 52040,
+				"to": 53460
+			},
+			"text": " compra que hagas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,620",
+				"to": "00:00:55,520"
+			},
+			"offsets": {
+				"from": 53620,
+				"to": 55520
+			},
+			"text": " ¿Qué compras son de las tarjetas de crédito?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,920",
+				"to": "00:01:00,230"
+			},
+			"offsets": {
+				"from": 56920,
+				"to": 60230
+			},
+			"text": " Pues yo creo que serían como activos, o como algo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,230",
+				"to": "00:01:03,020"
+			},
+			"offsets": {
+				"from": 60230,
+				"to": 63020
+			},
+			"text": " realmente te vaya a mermar tu flujo diario,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,780",
+				"to": "00:01:05,460"
+			},
+			"offsets": {
+				"from": 63780,
+				"to": 65460
+			},
+			"text": " para que digas, ah, bueno, el siguiente mes sí tengo ya"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,460",
+				"to": "00:01:06,220"
+			},
+			"offsets": {
+				"from": 65460,
+				"to": 66220
+			},
+			"text": " este recurso,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,400",
+				"to": "00:01:10,870"
+			},
+			"offsets": {
+				"from": 66400,
+				"to": 70870
+			},
+			"text": " ya puedo pagar, no sé, un refrigerador, o el horno de mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,870",
+				"to": "00:01:13,040"
+			},
+			"offsets": {
+				"from": 70870,
+				"to": 73040
+			},
+			"text": " casa, o el arreglo de mi carro,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,040",
+				"to": "00:01:16,110"
+			},
+			"offsets": {
+				"from": 73040,
+				"to": 76110
+			},
+			"text": " porque si no lo pago ahorita, pues cómo me traslado a mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,110",
+				"to": "00:01:16,740"
+			},
+			"offsets": {
+				"from": 76110,
+				"to": 76740
+			},
+			"text": " trabajo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,320",
+				"to": "00:01:20,300"
+			},
+			"offsets": {
+				"from": 77320,
+				"to": 80300
+			},
+			"text": " y no quiero desembolsarlo porque tengo que pagar la comida."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,240",
+				"to": "00:01:25,010"
+			},
+			"offsets": {
+				"from": 81240,
+				"to": 85010
+			},
+			"text": " ¿Cómo utilizar la fecha de corte y la fecha de pago de una"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,010",
+				"to": "00:01:27,420"
+			},
+			"offsets": {
+				"from": 85010,
+				"to": 87420
+			},
+			"text": " tarjeta de crédito a tu favor?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,940",
+				"to": "00:01:29,220"
+			},
+			"offsets": {
+				"from": 87940,
+				"to": 89220
+			},
+			"text": " A tu favor, ¿cómo lo utilizas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,220",
+				"to": "00:01:33,690"
+			},
+			"offsets": {
+				"from": 89220,
+				"to": 93690
+			},
+			"text": " Es, después de tu fecha de corte, tienes, yo creo que, si"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,690",
+				"to": "00:01:35,380"
+			},
+			"offsets": {
+				"from": 93690,
+				"to": 95380
+			},
+			"text": " quieres hacer gastos fuertes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,880",
+				"to": "00:01:38,640"
+			},
+			"offsets": {
+				"from": 95880,
+				"to": 98640
+			},
+			"text": " o algo que te impacte financieramente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,540",
+				"to": "00:01:44,520"
+			},
+			"offsets": {
+				"from": 100540,
+				"to": 104520
+			},
+			"text": " utilízalo cinco, diez días después de la fecha de corte,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,520",
+				"to": "00:01:48,540"
+			},
+			"offsets": {
+				"from": 104520,
+				"to": 108540
+			},
+			"text": " y te da un periodo muy largo para que después que hagas el"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,540",
+				"to": "00:01:49,220"
+			},
+			"offsets": {
+				"from": 108540,
+				"to": 109220
+			},
+			"text": " corte,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,560",
+				"to": "00:01:51,460"
+			},
+			"offsets": {
+				"from": 109560,
+				"to": 111460
+			},
+			"text": " te dé otro periodo para hacer el pago."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,100",
+				"to": "00:01:54,060"
+			},
+			"offsets": {
+				"from": 112100,
+				"to": 114060
+			},
+			"text": " Son dentro de los primeros, yo creo que diez días,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,580",
+				"to": "00:01:58,380"
+			},
+			"offsets": {
+				"from": 114580,
+				"to": 118380
+			},
+			"text": " para el uso de tarjeta, para cosas, yo creo que,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,940",
+				"to": "00:02:00,300"
+			},
+			"offsets": {
+				"from": 118940,
+				"to": 120300
+			},
+			"text": " pues te digo, un arreglo de carro,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,520",
+				"to": "00:02:02,840"
+			},
+			"offsets": {
+				"from": 120520,
+				"to": 122840
+			},
+			"text": " una compra de algún activo que se te haya dañado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,940",
+				"to": "00:02:05,400"
+			},
+			"offsets": {
+				"from": 123940,
+				"to": 125400
+			},
+			"text": " un financiamiento que te ayude,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,580",
+				"to": "00:02:08,960"
+			},
+			"offsets": {
+				"from": 126580,
+				"to": 128960
+			},
+			"text": " pero que no vayas y compres,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,260",
+				"to": "00:02:11,640"
+			},
+			"offsets": {
+				"from": 129260,
+				"to": 131640
+			},
+			"text": " o que pagues en la tarjeta de crédito todos los restaurantes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,740",
+				"to": "00:02:15,620"
+			},
+			"offsets": {
+				"from": 131740,
+				"to": 135620
+			},
+			"text": " porque vas al baño y ya tiraste ahí tanto tiempo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,720",
+				"to": "00:02:19,220"
+			},
+			"offsets": {
+				"from": 135720,
+				"to": 139220
+			},
+			"text": " y apenas vas a pagarla y ya ni siquiera tienes el activo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,220",
+				"to": "00:02:20,120"
+			},
+			"offsets": {
+				"from": 139220,
+				"to": 140120
+			},
+			"text": " pues es comida."
+		}
+	]
+}

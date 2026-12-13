@@ -1,0 +1,274 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,320"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3320
+			},
+			"text": " que en las cárceles de nuestro país se castiga más la pobreza"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,320",
+				"to": "00:00:04,220"
+			},
+			"offsets": {
+				"from": 3320,
+				"to": 4220
+			},
+			"text": " que el delito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,440",
+				"to": "00:00:07,410"
+			},
+			"offsets": {
+				"from": 4440,
+				"to": 7410
+			},
+			"text": " Porque estando yo en prisión, 212 días fui testigo de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,410",
+				"to": "00:00:09,600"
+			},
+			"offsets": {
+				"from": 7410,
+				"to": 9600
+			},
+			"text": " muchas injusticias, no solo la mía."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,940",
+				"to": "00:00:12,770"
+			},
+			"offsets": {
+				"from": 9940,
+				"to": 12770
+			},
+			"text": " Nosotros ya no teníamos dinero, habíamos devuelto el dinero"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,770",
+				"to": "00:00:14,040"
+			},
+			"offsets": {
+				"from": 12770,
+				"to": 14040
+			},
+			"text": " que podíamos devolver"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,040",
+				"to": "00:00:16,740"
+			},
+			"offsets": {
+				"from": 14040,
+				"to": 16740
+			},
+			"text": " porque casi todo estaba invertido, pero luego llegó un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,740",
+				"to": "00:00:18,840"
+			},
+			"offsets": {
+				"from": 16740,
+				"to": 18840
+			},
+			"text": " momento que ya no podíamos seguirlo haciendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,840",
+				"to": "00:00:22,670"
+			},
+			"offsets": {
+				"from": 18840,
+				"to": 22670
+			},
+			"text": " y entonces las cosas mercantiles, que son deudas, nos las"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,670",
+				"to": "00:00:25,480"
+			},
+			"offsets": {
+				"from": 22670,
+				"to": 25480
+			},
+			"text": " convirtieron en penales, como si fuera un fraude."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,640",
+				"to": "00:00:27,890"
+			},
+			"offsets": {
+				"from": 25640,
+				"to": 27890
+			},
+			"text": " Entonces, por lo pronto te encierran en la cárcel y ahora"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,890",
+				"to": "00:00:29,440"
+			},
+			"offsets": {
+				"from": 27890,
+				"to": 29440
+			},
+			"text": " sí demuestra que eres inocente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,440",
+				"to": "00:00:30,720"
+			},
+			"offsets": {
+				"from": 29440,
+				"to": 30720
+			},
+			"text": " Y eso es lo que no es justo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,840",
+				"to": "00:00:34,630"
+			},
+			"offsets": {
+				"from": 30840,
+				"to": 34630
+			},
+			"text": " Y aparte, estando adentro, veo cientos de injusticias con"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,630",
+				"to": "00:00:36,320"
+			},
+			"offsets": {
+				"from": 34630,
+				"to": 36320
+			},
+			"text": " compañeros de la cárcel"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,320",
+				"to": "00:00:40,310"
+			},
+			"offsets": {
+				"from": 36320,
+				"to": 40310
+			},
+			"text": " que se cometieron y que por falta de dinero no pueden ellos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,310",
+				"to": "00:00:42,080"
+			},
+			"offsets": {
+				"from": 40310,
+				"to": 42080
+			},
+			"text": " demostrar su inocencia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,220",
+				"to": "00:00:43,900"
+			},
+			"offsets": {
+				"from": 42220,
+				"to": 43900
+			},
+			"text": " no tienen una buena defensa legal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,160",
+				"to": "00:00:48,160"
+			},
+			"offsets": {
+				"from": 44160,
+				"to": 48160
+			},
+			"text": " Porque vi y fui testigo de gente culpable que salía gracias"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,160",
+				"to": "00:00:48,940"
+			},
+			"offsets": {
+				"from": 48160,
+				"to": 48940
+			},
+			"text": " al dinero."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,060",
+				"to": "00:00:51,660"
+			},
+			"offsets": {
+				"from": 49060,
+				"to": 51660
+			},
+			"text": " O tenía ciertos privilegios en la cárcel, que los que no lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,660",
+				"to": "00:00:53,560"
+			},
+			"offsets": {
+				"from": 51660,
+				"to": 53560
+			},
+			"text": " teníamos, teníamos que sufrirla."
+		}
+	]
+}

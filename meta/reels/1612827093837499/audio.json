@@ -1,0 +1,626 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,870"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3870
+			},
+			"text": " ¿Cuál es el hábito financiero que las personas recomiendan"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,870",
+				"to": "00:00:07,460"
+			},
+			"offsets": {
+				"from": 3870,
+				"to": 7460
+			},
+			"text": " popularmente que consideras incorrecto o que no es así?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,800",
+				"to": "00:00:12,630"
+			},
+			"offsets": {
+				"from": 7800,
+				"to": 12630
+			},
+			"text": " Si tú le dices, le preguntas eso a Jeff Bezos o a Elon Musk"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,630",
+				"to": "00:00:14,460"
+			},
+			"offsets": {
+				"from": 12630,
+				"to": 14460
+			},
+			"text": " o a Mark Zuckerberg"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,460",
+				"to": "00:00:18,210"
+			},
+			"offsets": {
+				"from": 14460,
+				"to": 18210
+			},
+			"text": " ¿Y qué tal que tú les hubieras dicho a ellos nunca adquieran"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,210",
+				"to": "00:00:19,940"
+			},
+			"offsets": {
+				"from": 18210,
+				"to": 19940
+			},
+			"text": " deudas, por ejemplo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,760",
+				"to": "00:00:24,140"
+			},
+			"offsets": {
+				"from": 20760,
+				"to": 24140
+			},
+			"text": " Ok, lo recomiendan mucho, no te endeudes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,140",
+				"to": "00:00:28,410"
+			},
+			"offsets": {
+				"from": 24140,
+				"to": 28410
+			},
+			"text": " No te endeudes, entonces todas estas personas de una u otra"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,410",
+				"to": "00:00:33,140"
+			},
+			"offsets": {
+				"from": 28410,
+				"to": 33140
+			},
+			"text": " forma usaron dinero de otras personas para hacer lo que hicieron."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,340",
+				"to": "00:00:37,320"
+			},
+			"offsets": {
+				"from": 34340,
+				"to": 37320
+			},
+			"text": " Ninguno de los tres tenía dinero básicamente, lo tuvieron"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,320",
+				"to": "00:00:41,680"
+			},
+			"offsets": {
+				"from": 37320,
+				"to": 41680
+			},
+			"text": " que buscar o cuando salieron públicos o con inversionistas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,680",
+				"to": "00:00:43,600"
+			},
+			"offsets": {
+				"from": 41680,
+				"to": 43600
+			},
+			"text": " privados o en los bancos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,600",
+				"to": "00:00:49,500"
+			},
+			"offsets": {
+				"from": 43600,
+				"to": 49500
+			},
+			"text": " pero si adquirieron deudas para volver realidad sus compañías."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,500",
+				"to": "00:00:53,810"
+			},
+			"offsets": {
+				"from": 49500,
+				"to": 53810
+			},
+			"text": " Entonces cuando le dices a alguien, nunca adquiera deudas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,810",
+				"to": "00:00:59,020"
+			},
+			"offsets": {
+				"from": 53810,
+				"to": 59020
+			},
+			"text": " entonces, y claro que yo con eso soy responsable, te lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,020",
+				"to": "00:00:59,400"
+			},
+			"offsets": {
+				"from": 59020,
+				"to": 59400
+			},
+			"text": " digo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,400",
+				"to": "00:01:03,430"
+			},
+			"offsets": {
+				"from": 59400,
+				"to": 63430
+			},
+			"text": " porque conforme uno va creciendo, también si se apalanca"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,430",
+				"to": "00:01:05,540"
+			},
+			"offsets": {
+				"from": 63430,
+				"to": 65540
+			},
+			"text": " demasiado pierde el control."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,160",
+				"to": "00:01:08,020"
+			},
+			"offsets": {
+				"from": 66160,
+				"to": 68020
+			},
+			"text": " Entonces es algo que uno va haciendo gradual."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,480",
+				"to": "00:01:11,980"
+			},
+			"offsets": {
+				"from": 69480,
+				"to": 71980
+			},
+			"text": " Yo por ejemplo la primera deuda así, digamos relativamente"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,980",
+				"to": "00:01:15,120"
+			},
+			"offsets": {
+				"from": 71980,
+				"to": 75120
+			},
+			"text": " grande que obtuve fue comprando una propiedad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,120",
+				"to": "00:01:19,540"
+			},
+			"offsets": {
+				"from": 75120,
+				"to": 79540
+			},
+			"text": " Ya no me gusta endeudar mi negocio. Mi negocio no debe ni"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,540",
+				"to": "00:01:23,020"
+			},
+			"offsets": {
+				"from": 79540,
+				"to": 83020
+			},
+			"text": " el 0.5% de lo que vende."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,020",
+				"to": "00:01:26,450"
+			},
+			"offsets": {
+				"from": 83020,
+				"to": 86450
+			},
+			"text": " Sí, yo no tengo deudas en negocios y las deudas personales"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,450",
+				"to": "00:01:29,390"
+			},
+			"offsets": {
+				"from": 86450,
+				"to": 89390
+			},
+			"text": " mías, si tú me preguntas comparado con mi patrimonio, serán"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,390",
+				"to": "00:01:31,440"
+			},
+			"offsets": {
+				"from": 89390,
+				"to": 91440
+			},
+			"text": " el 0.1%."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,440",
+				"to": "00:01:31,820"
+			},
+			"offsets": {
+				"from": 91440,
+				"to": 91820
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,220",
+				"to": "00:01:34,820"
+			},
+			"offsets": {
+				"from": 92220,
+				"to": 94820
+			},
+			"text": " Sí, mucho. O sea, nada, básicamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,960",
+				"to": "00:01:40,560"
+			},
+			"offsets": {
+				"from": 95960,
+				"to": 100560
+			},
+			"text": " Pero en propiedad raíz, o sea, hablando de deuda buena, sí"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,560",
+				"to": "00:01:46,220"
+			},
+			"offsets": {
+				"from": 100560,
+				"to": 106220
+			},
+			"text": " utilicé y sigo utilizando, si es algo inteligente, deuda."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,220",
+				"to": "00:01:50,040"
+			},
+			"offsets": {
+				"from": 106220,
+				"to": 110040
+			},
+			"text": " Y la deuda me permitió crecer en cuanto al patrimonio neto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,040",
+				"to": "00:01:55,740"
+			},
+			"offsets": {
+				"from": 110040,
+				"to": 115740
+			},
+			"text": " porque yo comencé a comprar propiedades en 2015, 2016, imagínate"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,740",
+				"to": "00:01:59,140"
+			},
+			"offsets": {
+				"from": 115740,
+				"to": 119140
+			},
+			"text": " estos años, 2015, 16, 17, 18, 19, en los Estados Unidos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,140",
+				"to": "00:02:02,990"
+			},
+			"offsets": {
+				"from": 120140,
+				"to": 122990
+			},
+			"text": " Y luego llega la pandemia y triplica los precios de las"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,990",
+				"to": "00:02:04,260"
+			},
+			"offsets": {
+				"from": 122990,
+				"to": 124260
+			},
+			"text": " propiedades."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,400",
+				"to": "00:02:08,350"
+			},
+			"offsets": {
+				"from": 124400,
+				"to": 128350
+			},
+			"text": " Entonces esa fue una deuda buena, pero si me haya ido bien,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,350",
+				"to": "00:02:10,520"
+			},
+			"offsets": {
+				"from": 128350,
+				"to": 130520
+			},
+			"text": " los mercados suben y bajan."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,720",
+				"to": "00:02:13,960"
+			},
+			"offsets": {
+				"from": 130720,
+				"to": 133960
+			},
+			"text": " Entonces cuando el precio baja, que está ocurriendo acá en"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,960",
+				"to": "00:02:17,900"
+			},
+			"offsets": {
+				"from": 133960,
+				"to": 137900
+			},
+			"text": " los Estados Unidos, te llama al banco, si estás muy sobreendeudado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,900",
+				"to": "00:02:22,070"
+			},
+			"offsets": {
+				"from": 137900,
+				"to": 142070
+			},
+			"text": " y te dice, necesito más garantías, necesito más down"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,070",
+				"to": "00:02:23,800"
+			},
+			"offsets": {
+				"from": 142070,
+				"to": 143800
+			},
+			"text": " payment, básicamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,880",
+				"to": "00:02:26,560"
+			},
+			"offsets": {
+				"from": 144880,
+				"to": 146560
+			},
+			"text": " Y si tú no estás listo, entonces una sola operación, mira"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,560",
+				"to": "00:02:29,380"
+			},
+			"offsets": {
+				"from": 146560,
+				"to": 149380
+			},
+			"text": " que es una transacción, todos los números que uno tiene que"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,380",
+				"to": "00:02:31,660"
+			},
+			"offsets": {
+				"from": 149380,
+				"to": 151660
+			},
+			"text": " saber, te puede dejar fuera del negocio."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,760",
+				"to": "00:02:34,030"
+			},
+			"offsets": {
+				"from": 151760,
+				"to": 154030
+			},
+			"text": " Te hacen vender las cosas y entran las garantías personales"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,030",
+				"to": "00:02:34,520"
+			},
+			"offsets": {
+				"from": 154030,
+				"to": 154520
+			},
+			"text": " y esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,660",
+				"to": "00:02:38,960"
+			},
+			"offsets": {
+				"from": 155660,
+				"to": 158960
+			},
+			"text": " Pero la deuda hay que aprenderla a manejar, entonces yo diría"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,960",
+				"to": "00:02:44,920"
+			},
+			"offsets": {
+				"from": 158960,
+				"to": 164920
+			},
+			"text": " que el consejo, o sea, de no te endeudes, es una verdad parcial."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,920",
+				"to": "00:02:48,670"
+			},
+			"offsets": {
+				"from": 164920,
+				"to": 168670
+			},
+			"text": " Tú te puedes endeudar, pero toma tiempo, toma estudio, y si"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:48,670",
+				"to": "00:02:52,150"
+			},
+			"offsets": {
+				"from": 168670,
+				"to": 172150
+			},
+			"text": " la deuda la utilizas para comprar activos y no boletas del"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,150",
+				"to": "00:02:53,780"
+			},
+			"offsets": {
+				"from": 172150,
+				"to": 173780
+			},
+			"text": " mundial, ¿cierto?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,760",
+				"to": "00:02:57,400"
+			},
+			"offsets": {
+				"from": 174760,
+				"to": 177400
+			},
+			"text": " Entonces te puede ayudar a ser libre financieramente."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,420",
+				"to": "00:03:00,120"
+			},
+			"offsets": {
+				"from": 177420,
+				"to": 180120
+			},
+			"text": " Cuánta gente terminó endeudada por el mundial, amigo, o sea,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:00,120",
+				"to": "00:03:01,760"
+			},
+			"offsets": {
+				"from": 180120,
+				"to": 181760
+			},
+			"text": " era un fanatismo impresionante."
+		}
+	]
+}

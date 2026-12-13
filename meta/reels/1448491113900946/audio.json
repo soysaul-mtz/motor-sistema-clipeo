@@ -1,0 +1,307 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,640"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3640
+			},
+			"text": " Me dan 40 pesos, gano 1.200 pesos, gano más que un profesionista."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,140",
+				"to": "00:00:07,480"
+			},
+			"offsets": {
+				"from": 4140,
+				"to": 7480
+			},
+			"text": " Yo me encontraba el otro día una persona en estas plataformas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,480",
+				"to": "00:00:08,900"
+			},
+			"offsets": {
+				"from": 7480,
+				"to": 8900
+			},
+			"text": " de Uber que andaba en bici."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,080",
+				"to": "00:00:12,750"
+			},
+			"offsets": {
+				"from": 10080,
+				"to": 12750
+			},
+			"text": " Me dice que estudió una carrera en la Universidad de Nuevo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,750",
+				"to": "00:00:13,400"
+			},
+			"offsets": {
+				"from": 12750,
+				"to": 13400
+			},
+			"text": " León."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,600",
+				"to": "00:00:14,640"
+			},
+			"offsets": {
+				"from": 13600,
+				"to": 14640
+			},
+			"text": " Le digo, ¿y por qué estás aquí?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,740",
+				"to": "00:00:17,060"
+			},
+			"offsets": {
+				"from": 14740,
+				"to": 17060
+			},
+			"text": " Me dice, a ver, aquí estoy en forma, ando en bicicleta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,060",
+				"to": "00:00:21,310"
+			},
+			"offsets": {
+				"from": 17060,
+				"to": 21310
+			},
+			"text": " Hago 30 viajes aquí en la colonia, me dan 40 pesos, gano 1.200"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,310",
+				"to": "00:00:23,160"
+			},
+			"offsets": {
+				"from": 21310,
+				"to": 23160
+			},
+			"text": " pesos, gano más que un profesionista."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,260",
+				"to": "00:00:24,160"
+			},
+			"offsets": {
+				"from": 23260,
+				"to": 24160
+			},
+			"text": " ¿Y por qué lo dirigí?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,260",
+				"to": "00:00:27,510"
+			},
+			"offsets": {
+				"from": 24260,
+				"to": 27510
+			},
+			"text": " Me dice, porque un día me habla mi esposa, mi hijo estaba"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,510",
+				"to": "00:00:29,760"
+			},
+			"offsets": {
+				"from": 27510,
+				"to": 29760
+			},
+			"text": " enfermo y me dice, y salgo corriendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:31,700"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 31700
+			},
+			"text": " Para llevarlo, atenderlo y ayudarle."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,900",
+				"to": "00:00:34,160"
+			},
+			"offsets": {
+				"from": 31900,
+				"to": 34160
+			},
+			"text": " Me regañaron en la empresa, ¿por qué me sale sin avisar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,260",
+				"to": "00:00:36,040"
+			},
+			"offsets": {
+				"from": 34260,
+				"to": 36040
+			},
+			"text": " Ese día dije, vámonos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,160",
+				"to": "00:00:39,020"
+			},
+			"offsets": {
+				"from": 36160,
+				"to": 39020
+			},
+			"text": " Entonces, hoy la gente valoriza cómo te tratan."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,260",
+				"to": "00:00:41,560"
+			},
+			"offsets": {
+				"from": 39260,
+				"to": 41560
+			},
+			"text": " Estás en una empresa con mística, con valores."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,800",
+				"to": "00:00:44,810"
+			},
+			"offsets": {
+				"from": 41800,
+				"to": 44810
+			},
+			"text": " Pero hoy, pues, seguimos pensando que son mis súbditos, que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,810",
+				"to": "00:00:45,920"
+			},
+			"offsets": {
+				"from": 44810,
+				"to": 45920
+			},
+			"text": " yo los contraté."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,920",
+				"to": "00:00:47,080"
+			},
+			"offsets": {
+				"from": 45920,
+				"to": 47080
+			},
+			"text": " Yo soy dueño del horario."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,580",
+				"to": "00:00:50,540"
+			},
+			"offsets": {
+				"from": 47580,
+				"to": 50540
+			},
+			"text": " Vas a ver dentro de 80, 100 años que digan, papá, ¿y de veras"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,540",
+				"to": "00:00:51,960"
+			},
+			"offsets": {
+				"from": 50540,
+				"to": 51960
+			},
+			"text": " le tenías que pedir al jefe?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,100",
+				"to": "00:00:53,640"
+			},
+			"offsets": {
+				"from": 52100,
+				"to": 53640
+			},
+			"text": " Pues sí, porque le vendí las horas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,800",
+				"to": "00:00:53,940"
+			},
+			"offsets": {
+				"from": 53800,
+				"to": 53940
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,280",
+				"to": "00:00:54,940"
+			},
+			"offsets": {
+				"from": 54280,
+				"to": 54940
+			},
+			"text": " Le vendí horas."
+		}
+	]
+}

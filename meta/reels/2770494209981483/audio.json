@@ -1,0 +1,142 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,020"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3020
+			},
+			"text": " En Italia han inventado una nueva tendencia para las bodas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,020",
+				"to": "00:00:04,040"
+			},
+			"offsets": {
+				"from": 3020,
+				"to": 4040
+			},
+			"text": " que ya se ha hecho viral."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,240",
+				"to": "00:00:07,120"
+			},
+			"offsets": {
+				"from": 4240,
+				"to": 7120
+			},
+			"text": " Son fuegos artificiales de día, columnas de humo de colores"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,120",
+				"to": "00:00:09,520"
+			},
+			"offsets": {
+				"from": 7120,
+				"to": 9520
+			},
+			"text": " durante la salida de la iglesia o el primer beso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,600",
+				"to": "00:00:12,230"
+			},
+			"offsets": {
+				"from": 9600,
+				"to": 12230
+			},
+			"text": " El negocio es simple, compras el material, ofreces el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,230",
+				"to": "00:00:13,800"
+			},
+			"offsets": {
+				"from": 12230,
+				"to": 13800
+			},
+			"text": " servicio a wedding planners"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,800",
+				"to": "00:00:17,350"
+			},
+			"offsets": {
+				"from": 13800,
+				"to": 17350
+			},
+			"text": " o directamente a los novios y cobras entre 300 y 800 euros"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,350",
+				"to": "00:00:18,980"
+			},
+			"offsets": {
+				"from": 17350,
+				"to": 18980
+			},
+			"text": " por un evento de 3 minutos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,160",
+				"to": "00:00:22,120"
+			},
+			"offsets": {
+				"from": 19160,
+				"to": 22120
+			},
+			"text": " Las bodas no paran nunca, los fines de semana tampoco, y en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,120",
+				"to": "00:00:24,600"
+			},
+			"offsets": {
+				"from": 22120,
+				"to": 24600
+			},
+			"text": " muchos países este negocio todavía no existe."
+		}
+	]
+}

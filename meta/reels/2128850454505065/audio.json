@@ -1,0 +1,329 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,700"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1700
+			},
+			"text": " ¿A qué edad te retiraste tú como futbolista?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,060",
+				"to": "00:00:05,600"
+			},
+			"offsets": {
+				"from": 2060,
+				"to": 5600
+			},
+			"text": " Me retiraron, te digo, porque yo a los 32 años me dijo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,040",
+				"to": "00:00:08,220"
+			},
+			"offsets": {
+				"from": 6040,
+				"to": 8220
+			},
+			"text": " y te juro, no me había lesionado nunca, estaba muy fuerte,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,220",
+				"to": "00:00:08,960"
+			},
+			"offsets": {
+				"from": 8220,
+				"to": 8960
+			},
+			"text": " me sentía muy bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,520",
+				"to": "00:00:10,560"
+			},
+			"offsets": {
+				"from": 9520,
+				"to": 10560
+			},
+			"text": " Y vaya que jugabas fuerte."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,520",
+				"to": "00:00:13,820"
+			},
+			"offsets": {
+				"from": 11520,
+				"to": 13820
+			},
+			"text": " Quiero que seas el auxiliar del técnico que traiga."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,140",
+				"to": "00:00:16,640"
+			},
+			"offsets": {
+				"from": 14140,
+				"to": 16640
+			},
+			"text": " Y yo le decía, pero Toño, me siento bien, me siento muy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,640",
+				"to": "00:00:17,440"
+			},
+			"offsets": {
+				"from": 16640,
+				"to": 17440
+			},
+			"text": " fuerte, sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,040",
+				"to": "00:00:19,500"
+			},
+			"offsets": {
+				"from": 18040,
+				"to": 19500
+			},
+			"text": " Me dice, no, pero es que ahorita te lo puedo ofrecer."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,680",
+				"to": "00:00:21,640"
+			},
+			"offsets": {
+				"from": 19680,
+				"to": 21640
+			},
+			"text": " El equipo ya no es mío, ya lo vendí, soy el presidente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,840",
+				"to": "00:00:25,220"
+			},
+			"offsets": {
+				"from": 21840,
+				"to": 25220
+			},
+			"text": " pero ya no te puedo ofrecer mañana eso, no te lo aseguro."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,800",
+				"to": "00:00:27,860"
+			},
+			"offsets": {
+				"from": 25800,
+				"to": 27860
+			},
+			"text": " Entonces, pensando, dije, bueno, yo quiero ser entrenador."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,860",
+				"to": "00:00:30,880"
+			},
+			"offsets": {
+				"from": 27860,
+				"to": 30880
+			},
+			"text": " Tome la decisión de decir, ok, me hago a un lado de la cancha,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,540",
+				"to": "00:00:32,380"
+			},
+			"offsets": {
+				"from": 31540,
+				"to": 32380
+			},
+			"text": " me puedo trabajar en esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,440",
+				"to": "00:00:35,480"
+			},
+			"offsets": {
+				"from": 32440,
+				"to": 35480
+			},
+			"text": " Y afortunadamente, a los cinco meses me dan el equipo a mí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,520",
+				"to": "00:00:36,620"
+			},
+			"offsets": {
+				"from": 35520,
+				"to": 36620
+			},
+			"text": " Seis meses me dan el equipo a mí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,200",
+				"to": "00:00:40,220"
+			},
+			"offsets": {
+				"from": 38200,
+				"to": 40220
+			},
+			"text": " Pero tenías 32 años, ¿podías jugar más?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,440",
+				"to": "00:00:44,180"
+			},
+			"offsets": {
+				"from": 40440,
+				"to": 44180
+			},
+			"text": " Podría seguir jugando, pero también estaba la definitiva"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,180",
+				"to": "00:00:46,630"
+			},
+			"offsets": {
+				"from": 44180,
+				"to": 46630
+			},
+			"text": " que de lo que yo quería ser, para adelante era eso, ser"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,630",
+				"to": "00:00:47,100"
+			},
+			"offsets": {
+				"from": 46630,
+				"to": 47100
+			},
+			"text": " entrenador."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,440",
+				"to": "00:00:48,420"
+			},
+			"offsets": {
+				"from": 47440,
+				"to": 48420
+			},
+			"text": " ¿Por qué querías ser entrenador?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,660",
+				"to": "00:00:51,090"
+			},
+			"offsets": {
+				"from": 48660,
+				"to": 51090
+			},
+			"text": " Pues porque me gusta observar el equipo, me gusta observar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,090",
+				"to": "00:00:51,820"
+			},
+			"offsets": {
+				"from": 51090,
+				"to": 51820
+			},
+			"text": " a los rivales."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,280",
+				"to": "00:00:54,140"
+			},
+			"offsets": {
+				"from": 52280,
+				"to": 54140
+			},
+			"text": " Ya empezaba yo a hablar y a hablar con mis compañeros,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,140",
+				"to": "00:00:55,380"
+			},
+			"offsets": {
+				"from": 54140,
+				"to": 55380
+			},
+			"text": " parte así, hasta para acá."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,680",
+				"to": "00:00:57,720"
+			},
+			"offsets": {
+				"from": 55680,
+				"to": 57720
+			},
+			"text": " Empecé a darme cuenta que, por lo mejor, tenía la idea"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,720",
+				"to": "00:01:00,760"
+			},
+			"offsets": {
+				"from": 57720,
+				"to": 60760
+			},
+			"text": " de yo poder establecer la idea de un equipo."
+		}
+	]
+}

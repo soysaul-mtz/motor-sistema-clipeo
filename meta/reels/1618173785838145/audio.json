@@ -1,0 +1,593 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,060"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3060
+			},
+			"text": " Y poner a la red a trabajar para mí, no yo trabajar para"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,060",
+				"to": "00:00:03,560"
+			},
+			"offsets": {
+				"from": 3060,
+				"to": 3560
+			},
+			"text": " las redes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,280",
+				"to": "00:00:09,950"
+			},
+			"offsets": {
+				"from": 4280,
+				"to": 9950
+			},
+			"text": " Es que necesitamos entender que yo necesito darle la vuelta"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,950",
+				"to": "00:00:12,200"
+			},
+			"offsets": {
+				"from": 9950,
+				"to": 12200
+			},
+			"text": " para que la red trabaje para mi negocio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,600",
+				"to": "00:00:16,840"
+			},
+			"offsets": {
+				"from": 12600,
+				"to": 16840
+			},
+			"text": " Y la mayoría están trabajando para las redes de otra manera."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,600",
+				"to": "00:00:21,630"
+			},
+			"offsets": {
+				"from": 18600,
+				"to": 21630
+			},
+			"text": " Ojo, no quiero decir que sean perfectas. YouTube no es santo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,630",
+				"to": "00:00:22,600"
+			},
+			"offsets": {
+				"from": 21630,
+				"to": 22600
+			},
+			"text": " TikTok no es santo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,380",
+				"to": "00:00:25,650"
+			},
+			"offsets": {
+				"from": 23380,
+				"to": 25650
+			},
+			"text": " Pero creo que tenemos que llevar, y por eso es tan"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,650",
+				"to": "00:00:27,420"
+			},
+			"offsets": {
+				"from": 25650,
+				"to": 27420
+			},
+			"text": " importante, tu lista."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,800",
+				"to": "00:00:30,700"
+			},
+			"offsets": {
+				"from": 27800,
+				"to": 30700
+			},
+			"text": " Si tú no pones a la red a trabajar, tú estás construyendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,700",
+				"to": "00:00:32,520"
+			},
+			"offsets": {
+				"from": 30700,
+				"to": 32520
+			},
+			"text": " tu negocio en tierra rentada."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,540",
+				"to": "00:00:34,760"
+			},
+			"offsets": {
+				"from": 33540,
+				"to": 34760
+			},
+			"text": " Y eso, Jorge, es peligrosísimo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,900",
+				"to": "00:00:35,500"
+			},
+			"offsets": {
+				"from": 34900,
+				"to": 35500
+			},
+			"text": " Mira, tú eres..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,500",
+				"to": "00:00:36,100"
+			},
+			"offsets": {
+				"from": 35500,
+				"to": 36100
+			},
+			"text": " Dímelo a mí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,580",
+				"to": "00:00:36,900"
+			},
+			"offsets": {
+				"from": 36580,
+				"to": 36900
+			},
+			"text": " Exacto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,900",
+				"to": "00:00:38,200"
+			},
+			"offsets": {
+				"from": 36900,
+				"to": 38200
+			},
+			"text": " Dímelo a mí, o sea..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,200",
+				"to": "00:00:40,580"
+			},
+			"offsets": {
+				"from": 38200,
+				"to": 40580
+			},
+			"text": " Pero como tú, tú tuviste mucha suerte."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,680",
+				"to": "00:00:40,860"
+			},
+			"offsets": {
+				"from": 40680,
+				"to": 40860
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,580",
+				"to": "00:00:42,160"
+			},
+			"offsets": {
+				"from": 41580,
+				"to": 42160
+			},
+			"text": " Pudiste investigar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,160",
+				"to": "00:00:44,120"
+			},
+			"offsets": {
+				"from": 42160,
+				"to": 44120
+			},
+			"text": " Y una gran comunidad. Gracias por apoyarnos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,220",
+				"to": "00:00:45,020"
+			},
+			"offsets": {
+				"from": 44220,
+				"to": 45020
+			},
+			"text": " Gracias por apoyarnos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,020",
+				"to": "00:00:48,000"
+			},
+			"offsets": {
+				"from": 45020,
+				"to": 48000
+			},
+			"text": " Bueno, les voy a contar. Me escribieron más de 100 personas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,760",
+				"to": "00:00:51,520"
+			},
+			"offsets": {
+				"from": 48760,
+				"to": 51520
+			},
+			"text": " Mi WhatsApp empezó a explotar cuando acababas de hackear y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,520",
+				"to": "00:00:52,940"
+			},
+			"offsets": {
+				"from": 51520,
+				"to": 52940
+			},
+			"text": " lo hiciste público."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,160",
+				"to": "00:00:55,000"
+			},
+			"offsets": {
+				"from": 53160,
+				"to": 55000
+			},
+			"text": " O sea, era una explosión."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,480",
+				"to": "00:00:58,220"
+			},
+			"offsets": {
+				"from": 55480,
+				"to": 58220
+			},
+			"text": " Ayuda, Jorge. Yo nunca he visto un movimiento."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,080",
+				"to": "00:01:00,620"
+			},
+			"offsets": {
+				"from": 59080,
+				"to": 60620
+			},
+			"text": " Yo, ya no trabajo adentro."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,000",
+				"to": "00:01:03,740"
+			},
+			"offsets": {
+				"from": 61000,
+				"to": 63740
+			},
+			"text": " Dame el nombre de quién debo detallar en las redes."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,520",
+				"to": "00:01:05,740"
+			},
+			"offsets": {
+				"from": 64520,
+				"to": 65740
+			},
+			"text": " Dime con quién hablo yo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,520",
+				"to": "00:01:10,060"
+			},
+			"offsets": {
+				"from": 66520,
+				"to": 70060
+			},
+			"text": " O sea, una persona amenazó con decirme, si tú no lo ayudas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,060",
+				"to": "00:01:11,940"
+			},
+			"offsets": {
+				"from": 70060,
+				"to": 71940
+			},
+			"text": " te voy a denunciar que tú no hiciste."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,940",
+				"to": "00:01:14,200"
+			},
+			"offsets": {
+				"from": 71940,
+				"to": 74200
+			},
+			"text": " Yo así de..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,200",
+				"to": "00:01:14,500"
+			},
+			"offsets": {
+				"from": 74200,
+				"to": 74500
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,820",
+				"to": "00:01:16,520"
+			},
+			"offsets": {
+				"from": 74820,
+				"to": 76520
+			},
+			"text": " Que tú escondiste el secreto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,160",
+				"to": "00:01:18,140"
+			},
+			"offsets": {
+				"from": 77160,
+				"to": 78140
+			},
+			"text": " Y fue muy chistoso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,320",
+				"to": "00:01:23,050"
+			},
+			"offsets": {
+				"from": 78320,
+				"to": 83050
+			},
+			"text": " Pero a lo que voy, Jorge, es que finalmente no construyamos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,050",
+				"to": "00:01:25,960"
+			},
+			"offsets": {
+				"from": 83050,
+				"to": 85960
+			},
+			"text": " negocios sobre tienda rentada."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,360",
+				"to": "00:01:28,680"
+			},
+			"offsets": {
+				"from": 86360,
+				"to": 88680
+			},
+			"text": " Una red social es una tierra rentada."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,900",
+				"to": "00:01:29,140"
+			},
+			"offsets": {
+				"from": 88900,
+				"to": 89140
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,580",
+				"to": "00:01:33,680"
+			},
+			"offsets": {
+				"from": 90580,
+				"to": 93680
+			},
+			"text": " Y una dependencia de estas redes no es lo más sano."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,780",
+				"to": "00:01:36,400"
+			},
+			"offsets": {
+				"from": 93780,
+				"to": 96400
+			},
+			"text": " El algoritmo cambia, las modas cambian y todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,900",
+				"to": "00:01:39,970"
+			},
+			"offsets": {
+				"from": 96900,
+				"to": 99970
+			},
+			"text": " Y yo me tengo que llevar todo a mi lista, a la marca"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,970",
+				"to": "00:01:41,500"
+			},
+			"offsets": {
+				"from": 99970,
+				"to": 101500
+			},
+			"text": " personal y todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,780",
+				"to": "00:01:43,160"
+			},
+			"offsets": {
+				"from": 101780,
+				"to": 103160
+			},
+			"text": " Me decías de las formas de monetizar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,580",
+				"to": "00:01:45,840"
+			},
+			"offsets": {
+				"from": 103580,
+				"to": 105840
+			},
+			"text": " Yo creo que la más poderosa de YouTube es generar una marca"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,840",
+				"to": "00:01:47,140"
+			},
+			"offsets": {
+				"from": 105840,
+				"to": 107140
+			},
+			"text": " personal de confianza."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,140",
+				"to": "00:01:52,200"
+			},
+			"offsets": {
+				"from": 107140,
+				"to": 112200
+			},
+			"text": " Creo que eso, todo puede, puede una marca no mancar que un"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,200",
+				"to": "00:01:53,280"
+			},
+			"offsets": {
+				"from": 112200,
+				"to": 113280
+			},
+			"text": " producto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,460",
+				"to": "00:01:57,150"
+			},
+			"offsets": {
+				"from": 113460,
+				"to": 117150
+			},
+			"text": " Pero una persona que tiene una marca personal y una reputación"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,150",
+				"to": "00:01:59,960"
+			},
+			"offsets": {
+				"from": 117150,
+				"to": 119960
+			},
+			"text": " impecable puede lograr lo que quiere en este mundo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,040",
+				"to": "00:02:00,180"
+			},
+			"offsets": {
+				"from": 120040,
+				"to": 120180
+			},
+			"text": " Sí."
+		}
+	]
+}

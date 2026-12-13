@@ -1,0 +1,362 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,370"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2370
+			},
+			"text": " Una buena pareja a tu lado, o te ayuda a crecer o te vas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,370",
+				"to": "00:00:02,960"
+			},
+			"offsets": {
+				"from": 2370,
+				"to": 2960
+			},
+			"text": " para abajo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,060",
+				"to": "00:00:05,110"
+			},
+			"offsets": {
+				"from": 3060,
+				"to": 5110
+			},
+			"text": " ¿Qué tan importante es la decisión de escoger pareja para"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,110",
+				"to": "00:00:06,580"
+			},
+			"offsets": {
+				"from": 5110,
+				"to": 6580
+			},
+			"text": " que te vaya bien como empresario?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,740",
+				"to": "00:00:08,640"
+			},
+			"offsets": {
+				"from": 6740,
+				"to": 8640
+			},
+			"text": " No, yo creo que es súper importante tener una buena mujer a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,640",
+				"to": "00:00:10,120"
+			},
+			"offsets": {
+				"from": 8640,
+				"to": 10120
+			},
+			"text": " tu lado, una buena pareja a tu lado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,260",
+				"to": "00:00:12,180"
+			},
+			"offsets": {
+				"from": 10260,
+				"to": 12180
+			},
+			"text": " o te ayuda a crecer o te vas para abajo, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,180",
+				"to": "00:00:14,510"
+			},
+			"offsets": {
+				"from": 12180,
+				"to": 14510
+			},
+			"text": " Te la paso a estar arreglando broncas ahí personales o"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,510",
+				"to": "00:00:16,060"
+			},
+			"offsets": {
+				"from": 14510,
+				"to": 16060
+			},
+			"text": " familiares y que te entiendan, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,060",
+				"to": "00:00:18,570"
+			},
+			"offsets": {
+				"from": 16060,
+				"to": 18570
+			},
+			"text": " Creo que esa parte es bien importante, como te lo mencionaba,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,570",
+				"to": "00:00:18,960"
+			},
+			"offsets": {
+				"from": 18570,
+				"to": 18960
+			},
+			"text": " ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,960",
+				"to": "00:00:21,320"
+			},
+			"offsets": {
+				"from": 18960,
+				"to": 21320
+			},
+			"text": " Mi hoy esposa, cuando andábamos de novios, me conoció viajando."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,560",
+				"to": "00:00:25,880"
+			},
+			"offsets": {
+				"from": 21560,
+				"to": 25880
+			},
+			"text": " Probablemente ya estaba yo, ya habíamos tomado la presidencia"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,880",
+				"to": "00:00:26,480"
+			},
+			"offsets": {
+				"from": 25880,
+				"to": 26480
+			},
+			"text": " de NICE,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,480",
+				"to": "00:00:29,240"
+			},
+			"offsets": {
+				"from": 26480,
+				"to": 29240
+			},
+			"text": " y pues me conoció así, ¿no? En la época de Más Chamba, que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,240",
+				"to": "00:00:30,200"
+			},
+			"offsets": {
+				"from": 29240,
+				"to": 30200
+			},
+			"text": " fue al principio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,380",
+				"to": "00:00:33,020"
+			},
+			"offsets": {
+				"from": 30380,
+				"to": 33020
+			},
+			"text": " y fue justo cuando era la más grande, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,020",
+				"to": "00:00:35,420"
+			},
+			"offsets": {
+				"from": 33020,
+				"to": 35420
+			},
+			"text": " Que era estar ahora sí viajando estas giras desde tanto"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,420",
+				"to": "00:00:35,800"
+			},
+			"offsets": {
+				"from": 35420,
+				"to": 35800
+			},
+			"text": " tiempo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,900",
+				"to": "00:00:38,080"
+			},
+			"offsets": {
+				"from": 35900,
+				"to": 38080
+			},
+			"text": " y además era viajar también a diferentes expos alrededor"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,080",
+				"to": "00:00:38,620"
+			},
+			"offsets": {
+				"from": 38080,
+				"to": 38620
+			},
+			"text": " del mundo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,740",
+				"to": "00:00:41,820"
+			},
+			"offsets": {
+				"from": 38740,
+				"to": 41820
+			},
+			"text": " pues teníamos que estar metidos en todo, y me conoció así,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,940",
+				"to": "00:00:44,050"
+			},
+			"offsets": {
+				"from": 41940,
+				"to": 44050
+			},
+			"text": " y obviamente cuando nos casamos y llegamos a ciertos acuerdos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,050",
+				"to": "00:00:44,600"
+			},
+			"offsets": {
+				"from": 44050,
+				"to": 44600
+			},
+			"text": " que dijimos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,700",
+				"to": "00:00:46,480"
+			},
+			"offsets": {
+				"from": 44700,
+				"to": 46480
+			},
+			"text": " a ver, ahorita está bien, no tenemos hijos, pero al momento"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,480",
+				"to": "00:00:47,320"
+			},
+			"offsets": {
+				"from": 46480,
+				"to": 47320
+			},
+			"text": " ya de formar una familia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,440",
+				"to": "00:00:49,640"
+			},
+			"offsets": {
+				"from": 47440,
+				"to": 49640
+			},
+			"text": " pues sí tenemos que ver de qué manera lo hacemos que funcione,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,640",
+				"to": "00:00:50,000"
+			},
+			"offsets": {
+				"from": 49640,
+				"to": 50000
+			},
+			"text": " ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,060",
+				"to": "00:00:51,840"
+			},
+			"offsets": {
+				"from": 50060,
+				"to": 51840
+			},
+			"text": " Entonces yo creo que sí es bien importante tener alguien"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,840",
+				"to": "00:00:53,300"
+			},
+			"offsets": {
+				"from": 51840,
+				"to": 53300
+			},
+			"text": " que te apoye y que te entienda a tu lado."
+		}
+	]
+}

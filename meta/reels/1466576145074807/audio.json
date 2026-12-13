@@ -1,0 +1,230 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,000"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1000
+			},
+			"text": " ¿Qué es un hombre sanguijuela?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,200",
+				"to": "00:00:01,900"
+			},
+			"offsets": {
+				"from": 1200,
+				"to": 1900
+			},
+			"text": " El que te chupa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,140",
+				"to": "00:00:04,130"
+			},
+			"offsets": {
+				"from": 2140,
+				"to": 4130
+			},
+			"text": " Estos hombres sanguijuelas son los que se van a acercar a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,130",
+				"to": "00:00:04,860"
+			},
+			"offsets": {
+				"from": 4130,
+				"to": 4860
+			},
+			"text": " ti para chuparte."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,260",
+				"to": "00:00:09,240"
+			},
+			"offsets": {
+				"from": 5260,
+				"to": 9240
+			},
+			"text": " Dinero, tiempo, energía, juventud, alegría, lo que sea."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,320",
+				"to": "00:00:10,540"
+			},
+			"offsets": {
+				"from": 9320,
+				"to": 10540
+			},
+			"text": " Y son hombres que solo toman."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,880",
+				"to": "00:00:14,980"
+			},
+			"offsets": {
+				"from": 10880,
+				"to": 14980
+			},
+			"text": " Un hombre ratón es el típico hombre que está colgado de la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,980",
+				"to": "00:00:16,240"
+			},
+			"offsets": {
+				"from": 14980,
+				"to": 16240
+			},
+			"text": " falda de su mamá."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,420",
+				"to": "00:00:16,580"
+			},
+			"offsets": {
+				"from": 16420,
+				"to": 16580
+			},
+			"text": " ¿Qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,760",
+				"to": "00:00:19,680"
+			},
+			"offsets": {
+				"from": 16760,
+				"to": 19680
+			},
+			"text": " Es un hombre cobarde que no da el primer paso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,000",
+				"to": "00:00:23,000"
+			},
+			"offsets": {
+				"from": 20000,
+				"to": 23000
+			},
+			"text": " Hay que tener mucho cuidado porque aunque puede ser un ratoncín,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,000",
+				"to": "00:00:24,080"
+			},
+			"offsets": {
+				"from": 23000,
+				"to": 24080
+			},
+			"text": " podría tener rabia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,080",
+				"to": "00:00:28,830"
+			},
+			"offsets": {
+				"from": 24080,
+				"to": 28830
+			},
+			"text": " Un hombre lobo es el que actualmente describen los especialistas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,830",
+				"to": "00:00:31,280"
+			},
+			"offsets": {
+				"from": 28830,
+				"to": 31280
+			},
+			"text": " como un psicópata narcisista."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,560",
+				"to": "00:00:32,660"
+			},
+			"offsets": {
+				"from": 31560,
+				"to": 32660
+			},
+			"text": " Son el hombre perfecto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,900",
+				"to": "00:00:36,340"
+			},
+			"offsets": {
+				"from": 32900,
+				"to": 36340
+			},
+			"text": " Y en el momento en el que ese hombre lobo te siente segura,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,340",
+				"to": "00:00:40,790"
+			},
+			"offsets": {
+				"from": 36340,
+				"to": 40790
+			},
+			"text": " empieza a cambiar su comportamiento de manera que se"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,790",
+				"to": "00:00:43,480"
+			},
+			"offsets": {
+				"from": 40790,
+				"to": 43480
+			},
+			"text": " transforma en un horror."
+		}
+	]
+}

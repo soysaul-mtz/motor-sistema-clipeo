@@ -1,0 +1,659 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,180",
+				"to": "00:00:03,730"
+			},
+			"offsets": {
+				"from": 180,
+				"to": 3730
+			},
+			"text": " Y entonces llego a la iglesia y lo primero que hago, la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,730",
+				"to": "00:00:07,380"
+			},
+			"offsets": {
+				"from": 3730,
+				"to": 7380
+			},
+			"text": " noche anterior me habían dicho que iba a salir junto con mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,380",
+				"to": "00:00:08,020"
+			},
+			"offsets": {
+				"from": 7380,
+				"to": 8020
+			},
+			"text": " hermano."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,360",
+				"to": "00:00:11,040"
+			},
+			"offsets": {
+				"from": 8360,
+				"to": 11040
+			},
+			"text": " Empacamos y nunca vinieron por nosotros."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,760",
+				"to": "00:00:14,560"
+			},
+			"offsets": {
+				"from": 11760,
+				"to": 14560
+			},
+			"text": " Seis de la tarde llega la hora de la lista y no llegaron"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,560",
+				"to": "00:00:17,220"
+			},
+			"offsets": {
+				"from": 14560,
+				"to": 17220
+			},
+			"text": " por nosotros sin las maletas hechas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,320",
+				"to": "00:00:21,040"
+			},
+			"offsets": {
+				"from": 18320,
+				"to": 21040
+			},
+			"text": " Había surgido otro problema, que no salimos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,260",
+				"to": "00:00:21,500"
+			},
+			"offsets": {
+				"from": 21260,
+				"to": 21500
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,260",
+				"to": "00:00:25,560"
+			},
+			"offsets": {
+				"from": 22260,
+				"to": 25560
+			},
+			"text": " Nos dijeron no, revocaron, no vas a salir."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,680",
+				"to": "00:00:29,300"
+			},
+			"offsets": {
+				"from": 25680,
+				"to": 29300
+			},
+			"text": " Voy a la iglesia a reclamarle a Dios y escribir en mi idea."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,300",
+				"to": "00:00:32,720"
+			},
+			"offsets": {
+				"from": 29300,
+				"to": 32720
+			},
+			"text": " Yo voy y le digo a Dios, ¿por qué me estás haciendo esto?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,280",
+				"to": "00:00:35,840"
+			},
+			"offsets": {
+				"from": 33280,
+				"to": 35840
+			},
+			"text": " Yo, que siempre he actuado bien, nunca le he hecho daño a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,840",
+				"to": "00:00:36,420"
+			},
+			"offsets": {
+				"from": 35840,
+				"to": 36420
+			},
+			"text": " nadie."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,980",
+				"to": "00:00:38,700"
+			},
+			"offsets": {
+				"from": 36980,
+				"to": 38700
+			},
+			"text": " ¿Por qué mi familia está sufriendo esto?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,180",
+				"to": "00:00:41,580"
+			},
+			"offsets": {
+				"from": 39180,
+				"to": 41580
+			},
+			"text": " ¿Por qué mi hermano está pasando por esto por mi culpa?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,860",
+				"to": "00:00:43,320"
+			},
+			"offsets": {
+				"from": 41860,
+				"to": 43320
+			},
+			"text": " ¿Por qué? ¿Qué hice?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,140",
+				"to": "00:00:47,060"
+			},
+			"offsets": {
+				"from": 44140,
+				"to": 47060
+			},
+			"text": " Y le reclamo a Dios en ese momento, pero enérgicamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,880",
+				"to": "00:00:50,340"
+			},
+			"offsets": {
+				"from": 47880,
+				"to": 50340
+			},
+			"text": " Porque yo no estaba entendiendo por qué a mí, porque no era"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,340",
+				"to": "00:00:53,540"
+			},
+			"offsets": {
+				"from": 50340,
+				"to": 53540
+			},
+			"text": " estar en la cárcel, era dos años antes de miles de cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,100",
+				"to": "00:00:56,320"
+			},
+			"offsets": {
+				"from": 54100,
+				"to": 56320
+			},
+			"text": " Después de reclamarle empiezo a escribir en mi diario."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,740",
+				"to": "00:00:58,720"
+			},
+			"offsets": {
+				"from": 56740,
+				"to": 58720
+			},
+			"text": " ¿Pero qué me toca escribir en ese momento?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,720",
+				"to": "00:00:59,120"
+			},
+			"offsets": {
+				"from": 58720,
+				"to": 59120
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,160",
+				"to": "00:01:01,120"
+			},
+			"offsets": {
+				"from": 60160,
+				"to": 61120
+			},
+			"text": " Me toca escribir."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,680",
+				"to": "00:01:06,040"
+			},
+			"offsets": {
+				"from": 61680,
+				"to": 66040
+			},
+			"text": " Bueno, a mí, estoy en mi oficina."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,360",
+				"to": "00:01:10,220"
+			},
+			"offsets": {
+				"from": 66360,
+				"to": 70220
+			},
+			"text": " Está empezando la crisis económica del 95, enero del 95."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,620",
+				"to": "00:01:12,740"
+			},
+			"offsets": {
+				"from": 70620,
+				"to": 72740
+			},
+			"text": " Desesperado, sin saber qué hacer, me voy a mi casa."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,080",
+				"to": "00:01:16,620"
+			},
+			"offsets": {
+				"from": 73080,
+				"to": 76620
+			},
+			"text": " Pero donde voy entrando, estoy escuchando a mi esposa"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,620",
+				"to": "00:01:20,440"
+			},
+			"offsets": {
+				"from": 76620,
+				"to": 80440
+			},
+			"text": " diciendo qué le está pasando, que está vivo o no."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,400",
+				"to": "00:01:24,120"
+			},
+			"offsets": {
+				"from": 81400,
+				"to": 84120
+			},
+			"text": " Obviamente yo descuelvo la extensión, me dicen que mi hijo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,120",
+				"to": "00:01:26,960"
+			},
+			"offsets": {
+				"from": 84120,
+				"to": 86960
+			},
+			"text": " se cayó de cabeza del segundo piso en una plaza comercial."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,780",
+				"to": "00:01:31,000"
+			},
+			"offsets": {
+				"from": 87780,
+				"to": 91000
+			},
+			"text": " Agarro mi camioneta, voy corriendo yo en mi camioneta a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,000",
+				"to": "00:01:35,450"
+			},
+			"offsets": {
+				"from": 91000,
+				"to": 95450
+			},
+			"text": " toda velocidad al centro comercial, esperando no encontrar"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,450",
+				"to": "00:01:36,800"
+			},
+			"offsets": {
+				"from": 95450,
+				"to": 96800
+			},
+			"text": " a mi hijo con vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,800",
+				"to": "00:01:40,810"
+			},
+			"offsets": {
+				"from": 97800,
+				"to": 100810
+			},
+			"text": " Porque del segundo piso de una plaza comercial de cabeza a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,810",
+				"to": "00:01:43,160"
+			},
+			"offsets": {
+				"from": 100810,
+				"to": 103160
+			},
+			"text": " la pista de hielo, pues qué te imaginas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,720",
+				"to": "00:01:45,900"
+			},
+			"offsets": {
+				"from": 103720,
+				"to": 105900
+			},
+			"text": " Entonces voy gritándole a Dios, y lo estoy escribiendo en"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,900",
+				"to": "00:01:46,620"
+			},
+			"offsets": {
+				"from": 105900,
+				"to": 106620
+			},
+			"text": " mi diario."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,120",
+				"to": "00:01:51,530"
+			},
+			"offsets": {
+				"from": 107120,
+				"to": 111530
+			},
+			"text": " Voy gritándole a Dios, pero grito pelón, aunque yo fuera"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,530",
+				"to": "00:01:55,980"
+			},
+			"offsets": {
+				"from": 111530,
+				"to": 115980
+			},
+			"text": " solo en la camioneta, no en la mente, con gritos fuertes de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,980",
+				"to": "00:01:57,080"
+			},
+			"offsets": {
+				"from": 115980,
+				"to": 117080
+			},
+			"text": " desahogo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,760",
+				"to": "00:02:00,700"
+			},
+			"offsets": {
+				"from": 117760,
+				"to": 120700
+			},
+			"text": " Por favor, mándame todo el mal que me puedas mandar, pero"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,700",
+				"to": "00:02:02,160"
+			},
+			"offsets": {
+				"from": 120700,
+				"to": 122160
+			},
+			"text": " déjame la vida de mi hijo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,800",
+				"to": "00:02:06,050"
+			},
+			"offsets": {
+				"from": 122800,
+				"to": 126050
+			},
+			"text": " En el momento en que lo estoy escribiendo, volteé a ver la"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,050",
+				"to": "00:02:07,800"
+			},
+			"offsets": {
+				"from": 126050,
+				"to": 127800
+			},
+			"text": " imagen de Jesús y digo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,480",
+				"to": "00:02:11,200"
+			},
+			"offsets": {
+				"from": 128480,
+				"to": 131200
+			},
+			"text": " si yo lo pedí a gritos, y me concedió el milagro de la bebé"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,200",
+				"to": "00:02:14,220"
+			},
+			"offsets": {
+				"from": 131200,
+				"to": 134220
+			},
+			"text": " de mi hijo, porque fue un verdadero milagro."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,680",
+				"to": "00:02:18,500"
+			},
+			"offsets": {
+				"from": 134680,
+				"to": 138500
+			},
+			"text": " Mi hijo no debió haber sobrevivido, o debió haber sobrevivido"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,500",
+				"to": "00:02:21,440"
+			},
+			"offsets": {
+				"from": 138500,
+				"to": 141440
+			},
+			"text": " con secuelas de una fractura de cráneo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,040",
+				"to": "00:02:25,110"
+			},
+			"offsets": {
+				"from": 142040,
+				"to": 145110
+			},
+			"text": " Y me concedió un milagro, mi hijo, como si nada hubiera"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,110",
+				"to": "00:02:28,610"
+			},
+			"offsets": {
+				"from": 145110,
+				"to": 148610
+			},
+			"text": " pasado despierta, después de 10 días de coma inducido, como"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,610",
+				"to": "00:02:29,200"
+			},
+			"offsets": {
+				"from": 148610,
+				"to": 149200
+			},
+			"text": " si nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,640",
+				"to": "00:02:30,200"
+			},
+			"offsets": {
+				"from": 149640,
+				"to": 150200
+			},
+			"text": " ¿Como si nada?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,460",
+				"to": "00:02:32,140"
+			},
+			"offsets": {
+				"from": 150460,
+				"to": 152140
+			},
+			"text": " Como si nada, nada hubiera pasado."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,480",
+				"to": "00:02:33,920"
+			},
+			"offsets": {
+				"from": 152480,
+				"to": 153920
+			},
+			"text": " ¿Le puedo reclamar algo a Dios?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,640",
+				"to": "00:02:37,320"
+			},
+			"offsets": {
+				"from": 154640,
+				"to": 157320
+			},
+			"text": " En ese momento cerré mi diario y le dije a Dios, perdóname."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,280",
+				"to": "00:02:41,280"
+			},
+			"offsets": {
+				"from": 158280,
+				"to": 161280
+			},
+			"text": " ¿Cómo vine a reclamarte yo si te lo pedí a gritos y me lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,280",
+				"to": "00:02:43,200"
+			},
+			"offsets": {
+				"from": 161280,
+				"to": 163200
+			},
+			"text": " concediste a creces?"
+		}
+	]
+}

@@ -1,0 +1,296 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:05,260"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 5260
+			},
+			"text": " buscar comprar un coche y ese es el peor ahorro, no quiere"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,260",
+				"to": "00:00:08,110"
+			},
+			"offsets": {
+				"from": 5260,
+				"to": 8110
+			},
+			"text": " decir que no sea importante porque hoy el transportarte en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,110",
+				"to": "00:00:11,880"
+			},
+			"offsets": {
+				"from": 8110,
+				"to": 11880
+			},
+			"text": " un coche es mucho mejor que transportarte en camiones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,880",
+				"to": "00:00:15,340"
+			},
+			"offsets": {
+				"from": 11880,
+				"to": 15340
+			},
+			"text": " brincar, bajar, subir, ir parado, muchas cosas, es una"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,340",
+				"to": "00:00:19,450"
+			},
+			"offsets": {
+				"from": 15340,
+				"to": 19450
+			},
+			"text": " situación necesaria, se ha vuelto una situación necesaria,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,450",
+				"to": "00:00:21,700"
+			},
+			"offsets": {
+				"from": 19450,
+				"to": 21700
+			},
+			"text": " pero como yo les digo, igual te llevo un Volkswagen que te"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,700",
+				"to": "00:00:24,630"
+			},
+			"offsets": {
+				"from": 21700,
+				"to": 24630
+			},
+			"text": " llevo un Ferrari y en este tráfico de aquí de Guadalajara,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,630",
+				"to": "00:00:27,760"
+			},
+			"offsets": {
+				"from": 24630,
+				"to": 27760
+			},
+			"text": " de Monterrey, pues llegarás dos o tres minutos antes con el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,760",
+				"to": "00:00:28,240"
+			},
+			"offsets": {
+				"from": 27760,
+				"to": 28240
+			},
+			"text": " Ferrari"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,240",
+				"to": "00:00:31,540"
+			},
+			"offsets": {
+				"from": 28240,
+				"to": 31540
+			},
+			"text": " y a lo mejor no porque todos te quedan bien y con el boche"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,540",
+				"to": "00:00:34,760"
+			},
+			"offsets": {
+				"from": 31540,
+				"to": 34760
+			},
+			"text": " te vas a todos lados y llegas igual, o sea, ¿qué hay de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,760",
+				"to": "00:00:38,290"
+			},
+			"offsets": {
+				"from": 34760,
+				"to": 38290
+			},
+			"text": " diferencia? Pues gastar un dineral y la verdad es que los"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,290",
+				"to": "00:00:41,870"
+			},
+			"offsets": {
+				"from": 38290,
+				"to": 41870
+			},
+			"text": " muchachos, yo trato de inculcarles lo primero que deben"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,870",
+				"to": "00:00:45,570"
+			},
+			"offsets": {
+				"from": 41870,
+				"to": 45570
+			},
+			"text": " comprar, lo primero que deben gastar es una casa, una casa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,570",
+				"to": "00:00:48,470"
+			},
+			"offsets": {
+				"from": 45570,
+				"to": 48470
+			},
+			"text": " o cómprense un carro cualquiera, van y compran el carro"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,470",
+				"to": "00:00:53,050"
+			},
+			"offsets": {
+				"from": 48470,
+				"to": 53050
+			},
+			"text": " último modelo, el del año y lo entiendo, lo entiendo, pero"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,050",
+				"to": "00:00:56,480"
+			},
+			"offsets": {
+				"from": 53050,
+				"to": 56480
+			},
+			"text": " se los explico para que ellos lo entiendan mejor, entiendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,480",
+				"to": "00:01:00,400"
+			},
+			"offsets": {
+				"from": 56480,
+				"to": 60400
+			},
+			"text": " que cuando tú no tienes y te cae y lo tienes para llegar y"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,400",
+				"to": "00:01:02,320"
+			},
+			"offsets": {
+				"from": 60400,
+				"to": 62320
+			},
+			"text": " decir, oh, quiero comprarme eso porque yo soñé con este"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,320",
+				"to": "00:01:05,700"
+			},
+			"offsets": {
+				"from": 62320,
+				"to": 65700
+			},
+			"text": " carro, pero yo les digo, está bien, no digo que no se lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,700",
+				"to": "00:01:10,380"
+			},
+			"offsets": {
+				"from": 65700,
+				"to": 70380
+			},
+			"text": " merezcan, pero empiecen haciendo unas buenas bases para su"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,380",
+				"to": "00:01:13,580"
+			},
+			"offsets": {
+				"from": 70380,
+				"to": 73580
+			},
+			"text": " futuro, porque el fútbol te puede durar 10, 12 años, hay"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,580",
+				"to": "00:01:16,840"
+			},
+			"offsets": {
+				"from": 73580,
+				"to": 76840
+			},
+			"text": " jugadores que tienen 15, 18 años de carrera y hay otros que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,840",
+				"to": "00:01:18,900"
+			},
+			"offsets": {
+				"from": 76840,
+				"to": 78900
+			},
+			"text": " a los dos años se lesionan y se les acabó."
+		}
+	]
+}

@@ -1,0 +1,252 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,880"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2880
+			},
+			"text": " Entonces, cuando tú empiezas a definir el comando, la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,880",
+				"to": "00:00:06,840"
+			},
+			"offsets": {
+				"from": 2880,
+				"to": 6840
+			},
+			"text": " realidad se orienta a ti, porque en el espacio de la matriz"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,840",
+				"to": "00:00:11,330"
+			},
+			"offsets": {
+				"from": 6840,
+				"to": 11330
+			},
+			"text": " divina, tú dices, yo en el Uber voy a esta esquina, voy al"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,330",
+				"to": "00:00:15,360"
+			},
+			"offsets": {
+				"from": 11330,
+				"to": 15360
+			},
+			"text": " búnker sinergético a tal hora, tal día. Entonces llegas y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,360",
+				"to": "00:00:18,790"
+			},
+			"offsets": {
+				"from": 15360,
+				"to": 18790
+			},
+			"text": " el universo te lo ha demostrado mil veces. Entonces, no te"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,790",
+				"to": "00:00:21,280"
+			},
+			"offsets": {
+				"from": 18790,
+				"to": 21280
+			},
+			"text": " distraigas. ¿Podemos decir una mala palabra?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,280",
+				"to": "00:00:24,780"
+			},
+			"offsets": {
+				"from": 21280,
+				"to": 24780
+			},
+			"text": " Las que quieras. No te apendejes. Es tu vida, carajo. Pónganse"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,780",
+				"to": "00:00:27,550"
+			},
+			"offsets": {
+				"from": 24780,
+				"to": 27550
+			},
+			"text": " sus cascos que están creyendo pedradas. O sea, ¿por qué nos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,550",
+				"to": "00:00:30,630"
+			},
+			"offsets": {
+				"from": 27550,
+				"to": 30630
+			},
+			"text": " distraemos de las estupideces? Porque yo no tengo tiempo si"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,630",
+				"to": "00:00:32,740"
+			},
+			"offsets": {
+				"from": 30630,
+				"to": 32740
+			},
+			"text": " ya comandé mi realidad. O sea, estoy construyendo una"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,740",
+				"to": "00:00:34,650"
+			},
+			"offsets": {
+				"from": 32740,
+				"to": 34650
+			},
+			"text": " empresa, estoy construyendo un legado, estoy construyendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,650",
+				"to": "00:00:36,550"
+			},
+			"offsets": {
+				"from": 34650,
+				"to": 36550
+			},
+			"text": " una pareja, estoy construyendo una relación con mis hijos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,550",
+				"to": "00:00:38,980"
+			},
+			"offsets": {
+				"from": 36550,
+				"to": 38980
+			},
+			"text": " estoy construyendo mi cuerpo, estoy construyendo mi espiritual."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,980",
+				"to": "00:00:42,160"
+			},
+			"offsets": {
+				"from": 38980,
+				"to": 42160
+			},
+			"text": " No te distraigas. Carajo. ¿Tiempo para qué? Para irme al"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,160",
+				"to": "00:00:46,000"
+			},
+			"offsets": {
+				"from": 42160,
+				"to": 46000
+			},
+			"text": " antro no tengo. Si lo elijo, voy. ¿Me sigues? Pero tengo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,000",
+				"to": "00:00:49,600"
+			},
+			"offsets": {
+				"from": 46000,
+				"to": 49600
+			},
+			"text": " que colapsar aquello que yo elegí. Entonces, el comando es"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,600",
+				"to": "00:00:53,320"
+			},
+			"offsets": {
+				"from": 49600,
+				"to": 53320
+			},
+			"text": " como el comandante. Te subes a la máquina de velocidad y te"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,320",
+				"to": "00:00:57,210"
+			},
+			"offsets": {
+				"from": 53320,
+				"to": 57210
+			},
+			"text": " comandas. Entonces, ahí empieza el verdadero juego. O sea,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,210",
+				"to": "00:01:00,140"
+			},
+			"offsets": {
+				"from": 57210,
+				"to": 60140
+			},
+			"text": " ahí empieza la velocidad a moverse y tú te orientas a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,140",
+				"to": "00:01:02,220"
+			},
+			"offsets": {
+				"from": 60140,
+				"to": 62220
+			},
+			"text": " justamente qué quieres crear."
+		}
+	]
+}

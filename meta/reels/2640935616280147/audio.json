@@ -1,0 +1,890 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,530"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3530
+			},
+			"text": " Cuando una persona te está mintiendo o te va a traicionar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,530",
+				"to": "00:00:04,260"
+			},
+			"offsets": {
+				"from": 3530,
+				"to": 4260
+			},
+			"text": " ¿qué es lo que me decías?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,580",
+				"to": "00:00:08,180"
+			},
+			"offsets": {
+				"from": 4580,
+				"to": 8180
+			},
+			"text": " ¿Quieres saber el manual para detectarlo? No existe, no hay"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,180",
+				"to": "00:00:08,860"
+			},
+			"offsets": {
+				"from": 8180,
+				"to": 8860
+			},
+			"text": " forma."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,860",
+				"to": "00:00:11,660"
+			},
+			"offsets": {
+				"from": 8860,
+				"to": 11660
+			},
+			"text": " Te puedo tirar un cholo así bien poderoso, ¿no? Que hay la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,660",
+				"to": "00:00:14,380"
+			},
+			"offsets": {
+				"from": 11660,
+				"to": 14380
+			},
+			"text": " observación y que hay señales y que hay indicios."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,880",
+				"to": "00:00:18,810"
+			},
+			"offsets": {
+				"from": 14880,
+				"to": 18810
+			},
+			"text": " Mi experiencia en las cuatro veces que yo me he sentido traicionado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,810",
+				"to": "00:00:21,480"
+			},
+			"offsets": {
+				"from": 18810,
+				"to": 21480
+			},
+			"text": " o sea, yo tenía un socio que me iba a casar con él para"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,480",
+				"to": "00:00:21,880"
+			},
+			"offsets": {
+				"from": 21480,
+				"to": 21880
+			},
+			"text": " toda la vida,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,980",
+				"to": "00:00:24,950"
+			},
+			"offsets": {
+				"from": 21980,
+				"to": 24950
+			},
+			"text": " íbamos a ser socios, íbamos a envejecer y me prometía y me"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,950",
+				"to": "00:00:28,120"
+			},
+			"offsets": {
+				"from": 24950,
+				"to": 28120
+			},
+			"text": " decía que en el despacho nuestras hijas lo iban a atender"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,120",
+				"to": "00:00:31,070"
+			},
+			"offsets": {
+				"from": 28120,
+				"to": 31070
+			},
+			"text": " y un día me invitó a comer y me dijo, me quiero ir porque"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,070",
+				"to": "00:00:33,120"
+			},
+			"offsets": {
+				"from": 31070,
+				"to": 33120
+			},
+			"text": " me voy a hacerlo con alguien más."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,500",
+				"to": "00:00:35,800"
+			},
+			"offsets": {
+				"from": 33500,
+				"to": 35800
+			},
+			"text": " ¿Qué? No la vi venir, jamás la vi venir."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,300",
+				"to": "00:00:39,750"
+			},
+			"offsets": {
+				"from": 36300,
+				"to": 39750
+			},
+			"text": " La primera vez que me rompieron el corazón, cabrón, así cabrón,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,750",
+				"to": "00:00:42,260"
+			},
+			"offsets": {
+				"from": 39750,
+				"to": 42260
+			},
+			"text": " cabrón, que yo no iba a venir a Guadalajara."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,000",
+				"to": "00:00:45,760"
+			},
+			"offsets": {
+				"from": 43000,
+				"to": 45760
+			},
+			"text": " Yo iba a trabajar en un 7-Eleven, ¿sabes esa historia? Te"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,760",
+				"to": "00:00:46,960"
+			},
+			"offsets": {
+				"from": 45760,
+				"to": 46960
+			},
+			"text": " la he platicado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,400",
+				"to": "00:00:50,130"
+			},
+			"offsets": {
+				"from": 47400,
+				"to": 50130
+			},
+			"text": " Estaba listo y ella me decía, ¿qué vamos a hacer? Le digo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,130",
+				"to": "00:00:50,740"
+			},
+			"offsets": {
+				"from": 50130,
+				"to": 50740
+			},
+			"text": " estar juntos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,700",
+				"to": "00:00:54,570"
+			},
+			"offsets": {
+				"from": 51700,
+				"to": 54570
+			},
+			"text": " Vine a Guadalajara, pedí lo que había dado anticipo porque"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,570",
+				"to": "00:00:56,560"
+			},
+			"offsets": {
+				"from": 54570,
+				"to": 56560
+			},
+			"text": " tenía una beca en la Univa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,360",
+				"to": "00:00:59,350"
+			},
+			"offsets": {
+				"from": 57360,
+				"to": 59350
+			},
+			"text": " Me regresé con ella y no me llegó al aeropuerto y cuando"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,350",
+				"to": "00:01:01,720"
+			},
+			"offsets": {
+				"from": 59350,
+				"to": 61720
+			},
+			"text": " llegó al aeropuerto, dos horas después,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,220",
+				"to": "00:01:04,660"
+			},
+			"offsets": {
+				"from": 62220,
+				"to": 64660
+			},
+			"text": " fuimos a su departamento y me dijo, no, no voy a estar contigo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,660",
+				"to": "00:01:06,120"
+			},
+			"offsets": {
+				"from": 64660,
+				"to": 66120
+			},
+			"text": " voy a estar con alguien más."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,180",
+				"to": "00:01:08,650"
+			},
+			"offsets": {
+				"from": 66180,
+				"to": 68650
+			},
+			"text": " Pero, ¿qué pasó? ¿En qué momento? Si hace una semana íbamos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,650",
+				"to": "00:01:09,840"
+			},
+			"offsets": {
+				"from": 68650,
+				"to": 69840
+			},
+			"text": " a envejecer juntos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,160",
+				"to": "00:01:14,250"
+			},
+			"offsets": {
+				"from": 70160,
+				"to": 74250
+			},
+			"text": " Entonces, te puedo decir que sí puedes ver persuasiones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,250",
+				"to": "00:01:17,320"
+			},
+			"offsets": {
+				"from": 74250,
+				"to": 77320
+			},
+			"text": " puedes darte cuentas y cambia la persona,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,540",
+				"to": "00:01:22,220"
+			},
+			"offsets": {
+				"from": 77540,
+				"to": 82220
+			},
+			"text": " pero hoy, a mis casi 39 años, he entendido, y esto lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,220",
+				"to": "00:01:26,140"
+			},
+			"offsets": {
+				"from": 82220,
+				"to": 86140
+			},
+			"text": " aprendí mucho y me volví muy consciente en el camino de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,140",
+				"to": "00:01:26,660"
+			},
+			"offsets": {
+				"from": 86140,
+				"to": 86660
+			},
+			"text": " Santiago."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,800",
+				"to": "00:01:31,790"
+			},
+			"offsets": {
+				"from": 86800,
+				"to": 91790
+			},
+			"text": " De hecho, así termina mi libro. Todo termina. Todo termina,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,790",
+				"to": "00:01:32,420"
+			},
+			"offsets": {
+				"from": 91790,
+				"to": 92420
+			},
+			"text": " amigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,620",
+				"to": "00:01:36,760"
+			},
+			"offsets": {
+				"from": 93620,
+				"to": 96760
+			},
+			"text": " A veces idealizamos mucho el concepto de el para siempre o"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,760",
+				"to": "00:01:40,860"
+			},
+			"offsets": {
+				"from": 96760,
+				"to": 100860
+			},
+			"text": " el para toda la vida y siempre vamos a ir cambiando."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,380",
+				"to": "00:01:46,060"
+			},
+			"offsets": {
+				"from": 101380,
+				"to": 106060
+			},
+			"text": " Entonces, creo que lo que realmente funciona es estar atento"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,060",
+				"to": "00:01:49,120"
+			},
+			"offsets": {
+				"from": 106060,
+				"to": 109120
+			},
+			"text": " y estar con la persona en el negocio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,320",
+				"to": "00:01:52,120"
+			},
+			"offsets": {
+				"from": 109320,
+				"to": 112120
+			},
+			"text": " en el amor, en la vida, en las sociedades, en la sinergia y"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,120",
+				"to": "00:01:54,640"
+			},
+			"offsets": {
+				"from": 112120,
+				"to": 114640
+			},
+			"text": " entender por qué los dos queremos estar aquí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,200",
+				"to": "00:01:58,700"
+			},
+			"offsets": {
+				"from": 115200,
+				"to": 118700
+			},
+			"text": " Pero el idealizar y el pensar, el creer, el..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,700",
+				"to": "00:02:00,930"
+			},
+			"offsets": {
+				"from": 118700,
+				"to": 120930
+			},
+			"text": " Nosotros teníamos una frase en el despacho, decíamos, hay"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,930",
+				"to": "00:02:03,640"
+			},
+			"offsets": {
+				"from": 120930,
+				"to": 123640
+			},
+			"text": " que quitarnos el yo pensé o el yo creí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,040",
+				"to": "00:02:05,080"
+			},
+			"offsets": {
+				"from": 124040,
+				"to": 125080
+			},
+			"text": " Esa era la base de la sociedad."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,660",
+				"to": "00:02:07,310"
+			},
+			"offsets": {
+				"from": 125660,
+				"to": 127310
+			},
+			"text": " Siempre que empezamos con una junta, yo pensé y yo creí que"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,310",
+				"to": "00:02:09,500"
+			},
+			"offsets": {
+				"from": 127310,
+				"to": 129500
+			},
+			"text": " iba a ganar tanto en comisiones y no se estaba dando."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,760",
+				"to": "00:02:11,960"
+			},
+			"offsets": {
+				"from": 129760,
+				"to": 131960
+			},
+			"text": " ¿Qué onda? Yo pensé que ese cliente me iba a tocar tanto."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,060",
+				"to": "00:02:14,900"
+			},
+			"offsets": {
+				"from": 132060,
+				"to": 134900
+			},
+			"text": " Y hay mucha gente. A la organización pasa esto actualmente."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,000",
+				"to": "00:02:18,330"
+			},
+			"offsets": {
+				"from": 135000,
+				"to": 138330
+			},
+			"text": " Hay mucha gente hoy, Manu, que vive con el yo pensé, el yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,330",
+				"to": "00:02:20,620"
+			},
+			"offsets": {
+				"from": 138330,
+				"to": 140620
+			},
+			"text": " creí, pero no vienen y se sientan conmigo y me dicen,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,700",
+				"to": "00:02:23,050"
+			},
+			"offsets": {
+				"from": 140700,
+				"to": 143050
+			},
+			"text": " Jorge, ¿qué onda de esto? ¿Qué onda de esto? Van contigo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,050",
+				"to": "00:02:26,420"
+			},
+			"offsets": {
+				"from": 143050,
+				"to": 146420
+			},
+			"text": " van con Mayra, van con Diego, van con Gigo, van con Sergio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,420",
+				"to": "00:02:27,760"
+			},
+			"offsets": {
+				"from": 146420,
+				"to": 147760
+			},
+			"text": " van con San, van con..."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,760",
+				"to": "00:02:28,460"
+			},
+			"offsets": {
+				"from": 147760,
+				"to": 148460
+			},
+			"text": " Pero no vienen conmigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,240",
+				"to": "00:02:31,060"
+			},
+			"offsets": {
+				"from": 149240,
+				"to": 151060
+			},
+			"text": " Porque dicen, yo pensé o yo creí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,700",
+				"to": "00:02:33,610"
+			},
+			"offsets": {
+				"from": 151700,
+				"to": 153610
+			},
+			"text": " Y si ellos quieren pensar y ellos quieren creer, ¿sabes qué"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,610",
+				"to": "00:02:34,520"
+			},
+			"offsets": {
+				"from": 153610,
+				"to": 154520
+			},
+			"text": " es lo que sucede?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,020",
+				"to": "00:02:38,350"
+			},
+			"offsets": {
+				"from": 155020,
+				"to": 158350
+			},
+			"text": " Que después, dicen, pues me voy a ir con alguien más,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,350",
+				"to": "00:02:41,240"
+			},
+			"offsets": {
+				"from": 158350,
+				"to": 161240
+			},
+			"text": " porque allá sí me van a dar lo que yo no quería."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,580",
+				"to": "00:02:43,540"
+			},
+			"offsets": {
+				"from": 161580,
+				"to": 163540
+			},
+			"text": " Eso es totalmente normal y es comprensible."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,040",
+				"to": "00:02:47,370"
+			},
+			"offsets": {
+				"from": 164040,
+				"to": 167370
+			},
+			"text": " Entonces, lamento darte esta respuesta, pero no creo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,370",
+				"to": "00:02:48,900"
+			},
+			"offsets": {
+				"from": 167370,
+				"to": 168900
+			},
+			"text": " existe una fórmula."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,040",
+				"to": "00:02:52,070"
+			},
+			"offsets": {
+				"from": 169040,
+				"to": 172070
+			},
+			"text": " Los engaños más poderosos de la historia y las traiciones"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,070",
+				"to": "00:02:54,020"
+			},
+			"offsets": {
+				"from": 172070,
+				"to": 174020
+			},
+			"text": " más bonitas tienen un elemento."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,820",
+				"to": "00:02:56,440"
+			},
+			"offsets": {
+				"from": 174820,
+				"to": 176440
+			},
+			"text": " El elemento se llama la sorpresa."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,340",
+				"to": "00:02:58,100"
+			},
+			"offsets": {
+				"from": 177340,
+				"to": 178100
+			},
+			"text": " Que no te des cuenta."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,820",
+				"to": "00:03:00,720"
+			},
+			"offsets": {
+				"from": 178820,
+				"to": 180720
+			},
+			"text": " Julio César no sabía que le iban a tra, tra, tra."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:00,960",
+				"to": "00:03:01,840"
+			},
+			"offsets": {
+				"from": 180960,
+				"to": 181840
+			},
+			"text": " ¿Tú crees que ibas a ver?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,700",
+				"to": "00:03:05,800"
+			},
+			"offsets": {
+				"from": 182700,
+				"to": 185800
+			},
+			"text": " Si no, si no se hubiera puesto en esa vulnerabilidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,240",
+				"to": "00:03:07,480"
+			},
+			"offsets": {
+				"from": 186240,
+				"to": 187480
+			},
+			"text": " Entonces, no creo que exista."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,620",
+				"to": "00:03:10,040"
+			},
+			"offsets": {
+				"from": 187620,
+				"to": 190040
+			},
+			"text": " Más bien, ¿qué sí creo que existe?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,500",
+				"to": "00:03:13,880"
+			},
+			"offsets": {
+				"from": 190500,
+				"to": 193880
+			},
+			"text": " Darlo todo y estar en paz."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:14,460",
+				"to": "00:03:17,860"
+			},
+			"offsets": {
+				"from": 194460,
+				"to": 197860
+			},
+			"text": " Que tú te esforzaste porque esa relación se diera."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:18,240",
+				"to": "00:03:21,000"
+			},
+			"offsets": {
+				"from": 198240,
+				"to": 201000
+			},
+			"text": " Si la persona traiciona y si la persona se va, hoy, ahora"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:21,000",
+				"to": "00:03:22,040"
+			},
+			"offsets": {
+				"from": 201000,
+				"to": 202040
+			},
+			"text": " tengo más edad."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:22,140",
+				"to": "00:03:25,660"
+			},
+			"offsets": {
+				"from": 202140,
+				"to": 205660
+			},
+			"text": " Antes hubiera dicho, hoy digo, Dios te bendiga, hermano."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:25,920",
+				"to": "00:03:26,520"
+			},
+			"offsets": {
+				"from": 205920,
+				"to": 206520
+			},
+			"text": " No vamos a pelear."
+		}
+	]
+}

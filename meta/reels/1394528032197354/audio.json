@@ -1,0 +1,263 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,870"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2870
+			},
+			"text": " En ese momento de tu vida, ¿qué era lo que más te dolía de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,870",
+				"to": "00:00:03,620"
+			},
+			"offsets": {
+				"from": 2870,
+				"to": 3620
+			},
+			"text": " vivir esa situación?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,400",
+				"to": "00:00:07,800"
+			},
+			"offsets": {
+				"from": 4400,
+				"to": 7800
+			},
+			"text": " Que alguien contara una historia que no era verdad, que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,800",
+				"to": "00:00:10,900"
+			},
+			"offsets": {
+				"from": 7800,
+				"to": 10900
+			},
+			"text": " alguien contara que mi vida era otra."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,320",
+				"to": "00:00:14,020"
+			},
+			"offsets": {
+				"from": 12320,
+				"to": 14020
+			},
+			"text": " Literal, te culparon las redes sociales."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,020",
+				"to": "00:00:18,820"
+			},
+			"offsets": {
+				"from": 14020,
+				"to": 18820
+			},
+			"text": " Al ya no poder sostener la difamación de supuestamente yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,820",
+				"to": "00:00:23,600"
+			},
+			"offsets": {
+				"from": 18820,
+				"to": 23600
+			},
+			"text": " quitarle la persona, esa difamación mutó."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,720",
+				"to": "00:00:27,480"
+			},
+			"offsets": {
+				"from": 24720,
+				"to": 27480
+			},
+			"text": " Mutó a que yo era norteamericano antes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,260",
+				"to": "00:00:33,060"
+			},
+			"offsets": {
+				"from": 28260,
+				"to": 33060
+			},
+			"text": " Youtubers sacaron que a mí me confiscaron 12 millones de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,060",
+				"to": "00:00:38,130"
+			},
+			"offsets": {
+				"from": 33060,
+				"to": 38130
+			},
+			"text": " dólares en sustancias ilícitas, en un trailer de la compañía"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,130",
+				"to": "00:00:39,520"
+			},
+			"offsets": {
+				"from": 38130,
+				"to": 39520
+			},
+			"text": " de mi hermano."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,040",
+				"to": "00:00:43,190"
+			},
+			"offsets": {
+				"from": 40040,
+				"to": 43190
+			},
+			"text": " Sacaron a yo hacer una película en Catemaco, Veracruz,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,190",
+				"to": "00:00:45,680"
+			},
+			"offsets": {
+				"from": 43190,
+				"to": 45680
+			},
+			"text": " sobre las tradiciones de México."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,820",
+				"to": "00:00:48,700"
+			},
+			"offsets": {
+				"from": 46820,
+				"to": 48700
+			},
+			"text": " Me culparon de satanismo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,860",
+				"to": "00:00:54,060"
+			},
+			"offsets": {
+				"from": 49860,
+				"to": 54060
+			},
+			"text": " Entonces, es solo manchar tu imagen."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,480",
+				"to": "00:00:57,380"
+			},
+			"offsets": {
+				"from": 54480,
+				"to": 57380
+			},
+			"text": " Es solo hablar mal de ti para generar clips y vistas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,520",
+				"to": "00:01:01,620"
+			},
+			"offsets": {
+				"from": 58520,
+				"to": 61620
+			},
+			"text": " Y yo tuve culpa, porque yo me defendía."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,140",
+				"to": "00:01:05,120"
+			},
+			"offsets": {
+				"from": 62140,
+				"to": 65120
+			},
+			"text": " Cuando a Jesucristo lo crucificaron, él no abrió su boca,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,120",
+				"to": "00:01:06,960"
+			},
+			"offsets": {
+				"from": 65120,
+				"to": 66960
+			},
+			"text": " no dijo ni una sola palabra."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,560",
+				"to": "00:01:08,980"
+			},
+			"offsets": {
+				"from": 67560,
+				"to": 68980
+			},
+			"text": " El silencio es muy poderoso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,620",
+				"to": "00:01:14,680"
+			},
+			"offsets": {
+				"from": 73620,
+				"to": 74680
+			},
+			"text": " CC por Antarctica Films Argentina"
+		}
+	]
+}

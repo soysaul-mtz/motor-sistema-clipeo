@@ -1,0 +1,109 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,500"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3500
+			},
+			"text": " Si vas a entrar al negocio, necesita tener lo máximo de ese"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,500",
+				"to": "00:00:07,500"
+			},
+			"offsets": {
+				"from": 3500,
+				"to": 7500
+			},
+			"text": " negocio, entender cómo funciona, cuáles son los términos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,500",
+				"to": "00:00:10,770"
+			},
+			"offsets": {
+				"from": 7500,
+				"to": 10770
+			},
+			"text": " en qué me estoy metiendo, cuál es el riesgo, y esas cosas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,770",
+				"to": "00:00:12,620"
+			},
+			"offsets": {
+				"from": 10770,
+				"to": 12620
+			},
+			"text": " se apretan, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,620",
+				"to": "00:00:16,600"
+			},
+			"offsets": {
+				"from": 12620,
+				"to": 16600
+			},
+			"text": " Y para eso es esta comunidad, para eso es Biblio Latino,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,600",
+				"to": "00:00:20,660"
+			},
+			"offsets": {
+				"from": 16600,
+				"to": 20660
+			},
+			"text": " para que aprendas cómo tomar riesgo calculado y minimizar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,660",
+				"to": "00:00:21,880"
+			},
+			"offsets": {
+				"from": 20660,
+				"to": 21880
+			},
+			"text": " ese riesgo."
+		}
+	]
+}

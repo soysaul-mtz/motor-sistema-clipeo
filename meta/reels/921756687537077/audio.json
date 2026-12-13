@@ -1,0 +1,2001 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,380"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3380
+			},
+			"text": " ¿Un video con 10 mil vistas puede dejar más dinero que un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,380",
+				"to": "00:00:04,560"
+			},
+			"offsets": {
+				"from": 3380,
+				"to": 4560
+			},
+			"text": " video con un millón de vistas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,800",
+				"to": "00:00:04,980"
+			},
+			"offsets": {
+				"from": 4800,
+				"to": 4980
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,620",
+				"to": "00:00:06,060"
+			},
+			"offsets": {
+				"from": 5620,
+				"to": 6060
+			},
+			"text": " Fundaméntamelo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,580",
+				"to": "00:00:09,640"
+			},
+			"offsets": {
+				"from": 6580,
+				"to": 9640
+			},
+			"text": " Porque finalmente está en el modelo de monetización y lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,640",
+				"to": "00:00:10,700"
+			},
+			"offsets": {
+				"from": 9640,
+				"to": 10700
+			},
+			"text": " que tú mides."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,920",
+				"to": "00:00:13,840"
+			},
+			"offsets": {
+				"from": 10920,
+				"to": 13840
+			},
+			"text": " Si yo, uno de un millón de vistas, mi modelo es AdSense y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,840",
+				"to": "00:00:15,200"
+			},
+			"offsets": {
+				"from": 13840,
+				"to": 15200
+			},
+			"text": " me paga dos dólares,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,420",
+				"to": "00:00:17,100"
+			},
+			"offsets": {
+				"from": 15420,
+				"to": 17100
+			},
+			"text": " pero en el otro, ¿qué es lo que le pasó a Hermos?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,160",
+				"to": "00:00:20,080"
+			},
+			"offsets": {
+				"from": 17160,
+				"to": 20080
+			},
+			"text": " Yo lo he visto, ahorita te voy a poner un ejemplo americano."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,880",
+				"to": "00:00:22,400"
+			},
+			"offsets": {
+				"from": 20880,
+				"to": 22400
+			},
+			"text": " ¿Y qué le pasó en el modelo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,360",
+				"to": "00:00:28,160"
+			},
+			"offsets": {
+				"from": 23360,
+				"to": 28160
+			},
+			"text": " Yo traigo en un canal contenido muy profundo que le interesa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,160",
+				"to": "00:00:29,940"
+			},
+			"offsets": {
+				"from": 28160,
+				"to": 29940
+			},
+			"text": " Es que finalmente es una pirámide."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:32,860"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 32860
+			},
+			"text": " Yo tengo gente aquí que ve curiosidad, pero el director de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,860",
+				"to": "00:00:34,240"
+			},
+			"offsets": {
+				"from": 32860,
+				"to": 34240
+			},
+			"text": " empresa van a ser poquitos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,460",
+				"to": "00:00:37,180"
+			},
+			"offsets": {
+				"from": 34460,
+				"to": 37180
+			},
+			"text": " Tu audiencia de mayor calidad o tu comprador del ticket más"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,180",
+				"to": "00:00:38,900"
+			},
+			"offsets": {
+				"from": 37180,
+				"to": 38900
+			},
+			"text": " alto no son muchos, son pocos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,980",
+				"to": "00:00:43,110"
+			},
+			"offsets": {
+				"from": 39980,
+				"to": 43110
+			},
+			"text": " Finalmente, el contenido a estas personas es lo que interesa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,110",
+				"to": "00:00:43,660"
+			},
+			"offsets": {
+				"from": 43110,
+				"to": 43660
+			},
+			"text": " más."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,340",
+				"to": "00:00:47,070"
+			},
+			"offsets": {
+				"from": 44340,
+				"to": 47070
+			},
+			"text": " Entonces, no es raro que hay canales pequeños que monetizan"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,070",
+				"to": "00:00:49,120"
+			},
+			"offsets": {
+				"from": 47070,
+				"to": 49120
+			},
+			"text": " mejor que un canal de un millón."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,680",
+				"to": "00:00:52,200"
+			},
+			"offsets": {
+				"from": 49680,
+				"to": 52200
+			},
+			"text": " Yo lo veo todo el tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,700",
+				"to": "00:00:56,020"
+			},
+			"offsets": {
+				"from": 52700,
+				"to": 56020
+			},
+			"text": " ¿Qué tiene que pasar para que una persona vea un video en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,020",
+				"to": "00:00:58,500"
+			},
+			"offsets": {
+				"from": 56020,
+				"to": 58500
+			},
+			"text": " YouTube y pase de ver un video a decir,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,320",
+				"to": "00:01:02,080"
+			},
+			"offsets": {
+				"from": 59320,
+				"to": 62080
+			},
+			"text": " esta persona sabe, esta es la autoridad, a esta persona"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,080",
+				"to": "00:01:03,140"
+			},
+			"offsets": {
+				"from": 62080,
+				"to": 63140
+			},
+			"text": " quiero comprar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,500",
+				"to": "00:01:06,650"
+			},
+			"offsets": {
+				"from": 63500,
+				"to": 66650
+			},
+			"text": " Puede ser esto de 4711, que vea contenido largo, que yo te"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,650",
+				"to": "00:01:08,140"
+			},
+			"offsets": {
+				"from": 66650,
+				"to": 68140
+			},
+			"text": " vea varias veces, etc."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,700",
+				"to": "00:01:11,770"
+			},
+			"offsets": {
+				"from": 68700,
+				"to": 71770
+			},
+			"text": " Ahora, Caleb Ralston, nadie lo conocía, lo conocíamos todos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,770",
+				"to": "00:01:13,260"
+			},
+			"offsets": {
+				"from": 71770,
+				"to": 73260
+			},
+			"text": " los fans de marketing."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,880",
+				"to": "00:01:18,220"
+			},
+			"offsets": {
+				"from": 73880,
+				"to": 78220
+			},
+			"text": " Pero hice este video de altísima autoridad de seis horas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,220",
+				"to": "00:01:21,840"
+			},
+			"offsets": {
+				"from": 78220,
+				"to": 81840
+			},
+			"text": " que se volvió de culto y nadie lo conocía fuera de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,840",
+				"to": "00:01:22,880"
+			},
+			"offsets": {
+				"from": 81840,
+				"to": 82880
+			},
+			"text": " marketing."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,660",
+				"to": "00:01:26,200"
+			},
+			"offsets": {
+				"from": 83660,
+				"to": 86200
+			},
+			"text": " Y ha vendido lo que quiere con ese video."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,340",
+				"to": "00:01:28,870"
+			},
+			"offsets": {
+				"from": 86340,
+				"to": 88870
+			},
+			"text": " Es un video diferente, completamente personal,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,870",
+				"to": "00:01:32,240"
+			},
+			"offsets": {
+				"from": 88870,
+				"to": 92240
+			},
+			"text": " completamente diferente, no tiene efectos especiales,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,620",
+				"to": "00:01:33,760"
+			},
+			"offsets": {
+				"from": 92620,
+				"to": 93760
+			},
+			"text": " pero el hombre destila."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,760",
+				"to": "00:01:42,220"
+			},
+			"offsets": {
+				"from": 93760,
+				"to": 102220
+			},
+			"text": " Mira, yo he medido en un canal, yo mido todo y todo lo medimos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,220",
+				"to": "00:01:44,720"
+			},
+			"offsets": {
+				"from": 102220,
+				"to": 104720
+			},
+			"text": " todo hacemos experimentos controlados,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,920",
+				"to": "00:01:46,040"
+			},
+			"offsets": {
+				"from": 104920,
+				"to": 106040
+			},
+			"text": " porque miramos de esa forma."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,280",
+				"to": "00:01:49,600"
+			},
+			"offsets": {
+				"from": 106280,
+				"to": 109600
+			},
+			"text": " O sea, el valor que tenemos nosotros es que como vemos tantos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,600",
+				"to": "00:01:50,240"
+			},
+			"offsets": {
+				"from": 109600,
+				"to": 110240
+			},
+			"text": " canales,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,820",
+				"to": "00:01:53,640"
+			},
+			"offsets": {
+				"from": 110820,
+				"to": 113640
+			},
+			"text": " vemos patrones y podemos ver, esto funcionó acá."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,440",
+				"to": "00:01:57,770"
+			},
+			"offsets": {
+				"from": 114440,
+				"to": 117770
+			},
+			"text": " Me contrató un escritor muy famoso de Estados Unidos, ultra"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,770",
+				"to": "00:01:58,440"
+			},
+			"offsets": {
+				"from": 117770,
+				"to": 118440
+			},
+			"text": " famoso."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,100",
+				"to": "00:02:04,750"
+			},
+			"offsets": {
+				"from": 120100,
+				"to": 124750
+			},
+			"text": " Y su equipo nos dice, tenemos estos videos y vamos a meterle"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,750",
+				"to": "00:02:07,200"
+			},
+			"offsets": {
+				"from": 124750,
+				"to": 127200
+			},
+			"text": " tracking a todos los videos de ventas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,920",
+				"to": "00:02:10,620"
+			},
+			"offsets": {
+				"from": 127920,
+				"to": 130620
+			},
+			"text": " Y su equipo nos clasificaba por vistas los videos y yo le"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,620",
+				"to": "00:02:11,240"
+			},
+			"offsets": {
+				"from": 130620,
+				"to": 131240
+			},
+			"text": " decía,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,380",
+				"to": "00:02:14,720"
+			},
+			"offsets": {
+				"from": 131380,
+				"to": 134720
+			},
+			"text": " es que no, tu tema es que vendas tu curso o tu libro."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,000",
+				"to": "00:02:17,040"
+			},
+			"offsets": {
+				"from": 135000,
+				"to": 137040
+			},
+			"text": " O sea, no son las vistas, son esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,160",
+				"to": "00:02:22,580"
+			},
+			"offsets": {
+				"from": 138160,
+				"to": 142580
+			},
+			"text": " Descubrimos que tenía, no sé, 10 videos que tenían muchas vistas"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,580",
+				"to": "00:02:26,780"
+			},
+			"offsets": {
+				"from": 142580,
+				"to": 146780
+			},
+			"text": " y su equipo había desperdiciado un video que tenía menos vistas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,460",
+				"to": "00:02:31,590"
+			},
+			"offsets": {
+				"from": 147460,
+				"to": 151590
+			},
+			"text": " El video de menos vistas era, le podían atribuir 60% de las"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,590",
+				"to": "00:02:33,760"
+			},
+			"offsets": {
+				"from": 151590,
+				"to": 153760
+			},
+			"text": " ventas de todo el canal."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,140",
+				"to": "00:02:37,660"
+			},
+			"offsets": {
+				"from": 155140,
+				"to": 157660
+			},
+			"text": " No tiene que ver, tiene que ver con la calidad de la audiencia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,660",
+				"to": "00:02:38,780"
+			},
+			"offsets": {
+				"from": 157660,
+				"to": 158780
+			},
+			"text": " el dolor de las personas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,120",
+				"to": "00:02:39,400"
+			},
+			"offsets": {
+				"from": 159120,
+				"to": 159400
+			},
+			"text": " Claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,280",
+				"to": "00:02:41,600"
+			},
+			"offsets": {
+				"from": 160280,
+				"to": 161600
+			},
+			"text": " Entonces, si en este video..."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,600",
+				"to": "00:02:42,840"
+			},
+			"offsets": {
+				"from": 161600,
+				"to": 162840
+			},
+			"text": " No, ¿cuántos te ven? ¿Quién te ven?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,040",
+				"to": "00:02:46,800"
+			},
+			"offsets": {
+				"from": 163040,
+				"to": 166800
+			},
+			"text": " ¿Quién te ven? ¿Y cuánto le apeles a su dolor o le resuelvas"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,800",
+				"to": "00:02:47,560"
+			},
+			"offsets": {
+				"from": 166800,
+				"to": 167560
+			},
+			"text": " el tema?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,060",
+				"to": "00:02:53,180"
+			},
+			"offsets": {
+				"from": 169060,
+				"to": 173180
+			},
+			"text": " Me buscó un podcast ultra famoso porque vio un podcast mío"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,180",
+				"to": "00:02:53,460"
+			},
+			"offsets": {
+				"from": 173180,
+				"to": 173460
+			},
+			"text": " y me dijo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,700",
+				"to": "00:02:56,760"
+			},
+			"offsets": {
+				"from": 173700,
+				"to": 176760
+			},
+			"text": " yo, toco a tu puerta, me dijo, yo vuelo a México, no viven"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:56,760",
+				"to": "00:02:57,620"
+			},
+			"offsets": {
+				"from": 176760,
+				"to": 177620
+			},
+			"text": " en México,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,780",
+				"to": "00:03:00,180"
+			},
+			"offsets": {
+				"from": 177780,
+				"to": 180180
+			},
+			"text": " yo vuelo a México porque necesito que me resuelvas."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:00,900",
+				"to": "00:03:04,180"
+			},
+			"offsets": {
+				"from": 180900,
+				"to": 184180
+			},
+			"text": " Un podcast, y el podcast era chiquito, no tenía muchas vistas."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:04,540",
+				"to": "00:03:07,050"
+			},
+			"offsets": {
+				"from": 184540,
+				"to": 187050
+			},
+			"text": " Me dijo, tú hablaste de lo que yo necesitaba, lo que quieras"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,050",
+				"to": "00:03:07,640"
+			},
+			"offsets": {
+				"from": 187050,
+				"to": 187640
+			},
+			"text": " te pago."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:08,980",
+				"to": "00:03:10,420"
+			},
+			"offsets": {
+				"from": 188980,
+				"to": 190420
+			},
+			"text": " Y es el modelo del negocio."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,420",
+				"to": "00:03:13,520"
+			},
+			"offsets": {
+				"from": 190420,
+				"to": 193520
+			},
+			"text": " ¿Cuál es tu modelo de negocio masivo? Necesitas volúmenes"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,520",
+				"to": "00:03:15,400"
+			},
+			"offsets": {
+				"from": 193520,
+				"to": 195400
+			},
+			"text": " muy altos y vas a ganar por AdSense."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:15,620",
+				"to": "00:03:19,760"
+			},
+			"offsets": {
+				"from": 195620,
+				"to": 199760
+			},
+			"text": " Ahora, en tu modelo o en muchos modelos, vale la pena activar"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:19,760",
+				"to": "00:03:20,420"
+			},
+			"offsets": {
+				"from": 199760,
+				"to": 200420
+			},
+			"text": " todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:20,860",
+				"to": "00:03:23,480"
+			},
+			"offsets": {
+				"from": 200860,
+				"to": 203480
+			},
+			"text": " Mucho AdSense, porque te paga los costos de publicidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:24,300",
+				"to": "00:03:26,800"
+			},
+			"offsets": {
+				"from": 204300,
+				"to": 206800
+			},
+			"text": " Voy a querer acuerdos de marca, son súper redituables."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:27,160",
+				"to": "00:03:28,860"
+			},
+			"offsets": {
+				"from": 207160,
+				"to": 208860
+			},
+			"text": " No te vas a pelear con los acuerdos de marca."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:29,540",
+				"to": "00:03:30,940"
+			},
+			"offsets": {
+				"from": 209540,
+				"to": 210940
+			},
+			"text": " Saludos a todos mis patrocinadores."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:31,200",
+				"to": "00:03:33,100"
+			},
+			"offsets": {
+				"from": 211200,
+				"to": 213100
+			},
+			"text": " Sigan patrocinando."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:33,320",
+				"to": "00:03:37,820"
+			},
+			"offsets": {
+				"from": 213320,
+				"to": 217820
+			},
+			"text": " Vas a querer eventos o masterminds, lo que sea, eventos."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:38,260",
+				"to": "00:03:40,640"
+			},
+			"offsets": {
+				"from": 218260,
+				"to": 220640
+			},
+			"text": " Y lo que vas a hacer es como un ecosistema y eso hace que"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:40,640",
+				"to": "00:03:42,380"
+			},
+			"offsets": {
+				"from": 220640,
+				"to": 222380
+			},
+			"text": " seas una empresa de medios."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,020",
+				"to": "00:03:46,860"
+			},
+			"offsets": {
+				"from": 223020,
+				"to": 226860
+			},
+			"text": " El depender solo de AdSense, en mi opinión y experiencia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:47,600",
+				"to": "00:03:50,060"
+			},
+			"offsets": {
+				"from": 227600,
+				"to": 230060
+			},
+			"text": " te convierte estar como un creador."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:50,420",
+				"to": "00:03:52,180"
+			},
+			"offsets": {
+				"from": 230420,
+				"to": 232180
+			},
+			"text": " Y no ser una empresa de medios."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:52,760",
+				"to": "00:03:55,320"
+			},
+			"offsets": {
+				"from": 232760,
+				"to": 235320
+			},
+			"text": " Y los creadores normalmente parecen hamsters,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:56,000",
+				"to": "00:03:59,200"
+			},
+			"offsets": {
+				"from": 236000,
+				"to": 239200
+			},
+			"text": " porque tienen que estar haciendo todo el tiempo contenido."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:59,340",
+				"to": "00:04:01,900"
+			},
+			"offsets": {
+				"from": 239340,
+				"to": 241900
+			},
+			"text": " Pónganse su casco que están volando pedradas."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:02,360",
+				"to": "00:04:03,540"
+			},
+			"offsets": {
+				"from": 242360,
+				"to": 243540
+			},
+			"text": " Están, tienen..."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:03,540",
+				"to": "00:04:06,540"
+			},
+			"offsets": {
+				"from": 243540,
+				"to": 246540
+			},
+			"text": " Es que mira, a mí me buscan cuando ya están quemados."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:07,340",
+				"to": "00:04:10,340"
+			},
+			"offsets": {
+				"from": 247340,
+				"to": 250340
+			},
+			"text": " Cuando ya los ads de meta no le funcionan."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:10,820",
+				"to": "00:04:13,320"
+			},
+			"offsets": {
+				"from": 250820,
+				"to": 253320
+			},
+			"text": " Yo creo que el 90%."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:13,320",
+				"to": "00:04:15,500"
+			},
+			"offsets": {
+				"from": 253320,
+				"to": 255500
+			},
+			"text": " Ya el costo por lead es muy alto."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:16,160",
+				"to": "00:04:17,540"
+			},
+			"offsets": {
+				"from": 256160,
+				"to": 257540
+			},
+			"text": " Ya están quemados los equipos."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:17,660",
+				"to": "00:04:18,840"
+			},
+			"offsets": {
+				"from": 257660,
+				"to": 258840
+			},
+			"text": " Ya tuvieron un escándalo."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:19,000",
+				"to": "00:04:20,100"
+			},
+			"offsets": {
+				"from": 259000,
+				"to": 260100
+			},
+			"text": " Ya les banearon el canal."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:20,680",
+				"to": "00:04:21,500"
+			},
+			"offsets": {
+				"from": 260680,
+				"to": 261500
+			},
+			"text": " Ya pasó esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:23,380",
+				"to": "00:04:27,230"
+			},
+			"offsets": {
+				"from": 263380,
+				"to": 267230
+			},
+			"text": " Y es porque construyeron algo muy temporal que depende del"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:27,230",
+				"to": "00:04:28,160"
+			},
+			"offsets": {
+				"from": 267230,
+				"to": 268160
+			},
+			"text": " esfuerzo humano,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:28,340",
+				"to": "00:04:31,340"
+			},
+			"offsets": {
+				"from": 268340,
+				"to": 271340
+			},
+			"text": " no un sistema de adquisición con múltiples formas."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:31,340",
+				"to": "00:04:33,640"
+			},
+			"offsets": {
+				"from": 271340,
+				"to": 273640
+			},
+			"text": " Y se me cae el AdSense con el Mundial."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:34,420",
+				"to": "00:04:36,560"
+			},
+			"offsets": {
+				"from": 274420,
+				"to": 276560
+			},
+			"text": " Tengo acuerdos de marca, vendo mis cursos."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:37,360",
+				"to": "00:04:39,340"
+			},
+			"offsets": {
+				"from": 277360,
+				"to": 279340
+			},
+			"text": " No, el Mundial, qué cosa..."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:40,180",
+				"to": "00:04:40,400"
+			},
+			"offsets": {
+				"from": 280180,
+				"to": 280400
+			},
+			"text": " Claro, claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:41,220",
+				"to": "00:04:42,480"
+			},
+			"offsets": {
+				"from": 281220,
+				"to": 282480
+			},
+			"text": " Lo decía Roberto Martínez."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:42,600",
+				"to": "00:04:43,920"
+			},
+			"offsets": {
+				"from": 282600,
+				"to": 283920
+			},
+			"text": " Dice, yo de plano ya me rendí."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:44,080",
+				"to": "00:04:48,040"
+			},
+			"offsets": {
+				"from": 284080,
+				"to": 288040
+			},
+			"text": " Dice, si no subo contenido mundial, nada tiene vista."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:48,040",
+				"to": "00:04:50,980"
+			},
+			"offsets": {
+				"from": 288040,
+				"to": 290980
+			},
+			"text": " Pero porque su modelo está dependiente de AdSense."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:51,640",
+				"to": "00:04:52,760"
+			},
+			"offsets": {
+				"from": 291640,
+				"to": 292760
+			},
+			"text": " O de los anunciantes."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:52,900",
+				"to": "00:04:54,280"
+			},
+			"offsets": {
+				"from": 292900,
+				"to": 294280
+			},
+			"text": " Y es un modelo muy peligroso."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:55,100",
+				"to": "00:04:56,060"
+			},
+			"offsets": {
+				"from": 295100,
+				"to": 296060
+			},
+			"text": " Muy, muy peligroso."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:56,080",
+				"to": "00:04:59,500"
+			},
+			"offsets": {
+				"from": 296080,
+				"to": 299500
+			},
+			"text": " Porque es un modelo que tú tienes que alimentar a la bestia."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:59,900",
+				"to": "00:05:00,740"
+			},
+			"offsets": {
+				"from": 299900,
+				"to": 300740
+			},
+			"text": " Todo el tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:01,680",
+				"to": "00:05:04,640"
+			},
+			"offsets": {
+				"from": 301680,
+				"to": 304640
+			},
+			"text": " Y yo lo que veo es que..."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:04,640",
+				"to": "00:05:06,880"
+			},
+			"offsets": {
+				"from": 304640,
+				"to": 306880
+			},
+			"text": " Mira, no te puedo decir nombres."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:07,160",
+				"to": "00:05:09,800"
+			},
+			"offsets": {
+				"from": 307160,
+				"to": 309800
+			},
+			"text": " Pero yo veo algunos creadores súper tranquilos."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:10,180",
+				"to": "00:05:10,460"
+			},
+			"offsets": {
+				"from": 310180,
+				"to": 310460
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:10,900",
+				"to": "00:05:12,400"
+			},
+			"offsets": {
+				"from": 310900,
+				"to": 312400
+			},
+			"text": " Venden lo que quieren."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:12,760",
+				"to": "00:05:15,240"
+			},
+			"offsets": {
+				"from": 312760,
+				"to": 315240
+			},
+			"text": " AdSense les paga 20 mil dólares al mes."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:15,740",
+				"to": "00:05:17,960"
+			},
+			"offsets": {
+				"from": 315740,
+				"to": 317960
+			},
+			"text": " Nadie sabe y no tienen el canal más grande."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:18,540",
+				"to": "00:05:19,340"
+			},
+			"offsets": {
+				"from": 318540,
+				"to": 319340
+			},
+			"text": " Pero su..."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:19,340",
+				"to": "00:05:21,660"
+			},
+			"offsets": {
+				"from": 319340,
+				"to": 321660
+			},
+			"text": " Su profitability..."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:21,660",
+				"to": "00:05:22,780"
+			},
+			"offsets": {
+				"from": 321660,
+				"to": 322780
+			},
+			"text": " Se me fue la palabra en español."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:23,060",
+				"to": "00:05:25,720"
+			},
+			"offsets": {
+				"from": 323060,
+				"to": 325720
+			},
+			"text": " Estoy tan emocionada de hablar contigo de que se me va."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:26,440",
+				"to": "00:05:31,320"
+			},
+			"offsets": {
+				"from": 326440,
+				"to": 331320
+			},
+			"text": " Lo que ganan de dinero con equipos pequeños."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:32,000",
+				"to": "00:05:34,980"
+			},
+			"offsets": {
+				"from": 332000,
+				"to": 334980
+			},
+			"text": " Su productividad financiera es bestial."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:35,220",
+				"to": "00:05:35,420"
+			},
+			"offsets": {
+				"from": 335220,
+				"to": 335420
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:35,700",
+				"to": "00:05:37,440"
+			},
+			"offsets": {
+				"from": 335700,
+				"to": 337440
+			},
+			"text": " Y yo quise construir ese negocio."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:38,460",
+				"to": "00:05:39,600"
+			},
+			"offsets": {
+				"from": 338460,
+				"to": 339600
+			},
+			"text": " Porque quiero trabajar menos."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:40,120",
+				"to": "00:05:41,360"
+			},
+			"offsets": {
+				"from": 340120,
+				"to": 341360
+			},
+			"text": " Quiero mayor productividad."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:42,060",
+				"to": "00:05:44,120"
+			},
+			"offsets": {
+				"from": 342060,
+				"to": 344120
+			},
+			"text": " Y quiero algo que trabaje en el tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:44,540",
+				"to": "00:05:45,620"
+			},
+			"offsets": {
+				"from": 344540,
+				"to": 345620
+			},
+			"text": " Yo vivo en un pueblo."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:46,080",
+				"to": "00:05:46,880"
+			},
+			"offsets": {
+				"from": 346080,
+				"to": 346880
+			},
+			"text": " Vivo en Valle de Bravo."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:47,000",
+				"to": "00:05:48,420"
+			},
+			"offsets": {
+				"from": 347000,
+				"to": 348420
+			},
+			"text": " Es difícil a veces que me graben."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:48,700",
+				"to": "00:05:50,400"
+			},
+			"offsets": {
+				"from": 348700,
+				"to": 350400
+			},
+			"text": " Y a veces no puedo tener la mayor frecuencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:50,520",
+				"to": "00:05:53,360"
+			},
+			"offsets": {
+				"from": 350520,
+				"to": 353360
+			},
+			"text": " Y también soy como más distraída y demás."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:53,560",
+				"to": "00:05:53,880"
+			},
+			"offsets": {
+				"from": 353560,
+				"to": 353880
+			},
+			"text": " ¿Hijos?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:54,260",
+				"to": "00:05:54,980"
+			},
+			"offsets": {
+				"from": 354260,
+				"to": 354980
+			},
+			"text": " Sí, tengo dos."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:55,040",
+				"to": "00:05:55,220"
+			},
+			"offsets": {
+				"from": 355040,
+				"to": 355220
+			},
+			"text": " ¿Dos?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:55,300",
+				"to": "00:05:55,720"
+			},
+			"offsets": {
+				"from": 355300,
+				"to": 355720
+			},
+			"text": " ¿De qué edad?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:56,260",
+				"to": "00:05:56,960"
+			},
+			"offsets": {
+				"from": 356260,
+				"to": 356960
+			},
+			"text": " 15 y 11."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:57,320",
+				"to": "00:05:57,600"
+			},
+			"offsets": {
+				"from": 357320,
+				"to": 357600
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:57,900",
+				"to": "00:05:59,040"
+			},
+			"offsets": {
+				"from": 357900,
+				"to": 359040
+			},
+			"text": " Y por eso me mudé."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:59,240",
+				"to": "00:06:02,560"
+			},
+			"offsets": {
+				"from": 359240,
+				"to": 362560
+			},
+			"text": " Parte del diseño de mi vida que hacíamos es que yo quería"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:02,560",
+				"to": "00:06:05,100"
+			},
+			"offsets": {
+				"from": 362560,
+				"to": 365100
+			},
+			"text": " que mis hijos tuvieran una infancia más larga."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:05,820",
+				"to": "00:06:08,610"
+			},
+			"offsets": {
+				"from": 365820,
+				"to": 368610
+			},
+			"text": " Y mis hijos van en una escuela del bosque, en la naturaleza"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:08,610",
+				"to": "00:06:09,200"
+			},
+			"offsets": {
+				"from": 368610,
+				"to": 369200
+			},
+			"text": " y todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:09,400",
+				"to": "00:06:11,820"
+			},
+			"offsets": {
+				"from": 369400,
+				"to": 371820
+			},
+			"text": " Y yo me desplazo a la Ciudad de México cuando es necesario."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:12,400",
+				"to": "00:06:14,620"
+			},
+			"offsets": {
+				"from": 372400,
+				"to": 374620
+			},
+			"text": " O como el verano tenía mucho trabajo en Miami."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:15,020",
+				"to": "00:06:18,180"
+			},
+			"offsets": {
+				"from": 375020,
+				"to": 378180
+			},
+			"text": " Quería que fueran una escuela especial y todo en inglés."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:18,560",
+				"to": "00:06:20,800"
+			},
+			"offsets": {
+				"from": 378560,
+				"to": 380800
+			},
+			"text": " Y nos mudamos un mes a Miami y vivieron una experiencia que"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:20,800",
+				"to": "00:06:23,380"
+			},
+			"offsets": {
+				"from": 380800,
+				"to": 383380
+			},
+			"text": " antes en el mundo corporativo yo no lo podía hacer."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:23,440",
+				"to": "00:06:24,100"
+			},
+			"offsets": {
+				"from": 383440,
+				"to": 384100
+			},
+			"text": " Mamá presente."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:24,660",
+				"to": "00:06:24,840"
+			},
+			"offsets": {
+				"from": 384660,
+				"to": 384840
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:25,500",
+				"to": "00:06:27,980"
+			},
+			"offsets": {
+				"from": 385500,
+				"to": 387980
+			},
+			"text": " Y bueno, aunque me reclaman mucho que yo dejé a YouTube."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:28,580",
+				"to": "00:06:30,710"
+			},
+			"offsets": {
+				"from": 388580,
+				"to": 390710
+			},
+			"text": " Porque conocían a todos los grandes de YouTube y ahora"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:30,710",
+				"to": "00:06:34,290"
+			},
+			"offsets": {
+				"from": 390710,
+				"to": 394290
+			},
+			"text": " dicen, mamá, estás muy aburrida porque ya no conoces a Luisito"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:34,290",
+				"to": "00:06:35,120"
+			},
+			"offsets": {
+				"from": 394290,
+				"to": 395120
+			},
+			"text": " Comunica."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:35,720",
+				"to": "00:06:38,380"
+			},
+			"offsets": {
+				"from": 395720,
+				"to": 398380
+			},
+			"text": " No, es que Luisito le mandaba saludos a mi hijo."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:39,260",
+				"to": "00:06:40,840"
+			},
+			"offsets": {
+				"from": 399260,
+				"to": 400840
+			},
+			"text": " Los polinesios le mandaban saludos."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:40,940",
+				"to": "00:06:43,620"
+			},
+			"offsets": {
+				"from": 400940,
+				"to": 403620
+			},
+			"text": " O sea, y ahora, pues mamá, puros de negocios."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:44,200",
+				"to": "00:06:44,800"
+			},
+			"offsets": {
+				"from": 404200,
+				"to": 404800
+			},
+			"text": " Qué aburrido."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:45,040",
+				"to": "00:06:45,800"
+			},
+			"offsets": {
+				"from": 405040,
+				"to": 405800
+			},
+			"text": " Qué aburrida eres."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:46,680",
+				"to": "00:06:47,240"
+			},
+			"offsets": {
+				"from": 406680,
+				"to": 407240
+			},
+			"text": " Exacto, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:47,240",
+				"to": "00:06:47,920"
+			},
+			"offsets": {
+				"from": 407240,
+				"to": 407920
+			},
+			"text": " Ya no eres mamá."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:48,020",
+				"to": "00:06:49,280"
+			},
+			"offsets": {
+				"from": 408020,
+				"to": 409280
+			},
+			"text": " Sí, sí, sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:49,300",
+				"to": "00:06:50,720"
+			},
+			"offsets": {
+				"from": 409300,
+				"to": 410720
+			},
+			"text": " No, y aparte es..."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:51,480",
+				"to": "00:06:54,850"
+			},
+			"offsets": {
+				"from": 411480,
+				"to": 414850
+			},
+			"text": " Pero bueno, volviendo a esto, y creo que no terminamos, es"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:54,850",
+				"to": "00:06:58,960"
+			},
+			"offsets": {
+				"from": 414850,
+				"to": 418960
+			},
+			"text": " mi modelo de monetización con la audiencia ideal que tiene"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:58,960",
+				"to": "00:07:01,320"
+			},
+			"offsets": {
+				"from": 418960,
+				"to": 421320
+			},
+			"text": " dinero y puede pagar cada vez un ticket más alto."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:01,320",
+				"to": "00:07:05,020"
+			},
+			"offsets": {
+				"from": 421320,
+				"to": 425020
+			},
+			"text": " Y que yo genere esa comunidad, tribu y todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:05,620",
+				"to": "00:07:08,000"
+			},
+			"offsets": {
+				"from": 425620,
+				"to": 428000
+			},
+			"text": " Poner a la red a trabajar para mí, no yo trabajar para las"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:08,000",
+				"to": "00:07:08,460"
+			},
+			"offsets": {
+				"from": 428000,
+				"to": 428460
+			},
+			"text": " redes."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:09,360",
+				"to": "00:07:13,490"
+			},
+			"offsets": {
+				"from": 429360,
+				"to": 433490
+			},
+			"text": " Es que necesitamos entender que yo necesito darle la vuelta"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:13,490",
+				"to": "00:07:17,120"
+			},
+			"offsets": {
+				"from": 433490,
+				"to": 437120
+			},
+			"text": " para que la red trabaje para mi negocio."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:17,520",
+				"to": "00:07:20,280"
+			},
+			"offsets": {
+				"from": 437520,
+				"to": 440280
+			},
+			"text": " Y la mayoría están trabajando para las redes..."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:20,280",
+				"to": "00:07:20,780"
+			},
+			"offsets": {
+				"from": 440280,
+				"to": 440780
+			},
+			"text": " Qué hermoso."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:21,060",
+				"to": "00:07:21,720"
+			},
+			"offsets": {
+				"from": 441060,
+				"to": 441720
+			},
+			"text": " ...de otra manera."
+		}
+	]
+}

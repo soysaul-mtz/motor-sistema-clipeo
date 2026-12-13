@@ -1,0 +1,439 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:05,180"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 5180
+			},
+			"text": " La gente cree que ser un CEO de compañía es solamente para"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,180",
+				"to": "00:00:06,800"
+			},
+			"offsets": {
+				"from": 5180,
+				"to": 6800
+			},
+			"text": " las big corporate,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,040",
+				"to": "00:00:08,880"
+			},
+			"offsets": {
+				"from": 7040,
+				"to": 8880
+			},
+			"text": " para las empresas grandes, y no."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,280",
+				"to": "00:00:10,820"
+			},
+			"offsets": {
+				"from": 9280,
+				"to": 10820
+			},
+			"text": " Es un tema de mentalidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,220",
+				"to": "00:00:13,980"
+			},
+			"offsets": {
+				"from": 11220,
+				"to": 13980
+			},
+			"text": " Lo que no nos han dicho es que la persona no se separa del"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,980",
+				"to": "00:00:14,780"
+			},
+			"offsets": {
+				"from": 13980,
+				"to": 14780
+			},
+			"text": " negocio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,640",
+				"to": "00:00:18,540"
+			},
+			"offsets": {
+				"from": 15640,
+				"to": 18540
+			},
+			"text": " Cuando eres emprendedor, cuando eres empresario, de a de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,540",
+				"to": "00:00:19,740"
+			},
+			"offsets": {
+				"from": 18540,
+				"to": 19740
+			},
+			"text": " veras, amigo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,000",
+				"to": "00:00:21,900"
+			},
+			"offsets": {
+				"from": 20000,
+				"to": 21900
+			},
+			"text": " vives el negocio, no se puede separar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,600",
+				"to": "00:00:26,290"
+			},
+			"offsets": {
+				"from": 22600,
+				"to": 26290
+			},
+			"text": " Entonces ese es un tema bien complicado porque mientras tú"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,290",
+				"to": "00:00:27,580"
+			},
+			"offsets": {
+				"from": 26290,
+				"to": 27580
+			},
+			"text": " no aprendas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,580",
+				"to": "00:00:32,050"
+			},
+			"offsets": {
+				"from": 27580,
+				"to": 32050
+			},
+			"text": " a generar los procesos, los sistemas, las metodologías para"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,050",
+				"to": "00:00:33,400"
+			},
+			"offsets": {
+				"from": 32050,
+				"to": 33400
+			},
+			"text": " que la gente opere."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,560",
+				"to": "00:00:36,220"
+			},
+			"offsets": {
+				"from": 33560,
+				"to": 36220
+			},
+			"text": " Por ejemplo, en la empresa, amigo, yo tengo mis propios"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,220",
+				"to": "00:00:37,000"
+			},
+			"offsets": {
+				"from": 36220,
+				"to": 37000
+			},
+			"text": " problemas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,260",
+				"to": "00:00:38,880"
+			},
+			"offsets": {
+				"from": 37260,
+				"to": 38880
+			},
+			"text": " Ojo, y quiero decirle esto a la gente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,360",
+				"to": "00:00:40,360"
+			},
+			"offsets": {
+				"from": 39360,
+				"to": 40360
+			},
+			"text": " Yo no soy perfecto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,680",
+				"to": "00:00:43,620"
+			},
+			"offsets": {
+				"from": 40680,
+				"to": 43620
+			},
+			"text": " Yo mismo hoy tengo mis propios problemas, tengo mis propias"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,620",
+				"to": "00:00:44,100"
+			},
+			"offsets": {
+				"from": 43620,
+				"to": 44100
+			},
+			"text": " batallas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,100",
+				"to": "00:00:48,500"
+			},
+			"offsets": {
+				"from": 44100,
+				"to": 48500
+			},
+			"text": " y estoy luchando con ciertos aspectos del negocio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,500",
+				"to": "00:00:52,930"
+			},
+			"offsets": {
+				"from": 48500,
+				"to": 52930
+			},
+			"text": " Pero, amigo, te aseguro, te lo aseguro, estoy luchando con"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,930",
+				"to": "00:00:54,820"
+			},
+			"offsets": {
+				"from": 52930,
+				"to": 54820
+			},
+			"text": " el 5% del 100%"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,820",
+				"to": "00:00:55,560"
+			},
+			"offsets": {
+				"from": 54820,
+				"to": 55560
+			},
+			"text": " de los problemas que hay."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,920",
+				"to": "00:00:57,880"
+			},
+			"offsets": {
+				"from": 55920,
+				"to": 57880
+			},
+			"text": " Entonces es súper controlado, ¿sí?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,960",
+				"to": "00:00:59,580"
+			},
+			"offsets": {
+				"from": 57960,
+				"to": 59580
+			},
+			"text": " Lo puedo optimizar y lo puedo escalar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,400",
+				"to": "00:01:04,080"
+			},
+			"offsets": {
+				"from": 60400,
+				"to": 64080
+			},
+			"text": " La mayoría de la gente trae el 100% de los problemas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,620",
+				"to": "00:01:04,900"
+			},
+			"offsets": {
+				"from": 64620,
+				"to": 64900
+			},
+			"text": " Yo no."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,000",
+				"to": "00:01:07,280"
+			},
+			"offsets": {
+				"from": 65000,
+				"to": 67280
+			},
+			"text": " Tú sabes que hay muchas cosas que yo prácticamente ni opero,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,280",
+				"to": "00:01:07,940"
+			},
+			"offsets": {
+				"from": 67280,
+				"to": 67940
+			},
+			"text": " ni me entero,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,380",
+				"to": "00:01:08,840"
+			},
+			"offsets": {
+				"from": 68380,
+				"to": 68840
+			},
+			"text": " ni está bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,140",
+				"to": "00:01:11,980"
+			},
+			"offsets": {
+				"from": 69140,
+				"to": 71980
+			},
+			"text": " Porque es la mentalidad, amigo, que tiene que tener un CEO."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,780",
+				"to": "00:01:13,800"
+			},
+			"offsets": {
+				"from": 72780,
+				"to": 73800
+			},
+			"text": " Y ese es el tema."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,200",
+				"to": "00:01:17,840"
+			},
+			"offsets": {
+				"from": 74200,
+				"to": 77840
+			},
+			"text": " Tal vez, amigo, algunos no se la creen y algunos no las creemos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,840",
+				"to": "00:01:18,280"
+			},
+			"offsets": {
+				"from": 77840,
+				"to": 78280
+			},
+			"text": " de más."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,280",
+				"to": "00:01:21,970"
+			},
+			"offsets": {
+				"from": 78280,
+				"to": 81970
+			},
+			"text": " Pero yo te puedo asegurar que cuando yo tuve a mi primer"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,970",
+				"to": "00:01:22,980"
+			},
+			"offsets": {
+				"from": 81970,
+				"to": 82980
+			},
+			"text": " colaborador,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,100",
+				"to": "00:01:24,160"
+			},
+			"offsets": {
+				"from": 83100,
+				"to": 84160
+			},
+			"text": " yo ya me sentía CEO."
+		}
+	]
+}

@@ -1,0 +1,274 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,050"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2050
+			},
+			"text": " Creo que es muy simple, Jorge. Lo que les está faltando a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,050",
+				"to": "00:00:05,630"
+			},
+			"offsets": {
+				"from": 2050,
+				"to": 5630
+			},
+			"text": " los jóvenes hoy en día son ganas, es disciplina y no es su"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,630",
+				"to": "00:00:06,140"
+			},
+			"offsets": {
+				"from": 5630,
+				"to": 6140
+			},
+			"text": " culpa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,360",
+				"to": "00:00:09,990"
+			},
+			"offsets": {
+				"from": 6360,
+				"to": 9990
+			},
+			"text": " La culpa la tienen las redes sociales, las distracciones y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,990",
+				"to": "00:00:11,640"
+			},
+			"offsets": {
+				"from": 9990,
+				"to": 11640
+			},
+			"text": " la sobreprotección."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,060",
+				"to": "00:00:15,100"
+			},
+			"offsets": {
+				"from": 12060,
+				"to": 15100
+			},
+			"text": " Vivimos en un mundo, Jorge, donde un joven tristemente está"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,100",
+				"to": "00:00:17,360"
+			},
+			"offsets": {
+				"from": 15100,
+				"to": 17360
+			},
+			"text": " todo el tiempo sobreestimulado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,800",
+				"to": "00:00:21,360"
+			},
+			"offsets": {
+				"from": 18800,
+				"to": 21360
+			},
+			"text": " Agarro mi teléfono, veo qué tal, qué me dijo mi amigo, qué"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,360",
+				"to": "00:00:25,040"
+			},
+			"offsets": {
+				"from": 21360,
+				"to": 25040
+			},
+			"text": " dice esta persona, qué dicen las noticias y nunca está"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,040",
+				"to": "00:00:26,060"
+			},
+			"offsets": {
+				"from": 25040,
+				"to": 26060
+			},
+			"text": " presente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,320",
+				"to": "00:00:29,330"
+			},
+			"offsets": {
+				"from": 26320,
+				"to": 29330
+			},
+			"text": " Después, la sobreprotección. Un joven, como lo era yo, que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,330",
+				"to": "00:00:31,760"
+			},
+			"offsets": {
+				"from": 29330,
+				"to": 31760
+			},
+			"text": " tiene absolutamente todo asegurado en la vida,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,400",
+				"to": "00:00:34,930"
+			},
+			"offsets": {
+				"from": 32400,
+				"to": 34930
+			},
+			"text": " que no tiene, yo perfectamente podría no trabajar jamás en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,930",
+				"to": "00:00:37,980"
+			},
+			"offsets": {
+				"from": 34930,
+				"to": 37980
+			},
+			"text": " la vida y vivir perfectamente de mis papás, ¿podría hacerlo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,100",
+				"to": "00:00:38,340"
+			},
+			"offsets": {
+				"from": 38100,
+				"to": 38340
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,140",
+				"to": "00:00:42,890"
+			},
+			"offsets": {
+				"from": 39140,
+				"to": 42890
+			},
+			"text": " ¿Qué razón tendría para él querer salir a ganarse el pan? ¿Qué"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,890",
+				"to": "00:00:43,860"
+			},
+			"offsets": {
+				"from": 42890,
+				"to": 43860
+			},
+			"text": " razón tendría él?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,340",
+				"to": "00:00:47,040"
+			},
+			"offsets": {
+				"from": 45340,
+				"to": 47040
+			},
+			"text": " Absolutamente ninguna. ¿Por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,040",
+				"to": "00:00:50,300"
+			},
+			"offsets": {
+				"from": 48040,
+				"to": 50300
+			},
+			"text": " Porque sus papás le están llenando el estómago, porque sus"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,300",
+				"to": "00:00:52,580"
+			},
+			"offsets": {
+				"from": 50300,
+				"to": 52580
+			},
+			"text": " papás le están dando todo lo que él pide."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,640",
+				"to": "00:00:55,700"
+			},
+			"offsets": {
+				"from": 53640,
+				"to": 55700
+			},
+			"text": " Absolutamente todo lo que él pide, lo tiene."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,900",
+				"to": "00:00:58,500"
+			},
+			"offsets": {
+				"from": 56900,
+				"to": 58500
+			},
+			"text": " ¿Qué crees? ¿Qué quieres que aprendes en él?"
+		}
+	]
+}

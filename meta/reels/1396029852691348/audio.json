@@ -1,0 +1,263 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,500"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3500
+			},
+			"text": " Si tú quieres tener éxito en cualquier actividad, si tú te"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,500",
+				"to": "00:00:06,790"
+			},
+			"offsets": {
+				"from": 3500,
+				"to": 6790
+			},
+			"text": " reúnes con jugadores de básquetbol que no son buenos, tu"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,790",
+				"to": "00:00:08,000"
+			},
+			"offsets": {
+				"from": 6790,
+				"to": 8000
+			},
+			"text": " nivel va a bajar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,120",
+				"to": "00:00:13,350"
+			},
+			"offsets": {
+				"from": 9120,
+				"to": 13350
+			},
+			"text": " Si tus amigos tenistas no juegan tan bien y tú sigues jugando"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,350",
+				"to": "00:00:15,980"
+			},
+			"offsets": {
+				"from": 13350,
+				"to": 15980
+			},
+			"text": " así, tu nivel va a bajar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,800",
+				"to": "00:00:18,910"
+			},
+			"offsets": {
+				"from": 16800,
+				"to": 18910
+			},
+			"text": " Entonces lo mismo es en el deporte, el dinero, los negocios,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,910",
+				"to": "00:00:19,920"
+			},
+			"offsets": {
+				"from": 18910,
+				"to": 19920
+			},
+			"text": " las inversiones."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,180",
+				"to": "00:00:24,150"
+			},
+			"offsets": {
+				"from": 20180,
+				"to": 24150
+			},
+			"text": " Si tú frecuentas personas que su negocio va en declive, que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,150",
+				"to": "00:00:28,030"
+			},
+			"offsets": {
+				"from": 24150,
+				"to": 28030
+			},
+			"text": " mantienen hablando de los problemas, de qué tan mal está la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,030",
+				"to": "00:00:28,960"
+			},
+			"offsets": {
+				"from": 28030,
+				"to": 28960
+			},
+			"text": " economía y todo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,960",
+				"to": "00:00:31,640"
+			},
+			"offsets": {
+				"from": 28960,
+				"to": 31640
+			},
+			"text": " entonces tú te terminas creyendo eso porque lo estás escuchando."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,380",
+				"to": "00:00:35,020"
+			},
+			"offsets": {
+				"from": 32380,
+				"to": 35020
+			},
+			"text": " Entonces son como que cosas que yo no quiero escuchar, sin"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,020",
+				"to": "00:00:39,640"
+			},
+			"offsets": {
+				"from": 35020,
+				"to": 39640
+			},
+			"text": " ser déspota, sin ser grosero, nada, pero busco rodearme de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,640",
+				"to": "00:00:41,960"
+			},
+			"offsets": {
+				"from": 39640,
+				"to": 41960
+			},
+			"text": " personas de éxito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,180",
+				"to": "00:00:47,020"
+			},
+			"offsets": {
+				"from": 42180,
+				"to": 47020
+			},
+			"text": " Por ejemplo, cuando tú y yo hablamos, hablamos cosas positivas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,020",
+				"to": "00:00:49,710"
+			},
+			"offsets": {
+				"from": 47020,
+				"to": 49710
+			},
+			"text": " y esto, pero también hablamos de cosas que nos tenemos que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,710",
+				"to": "00:00:50,120"
+			},
+			"offsets": {
+				"from": 49710,
+				"to": 50120
+			},
+			"text": " cuidar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,840",
+				"to": "00:00:54,320"
+			},
+			"offsets": {
+				"from": 50840,
+				"to": 54320
+			},
+			"text": " que decimos, mira, por acá tal cosa, por acá la otra,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,320",
+				"to": "00:00:55,820"
+			},
+			"offsets": {
+				"from": 54320,
+				"to": 55820
+			},
+			"text": " cuidado con esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,820",
+				"to": "00:00:59,300"
+			},
+			"offsets": {
+				"from": 55820,
+				"to": 59300
+			},
+			"text": " Y son cosas que son muy interesantes que no puedes hablar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,300",
+				"to": "00:01:00,560"
+			},
+			"offsets": {
+				"from": 59300,
+				"to": 60560
+			},
+			"text": " con todo el mundo."
+		}
+	]
+}

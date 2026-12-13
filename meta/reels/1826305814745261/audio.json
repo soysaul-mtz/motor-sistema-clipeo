@@ -1,0 +1,758 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,360"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2360
+			},
+			"text": " Y fíjate que es importante la pareja. Hoy en día mucha"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,360",
+				"to": "00:00:04,600"
+			},
+			"offsets": {
+				"from": 2360,
+				"to": 4600
+			},
+			"text": " gente dice, no, es que yo no me voy a casar, no me voy a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,600",
+				"to": "00:00:08,040"
+			},
+			"offsets": {
+				"from": 4600,
+				"to": 8040
+			},
+			"text": " comprometer, yo no necesito ningún papel para yo darle"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,040",
+				"to": "00:00:12,300"
+			},
+			"offsets": {
+				"from": 8040,
+				"to": 12300
+			},
+			"text": " seguridad a mi novia, yo no necesito ningún papelito para"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,300",
+				"to": "00:00:13,920"
+			},
+			"offsets": {
+				"from": 12300,
+				"to": 13920
+			},
+			"text": " casarme contigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,500",
+				"to": "00:00:17,200"
+			},
+			"offsets": {
+				"from": 14500,
+				"to": 17200
+			},
+			"text": " Órale, me late, te voy a vender mi coche y no te doy la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,200",
+				"to": "00:00:21,910"
+			},
+			"offsets": {
+				"from": 17200,
+				"to": 21910
+			},
+			"text": " factura. A ver, o sea, tú no me vas a aceptar un coche si"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,910",
+				"to": "00:00:24,180"
+			},
+			"offsets": {
+				"from": 21910,
+				"to": 24180
+			},
+			"text": " yo no te doy la factura."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,180",
+				"to": "00:00:26,490"
+			},
+			"offsets": {
+				"from": 24180,
+				"to": 26490
+			},
+			"text": " No, no, yo sé, es que yo no me comprometo, yo no doy un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,490",
+				"to": "00:00:29,170"
+			},
+			"offsets": {
+				"from": 26490,
+				"to": 29170
+			},
+			"text": " papelito, ¿para qué? Ah, bueno, te vendo mi coche y compro"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,170",
+				"to": "00:00:31,020"
+			},
+			"offsets": {
+				"from": 29170,
+				"to": 31020
+			},
+			"text": " la nueva, pero no te doy la factura."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,680",
+				"to": "00:00:33,790"
+			},
+			"offsets": {
+				"from": 31680,
+				"to": 33790
+			},
+			"text": " Ah, estamos a mano, ¿no? La gente ya no se compromete. Por"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,790",
+				"to": "00:00:36,360"
+			},
+			"offsets": {
+				"from": 33790,
+				"to": 36360
+			},
+			"text": " eso la gente no baja de peso, por eso la gente no prospera,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,360",
+				"to": "00:00:39,500"
+			},
+			"offsets": {
+				"from": 36360,
+				"to": 39500
+			},
+			"text": " por eso la gente no conecta con Dios, porque no se compromete."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,860",
+				"to": "00:00:42,710"
+			},
+			"offsets": {
+				"from": 39860,
+				"to": 42710
+			},
+			"text": " La gente está acostumbrada a estirar. Ah, es que ya me van"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,710",
+				"to": "00:00:46,500"
+			},
+			"offsets": {
+				"from": 42710,
+				"to": 46500
+			},
+			"text": " a dar mi ayudita mensual. Es que, es que..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,500",
+				"to": "00:00:48,900"
+			},
+			"offsets": {
+				"from": 46500,
+				"to": 48900
+			},
+			"text": " La otra vez me decían, Rafa, es que si Dios quiere, voy a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,900",
+				"to": "00:00:51,970"
+			},
+			"offsets": {
+				"from": 48900,
+				"to": 51970
+			},
+			"text": " bajar de peso. Ay, cabrón. ¿Cómo que si Dios quiere vas a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,970",
+				"to": "00:00:52,640"
+			},
+			"offsets": {
+				"from": 51970,
+				"to": 52640
+			},
+			"text": " bajar de peso?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,640",
+				"to": "00:00:54,870"
+			},
+			"offsets": {
+				"from": 52640,
+				"to": 54870
+			},
+			"text": " Pues claro que él quiere, pero tú no quieres, porque no has"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,870",
+				"to": "00:00:57,020"
+			},
+			"offsets": {
+				"from": 54870,
+				"to": 57020
+			},
+			"text": " querido. No, es que si Dios quiere, voy a hacer eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,520",
+				"to": "00:01:00,900"
+			},
+			"offsets": {
+				"from": 57520,
+				"to": 60900
+			},
+			"text": " Y la gente es floja, no quiere hacer nada. Entonces, piensan"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,900",
+				"to": "00:01:03,800"
+			},
+			"offsets": {
+				"from": 60900,
+				"to": 63800
+			},
+			"text": " que el éxito es en base a las demás personas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,300",
+				"to": "00:01:06,680"
+			},
+			"offsets": {
+				"from": 64300,
+				"to": 66680
+			},
+			"text": " Y entonces, por esa misma estafeta, te das cuenta que no"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,680",
+				"to": "00:01:09,510"
+			},
+			"offsets": {
+				"from": 66680,
+				"to": 69510
+			},
+			"text": " logras nada porque piensas que por arte de magia van a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,510",
+				"to": "00:01:11,520"
+			},
+			"offsets": {
+				"from": 69510,
+				"to": 71520
+			},
+			"text": " llegar todas las cosas y te van a tocar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,860",
+				"to": "00:01:14,820"
+			},
+			"offsets": {
+				"from": 71860,
+				"to": 74820
+			},
+			"text": " Es que ya me metí al portal 11-11 y ya viene la riqueza y"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,820",
+				"to": "00:01:17,420"
+			},
+			"offsets": {
+				"from": 74820,
+				"to": 77420
+			},
+			"text": " la abundancia. Y ves los que crean contenido."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,840",
+				"to": "00:01:20,510"
+			},
+			"offsets": {
+				"from": 77840,
+				"to": 80510
+			},
+			"text": " Y dices, pero se ve que su casa es pobre. No, no, es que 11-11"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,510",
+				"to": "00:01:21,880"
+			},
+			"offsets": {
+				"from": 80510,
+				"to": 81880
+			},
+			"text": " íbamos a ser millonarios."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,640",
+				"to": "00:01:26,260"
+			},
+			"offsets": {
+				"from": 82640,
+				"to": 86260
+			},
+			"text": " Slim o Elon Musk se metió al 11-11. Ay, llegamos al 11-11."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,260",
+				"to": "00:01:28,320"
+			},
+			"offsets": {
+				"from": 86260,
+				"to": 88320
+			},
+			"text": " Salió Tesla y los cuentes y todo el rollo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,240",
+				"to": "00:01:32,680"
+			},
+			"offsets": {
+				"from": 89240,
+				"to": 92680
+			},
+			"text": " Esos portales no sirven. El que sirve es el trabajo, las"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,680",
+				"to": "00:01:34,020"
+			},
+			"offsets": {
+				"from": 92680,
+				"to": 94020
+			},
+			"text": " metas, todo eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,120",
+				"to": "00:01:36,850"
+			},
+			"offsets": {
+				"from": 94120,
+				"to": 96850
+			},
+			"text": " Entonces, la gente vive engañada y por eso la gente, lo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,850",
+				"to": "00:01:40,000"
+			},
+			"offsets": {
+				"from": 96850,
+				"to": 100000
+			},
+			"text": " hablamos al principio, no logra ser abundante, no logra ser"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,000",
+				"to": "00:01:40,600"
+			},
+			"offsets": {
+				"from": 100000,
+				"to": 100600
+			},
+			"text": " feliz."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,340",
+				"to": "00:01:44,400"
+			},
+			"offsets": {
+				"from": 101340,
+				"to": 104400
+			},
+			"text": " Piensan que, o sea, piensan que los demás les van a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,400",
+				"to": "00:01:48,340"
+			},
+			"offsets": {
+				"from": 104400,
+				"to": 108340
+			},
+			"text": " resolver sus problemas y no van a tomar acciones."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,680",
+				"to": "00:01:51,570"
+			},
+			"offsets": {
+				"from": 108680,
+				"to": 111570
+			},
+			"text": " Entonces, por eso la gente está acostumbrada y por eso el 1%"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,570",
+				"to": "00:01:53,040"
+			},
+			"offsets": {
+				"from": 111570,
+				"to": 113040
+			},
+			"text": " de la población es rica."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,320",
+				"to": "00:01:57,460"
+			},
+			"offsets": {
+				"from": 113320,
+				"to": 117460
+			},
+			"text": " Porque esas personas sí piensan y sobre todo crean y trabajan"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,460",
+				"to": "00:02:01,660"
+			},
+			"offsets": {
+				"from": 117460,
+				"to": 121660
+			},
+			"text": " por cambiar al mundo y pues ahí están las bendiciones para,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,060",
+				"to": "00:02:05,170"
+			},
+			"offsets": {
+				"from": 122060,
+				"to": 125170
+			},
+			"text": " si no existían los empresarios, pues no existían las aerolíneas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,170",
+				"to": "00:02:08,640"
+			},
+			"offsets": {
+				"from": 125170,
+				"to": 128640
+			},
+			"text": " los Ubers, pero la gente pues siempre ha visto eso mal, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,700",
+				"to": "00:02:12,100"
+			},
+			"offsets": {
+				"from": 129700,
+				"to": 132100
+			},
+			"text": " Pero yo creo que siempre cuando ves un rico debes de bendecirlo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,100",
+				"to": "00:02:14,020"
+			},
+			"offsets": {
+				"from": 132100,
+				"to": 134020
+			},
+			"text": " y dices, algo está haciendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,260",
+				"to": "00:02:16,560"
+			},
+			"offsets": {
+				"from": 134260,
+				"to": 136560
+			},
+			"text": " Porque en una experiencia una señora decía, es que usted,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,560",
+				"to": "00:02:18,180"
+			},
+			"offsets": {
+				"from": 136560,
+				"to": 138180
+			},
+			"text": " es que mi marido no es espiritual."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,420",
+				"to": "00:02:20,860"
+			},
+			"offsets": {
+				"from": 138420,
+				"to": 140860
+			},
+			"text": " ¿Cómo que no es espiritual? No va a la iglesia. No, no, no"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,860",
+				"to": "00:02:21,700"
+			},
+			"offsets": {
+				"from": 140860,
+				"to": 141700
+			},
+			"text": " se presenta."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,700",
+				"to": "00:02:24,760"
+			},
+			"offsets": {
+				"from": 141700,
+				"to": 144760
+			},
+			"text": " Ah, caray, ¿a qué se dedica su marido? No, pues es empresario."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,760",
+				"to": "00:02:26,540"
+			},
+			"offsets": {
+				"from": 144760,
+				"to": 146540
+			},
+			"text": " ¿Y cuántos empleados tiene 10 mil?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,960",
+				"to": "00:02:30,050"
+			},
+			"offsets": {
+				"from": 146960,
+				"to": 150050
+			},
+			"text": " Le decía al sacerdote, oiga, pues su esposo es más espiritual"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,050",
+				"to": "00:02:30,860"
+			},
+			"offsets": {
+				"from": 150050,
+				"to": 150860
+			},
+			"text": " que usted."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,060",
+				"to": "00:02:32,720"
+			},
+			"offsets": {
+				"from": 151060,
+				"to": 152720
+			},
+			"text": " Ahí anda viendo por toda esta gente."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,160",
+				"to": "00:02:36,160"
+			},
+			"offsets": {
+				"from": 153160,
+				"to": 156160
+			},
+			"text": " Entonces, sí hace falta ese equilibrio y tener todo claro"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,160",
+				"to": "00:02:37,580"
+			},
+			"offsets": {
+				"from": 156160,
+				"to": 157580
+			},
+			"text": " los valores en su lugar."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,100",
+				"to": "00:02:41,050"
+			},
+			"offsets": {
+				"from": 158100,
+				"to": 161050
+			},
+			"text": " Y yo creo que la vida puede funcionar muy bien, solamente"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,050",
+				"to": "00:02:42,140"
+			},
+			"offsets": {
+				"from": 161050,
+				"to": 162140
+			},
+			"text": " si decidimos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,240",
+				"to": "00:02:44,360"
+			},
+			"offsets": {
+				"from": 162240,
+				"to": 164360
+			},
+			"text": " Y obviamente de la mano de Dios, porque yo creo que a veces"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,360",
+				"to": "00:02:45,880"
+			},
+			"offsets": {
+				"from": 164360,
+				"to": 165880
+			},
+			"text": " nuestros sueños son tan grandes."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,500",
+				"to": "00:02:49,320"
+			},
+			"offsets": {
+				"from": 166500,
+				"to": 169320
+			},
+			"text": " Mete a Dios en tu vida. Si tu sueño es grande, mete a Dios"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,320",
+				"to": "00:02:50,160"
+			},
+			"offsets": {
+				"from": 169320,
+				"to": 170160
+			},
+			"text": " en tu vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,160",
+				"to": "00:02:50,480"
+			},
+			"offsets": {
+				"from": 170160,
+				"to": 170480
+			},
+			"text": " Amén."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:51,700",
+				"to": "00:02:54,240"
+			},
+			"offsets": {
+				"from": 171700,
+				"to": 174240
+			},
+			"text": " ¡Suscríbete al canal!"
+		}
+	]
+}

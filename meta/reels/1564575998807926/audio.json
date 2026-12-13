@@ -1,0 +1,736 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,100"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2100
+			},
+			"text": " Si no le inviertes en tu negocio, ¿cómo quieres hacer"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,100",
+				"to": "00:00:02,500"
+			},
+			"offsets": {
+				"from": 2100,
+				"to": 2500
+			},
+			"text": " dinero?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,760",
+				"to": "00:00:07,140"
+			},
+			"offsets": {
+				"from": 2760,
+				"to": 7140
+			},
+			"text": " ¿Qué beneficios has visto de hacer de esos sales?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,380",
+				"to": "00:00:10,680"
+			},
+			"offsets": {
+				"from": 7380,
+				"to": 10680
+			},
+			"text": " Si te pongo en contexto, cuando hicimos el primer podcast,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,080",
+				"to": "00:00:19,080"
+			},
+			"offsets": {
+				"from": 12080,
+				"to": 19080
+			},
+			"text": " nosotros tenemos casi 2,800 personas buscando en redes"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,080",
+				"to": "00:00:20,800"
+			},
+			"offsets": {
+				"from": 19080,
+				"to": 20800
+			},
+			"text": " sociales."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,380",
+				"to": "00:00:24,770"
+			},
+			"offsets": {
+				"from": 21380,
+				"to": 24770
+			},
+			"text": " Si yo lo hubiera hecho uno a uno, o sea, yo venía haciendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,770",
+				"to": "00:00:26,920"
+			},
+			"offsets": {
+				"from": 24770,
+				"to": 26920
+			},
+			"text": " eventos desde el 2020"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,920",
+				"to": "00:00:30,980"
+			},
+			"offsets": {
+				"from": 26920,
+				"to": 30980
+			},
+			"text": " y venían 2, 3 personas, 5 personas, a veces solamente venía"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,980",
+				"to": "00:00:31,880"
+			},
+			"offsets": {
+				"from": 30980,
+				"to": 31880
+			},
+			"text": " yo y mi esposa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,340",
+				"to": "00:00:33,380"
+			},
+			"offsets": {
+				"from": 32340,
+				"to": 33380
+			},
+			"text": " a veces ni yo quería ir."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,200",
+				"to": "00:00:39,650"
+			},
+			"offsets": {
+				"from": 34200,
+				"to": 39650
+			},
+			"text": " Y cuando hacemos el podcast, nos viene una abarancha de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,650",
+				"to": "00:00:40,240"
+			},
+			"offsets": {
+				"from": 39650,
+				"to": 40240
+			},
+			"text": " gente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,660",
+				"to": "00:00:43,060"
+			},
+			"offsets": {
+				"from": 40660,
+				"to": 43060
+			},
+			"text": " 2,800 personas buscando a Flip Latín."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,920",
+				"to": "00:00:46,500"
+			},
+			"offsets": {
+				"from": 43920,
+				"to": 46500
+			},
+			"text": " Esto no hubiera pasado sin las redes sociales, no hubiera"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,500",
+				"to": "00:00:48,760"
+			},
+			"offsets": {
+				"from": 46500,
+				"to": 48760
+			},
+			"text": " pasado hace 10 años, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,760",
+				"to": "00:00:53,740"
+			},
+			"offsets": {
+				"from": 48760,
+				"to": 53740
+			},
+			"text": " O sea, para hacer todo este contenido y lo que hicimos con"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,740",
+				"to": "00:00:55,060"
+			},
+			"offsets": {
+				"from": 53740,
+				"to": 55060
+			},
+			"text": " el podcast,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,320",
+				"to": "00:00:58,410"
+			},
+			"offsets": {
+				"from": 55320,
+				"to": 58410
+			},
+			"text": " o sea, no se hubiera visto así si no hubiera habido redes"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,410",
+				"to": "00:00:59,200"
+			},
+			"offsets": {
+				"from": 58410,
+				"to": 59200
+			},
+			"text": " sociales."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,580",
+				"to": "00:01:01,660"
+			},
+			"offsets": {
+				"from": 59580,
+				"to": 61660
+			},
+			"text": " ¿Por qué tomaste la decisión?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,780",
+				"to": "00:01:02,700"
+			},
+			"offsets": {
+				"from": 61780,
+				"to": 62700
+			},
+			"text": " Y es donde yo voy."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,840",
+				"to": "00:01:08,100"
+			},
+			"offsets": {
+				"from": 63840,
+				"to": 68100
+			},
+			"text": " Venías durante 18 años haciéndolo a pico y palo, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,440",
+				"to": "00:01:08,640"
+			},
+			"offsets": {
+				"from": 68440,
+				"to": 68640
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,720",
+				"to": "00:01:09,740"
+			},
+			"offsets": {
+				"from": 68720,
+				"to": 69740
+			},
+			"text": " Y yo quiero perder de ti."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,580",
+				"to": "00:01:13,160"
+			},
+			"offsets": {
+				"from": 70580,
+				"to": 73160
+			},
+			"text": " Y tomas una decisión, esto nunca te lo preguntaron,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,200",
+				"to": "00:01:15,560"
+			},
+			"offsets": {
+				"from": 74200,
+				"to": 75560
+			},
+			"text": " por el cámara, ¿por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,120",
+				"to": "00:01:18,900"
+			},
+			"offsets": {
+				"from": 76120,
+				"to": 78900
+			},
+			"text": " Olídate de mí, no se trata de mí, esto es, ¿por qué tomas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,900",
+				"to": "00:01:20,680"
+			},
+			"offsets": {
+				"from": 78900,
+				"to": 80680
+			},
+			"text": " la decisión de decir,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,200",
+				"to": "00:01:24,420"
+			},
+			"offsets": {
+				"from": 81200,
+				"to": 84420
+			},
+			"text": " soy empresario, estoy haciendo esto, va pico y palo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,820",
+				"to": "00:01:27,760"
+			},
+			"offsets": {
+				"from": 84820,
+				"to": 87760
+			},
+			"text": " pero sí quiero aprender de redes, ¿qué fue lo que te motivó"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,760",
+				"to": "00:01:29,520"
+			},
+			"offsets": {
+				"from": 87760,
+				"to": 89520
+			},
+			"text": " o lo que te detonó dentro?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,600",
+				"to": "00:01:30,320"
+			},
+			"offsets": {
+				"from": 89600,
+				"to": 90320
+			},
+			"text": " Es decir, yo lo hago."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,600",
+				"to": "00:01:32,020"
+			},
+			"offsets": {
+				"from": 90600,
+				"to": 92020
+			},
+			"text": " Porque hay gente que tú lo sabes que lo hace, que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,020",
+				"to": "00:01:34,940"
+			},
+			"offsets": {
+				"from": 92020,
+				"to": 94940
+			},
+			"text": " simplemente prefiere quejarse que a perder el dinero o no."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,060",
+				"to": "00:01:37,090"
+			},
+			"offsets": {
+				"from": 95060,
+				"to": 97090
+			},
+			"text": " Si no le inviertes en tu negocio, ¿cómo quieres hacer"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,090",
+				"to": "00:01:37,580"
+			},
+			"offsets": {
+				"from": 97090,
+				"to": 97580
+			},
+			"text": " dinero?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,020",
+				"to": "00:01:40,380"
+			},
+			"offsets": {
+				"from": 98020,
+				"to": 100380
+			},
+			"text": " Y lo brotitaban, o sea, yo conozco gente que dice,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,440",
+				"to": "00:01:41,920"
+			},
+			"offsets": {
+				"from": 100440,
+				"to": 101920
+			},
+			"text": " ah, es que quiero ganar el medio billón."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,360",
+				"to": "00:01:43,840"
+			},
+			"offsets": {
+				"from": 102360,
+				"to": 103840
+			},
+			"text": " ¿Y cuánto le inviertes a tu negocio?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,000",
+				"to": "00:01:46,200"
+			},
+			"offsets": {
+				"from": 104000,
+				"to": 106200
+			},
+			"text": " ¿Cuánto le estás invirtiendo a las redes sociales?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,800",
+				"to": "00:01:47,540"
+			},
+			"offsets": {
+				"from": 106800,
+				"to": 107540
+			},
+			"text": " No, pues nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,900",
+				"to": "00:01:48,860"
+			},
+			"offsets": {
+				"from": 107900,
+				"to": 108860
+			},
+			"text": " ¿Cómo vas a hacer dinero?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,660",
+				"to": "00:01:51,930"
+			},
+			"offsets": {
+				"from": 109660,
+				"to": 111930
+			},
+			"text": " Tú mismo lo dices, para hacer dinero, para hacer dinero hay"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,930",
+				"to": "00:01:52,780"
+			},
+			"offsets": {
+				"from": 111930,
+				"to": 112780
+			},
+			"text": " que ponerle dinero."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,000",
+				"to": "00:01:58,840"
+			},
+			"offsets": {
+				"from": 113000,
+				"to": 118840
+			},
+			"text": " Y eso fue lo que hicimos, invertimos en hacer las redes, en"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,840",
+				"to": "00:02:00,600"
+			},
+			"offsets": {
+				"from": 118840,
+				"to": 120600
+			},
+			"text": " podcast, tener un equipo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,300",
+				"to": "00:02:04,760"
+			},
+			"offsets": {
+				"from": 121300,
+				"to": 124760
+			},
+			"text": " Porque yo antes de podcast yo no tenía un CRM, o sea, no"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,760",
+				"to": "00:02:06,540"
+			},
+			"offsets": {
+				"from": 124760,
+				"to": 126540
+			},
+			"text": " tenía un sistema donde venía gente."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,700",
+				"to": "00:02:07,400"
+			},
+			"offsets": {
+				"from": 126700,
+				"to": 127400
+			},
+			"text": " Pero hasta aquí gente."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,220",
+				"to": "00:02:13,670"
+			},
+			"offsets": {
+				"from": 128220,
+				"to": 133670
+			},
+			"text": " Pero cuando ponemos un sistema de CRM y nos llegan 2,500"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,670",
+				"to": "00:02:14,160"
+			},
+			"offsets": {
+				"from": 133670,
+				"to": 134160
+			},
+			"text": " personas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,740",
+				"to": "00:02:18,830"
+			},
+			"offsets": {
+				"from": 134740,
+				"to": 138830
+			},
+			"text": " pues empezamos a crecer una base de datos que esa gente le"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,830",
+				"to": "00:02:21,400"
+			},
+			"offsets": {
+				"from": 138830,
+				"to": 141400
+			},
+			"text": " puede empezar a mandar mensajes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,400",
+				"to": "00:02:24,420"
+			},
+			"offsets": {
+				"from": 141400,
+				"to": 144420
+			},
+			"text": " textos, whatsapp, que yo no sabía."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,000",
+				"to": "00:02:29,780"
+			},
+			"offsets": {
+				"from": 145000,
+				"to": 149780
+			},
+			"text": " Pero me he abierto, o sea, he abierto la mentalidad a decir,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,780",
+				"to": "00:02:30,320"
+			},
+			"offsets": {
+				"from": 149780,
+				"to": 150320
+			},
+			"text": " ¿sabes qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,920",
+				"to": "00:02:31,560"
+			},
+			"offsets": {
+				"from": 150920,
+				"to": 151560
+			},
+			"text": " ¿Por qué no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,200",
+				"to": "00:02:32,700"
+			},
+			"offsets": {
+				"from": 152200,
+				"to": 152700
+			},
+			"text": " Vamos a hacerlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,140",
+				"to": "00:02:37,880"
+			},
+			"offsets": {
+				"from": 153140,
+				"to": 157880
+			},
+			"text": " Y creo que una de las cosas que yo decía, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,940",
+				"to": "00:02:39,120"
+			},
+			"offsets": {
+				"from": 157940,
+				"to": 159120
+			},
+			"text": " O sea, que estoy muy grande, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,180",
+				"to": "00:02:41,260"
+			},
+			"offsets": {
+				"from": 159180,
+				"to": 161260
+			},
+			"text": " O sea, ya, eso es como un canal para mí, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,340",
+				"to": "00:02:42,400"
+			},
+			"offsets": {
+				"from": 161340,
+				"to": 162400
+			},
+			"text": " A sus chavos, maybe."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,980",
+				"to": "00:02:45,540"
+			},
+			"offsets": {
+				"from": 162980,
+				"to": 165540
+			},
+			"text": " Pero cuando tienes un negocio, ¿qué más puedes hacer?"
+		}
+	]
+}

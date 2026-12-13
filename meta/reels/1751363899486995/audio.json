@@ -1,0 +1,1132 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,490"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3490
+			},
+			"text": " Toda mujer debería darse el privilegio y la bendición de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,490",
+				"to": "00:00:04,720"
+			},
+			"offsets": {
+				"from": 3490,
+				"to": 4720
+			},
+			"text": " poder estar con un hombre"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,720",
+				"to": "00:00:06,800"
+			},
+			"offsets": {
+				"from": 4720,
+				"to": 6800
+			},
+			"text": " por quien es y no por lo que tiene."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,280",
+				"to": "00:00:07,860"
+			},
+			"offsets": {
+				"from": 7280,
+				"to": 7860
+			},
+			"text": " Toma, Valma."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,640",
+				"to": "00:00:09,320"
+			},
+			"offsets": {
+				"from": 8640,
+				"to": 9320
+			},
+			"text": " No, total."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,220",
+				"to": "00:00:13,630"
+			},
+			"offsets": {
+				"from": 10220,
+				"to": 13630
+			},
+			"text": " Yo amo a mi esposo por quien él es, lo que él representa en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,630",
+				"to": "00:00:14,820"
+			},
+			"offsets": {
+				"from": 13630,
+				"to": 14820
+			},
+			"text": " mi vida como hombre,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,820",
+				"to": "00:00:17,150"
+			},
+			"offsets": {
+				"from": 14820,
+				"to": 17150
+			},
+			"text": " no por lo que él tenga, porque a la final las cosas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,150",
+				"to": "00:00:18,560"
+			},
+			"offsets": {
+				"from": 17150,
+				"to": 18560
+			},
+			"text": " materiales van y vienen."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,520",
+				"to": "00:00:22,350"
+			},
+			"offsets": {
+				"from": 19520,
+				"to": 22350
+			},
+			"text": " Y a la final también pienso que el factor de que yo tenga"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,350",
+				"to": "00:00:23,860"
+			},
+			"offsets": {
+				"from": 22350,
+				"to": 23860
+			},
+			"text": " mi propio negocio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,020",
+				"to": "00:00:27,750"
+			},
+			"offsets": {
+				"from": 24020,
+				"to": 27750
+			},
+			"text": " mis propios objetivos, mi propia etapa de crecimiento"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,750",
+				"to": "00:00:28,680"
+			},
+			"offsets": {
+				"from": 27750,
+				"to": 28680
+			},
+			"text": " financiera,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,800",
+				"to": "00:00:32,230"
+			},
+			"offsets": {
+				"from": 28800,
+				"to": 32230
+			},
+			"text": " me ayuda a no solo soportar nuestro hogar en cualquier"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,230",
+				"to": "00:00:33,780"
+			},
+			"offsets": {
+				"from": 32230,
+				"to": 33780
+			},
+			"text": " situación importante,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,900",
+				"to": "00:00:36,090"
+			},
+			"offsets": {
+				"from": 33900,
+				"to": 36090
+			},
+			"text": " sino también a tomar decisiones en base a lo que yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,090",
+				"to": "00:00:37,200"
+			},
+			"offsets": {
+				"from": 36090,
+				"to": 37200
+			},
+			"text": " realmente quiero."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,720",
+				"to": "00:00:41,350"
+			},
+			"offsets": {
+				"from": 37720,
+				"to": 41350
+			},
+			"text": " Yo estuve en una relación cuando tenía 18 años de edad, mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,350",
+				"to": "00:00:42,080"
+			},
+			"offsets": {
+				"from": 41350,
+				"to": 42080
+			},
+			"text": " primera pareja."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,120",
+				"to": "00:00:46,060"
+			},
+			"offsets": {
+				"from": 43120,
+				"to": 46060
+			},
+			"text": " Me fui a vivir con él y había vida doméstica."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,160",
+				"to": "00:00:50,280"
+			},
+			"offsets": {
+				"from": 47160,
+				"to": 50280
+			},
+			"text": " Y la única razón por la cual yo no salía de ese apartamento,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,400",
+				"to": "00:00:52,420"
+			},
+			"offsets": {
+				"from": 50400,
+				"to": 52420
+			},
+			"text": " porque yo vivía como las princesitas de Disney, en el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,420",
+				"to": "00:00:54,460"
+			},
+			"offsets": {
+				"from": 52420,
+				"to": 54460
+			},
+			"text": " último edificio, en el último piso,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,040",
+				"to": "00:00:58,190"
+			},
+			"offsets": {
+				"from": 55040,
+				"to": 58190
+			},
+			"text": " no podía salir, no podía hacer nada, me pegaban, me tocaba"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,190",
+				"to": "00:00:58,720"
+			},
+			"offsets": {
+				"from": 58190,
+				"to": 58720
+			},
+			"text": " cocinar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,800",
+				"to": "00:01:01,640"
+			},
+			"offsets": {
+				"from": 58800,
+				"to": 61640
+			},
+			"text": " y era una frustración porque ni siquiera tenía contacto con"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,640",
+				"to": "00:01:02,420"
+			},
+			"offsets": {
+				"from": 61640,
+				"to": 62420
+			},
+			"text": " mi familia."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,220",
+				"to": "00:01:06,480"
+			},
+			"offsets": {
+				"from": 63220,
+				"to": 66480
+			},
+			"text": " Por WhatsApp, porque él decía que ellos me iban a manipular"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,480",
+				"to": "00:01:08,040"
+			},
+			"offsets": {
+				"from": 66480,
+				"to": 68040
+			},
+			"text": " en mis decisiones."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,640",
+				"to": "00:01:10,660"
+			},
+			"offsets": {
+				"from": 68640,
+				"to": 70660
+			},
+			"text": " Cuando realmente, pues obvio, me van a decir, ¿estás con un"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,660",
+				"to": "00:01:11,100"
+			},
+			"offsets": {
+				"from": 70660,
+				"to": 71100
+			},
+			"text": " loco?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,320",
+				"to": "00:01:14,000"
+			},
+			"offsets": {
+				"from": 71320,
+				"to": 74000
+			},
+			"text": " Claro, pero uno dentro del amor, justificando que él"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,000",
+				"to": "00:01:15,040"
+			},
+			"offsets": {
+				"from": 74000,
+				"to": 75040
+			},
+			"text": " necesitaba más amor,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,140",
+				"to": "00:01:16,700"
+			},
+			"offsets": {
+				"from": 75140,
+				"to": 76700
+			},
+			"text": " pues yo que iba a creer en eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,700",
+				"to": "00:01:18,320"
+			},
+			"offsets": {
+				"from": 77700,
+				"to": 78320
+			},
+			"text": " ¿Por qué te pegaba?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,100",
+				"to": "00:01:20,360"
+			},
+			"offsets": {
+				"from": 79100,
+				"to": 80360
+			},
+			"text": " Él se hacía películas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,740",
+				"to": "00:01:24,160"
+			},
+			"offsets": {
+				"from": 80740,
+				"to": 84160
+			},
+			"text": " Él se hacía películas solo de cosas del pasado."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,280",
+				"to": "00:01:28,530"
+			},
+			"offsets": {
+				"from": 84280,
+				"to": 88530
+			},
+			"text": " Por ejemplo, recuerdo muy bien la última vez que me pegó,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,530",
+				"to": "00:01:30,220"
+			},
+			"offsets": {
+				"from": 88530,
+				"to": 90220
+			},
+			"text": " que fue horrible."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,800",
+				"to": "00:01:33,900"
+			},
+			"offsets": {
+				"from": 90800,
+				"to": 93900
+			},
+			"text": " Fue el día que, al día siguiente, yo me desperté pensando."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,760",
+				"to": "00:01:36,120"
+			},
+			"offsets": {
+				"from": 94760,
+				"to": 96120
+			},
+			"text": " Yo siempre me levantaba orando diciendo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,120",
+				"to": "00:01:40,180"
+			},
+			"offsets": {
+				"from": 96120,
+				"to": 100180
+			},
+			"text": " ¿Cómo puedo hacerlo feliz, Señor?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,300",
+				"to": "00:01:43,640"
+			},
+			"offsets": {
+				"from": 100300,
+				"to": 103640
+			},
+			"text": " Muéstrame cómo puedo demostrarle a Él que realmente lo amo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,640",
+				"to": "00:01:45,080"
+			},
+			"offsets": {
+				"from": 103640,
+				"to": 105080
+			},
+			"text": " y que yo siempre estaré para Él."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,200",
+				"to": "00:01:47,080"
+			},
+			"offsets": {
+				"from": 105200,
+				"to": 107080
+			},
+			"text": " Esa será parte de mis oraciones todos los días."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,200",
+				"to": "00:01:48,880"
+			},
+			"offsets": {
+				"from": 107200,
+				"to": 108880
+			},
+			"text": " Y recuerdo que al día siguiente que Él me pegó de esa"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,880",
+				"to": "00:01:49,320"
+			},
+			"offsets": {
+				"from": 108880,
+				"to": 109320
+			},
+			"text": " manera,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,940",
+				"to": "00:01:51,740"
+			},
+			"offsets": {
+				"from": 109940,
+				"to": 111740
+			},
+			"text": " me empecé a levantar a orar y a decirle,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,800",
+				"to": "00:01:55,000"
+			},
+			"offsets": {
+				"from": 111800,
+				"to": 115000
+			},
+			"text": " Dios, ayúdame y muéstrame cómo puedo escaparme de acá."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,000",
+				"to": "00:01:59,930"
+			},
+			"offsets": {
+				"from": 115000,
+				"to": 119930
+			},
+			"text": " Él me pegó porque empezó a imaginarse cosas como que antes"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,930",
+				"to": "00:02:01,520"
+			},
+			"offsets": {
+				"from": 119930,
+				"to": 121520
+			},
+			"text": " de que yo estuviera con Él,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,540",
+				"to": "00:02:02,720"
+			},
+			"offsets": {
+				"from": 121540,
+				"to": 122720
+			},
+			"text": " yo había estado con otra persona."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,160",
+				"to": "00:02:03,520"
+			},
+			"offsets": {
+				"from": 123160,
+				"to": 123520
+			},
+			"text": " Imagínate."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,860",
+				"to": "00:02:07,420"
+			},
+			"offsets": {
+				"from": 124860,
+				"to": 127420
+			},
+			"text": " Y que si eso era así, yo no era la mujer para Él,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,680",
+				"to": "00:02:09,700"
+			},
+			"offsets": {
+				"from": 127680,
+				"to": 129700
+			},
+			"text": " o Él el hombre para mí, y se puso loco."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,800",
+				"to": "00:02:11,680"
+			},
+			"offsets": {
+				"from": 129800,
+				"to": 131680
+			},
+			"text": " Yo le dije que no, que eso no era cierto."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,680",
+				"to": "00:02:16,720"
+			},
+			"offsets": {
+				"from": 131680,
+				"to": 136720
+			},
+			"text": " Y Él se empezó a montar en unas películas gigantes y se estresó."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,980",
+				"to": "00:02:19,180"
+			},
+			"offsets": {
+				"from": 137980,
+				"to": 139180
+			},
+			"text": " Empezó a ponerse rojo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,860",
+				"to": "00:02:24,940"
+			},
+			"offsets": {
+				"from": 139860,
+				"to": 144940
+			},
+			"text": " Me dijo que se iba a quitar la vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,000",
+				"to": "00:02:29,200"
+			},
+			"offsets": {
+				"from": 146000,
+				"to": 149200
+			},
+			"text": " Que Él se iba a quitar la vida y que era mi culpa por cómo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,200",
+				"to": "00:02:31,220"
+			},
+			"offsets": {
+				"from": 149200,
+				"to": 151220
+			},
+			"text": " yo lo estresaba a Él."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,080",
+				"to": "00:02:34,880"
+			},
+			"offsets": {
+				"from": 152080,
+				"to": 154880
+			},
+			"text": " Entonces, llegué a ese punto en el que yo cogí mi celular y"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,880",
+				"to": "00:02:35,600"
+			},
+			"offsets": {
+				"from": 154880,
+				"to": 155600
+			},
+			"text": " le dije,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,240",
+				"to": "00:02:40,380"
+			},
+			"offsets": {
+				"from": 156240,
+				"to": 160380
+			},
+			"text": " pues, si va a hacer algo, hágalo y yo mejor me voy."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,380",
+				"to": "00:02:42,520"
+			},
+			"offsets": {
+				"from": 160380,
+				"to": 162520
+			},
+			"text": " Y esto ya no es mi responsabilidad porque,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,180",
+				"to": "00:02:45,090"
+			},
+			"offsets": {
+				"from": 163180,
+				"to": 165090
+			},
+			"text": " imagínate cargar con el peso de que alguien de pronto se"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,090",
+				"to": "00:02:45,760"
+			},
+			"offsets": {
+				"from": 165090,
+				"to": 165760
+			},
+			"text": " quite la vida"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,760",
+				"to": "00:02:47,440"
+			},
+			"offsets": {
+				"from": 165760,
+				"to": 167440
+			},
+			"text": " y que te amenacen de esa manera,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,640",
+				"to": "00:02:50,780"
+			},
+			"offsets": {
+				"from": 167640,
+				"to": 170780
+			},
+			"text": " y tú cargar con la conciencia tuya sucedió por mi culpa."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,420",
+				"to": "00:02:54,720"
+			},
+			"offsets": {
+				"from": 172420,
+				"to": 174720
+			},
+			"text": " Y salí corriendo, iba bajando las escaleras,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,820",
+				"to": "00:02:57,900"
+			},
+			"offsets": {
+				"from": 174820,
+				"to": 177900
+			},
+			"text": " y cuando iba a salir por la puerta hacia el garaje,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,720",
+				"to": "00:03:02,120"
+			},
+			"offsets": {
+				"from": 178720,
+				"to": 182120
+			},
+			"text": " sentí como me agarró el cabello y me jalaba contra el carro"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,120",
+				"to": "00:03:05,820"
+			},
+			"offsets": {
+				"from": 182120,
+				"to": 185820
+			},
+			"text": " y me empezaba a ofetear y me pegaba puños y me empezó a"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:05,820",
+				"to": "00:03:06,200"
+			},
+			"offsets": {
+				"from": 185820,
+				"to": 186200
+			},
+			"text": " ahorcar"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,200",
+				"to": "00:03:09,200"
+			},
+			"offsets": {
+				"from": 186200,
+				"to": 189200
+			},
+			"text": " y me decía que no lo dejara, que yo estaba loca,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:09,340",
+				"to": "00:03:11,260"
+			},
+			"offsets": {
+				"from": 189340,
+				"to": 191260
+			},
+			"text": " que por qué lo iba a dejar, que yo no entendía,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:11,320",
+				"to": "00:03:12,740"
+			},
+			"offsets": {
+				"from": 191320,
+				"to": 192740
+			},
+			"text": " y me seguía ahorcando y me seguía ahorcando."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,840",
+				"to": "00:03:15,880"
+			},
+			"offsets": {
+				"from": 192840,
+				"to": 195880
+			},
+			"text": " Y luego el cabello me llevó a la altura de la rodilla,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,880",
+				"to": "00:03:21,480"
+			},
+			"offsets": {
+				"from": 196880,
+				"to": 201480
+			},
+			"text": " a la cocina y ella me tiró a la cocina y me empezaba a gritar"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:21,480",
+				"to": "00:03:22,180"
+			},
+			"offsets": {
+				"from": 201480,
+				"to": 202180
+			},
+			"text": " y luego como que..."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:22,180",
+				"to": "00:03:33,400"
+			},
+			"offsets": {
+				"from": 202180,
+				"to": 213400
+			},
+			"text": " como que yo lo vi, como que yo lo miré y recordé,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:33,560",
+				"to": "00:03:35,760"
+			},
+			"offsets": {
+				"from": 213560,
+				"to": 215760
+			},
+			"text": " porque yo fui criada solo con mi mamá."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:36,060",
+				"to": "00:03:39,360"
+			},
+			"offsets": {
+				"from": 216060,
+				"to": 219360
+			},
+			"text": " Y mi mamá también fue muy..."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:39,360",
+				"to": "00:03:42,040"
+			},
+			"offsets": {
+				"from": 219360,
+				"to": 222040
+			},
+			"text": " Ella entró en la única opción que encontraba para poder"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:42,040",
+				"to": "00:03:42,560"
+			},
+			"offsets": {
+				"from": 222040,
+				"to": 222560
+			},
+			"text": " criar a dos hijos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,060",
+				"to": "00:03:46,440"
+			},
+			"offsets": {
+				"from": 223060,
+				"to": 226440
+			},
+			"text": " era la vida para poder mantenerlos juiciosos, firmes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:46,480",
+				"to": "00:03:47,520"
+			},
+			"offsets": {
+				"from": 226480,
+				"to": 227520
+			},
+			"text": " haciendo lo que tenía que hacer."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:48,060",
+				"to": "00:03:49,540"
+			},
+			"offsets": {
+				"from": 228060,
+				"to": 229540
+			},
+			"text": " Y ella era muy violenta con nosotros."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:50,940",
+				"to": "00:03:52,680"
+			},
+			"offsets": {
+				"from": 230940,
+				"to": 232680
+			},
+			"text": " Y me acuerdo que yo lo miré a él a la cara y dije,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:52,820",
+				"to": "00:03:56,280"
+			},
+			"offsets": {
+				"from": 232820,
+				"to": 236280
+			},
+			"text": " wow, fue un despertador nuevo para mí porque lo miré y dije,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:56,720",
+				"to": "00:03:57,860"
+			},
+			"offsets": {
+				"from": 236720,
+				"to": 237860
+			},
+			"text": " y vi a mi mamá ahí también."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:58,760",
+				"to": "00:04:03,800"
+			},
+			"offsets": {
+				"from": 238760,
+				"to": 243800
+			},
+			"text": " Entonces, fue muy desgarrado, ahorita ya lo recuerdo."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:03,880",
+				"to": "00:04:08,130"
+			},
+			"offsets": {
+				"from": 243880,
+				"to": 248130
+			},
+			"text": " Ya no lloro contándolo, lo siento porque siento cómo se me"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:08,130",
+				"to": "00:04:08,840"
+			},
+			"offsets": {
+				"from": 248130,
+				"to": 248840
+			},
+			"text": " acelera el corazón,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:09,540",
+				"to": "00:04:12,250"
+			},
+			"offsets": {
+				"from": 249540,
+				"to": 252250
+			},
+			"text": " porque recuerdo todo lo que yo sentía y recuerdo haber"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:12,250",
+				"to": "00:04:13,580"
+			},
+			"offsets": {
+				"from": 252250,
+				"to": 253580
+			},
+			"text": " visto la cara de ellos dos ahí."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:14,360",
+				"to": "00:04:16,570"
+			},
+			"offsets": {
+				"from": 254360,
+				"to": 256570
+			},
+			"text": " Y salí corriendo y me escondí en el cuarto y al día"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:16,570",
+				"to": "00:04:18,320"
+			},
+			"offsets": {
+				"from": 256570,
+				"to": 258320
+			},
+			"text": " siguiente empecé a orar"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:18,320",
+				"to": "00:04:19,700"
+			},
+			"offsets": {
+				"from": 258320,
+				"to": 259700
+			},
+			"text": " y a decirle a Dios, Dios, sácame de acá."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:20,940",
+				"to": "00:04:23,440"
+			},
+			"offsets": {
+				"from": 260940,
+				"to": 263440
+			},
+			"text": " ¡Suscríbete al canal!"
+		}
+	]
+}

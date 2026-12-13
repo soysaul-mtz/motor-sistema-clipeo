@@ -1,0 +1,340 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,970"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1970
+			},
+			"text": " Terminé con la chavita con la que estaba en ese momento,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,970",
+				"to": "00:00:02,440"
+			},
+			"offsets": {
+				"from": 1970,
+				"to": 2440
+			},
+			"text": " con mi novia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,720",
+				"to": "00:00:05,580"
+			},
+			"offsets": {
+				"from": 2720,
+				"to": 5580
+			},
+			"text": " Y ese fue uno de los momentos más importantes de mi vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,840",
+				"to": "00:00:09,070"
+			},
+			"offsets": {
+				"from": 5840,
+				"to": 9070
+			},
+			"text": " En vez de sentarme en mi cama a llorar, decidí transferir"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,070",
+				"to": "00:00:11,580"
+			},
+			"offsets": {
+				"from": 9070,
+				"to": 11580
+			},
+			"text": " toda esa energía negativa, de tristeza,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,660",
+				"to": "00:00:14,640"
+			},
+			"offsets": {
+				"from": 11660,
+				"to": 14640
+			},
+			"text": " que tenía en ese momento, a decir, ¿sabes qué? Ahora mismo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,640",
+				"to": "00:00:15,320"
+			},
+			"offsets": {
+				"from": 14640,
+				"to": 15320
+			},
+			"text": " estoy abajo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,860",
+				"to": "00:00:18,500"
+			},
+			"offsets": {
+				"from": 15860,
+				"to": 18500
+			},
+			"text": " Pero cuando estás abajo, lo único que puedes hacer es subir."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,820",
+				"to": "00:00:21,180"
+			},
+			"offsets": {
+				"from": 18820,
+				"to": 21180
+			},
+			"text": " Lo que hice durante los siguientes tres meses, me encerré"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,180",
+				"to": "00:00:22,300"
+			},
+			"offsets": {
+				"from": 21180,
+				"to": 22300
+			},
+			"text": " en la oficina de mi mamá"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,300",
+				"to": "00:00:25,000"
+			},
+			"offsets": {
+				"from": 22300,
+				"to": 25000
+			},
+			"text": " todos los días a aprender inteligencia artificial, que era"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,000",
+				"to": "00:00:26,040"
+			},
+			"offsets": {
+				"from": 25000,
+				"to": 26040
+			},
+			"text": " el tema del momento."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,220",
+				"to": "00:00:27,740"
+			},
+			"offsets": {
+				"from": 26220,
+				"to": 27740
+			},
+			"text": " Me encerraba todos los días a aprender inteligencia"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,740",
+				"to": "00:00:28,320"
+			},
+			"offsets": {
+				"from": 27740,
+				"to": 28320
+			},
+			"text": " artificial."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,320",
+				"to": "00:00:31,660"
+			},
+			"offsets": {
+				"from": 28320,
+				"to": 31660
+			},
+			"text": " Me doliaba lo de mi novia, sí, pero me daba más pena aún"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,660",
+				"to": "00:00:33,520"
+			},
+			"offsets": {
+				"from": 31660,
+				"to": 33520
+			},
+			"text": " ponerme a llorar en mi cama todos los días."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,800",
+				"to": "00:00:36,110"
+			},
+			"offsets": {
+				"from": 33800,
+				"to": 36110
+			},
+			"text": " Toda esa energía negativa decía, ¿sabes qué? Voy a demostrarle"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,110",
+				"to": "00:00:37,140"
+			},
+			"offsets": {
+				"from": 36110,
+				"to": 37140
+			},
+			"text": " que soy un chingado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,340",
+				"to": "00:00:38,940"
+			},
+			"offsets": {
+				"from": 37340,
+				"to": 38940
+			},
+			"text": " A veces tienes que hacer eso en la vida, Jorge."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,420",
+				"to": "00:00:42,700"
+			},
+			"offsets": {
+				"from": 39420,
+				"to": 42700
+			},
+			"text": " A veces en la vida, si alguien se rió de ti, si alguien te"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,700",
+				"to": "00:00:45,040"
+			},
+			"offsets": {
+				"from": 42700,
+				"to": 45040
+			},
+			"text": " hizo mal, si alguien te humilló,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,320",
+				"to": "00:00:48,040"
+			},
+			"offsets": {
+				"from": 45320,
+				"to": 48040
+			},
+			"text": " tienes que agarrar ese combustible por un momento y decir,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,040",
+				"to": "00:00:48,800"
+			},
+			"offsets": {
+				"from": 48040,
+				"to": 48800
+			},
+			"text": " ¿sabes qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,860",
+				"to": "00:00:50,980"
+			},
+			"offsets": {
+				"from": 48860,
+				"to": 50980
+			},
+			"text": " Voy a trabajar para demostrarte que estás mal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,300",
+				"to": "00:00:53,700"
+			},
+			"offsets": {
+				"from": 51300,
+				"to": 53700
+			},
+			"text": " A largo plazo no recomiendo hacer eso, pero a corto plazo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,700",
+				"to": "00:00:55,320"
+			},
+			"offsets": {
+				"from": 53700,
+				"to": 55320
+			},
+			"text": " tienes que agarrar esa rabia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,320",
+				"to": "00:00:58,670"
+			},
+			"offsets": {
+				"from": 55320,
+				"to": 58670
+			},
+			"text": " esas ganas para decir, ¿sabes qué? Te voy a demostrar que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,670",
+				"to": "00:01:00,680"
+			},
+			"offsets": {
+				"from": 58670,
+				"to": 60680
+			},
+			"text": " estás completamente incorrecto."
+		}
+	]
+}

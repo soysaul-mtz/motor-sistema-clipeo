@@ -1,0 +1,153 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,260",
+				"to": "00:00:04,400"
+			},
+			"offsets": {
+				"from": 260,
+				"to": 4400
+			},
+			"text": " ¿Cuánto ejercicio haces? Porque si haces nada de ejercicio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,400",
+				"to": "00:00:06,820"
+			},
+			"offsets": {
+				"from": 4400,
+				"to": 6820
+			},
+			"text": " tus males internos van a ser gravísimos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,900",
+				"to": "00:00:10,570"
+			},
+			"offsets": {
+				"from": 6900,
+				"to": 10570
+			},
+			"text": " pero si eres uno de estos de exceso de ejercicio, cuidado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,570",
+				"to": "00:00:11,100"
+			},
+			"offsets": {
+				"from": 10570,
+				"to": 11100
+			},
+			"text": " ¿eh?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,100",
+				"to": "00:00:15,470"
+			},
+			"offsets": {
+				"from": 11100,
+				"to": 15470
+			},
+			"text": " Porque hay mucha gente que se va al extremo de convertirse"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,470",
+				"to": "00:00:19,020"
+			},
+			"offsets": {
+				"from": 15470,
+				"to": 19020
+			},
+			"text": " en una persona que el ejercicio es toda su vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,180",
+				"to": "00:00:22,260"
+			},
+			"offsets": {
+				"from": 19180,
+				"to": 22260
+			},
+			"text": " No se van a poder mover sus ligamentos, musculatura, todo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,260",
+				"to": "00:00:23,680"
+			},
+			"offsets": {
+				"from": 22260,
+				"to": 23680
+			},
+			"text": " eso va a estar dañado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,720",
+				"to": "00:00:26,670"
+			},
+			"offsets": {
+				"from": 23720,
+				"to": 26670
+			},
+			"text": " Todo, ¿no? Los tenistas, los golfistas, que si el manguito"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,670",
+				"to": "00:00:28,360"
+			},
+			"offsets": {
+				"from": 26670,
+				"to": 28360
+			},
+			"text": " rotador, que si el codo de tenista,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,360",
+				"to": "00:00:32,660"
+			},
+			"offsets": {
+				"from": 28360,
+				"to": 32660
+			},
+			"text": " que todos esos males van a estar todo el tiempo presentes."
+		}
+	]
+}

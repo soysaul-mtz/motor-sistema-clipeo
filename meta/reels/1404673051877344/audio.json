@@ -1,0 +1,527 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,280"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3280
+			},
+			"text": " ¿Alguien que perdió un hijo tiene la posibilidad de llorarlo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,280",
+				"to": "00:00:04,520"
+			},
+			"offsets": {
+				"from": 3280,
+				"to": 4520
+			},
+			"text": " por el resto de su vida"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,520",
+				"to": "00:00:07,800"
+			},
+			"offsets": {
+				"from": 4520,
+				"to": 7800
+			},
+			"text": " o tiene la posibilidad de verlo como una bendición y ayudar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,800",
+				"to": "00:00:09,480"
+			},
+			"offsets": {
+				"from": 7800,
+				"to": 9480
+			},
+			"text": " a otros padres que pierden hijos?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,440",
+				"to": "00:00:13,180"
+			},
+			"offsets": {
+				"from": 10440,
+				"to": 13180
+			},
+			"text": " O sea, el perder un hijo, ¿lo puedes ver como bendición?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,480",
+				"to": "00:00:16,800"
+			},
+			"offsets": {
+				"from": 13480,
+				"to": 16800
+			},
+			"text": " No, pero siempre hay un regalo para la familia que se queda."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,920",
+				"to": "00:00:19,180"
+			},
+			"offsets": {
+				"from": 17920,
+				"to": 19180
+			},
+			"text": " Hay algo para aprender ahí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,280",
+				"to": "00:00:22,860"
+			},
+			"offsets": {
+				"from": 20280,
+				"to": 22860
+			},
+			"text": " Y ahí también son acuerdos que hicimos antes de venir."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,660",
+				"to": "00:00:27,260"
+			},
+			"offsets": {
+				"from": 23660,
+				"to": 27260
+			},
+			"text": " Hay un acuerdo, nosotros sabemos todo, pero no conscientemente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,460",
+				"to": "00:00:30,720"
+			},
+			"offsets": {
+				"from": 29460,
+				"to": 30720
+			},
+			"text": " Ahí está fuerte, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,920",
+				"to": "00:00:32,880"
+			},
+			"offsets": {
+				"from": 30920,
+				"to": 32880
+			},
+			"text": " Sí, son temas complicados."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,120",
+				"to": "00:00:36,610"
+			},
+			"offsets": {
+				"from": 33120,
+				"to": 36610
+			},
+			"text": " Bueno, te voy a decir, te pongo el ejemplo de esta persona"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,610",
+				"to": "00:00:40,080"
+			},
+			"offsets": {
+				"from": 36610,
+				"to": 40080
+			},
+			"text": " que eligió ayudar a otros padres, que yo la conocí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,460",
+				"to": "00:00:43,080"
+			},
+			"offsets": {
+				"from": 40460,
+				"to": 43080
+			},
+			"text": " El hijo lo dan por muerto, pero regresa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,600",
+				"to": "00:00:46,300"
+			},
+			"offsets": {
+				"from": 43600,
+				"to": 46300
+			},
+			"text": " Y ella igual seguía llorando porque el golpe fue muy fuerte."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,140",
+				"to": "00:00:51,100"
+			},
+			"offsets": {
+				"from": 47140,
+				"to": 51100
+			},
+			"text": " Y el hijo le dice, no sé por qué lloras, porque yo me fui a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,100",
+				"to": "00:00:53,140"
+			},
+			"offsets": {
+				"from": 51100,
+				"to": 53140
+			},
+			"text": " un lugar excepcional."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,500",
+				"to": "00:00:54,660"
+			},
+			"offsets": {
+				"from": 53500,
+				"to": 54660
+			},
+			"text": " No hay nada para llorar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,660",
+				"to": "00:00:58,660"
+			},
+			"offsets": {
+				"from": 54660,
+				"to": 58660
+			},
+			"text": " Al final el hijo termina falleciendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,920",
+				"to": "00:01:03,100"
+			},
+			"offsets": {
+				"from": 58920,
+				"to": 63100
+			},
+			"text": " Y ella se convierte en una persona que ayuda, que escribe"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,100",
+				"to": "00:01:06,120"
+			},
+			"offsets": {
+				"from": 63100,
+				"to": 66120
+			},
+			"text": " libros y ella se comunica con su hijo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,040",
+				"to": "00:01:11,000"
+			},
+			"offsets": {
+				"from": 67040,
+				"to": 71000
+			},
+			"text": " Entonces, yo aprendí mucho, por ejemplo, con la mamá y mamá"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,000",
+				"to": "00:01:15,760"
+			},
+			"offsets": {
+				"from": 71000,
+				"to": 75760
+			},
+			"text": " varias veces se trató, bueno, no trató, se comunicó conmigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,820",
+				"to": "00:01:17,160"
+			},
+			"offsets": {
+				"from": 76820,
+				"to": 77160
+			},
+			"text": " ¿Entiendes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,220",
+				"to": "00:01:19,480"
+			},
+			"offsets": {
+				"from": 77220,
+				"to": 79480
+			},
+			"text": " Entonces, darnos cuenta que no somos esto, que es temporario."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,480",
+				"to": "00:01:20,420"
+			},
+			"offsets": {
+				"from": 79480,
+				"to": 80420
+			},
+			"text": " ¿Muertas se comunicó contigo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,600",
+				"to": "00:01:20,840"
+			},
+			"offsets": {
+				"from": 80600,
+				"to": 80840
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,180",
+				"to": "00:01:21,440"
+			},
+			"offsets": {
+				"from": 81180,
+				"to": 81440
+			},
+			"text": " ¿Cómo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,260",
+				"to": "00:01:24,940"
+			},
+			"offsets": {
+				"from": 82260,
+				"to": 84940
+			},
+			"text": " A través de alguien que dijo, tu mamá tiene algo que hablar"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,940",
+				"to": "00:01:27,420"
+			},
+			"offsets": {
+				"from": 84940,
+				"to": 87420
+			},
+			"text": " contigo, que tiene algo que decirte."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,160",
+				"to": "00:01:31,680"
+			},
+			"offsets": {
+				"from": 88160,
+				"to": 91680
+			},
+			"text": " A veces estudiantes míos que tienen esas habilidades de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,680",
+				"to": "00:01:35,330"
+			},
+			"offsets": {
+				"from": 91680,
+				"to": 95330
+			},
+			"text": " escuchar o eso, y me dicen, tu mamá me mandó, y me doy"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,330",
+				"to": "00:01:36,240"
+			},
+			"offsets": {
+				"from": 95330,
+				"to": 96240
+			},
+			"text": " cuenta."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,560",
+				"to": "00:01:40,270"
+			},
+			"offsets": {
+				"from": 96560,
+				"to": 100270
+			},
+			"text": " Mi mamá me llegó a pedir perdón, o sea, ya no estando aquí,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,270",
+				"to": "00:01:44,220"
+			},
+			"offsets": {
+				"from": 100270,
+				"to": 104220
+			},
+			"text": " a través de esta persona me dijo, me dijo, ¿te acuerdas lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,220",
+				"to": "00:01:45,960"
+			},
+			"offsets": {
+				"from": 104220,
+				"to": 105960
+			},
+			"text": " que pasó cuando tenía 18 años?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,960",
+				"to": "00:01:49,550"
+			},
+			"offsets": {
+				"from": 105960,
+				"to": 109550
+			},
+			"text": " Y te digo, yo no lo tenía presente, como algo, ay, me quedó"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,550",
+				"to": "00:01:52,750"
+			},
+			"offsets": {
+				"from": 109550,
+				"to": 112750
+			},
+			"text": " el trauma, pero es como que en ese momento me pasaron la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,750",
+				"to": "00:01:53,660"
+			},
+			"offsets": {
+				"from": 112750,
+				"to": 113660
+			},
+			"text": " película."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,180",
+				"to": "00:01:56,540"
+			},
+			"offsets": {
+				"from": 114180,
+				"to": 116540
+			},
+			"text": " Y inmediatamente le dije, sí, como que sí sabía de lo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,540",
+				"to": "00:01:57,580"
+			},
+			"offsets": {
+				"from": 116540,
+				"to": 117580
+			},
+			"text": " estaba hablando."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,020",
+				"to": "00:02:01,290"
+			},
+			"offsets": {
+				"from": 118020,
+				"to": 121290
+			},
+			"text": " Y la persona a través, por la que se comunicó, me dijo, si"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,290",
+				"to": "00:02:04,750"
+			},
+			"offsets": {
+				"from": 121290,
+				"to": 124750
+			},
+			"text": " tú perdonas a tu mamá, es como que tu mamá puede ir a otro"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,750",
+				"to": "00:02:06,800"
+			},
+			"offsets": {
+				"from": 124750,
+				"to": 126800
+			},
+			"text": " nivel, sube a otro nivel."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,000",
+				"to": "00:02:11,360"
+			},
+			"offsets": {
+				"from": 131000,
+				"to": 131360
+			},
+			"text": " ¿Cómo?"
+		}
+	]
+}

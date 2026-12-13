@@ -1,0 +1,230 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,760"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3760
+			},
+			"text": " Cuando tú le pides algo a Dios y no te lo da exacto, o toma"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,760",
+				"to": "00:00:05,700"
+			},
+			"offsets": {
+				"from": 3760,
+				"to": 5700
+			},
+			"text": " tiempo o no es para ti."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,060",
+				"to": "00:00:08,860"
+			},
+			"offsets": {
+				"from": 7060,
+				"to": 8860
+			},
+			"text": " Pero cuando tú le pides algo a Dios,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,540",
+				"to": "00:00:18,180"
+			},
+			"offsets": {
+				"from": 10540,
+				"to": 18180
+			},
+			"text": " en una magnitud así, y Él sí lo quiere para Él y para ti,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,960",
+				"to": "00:00:21,120"
+			},
+			"offsets": {
+				"from": 18960,
+				"to": 21120
+			},
+			"text": " porque Él sabe que vas a recaudar corazones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,180",
+				"to": "00:00:27,440"
+			},
+			"offsets": {
+				"from": 22180,
+				"to": 27440
+			},
+			"text": " te lo da, pero sin la mariposa y sin el aire, directo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,480",
+				"to": "00:00:32,800"
+			},
+			"offsets": {
+				"from": 28480,
+				"to": 32800
+			},
+			"text": " Por eso es que a veces tú dices, ¡guau!"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,300",
+				"to": "00:00:35,100"
+			},
+			"offsets": {
+				"from": 33300,
+				"to": 35100
+			},
+			"text": " O sea, ¿cómo pasó esto? La fe."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,980",
+				"to": "00:00:39,740"
+			},
+			"offsets": {
+				"from": 36980,
+				"to": 39740
+			},
+			"text": " ¿Cómo recuperé? Esto era imposible recuperar estas cuentas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,960",
+				"to": "00:00:41,300"
+			},
+			"offsets": {
+				"from": 39960,
+				"to": 41300
+			},
+			"text": " No, porque tuviste fe."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,540",
+				"to": "00:00:45,950"
+			},
+			"offsets": {
+				"from": 43540,
+				"to": 45950
+			},
+			"text": " Y Dios lo quiere para ti, porque sabe que vas a recaudar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,950",
+				"to": "00:00:47,880"
+			},
+			"offsets": {
+				"from": 45950,
+				"to": 47880
+			},
+			"text": " muchos corazones."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,160",
+				"to": "00:00:52,360"
+			},
+			"offsets": {
+				"from": 50160,
+				"to": 52360
+			},
+			"text": " Entonces no es lo que tú quieras y como tú quieras."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,820",
+				"to": "00:00:56,990"
+			},
+			"offsets": {
+				"from": 53820,
+				"to": 56990
+			},
+			"text": " Es lo que tu corazón sienta que es para ti, pero aprobado"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,990",
+				"to": "00:00:57,640"
+			},
+			"offsets": {
+				"from": 56990,
+				"to": 57640
+			},
+			"text": " por Dios."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,960",
+				"to": "00:01:01,250"
+			},
+			"offsets": {
+				"from": 57960,
+				"to": 61250
+			},
+			"text": " Cuando tú creas que quieras algo y profundamente no se te"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,250",
+				"to": "00:01:02,820"
+			},
+			"offsets": {
+				"from": 61250,
+				"to": 62820
+			},
+			"text": " da por ningún, créeme,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,000",
+				"to": "00:01:06,680"
+			},
+			"offsets": {
+				"from": 64000,
+				"to": 66680
+			},
+			"text": " es Dios, no hay más."
+		}
+	]
+}

@@ -1,0 +1,109 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,280"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3280
+			},
+			"text": " No tomes riesgos, no te arriesgues, no te atrevas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,720",
+				"to": "00:00:06,500"
+			},
+			"offsets": {
+				"from": 3720,
+				"to": 6500
+			},
+			"text": " Pienso que es una de las peores sugerencias que uno le"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,500",
+				"to": "00:00:07,580"
+			},
+			"offsets": {
+				"from": 6500,
+				"to": 7580
+			},
+			"text": " puede decir a una persona."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,760",
+				"to": "00:00:12,500"
+			},
+			"offsets": {
+				"from": 7760,
+				"to": 12500
+			},
+			"text": " O sea, no te equivoques, no te arriesgues, ve a la segura."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,160",
+				"to": "00:00:15,260"
+			},
+			"offsets": {
+				"from": 13160,
+				"to": 15260
+			},
+			"text": " Todas las personas que yo conozco que me han dicho ve a la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,260",
+				"to": "00:00:15,640"
+			},
+			"offsets": {
+				"from": 15260,
+				"to": 15640
+			},
+			"text": " segura,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,980",
+				"to": "00:00:17,660"
+			},
+			"offsets": {
+				"from": 15980,
+				"to": 17660
+			},
+			"text": " terminan quebradas o en la ruina."
+		}
+	]
+}

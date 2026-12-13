@@ -1,0 +1,252 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,360"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3360
+			},
+			"text": " ¿Es posible entonces una persona que hoy nació en pobreza"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,360",
+				"to": "00:00:04,840"
+			},
+			"offsets": {
+				"from": 3360,
+				"to": 4840
+			},
+			"text": " morir en riqueza?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,440",
+				"to": "00:00:06,820"
+			},
+			"offsets": {
+				"from": 5440,
+				"to": 6820
+			},
+			"text": " ¿Cualquier persona lo puede lograr?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,280",
+				"to": "00:00:09,800"
+			},
+			"offsets": {
+				"from": 7280,
+				"to": 9800
+			},
+			"text": " Bueno, vamos a hablar de riqueza."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,960",
+				"to": "00:00:12,620"
+			},
+			"offsets": {
+				"from": 9960,
+				"to": 12620
+			},
+			"text": " Cuando yo hablo de riqueza, Jorge, y esto me parece a mí"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,620",
+				"to": "00:00:13,560"
+			},
+			"offsets": {
+				"from": 12620,
+				"to": 13560
+			},
+			"text": " muy importante,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,440",
+				"to": "00:00:18,420"
+			},
+			"offsets": {
+				"from": 14440,
+				"to": 18420
+			},
+			"text": " es autonomía económica, libertad económica, lo suficiente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,420",
+				"to": "00:00:19,380"
+			},
+			"offsets": {
+				"from": 18420,
+				"to": 19380
+			},
+			"text": " para vivir bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,660",
+				"to": "00:00:22,460"
+			},
+			"offsets": {
+				"from": 19660,
+				"to": 22460
+			},
+			"text": " Yo creo que eso está al alcance de cualquiera."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,080",
+				"to": "00:00:25,900"
+			},
+			"offsets": {
+				"from": 23080,
+				"to": 25900
+			},
+			"text": " Y vamos a volver un poquito al término del dinero."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,220",
+				"to": "00:00:33,210"
+			},
+			"offsets": {
+				"from": 26220,
+				"to": 33210
+			},
+			"text": " Si yo estoy gastando menos de lo que gano y estoy ahorrando"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,210",
+				"to": "00:00:34,480"
+			},
+			"offsets": {
+				"from": 33210,
+				"to": 34480
+			},
+			"text": " un peso,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,660",
+				"to": "00:00:38,310"
+			},
+			"offsets": {
+				"from": 35660,
+				"to": 38310
+			},
+			"text": " mantengo la disciplina para que de mi ingreso yo esté ahorrando"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,310",
+				"to": "00:00:38,980"
+			},
+			"offsets": {
+				"from": 38310,
+				"to": 38980
+			},
+			"text": " un peso,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,960",
+				"to": "00:00:42,140"
+			},
+			"offsets": {
+				"from": 39960,
+				"to": 42140
+			},
+			"text": " mi problema se reduce en ganar más."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,000",
+				"to": "00:00:44,540"
+			},
+			"offsets": {
+				"from": 43000,
+				"to": 44540
+			},
+			"text": " Entonces hay que buscar otro ingreso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,540",
+				"to": "00:00:48,010"
+			},
+			"offsets": {
+				"from": 44540,
+				"to": 48010
+			},
+			"text": " Y si yo busco un ingreso modesto de un par de horas por las"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,010",
+				"to": "00:00:50,680"
+			},
+			"offsets": {
+				"from": 48010,
+				"to": 50680
+			},
+			"text": " tardes y ahorro un peso más,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,540",
+				"to": "00:00:55,860"
+			},
+			"offsets": {
+				"from": 51540,
+				"to": 55860
+			},
+			"text": " esto significa el 100% del ahorro que tengo de mi ingreso"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,860",
+				"to": "00:00:56,640"
+			},
+			"offsets": {
+				"from": 55860,
+				"to": 56640
+			},
+			"text": " total..."
+		}
+	]
+}

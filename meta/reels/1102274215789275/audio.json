@@ -1,0 +1,87 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,640"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4640
+			},
+			"text": " Dar es la más grande bendición que alguien puede tener."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,640",
+				"to": "00:00:08,100"
+			},
+			"offsets": {
+				"from": 4640,
+				"to": 8100
+			},
+			"text": " Pero para dar hay que tener y para tener hay que recibir."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,100",
+				"to": "00:00:12,440"
+			},
+			"offsets": {
+				"from": 8100,
+				"to": 12440
+			},
+			"text": " Y para recibir hay que hacer un montón de chamba personal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,440",
+				"to": "00:00:18,220"
+			},
+			"offsets": {
+				"from": 12440,
+				"to": 18220
+			},
+			"text": " Pero definitivamente quiero que todos los que me recuerden,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,220",
+				"to": "00:00:26,560"
+			},
+			"offsets": {
+				"from": 18220,
+				"to": 26560
+			},
+			"text": " me recuerden como alguien que siempre dio hasta que le doliera."
+		}
+	]
+}

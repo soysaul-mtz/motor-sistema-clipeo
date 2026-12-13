@@ -1,0 +1,417 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,060"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3060
+			},
+			"text": " La gente que es muy fanática en tema de religión, que dice,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,060",
+				"to": "00:00:07,200"
+			},
+			"offsets": {
+				"from": 3060,
+				"to": 7200
+			},
+			"text": " no heredarás el reino de los cielos porque te gustan las"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,200",
+				"to": "00:00:08,860"
+			},
+			"offsets": {
+				"from": 7200,
+				"to": 8860
+			},
+			"text": " mujeres, ¿qué piensas de eso?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,400",
+				"to": "00:00:13,030"
+			},
+			"offsets": {
+				"from": 9400,
+				"to": 13030
+			},
+			"text": " Que nadie me puede juzgar más que Dios. El día que yo esté"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,030",
+				"to": "00:00:17,120"
+			},
+			"offsets": {
+				"from": 13030,
+				"to": 17120
+			},
+			"text": " frente a Él, Él me dirá, sí o no, y será su decisión."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,400",
+				"to": "00:00:21,140"
+			},
+			"offsets": {
+				"from": 18400,
+				"to": 21140
+			},
+			"text": " Pero mientras tanto, yo voy a seguir recaudando corazones"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,140",
+				"to": "00:00:21,940"
+			},
+			"offsets": {
+				"from": 21140,
+				"to": 21940
+			},
+			"text": " para Él."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,480",
+				"to": "00:00:27,500"
+			},
+			"offsets": {
+				"from": 24480,
+				"to": 27500
+			},
+			"text": " Es lo que te puedo decir. Un corazón, una buena persona,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,500",
+				"to": "00:00:30,960"
+			},
+			"offsets": {
+				"from": 27500,
+				"to": 30960
+			},
+			"text": " ayudar a los demás, dar un mensaje que pueda salvar vidas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,680",
+				"to": "00:00:36,220"
+			},
+			"offsets": {
+				"from": 31680,
+				"to": 36220
+			},
+			"text": " Hay muchas cosas que la gente cree que, por hacer millones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,220",
+				"to": "00:00:37,960"
+			},
+			"offsets": {
+				"from": 36220,
+				"to": 37960
+			},
+			"text": " son especiales."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,840",
+				"to": "00:00:43,750"
+			},
+			"offsets": {
+				"from": 40840,
+				"to": 43750
+			},
+			"text": " Y no somos especiales, Jorge, esa es la verdad. Somos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,750",
+				"to": "00:00:47,720"
+			},
+			"offsets": {
+				"from": 43750,
+				"to": 47720
+			},
+			"text": " humanos. Incluso Jesús era humano."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,300",
+				"to": "00:00:51,960"
+			},
+			"offsets": {
+				"from": 49300,
+				"to": 51960
+			},
+			"text": " Y a lo mejor no era especial, pero hacía cosas especiales."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,740",
+				"to": "00:00:53,060"
+			},
+			"offsets": {
+				"from": 52740,
+				"to": 53060
+			},
+			"text": " Amén."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,060",
+				"to": "00:00:56,160"
+			},
+			"offsets": {
+				"from": 54060,
+				"to": 56160
+			},
+			"text": " Tú haces cosas especiales."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,640",
+				"to": "00:00:59,620"
+			},
+			"offsets": {
+				"from": 57640,
+				"to": 59620
+			},
+			"text": " Muchos aquí hacemos cosas especiales."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,720",
+				"to": "00:01:01,300"
+			},
+			"offsets": {
+				"from": 59720,
+				"to": 61300
+			},
+			"text": " Pero no somos especiales, somos humanos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,180",
+				"to": "00:01:03,860"
+			},
+			"offsets": {
+				"from": 62180,
+				"to": 63860
+			},
+			"text": " Y tenemos un tiempo en este mundo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,180",
+				"to": "00:01:06,100"
+			},
+			"offsets": {
+				"from": 64180,
+				"to": 66100
+			},
+			"text": " Por eso tenemos que hacer cosas especiales."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,300",
+				"to": "00:01:08,040"
+			},
+			"offsets": {
+				"from": 66300,
+				"to": 68040
+			},
+			"text": " Y no hablo de hacer millones de que..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,040",
+				"to": "00:01:08,420"
+			},
+			"offsets": {
+				"from": 68040,
+				"to": 68420
+			},
+			"text": " No, no."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,620",
+				"to": "00:01:11,760"
+			},
+			"offsets": {
+				"from": 69620,
+				"to": 71760
+			},
+			"text": " ¿Cuántos corazones vas a recaudar para Dios?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,480",
+				"to": "00:01:14,640"
+			},
+			"offsets": {
+				"from": 73480,
+				"to": 74640
+			},
+			"text": " Eso es lo que quiere Dios."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,880",
+				"to": "00:01:20,960"
+			},
+			"offsets": {
+				"from": 77880,
+				"to": 80960
+			},
+			"text": " No se trata de cuántos millones, se trata de cuántos corazones."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,520",
+				"to": "00:01:24,100"
+			},
+			"offsets": {
+				"from": 82520,
+				"to": 84100
+			},
+			"text": " ¿Cuántos corazones van a hacer el bien?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,640",
+				"to": "00:01:29,200"
+			},
+			"offsets": {
+				"from": 85640,
+				"to": 89200
+			},
+			"text": " ¿Cuántos corazones vas a ayudar a que sigan cambiando vidas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,040",
+				"to": "00:01:31,380"
+			},
+			"offsets": {
+				"from": 90040,
+				"to": 91380
+			},
+			"text": " Eso deberías usarlo en tu conferencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,180",
+				"to": "00:01:32,960"
+			},
+			"offsets": {
+				"from": 92180,
+				"to": 92960
+			},
+			"text": " Es muy poderoso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,440",
+				"to": "00:01:37,240"
+			},
+			"offsets": {
+				"from": 94440,
+				"to": 97240
+			},
+			"text": " ¿Cuántos corazones sumas para Dios?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,420",
+				"to": "00:01:37,780"
+			},
+			"offsets": {
+				"from": 97420,
+				"to": 97780
+			},
+			"text": " Hermoso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,860",
+				"to": "00:01:38,040"
+			},
+			"offsets": {
+				"from": 97860,
+				"to": 98040
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,000",
+				"to": "00:01:40,700"
+			},
+			"offsets": {
+				"from": 99000,
+				"to": 100700
+			},
+			"text": " Porque allá afuera hay una guerra espiritual, si nadie se"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,700",
+				"to": "00:01:41,580"
+			},
+			"offsets": {
+				"from": 100700,
+				"to": 101580
+			},
+			"text": " ha dado cuenta."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,460",
+				"to": "00:01:45,700"
+			},
+			"offsets": {
+				"from": 102460,
+				"to": 105700
+			},
+			"text": " El mundo está en terremoto un poco, sí."
+		}
+	]
+}

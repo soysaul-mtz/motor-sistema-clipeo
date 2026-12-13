@@ -1,0 +1,87 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,750"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3750
+			},
+			"text": " Me gustaría, tal vez, de jugar contra el Messi, que para mí"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,750",
+				"to": "00:00:08,590"
+			},
+			"offsets": {
+				"from": 3750,
+				"to": 8590
+			},
+			"text": " es un jugador extraordinario y alguien que creo que mucha"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,590",
+				"to": "00:00:09,700"
+			},
+			"offsets": {
+				"from": 8590,
+				"to": 9700
+			},
+			"text": " gente también le gusta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,700",
+				"to": "00:00:14,780"
+			},
+			"offsets": {
+				"from": 9700,
+				"to": 14780
+			},
+			"text": " No sé si vamos conseguir llegar hasta allá, pero sería un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,780",
+				"to": "00:00:18,100"
+			},
+			"offsets": {
+				"from": 14780,
+				"to": 18100
+			},
+			"text": " sueño, que ni sonhos, sonhamos."
+		}
+	]
+}

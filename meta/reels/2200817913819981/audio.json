@@ -1,0 +1,120 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,580"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2580
+			},
+			"text": " Cuando vas a hacer negocio con alguien, tienen que hacer"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,580",
+				"to": "00:00:06,460"
+			},
+			"offsets": {
+				"from": 2580,
+				"to": 6460
+			},
+			"text": " negocio con alguien que entiende de lo que estás hablando,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,700",
+				"to": "00:00:11,160"
+			},
+			"offsets": {
+				"from": 6700,
+				"to": 11160
+			},
+			"text": " pero también se caen bien o por lo menos saben dónde están,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,160",
+				"to": "00:00:11,360"
+			},
+			"offsets": {
+				"from": 11160,
+				"to": 11360
+			},
+			"text": " ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,360",
+				"to": "00:00:15,580"
+			},
+			"offsets": {
+				"from": 11360,
+				"to": 15580
+			},
+			"text": " O sea, no hacer negocio solamente porque ahí me lo encontré"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,580",
+				"to": "00:00:18,540"
+			},
+			"offsets": {
+				"from": 15580,
+				"to": 18540
+			},
+			"text": " en el network y ya voy a hacer negocio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,080",
+				"to": "00:00:22,160"
+			},
+			"offsets": {
+				"from": 19080,
+				"to": 22160
+			},
+			"text": " Platiquen, ¿no? Conózcanse, vean si son compatibles para"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,160",
+				"to": "00:00:25,460"
+			},
+			"offsets": {
+				"from": 22160,
+				"to": 25460
+			},
+			"text": " hacer un negocio y después deciden porcentaje."
+		}
+	]
+}

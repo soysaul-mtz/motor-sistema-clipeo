@@ -1,0 +1,538 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,820"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3820
+			},
+			"text": " Y inteligencia artificial viene y me parece el invento más"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,820",
+				"to": "00:00:05,320"
+			},
+			"offsets": {
+				"from": 3820,
+				"to": 5320
+			},
+			"text": " maravilloso del mundo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,760",
+				"to": "00:00:05,860"
+			},
+			"offsets": {
+				"from": 5760,
+				"to": 5860
+			},
+			"text": " ¿Por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,640",
+				"to": "00:00:11,400"
+			},
+			"offsets": {
+				"from": 6640,
+				"to": 11400
+			},
+			"text": " Porque hoy genéticamente hay personas muy inteligentes que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,400",
+				"to": "00:00:14,600"
+			},
+			"offsets": {
+				"from": 11400,
+				"to": 14600
+			},
+			"text": " han logrado riquezas incalculables"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,600",
+				"to": "00:00:18,180"
+			},
+			"offsets": {
+				"from": 14600,
+				"to": 18180
+			},
+			"text": " porque la cabeza les funciona muy bien y han creado estas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,180",
+				"to": "00:00:19,860"
+			},
+			"offsets": {
+				"from": 18180,
+				"to": 19860
+			},
+			"text": " empresas que tenemos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,600",
+				"to": "00:00:24,540"
+			},
+			"offsets": {
+				"from": 20600,
+				"to": 24540
+			},
+			"text": " Pero hay gente que la cabecita no le da, que son subordinados"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,540",
+				"to": "00:00:25,700"
+			},
+			"offsets": {
+				"from": 24540,
+				"to": 25700
+			},
+			"text": " y son los que trabajan"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,700",
+				"to": "00:00:28,000"
+			},
+			"offsets": {
+				"from": 25700,
+				"to": 28000
+			},
+			"text": " en la mayoría de trabajos del mundo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,500",
+				"to": "00:00:32,100"
+			},
+			"offsets": {
+				"from": 28500,
+				"to": 32100
+			},
+			"text": " Y en medio hay un grupito que son el grupo gerencial que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,100",
+				"to": "00:00:34,200"
+			},
+			"offsets": {
+				"from": 32100,
+				"to": 34200
+			},
+			"text": " los gerencia y los gestiona."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,960",
+				"to": "00:00:39,140"
+			},
+			"offsets": {
+				"from": 34960,
+				"to": 39140
+			},
+			"text": " Pero este grupito de en medio es el 20%, son los inteligentes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,140",
+				"to": "00:00:42,060"
+			},
+			"offsets": {
+				"from": 39140,
+				"to": 42060
+			},
+			"text": " pero se llevan el 80% de los salarios del mundo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,360",
+				"to": "00:00:46,820"
+			},
+			"offsets": {
+				"from": 43360,
+				"to": 46820
+			},
+			"text": " Fíjate que yo te cuento que tengo 30 días al mundo, que me"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,820",
+				"to": "00:00:48,900"
+			},
+			"offsets": {
+				"from": 46820,
+				"to": 48900
+			},
+			"text": " metí de lleno a la guía."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,340",
+				"to": "00:00:53,420"
+			},
+			"offsets": {
+				"from": 50340,
+				"to": 53420
+			},
+			"text": " Todo mi equipo utiliza programación, cloud."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,420",
+				"to": "00:00:56,400"
+			},
+			"offsets": {
+				"from": 53420,
+				"to": 56400
+			},
+			"text": " Y dije, ¿sabes qué? Yo le entiendo lo básico."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,740",
+				"to": "00:00:59,570"
+			},
+			"offsets": {
+				"from": 56740,
+				"to": 59570
+			},
+			"text": " Lo que para mí lo enseñamos, tengo personas, mi socio"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,570",
+				"to": "00:01:01,520"
+			},
+			"offsets": {
+				"from": 59570,
+				"to": 61520
+			},
+			"text": " Manuel de León es un genio en esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,260",
+				"to": "00:01:04,000"
+			},
+			"offsets": {
+				"from": 62260,
+				"to": 64000
+			},
+			"text": " Pero me metí, me metí de lleno."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,740",
+				"to": "00:01:08,120"
+			},
+			"offsets": {
+				"from": 65740,
+				"to": 68120
+			},
+			"text": " Mi equipo se ríe de mí porque llego todos los días asustados"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,120",
+				"to": "00:01:09,720"
+			},
+			"offsets": {
+				"from": 68120,
+				"to": 69720
+			},
+			"text": " con una cosa nueva."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,820",
+				"to": "00:01:12,490"
+			},
+			"offsets": {
+				"from": 69820,
+				"to": 72490
+			},
+			"text": " Les digo, oye, pues, hice unos videos, o sea, los videos de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,490",
+				"to": "00:01:15,920"
+			},
+			"offsets": {
+				"from": 72490,
+				"to": 75920
+			},
+			"text": " mi presentación, la presentación del hotel, de cine."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,320",
+				"to": "00:01:17,000"
+			},
+			"offsets": {
+				"from": 76320,
+				"to": 77000
+			},
+			"text": " Y lo hice yo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,660",
+				"to": "00:01:19,780"
+			},
+			"offsets": {
+				"from": 77660,
+				"to": 79780
+			},
+			"text": " Le dije, uy, ¿qué vamos a hacer con los editores?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,880",
+				"to": "00:01:24,260"
+			},
+			"offsets": {
+				"from": 79880,
+				"to": 84260
+			},
+			"text": " O sea, pero a mí la cabeza me hace..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,260",
+				"to": "00:01:25,540"
+			},
+			"offsets": {
+				"from": 84260,
+				"to": 85540
+			},
+			"text": " A ver, pero no nos preocupemos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,780",
+				"to": "00:01:29,950"
+			},
+			"offsets": {
+				"from": 85780,
+				"to": 89950
+			},
+			"text": " Hoy, ¿quién te dijo que tienes que trabajar 8 horas durante"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,950",
+				"to": "00:01:32,720"
+			},
+			"offsets": {
+				"from": 89950,
+				"to": 92720
+			},
+			"text": " 5 o 6 días y descansar 1 o 2?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,420",
+				"to": "00:01:35,650"
+			},
+			"offsets": {
+				"from": 93420,
+				"to": 95650
+			},
+			"text": " ¿No te gustaría que la mitad de tu vida sea trabajo y la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,650",
+				"to": "00:01:36,840"
+			},
+			"offsets": {
+				"from": 95650,
+				"to": 96840
+			},
+			"text": " mitad descanso?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,840",
+				"to": "00:01:36,960"
+			},
+			"offsets": {
+				"from": 96840,
+				"to": 96960
+			},
+			"text": " Claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,660",
+				"to": "00:01:39,860"
+			},
+			"offsets": {
+				"from": 97660,
+				"to": 99860
+			},
+			"text": " Claro, nomás que hoy decimos, ¿cómo va a ser posible?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,100",
+				"to": "00:01:41,540"
+			},
+			"offsets": {
+				"from": 100100,
+				"to": 101540
+			},
+			"text": " Es que el manual dice eso, ¿estás de acuerdo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,760",
+				"to": "00:01:44,940"
+			},
+			"offsets": {
+				"from": 101760,
+				"to": 104940
+			},
+			"text": " Claro, nomás que hoy, tú como consumidor, ve cualquier"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,940",
+				"to": "00:01:48,720"
+			},
+			"offsets": {
+				"from": 104940,
+				"to": 108720
+			},
+			"text": " producto, agarra un producto de consumo que vale 100 pesos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,320",
+				"to": "00:01:51,280"
+			},
+			"offsets": {
+				"from": 109320,
+				"to": 111280
+			},
+			"text": " ¿Sabes cuánto vale el producto? 20 pesos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,640",
+				"to": "00:01:51,800"
+			},
+			"offsets": {
+				"from": 111640,
+				"to": 111800
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,220",
+				"to": "00:01:55,020"
+			},
+			"offsets": {
+				"from": 112220,
+				"to": 115020
+			},
+			"text": " Todo lo demás son actividades humanas que no dan valor agregado."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,900",
+				"to": "00:01:58,570"
+			},
+			"offsets": {
+				"from": 115900,
+				"to": 118570
+			},
+			"text": " Y cuando llegan compañías como Amazon que te dicen, oye, yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,570",
+				"to": "00:02:01,560"
+			},
+			"offsets": {
+				"from": 118570,
+				"to": 121560
+			},
+			"text": " te lo doy directo y te lo entrego en tu casa, pues se llevan"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,560",
+				"to": "00:02:02,160"
+			},
+			"offsets": {
+				"from": 121560,
+				"to": 122160
+			},
+			"text": " los mercados."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,680",
+				"to": "00:02:05,350"
+			},
+			"offsets": {
+				"from": 122680,
+				"to": 125350
+			},
+			"text": " Yo creo que estamos llenos de actividades que hacemos los"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,350",
+				"to": "00:02:07,240"
+			},
+			"offsets": {
+				"from": 125350,
+				"to": 127240
+			},
+			"text": " humanos que no dan valor agregado."
+		}
+	]
+}

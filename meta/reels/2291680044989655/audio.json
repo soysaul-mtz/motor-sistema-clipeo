@@ -1,0 +1,1220 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,800"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2800
+			},
+			"text": " Yo tenía claro que no iba a monetizar de que YouTube me pagara."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,800",
+				"to": "00:00:05,960"
+			},
+			"offsets": {
+				"from": 2800,
+				"to": 5960
+			},
+			"text": " Ese es un juego donde yo voy a estar persiguiendo el algoritmo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,960",
+				"to": "00:00:07,360"
+			},
+			"offsets": {
+				"from": 5960,
+				"to": 7360
+			},
+			"text": " vistas y demás."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,820",
+				"to": "00:00:08,420"
+			},
+			"offsets": {
+				"from": 7820,
+				"to": 8420
+			},
+			"text": " Ojo, es bueno."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,680",
+				"to": "00:00:09,780"
+			},
+			"offsets": {
+				"from": 8680,
+				"to": 9780
+			},
+			"text": " Muy peligroso me dijiste."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,340",
+				"to": "00:00:16,000"
+			},
+			"offsets": {
+				"from": 10340,
+				"to": 16000
+			},
+			"text": " Es que se vuelve, la gente no lo ve, pero se vuelve esclavo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,000",
+				"to": "00:00:18,800"
+			},
+			"offsets": {
+				"from": 16000,
+				"to": 18800
+			},
+			"text": " de estar persiguiendo algo que no controla."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,640",
+				"to": "00:00:21,680"
+			},
+			"offsets": {
+				"from": 19640,
+				"to": 21680
+			},
+			"text": " Mira, yo conozco muchos canales."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,880",
+				"to": "00:00:24,950"
+			},
+			"offsets": {
+				"from": 21880,
+				"to": 24950
+			},
+			"text": " He conocido un canal que ganaba 20 mil dólares de cocina en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,950",
+				"to": "00:00:25,540"
+			},
+			"offsets": {
+				"from": 24950,
+				"to": 25540
+			},
+			"text": " la página"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,540",
+				"to": "00:00:27,960"
+			},
+			"offsets": {
+				"from": 25540,
+				"to": 27960
+			},
+			"text": " y que ahora YouTube ni les paga mil."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,120",
+				"to": "00:00:30,500"
+			},
+			"offsets": {
+				"from": 28120,
+				"to": 30500
+			},
+			"text": " ¿Por qué? Porque se saturó y los costos publicitarios van."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,500",
+				"to": "00:00:32,500"
+			},
+			"offsets": {
+				"from": 30500,
+				"to": 32500
+			},
+			"text": " Yo no lo controlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,880",
+				"to": "00:00:34,680"
+			},
+			"offsets": {
+				"from": 32880,
+				"to": 34680
+			},
+			"text": " Yo no controlo el costo. Es una subasta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,960",
+				"to": "00:00:37,200"
+			},
+			"offsets": {
+				"from": 34960,
+				"to": 37200
+			},
+			"text": " Yo no controlo que diciembre pague más que verano."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,380",
+				"to": "00:00:38,080"
+			},
+			"offsets": {
+				"from": 37380,
+				"to": 38080
+			},
+			"text": " Yo no controlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,600",
+				"to": "00:00:41,340"
+			},
+			"offsets": {
+				"from": 38600,
+				"to": 41340
+			},
+			"text": " Finalmente no controlas y la otra es una subasta"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,340",
+				"to": "00:00:44,040"
+			},
+			"offsets": {
+				"from": 41340,
+				"to": 44040
+			},
+			"text": " y depende de estar persiguiendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,620",
+				"to": "00:00:47,770"
+			},
+			"offsets": {
+				"from": 44620,
+				"to": 47770
+			},
+			"text": " ¿Por qué noviembre y diciembre nuestro canal monetiza hasta"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,770",
+				"to": "00:00:48,660"
+			},
+			"offsets": {
+				"from": 47770,
+				"to": 48660
+			},
+			"text": " tres veces más?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,980",
+				"to": "00:00:51,600"
+			},
+			"offsets": {
+				"from": 48980,
+				"to": 51600
+			},
+			"text": " Si son los mejores mesos, es una cosa..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,600",
+				"to": "00:00:52,700"
+			},
+			"offsets": {
+				"from": 51600,
+				"to": 52700
+			},
+			"text": " Claro, por dos razones."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,720",
+				"to": "00:00:54,660"
+			},
+			"offsets": {
+				"from": 52720,
+				"to": 54660
+			},
+			"text": " Queremos saber por qué, pero tú eres especialista."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,880",
+				"to": "00:00:56,160"
+			},
+			"offsets": {
+				"from": 54880,
+				"to": 56160
+			},
+			"text": " Por dos razones principales."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,260",
+				"to": "00:00:57,320"
+			},
+			"offsets": {
+				"from": 56260,
+				"to": 57320
+			},
+			"text": " A ver si sé."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,640",
+				"to": "00:00:58,160"
+			},
+			"offsets": {
+				"from": 57640,
+				"to": 58160
+			},
+			"text": " A ver, cuéntame."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,080",
+				"to": "00:01:02,620"
+			},
+			"offsets": {
+				"from": 59080,
+				"to": 62620
+			},
+			"text": " Porque las marcas cuando más meten dinero en publicidad"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,620",
+				"to": "00:01:06,220"
+			},
+			"offsets": {
+				"from": 62620,
+				"to": 66220
+			},
+			"text": " es a partir del Thanksgiving y la época navideña."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,380",
+				"to": "00:01:06,600"
+			},
+			"offsets": {
+				"from": 66380,
+				"to": 66600
+			},
+			"text": " Claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,760",
+				"to": "00:01:06,920"
+			},
+			"offsets": {
+				"from": 66760,
+				"to": 66920
+			},
+			"text": " ¿Sí?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,380",
+				"to": "00:01:08,660"
+			},
+			"offsets": {
+				"from": 67380,
+				"to": 68660
+			},
+			"text": " Claro. Entonces la puja sube."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,120",
+				"to": "00:01:09,340"
+			},
+			"offsets": {
+				"from": 69120,
+				"to": 69340
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,700",
+				"to": "00:01:11,940"
+			},
+			"offsets": {
+				"from": 69700,
+				"to": 71940
+			},
+			"text": " Y es donde la gente está dispuesta a gastar más."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,300",
+				"to": "00:01:14,140"
+			},
+			"offsets": {
+				"from": 72300,
+				"to": 74140
+			},
+			"text": " Pero hay otro fenómeno que se combina,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,520",
+				"to": "00:01:16,940"
+			},
+			"offsets": {
+				"from": 74520,
+				"to": 76940
+			},
+			"text": " que es la temporalidad del usuario."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,200",
+				"to": "00:01:21,300"
+			},
+			"offsets": {
+				"from": 77200,
+				"to": 81300
+			},
+			"text": " El watch time aumenta en los meses fríos en el hemisferio"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,300",
+				"to": "00:01:21,720"
+			},
+			"offsets": {
+				"from": 81300,
+				"to": 81720
+			},
+			"text": " norte."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,860",
+				"to": "00:01:24,600"
+			},
+			"offsets": {
+				"from": 81860,
+				"to": 84600
+			},
+			"text": " Tu audiencia está en Estados Unidos, México, quizá España y"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,600",
+				"to": "00:01:25,160"
+			},
+			"offsets": {
+				"from": 84600,
+				"to": 85160
+			},
+			"text": " demás."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,840",
+				"to": "00:01:27,520"
+			},
+			"offsets": {
+				"from": 85840,
+				"to": 87520
+			},
+			"text": " Quiere decir que estamos más encerrados."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,900",
+				"to": "00:01:28,940"
+			},
+			"offsets": {
+				"from": 87900,
+				"to": 88940
+			},
+			"text": " Nuestros hábitos cambian."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,480",
+				"to": "00:01:31,160"
+			},
+			"offsets": {
+				"from": 89480,
+				"to": 91160
+			},
+			"text": " Y nuestros hábitos de consumo son así."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,680",
+				"to": "00:01:34,140"
+			},
+			"offsets": {
+				"from": 91680,
+				"to": 94140
+			},
+			"text": " Este mismo fenómeno, si tú ves un canal de Argentina,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,260",
+				"to": "00:01:36,080"
+			},
+			"offsets": {
+				"from": 94260,
+				"to": 96080
+			},
+			"text": " no se repite porque la gente está en la playa."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,640",
+				"to": "00:01:36,880"
+			},
+			"offsets": {
+				"from": 96640,
+				"to": 96880
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,540",
+				"to": "00:01:38,780"
+			},
+			"offsets": {
+				"from": 97540,
+				"to": 98780
+			},
+			"text": " Quizá la puja sí sirve."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,380",
+				"to": "00:01:41,100"
+			},
+			"offsets": {
+				"from": 99380,
+				"to": 101100
+			},
+			"text": " Entonces se combinan dos factores."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,380",
+				"to": "00:01:46,190"
+			},
+			"offsets": {
+				"from": 102380,
+				"to": 106190
+			},
+			"text": " Yo que he visto, yo creo que ya van más de 400 canales por"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,190",
+				"to": "00:01:46,940"
+			},
+			"offsets": {
+				"from": 106190,
+				"to": 106940
+			},
+			"text": " dentro."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,480",
+				"to": "00:01:49,860"
+			},
+			"offsets": {
+				"from": 107480,
+				"to": 109860
+			},
+			"text": " Tú ves picos, pero no de..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,860",
+				"to": "00:01:52,340"
+			},
+			"offsets": {
+				"from": 109860,
+				"to": 112340
+			},
+			"text": " Ves seasonality."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,680",
+				"to": "00:01:55,880"
+			},
+			"offsets": {
+				"from": 112680,
+				"to": 115880
+			},
+			"text": " Por ejemplo, me estudié que por qué tu canal cayó en julio."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,040",
+				"to": "00:01:58,440"
+			},
+			"offsets": {
+				"from": 116040,
+				"to": 118440
+			},
+			"text": " Antes de que te hackearan, tu canal tenía menos consumo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,180",
+				"to": "00:01:59,560"
+			},
+			"offsets": {
+				"from": 119180,
+				"to": 119560
+			},
+			"text": " ¿Qué pasó?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,360",
+				"to": "00:02:02,280"
+			},
+			"offsets": {
+				"from": 120360,
+				"to": 122280
+			},
+			"text": " ¿Es seasonality o había un problema en el canal?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,640",
+				"to": "00:02:03,100"
+			},
+			"offsets": {
+				"from": 122640,
+				"to": 123100
+			},
+			"text": " ¿En julio?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,500",
+				"to": "00:02:04,260"
+			},
+			"offsets": {
+				"from": 123500,
+				"to": 124260
+			},
+			"text": " Antes de que..."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,260",
+				"to": "00:02:05,460"
+			},
+			"offsets": {
+				"from": 124260,
+				"to": 125460
+			},
+			"text": " Bueno, no, antes de que..."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,460",
+				"to": "00:02:06,780"
+			},
+			"offsets": {
+				"from": 125460,
+				"to": 126780
+			},
+			"text": " Yo sé qué pasó."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,980",
+				"to": "00:02:07,420"
+			},
+			"offsets": {
+				"from": 126980,
+				"to": 127420
+			},
+			"text": " ¿Qué te pasó?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,420",
+				"to": "00:02:08,240"
+			},
+			"offsets": {
+				"from": 127420,
+				"to": 128240
+			},
+			"text": " El mundial."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,740",
+				"to": "00:02:09,220"
+			},
+			"offsets": {
+				"from": 128740,
+				"to": 129220
+			},
+			"text": " Exacto."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,280",
+				"to": "00:02:10,860"
+			},
+			"offsets": {
+				"from": 129280,
+				"to": 130860
+			},
+			"text": " El mundial le cayó a todos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,040",
+				"to": "00:02:11,740"
+			},
+			"offsets": {
+				"from": 131040,
+				"to": 131740
+			},
+			"text": " No había..."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,740",
+				"to": "00:02:11,980"
+			},
+			"offsets": {
+				"from": 131740,
+				"to": 131980
+			},
+			"text": " Claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,640",
+				"to": "00:02:16,240"
+			},
+			"offsets": {
+				"from": 132640,
+				"to": 136240
+			},
+			"text": " Solo nos daba vistas lo que hablara del mundial."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,420",
+				"to": "00:02:16,660"
+			},
+			"offsets": {
+				"from": 136420,
+				"to": 136660
+			},
+			"text": " Claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,940",
+				"to": "00:02:19,660"
+			},
+			"offsets": {
+				"from": 136940,
+				"to": 139660
+			},
+			"text": " Tuvimos que cambiar y entrevistar gente de..."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,660",
+				"to": "00:02:20,000"
+			},
+			"offsets": {
+				"from": 139660,
+				"to": 140000
+			},
+			"text": " Yo decía..."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,000",
+				"to": "00:02:20,180"
+			},
+			"offsets": {
+				"from": 140000,
+				"to": 140180
+			},
+			"text": " Claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,660",
+				"to": "00:02:22,700"
+			},
+			"offsets": {
+				"from": 140660,
+				"to": 142700
+			},
+			"text": " Lo que pasa es que es una puja."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,860",
+				"to": "00:02:23,760"
+			},
+			"offsets": {
+				"from": 142860,
+				"to": 143760
+			},
+			"text": " No la controlas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,440",
+				"to": "00:02:24,720"
+			},
+			"offsets": {
+				"from": 144440,
+				"to": 144720
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,360",
+				"to": "00:02:28,560"
+			},
+			"offsets": {
+				"from": 145360,
+				"to": 148560
+			},
+			"text": " Y al no controlarlo, es más difícil."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,500",
+				"to": "00:02:32,080"
+			},
+			"offsets": {
+				"from": 149500,
+				"to": 152080
+			},
+			"text": " Yo vi canales que no se vieron afectados porque tenían"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,080",
+				"to": "00:02:33,100"
+			},
+			"offsets": {
+				"from": 152080,
+				"to": 153100
+			},
+			"text": " videos trabajando"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,100",
+				"to": "00:02:37,620"
+			},
+			"offsets": {
+				"from": 153100,
+				"to": 157620
+			},
+			"text": " todo el tiempo trayéndole leads orgánicamente para un"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,620",
+				"to": "00:02:38,980"
+			},
+			"offsets": {
+				"from": 157620,
+				"to": 158980
+			},
+			"text": " avatar que no veía fútbol."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,180",
+				"to": "00:02:40,440"
+			},
+			"offsets": {
+				"from": 159180,
+				"to": 160440
+			},
+			"text": " Y ganaron igual."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,440",
+				"to": "00:02:40,520"
+			},
+			"offsets": {
+				"from": 160440,
+				"to": 160520
+			},
+			"text": " Y ganaron igual."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,140",
+				"to": "00:02:42,180"
+			},
+			"offsets": {
+				"from": 161140,
+				"to": 162180
+			},
+			"text": " No lo controlas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,300",
+				"to": "00:02:42,420"
+			},
+			"offsets": {
+				"from": 162300,
+				"to": 162420
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,640",
+				"to": "00:02:45,440"
+			},
+			"offsets": {
+				"from": 162640,
+				"to": 165440
+			},
+			"text": " A mí me gustan los negocios así."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,760",
+				"to": "00:02:45,840"
+			},
+			"offsets": {
+				"from": 165760,
+				"to": 165840
+			},
+			"text": " Mira."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,180",
+				"to": "00:02:49,660"
+			},
+			"offsets": {
+				"from": 166180,
+				"to": 169660
+			},
+			"text": " Me gusta que AdSense me cambie, me pague, lo que YouTube me"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,660",
+				"to": "00:02:52,600"
+			},
+			"offsets": {
+				"from": 169660,
+				"to": 172600
+			},
+			"text": " pague, me pague los gastos"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,600",
+				"to": "00:02:53,780"
+			},
+			"offsets": {
+				"from": 172600,
+				"to": 173780
+			},
+			"text": " de producción y al equipo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,320",
+				"to": "00:02:57,410"
+			},
+			"offsets": {
+				"from": 174320,
+				"to": 177410
+			},
+			"text": " En tu caso, bueno, hay clipping y demás, pero realmente me"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,410",
+				"to": "00:02:57,960"
+			},
+			"offsets": {
+				"from": 177410,
+				"to": 177960
+			},
+			"text": " gusta."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,240",
+				"to": "00:03:02,360"
+			},
+			"offsets": {
+				"from": 178240,
+				"to": 182360
+			},
+			"text": " Yo ahorita me estaba viendo mi canal, me está pagando 2,700"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,360",
+				"to": "00:03:04,320"
+			},
+			"offsets": {
+				"from": 182360,
+				"to": 184320
+			},
+			"text": " dólares en estas semanas YouTube."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:04,840",
+				"to": "00:03:07,440"
+			},
+			"offsets": {
+				"from": 184840,
+				"to": 187440
+			},
+			"text": " Con eso es más que suficiente para pagar al editor, para"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,440",
+				"to": "00:03:09,580"
+			},
+			"offsets": {
+				"from": 187440,
+				"to": 189580
+			},
+			"text": " pagar a la persona que me ayuda y todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,120",
+				"to": "00:03:13,360"
+			},
+			"offsets": {
+				"from": 190120,
+				"to": 193360
+			},
+			"text": " Es decir, todo lo que yo venda por mi canal, mi costo de adquisición"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,360",
+				"to": "00:03:14,200"
+			},
+			"offsets": {
+				"from": 193360,
+				"to": 194200
+			},
+			"text": " va a ser cero."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:14,560",
+				"to": "00:03:16,600"
+			},
+			"offsets": {
+				"from": 194560,
+				"to": 196600
+			},
+			"text": " Yo no gasto en AdS, lo voy a hacer."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:17,020",
+				"to": "00:03:19,380"
+			},
+			"offsets": {
+				"from": 197020,
+				"to": 199380
+			},
+			"text": " Pero decidí experimentar orgánicamente primero."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:20,160",
+				"to": "00:03:22,670"
+			},
+			"offsets": {
+				"from": 200160,
+				"to": 202670
+			},
+			"text": " Entonces, mi costo de adquisición, todo lo que gane y los"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:22,670",
+				"to": "00:03:24,340"
+			},
+			"offsets": {
+				"from": 202670,
+				"to": 204340
+			},
+			"text": " salarios de unas personas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:24,500",
+				"to": "00:03:25,940"
+			},
+			"offsets": {
+				"from": 204500,
+				"to": 205940
+			},
+			"text": " todo lo que venga después es pura ganancia."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:26,300",
+				"to": "00:03:31,270"
+			},
+			"offsets": {
+				"from": 206300,
+				"to": 211270
+			},
+			"text": " Y digo, mi mes pasado, con unos videos de YouTube, monetizamos"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:31,270",
+				"to": "00:03:33,440"
+			},
+			"offsets": {
+				"from": 211270,
+				"to": 213440
+			},
+			"text": " decenas de miles de dólares."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:34,340",
+				"to": "00:03:36,080"
+			},
+			"offsets": {
+				"from": 214340,
+				"to": 216080
+			},
+			"text": " Y yo no gasté en publicidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:36,380",
+				"to": "00:03:40,180"
+			},
+			"offsets": {
+				"from": 216380,
+				"to": 220180
+			},
+			"text": " Es decir, mi profitability, se me fue la palabra en español,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:40,180",
+				"to": "00:03:43,120"
+			},
+			"offsets": {
+				"from": 220180,
+				"to": 223120
+			},
+			"text": " perdón, pero lo que yo gano es limpio."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:44,900",
+				"to": "00:03:46,600"
+			},
+			"offsets": {
+				"from": 224900,
+				"to": 226600
+			},
+			"text": " Es mucho más sano un negocio así."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:47,300",
+				"to": "00:03:48,200"
+			},
+			"offsets": {
+				"from": 227300,
+				"to": 228200
+			},
+			"text": " ¿Qué me gusta la gente?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:51,360",
+				"to": "00:03:51,860"
+			},
+			"offsets": {
+				"from": 231360,
+				"to": 231860
+			},
+			"text": " ¿Qué me gusta la gente?"
+		}
+	]
+}

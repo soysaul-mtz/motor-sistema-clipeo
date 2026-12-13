@@ -1,0 +1,637 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,440"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2440
+			},
+			"text": " Muchas redes empiezan así, pero como tienen contenido"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,440",
+				"to": "00:00:06,040"
+			},
+			"offsets": {
+				"from": 2440,
+				"to": 6040
+			},
+			"text": " temporal, mueren muy rápido y tienes que estar todo el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,040",
+				"to": "00:00:08,830"
+			},
+			"offsets": {
+				"from": 6040,
+				"to": 8830
+			},
+			"text": " tiempo haciendo contenido porque el contenido, su contenido"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,830",
+				"to": "00:00:11,460"
+			},
+			"offsets": {
+				"from": 8830,
+				"to": 11460
+			},
+			"text": " naturalmente dura 24 horas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,240",
+				"to": "00:00:14,440"
+			},
+			"offsets": {
+				"from": 12240,
+				"to": 14440
+			},
+			"text": " YouTube se va a tardar y yo lo veo como una curvita que va"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,440",
+				"to": "00:00:14,920"
+			},
+			"offsets": {
+				"from": 14440,
+				"to": 14920
+			},
+			"text": " así."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,500",
+				"to": "00:00:17,880"
+			},
+			"offsets": {
+				"from": 15500,
+				"to": 17880
+			},
+			"text": " Tarda, te va dando datos, pero me indexando cada video, que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,880",
+				"to": "00:00:19,460"
+			},
+			"offsets": {
+				"from": 17880,
+				"to": 19460
+			},
+			"text": " son propiedades digitales."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,840",
+				"to": "00:00:22,080"
+			},
+			"offsets": {
+				"from": 19840,
+				"to": 22080
+			},
+			"text": " Ese concepto es muy importante para tu audiencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,100",
+				"to": "00:00:25,540"
+			},
+			"offsets": {
+				"from": 23100,
+				"to": 25540
+			},
+			"text": " No es un contenido temporal, es una propiedad digital que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,540",
+				"to": "00:00:28,620"
+			},
+			"offsets": {
+				"from": 25540,
+				"to": 28620
+			},
+			"text": " dura en el tiempo, que tú entiendes a negocios."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,620",
+				"to": "00:00:31,180"
+			},
+			"offsets": {
+				"from": 28620,
+				"to": 31180
+			},
+			"text": " Nótele, nótele, nótele esa pepita porque vale mucho."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,480",
+				"to": "00:00:35,660"
+			},
+			"offsets": {
+				"from": 31480,
+				"to": 35660
+			},
+			"text": " Es una propiedad digital que trabaja en el tiempo por ti."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,840",
+				"to": "00:00:38,660"
+			},
+			"offsets": {
+				"from": 35840,
+				"to": 38660
+			},
+			"text": " Cada video largo que no es temporal, porque yo puedo hacer"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,660",
+				"to": "00:00:42,030"
+			},
+			"offsets": {
+				"from": 38660,
+				"to": 42030
+			},
+			"text": " un video de una noticia y se va mañana, pero si yo lo dejo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,030",
+				"to": "00:00:43,120"
+			},
+			"offsets": {
+				"from": 42030,
+				"to": 43120
+			},
+			"text": " trabajar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,380",
+				"to": "00:00:45,990"
+			},
+			"offsets": {
+				"from": 43380,
+				"to": 45990
+			},
+			"text": " No es raro que ese mismo video lo retome YouTube meses"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,990",
+				"to": "00:00:49,030"
+			},
+			"offsets": {
+				"from": 45990,
+				"to": 49030
+			},
+			"text": " después si le cambias la miniatura o si esta noticia o este"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,030",
+				"to": "00:00:50,360"
+			},
+			"offsets": {
+				"from": 49030,
+				"to": 50360
+			},
+			"text": " contenido, todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,360",
+				"to": "00:00:54,410"
+			},
+			"offsets": {
+				"from": 50360,
+				"to": 54410
+			},
+			"text": " Lo que debes de hacer es trabajar construyendo propiedades"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,410",
+				"to": "00:00:58,540"
+			},
+			"offsets": {
+				"from": 54410,
+				"to": 58540
+			},
+			"text": " digitales que van a ser en el tiempo un efecto compuesto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,620",
+				"to": "00:01:02,190"
+			},
+			"offsets": {
+				"from": 58620,
+				"to": 62190
+			},
+			"text": " La mayoría de los canales se tardan en que tenga estas señales,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,190",
+				"to": "00:01:05,340"
+			},
+			"offsets": {
+				"from": 62190,
+				"to": 65340
+			},
+			"text": " pero yo lo que he visto es que después y acabas trabajando"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,340",
+				"to": "00:01:06,480"
+			},
+			"offsets": {
+				"from": 65340,
+				"to": 66480
+			},
+			"text": " mucho menos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,660",
+				"to": "00:01:07,180"
+			},
+			"offsets": {
+				"from": 66660,
+				"to": 67180
+			},
+			"text": " No, de hecho."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,400",
+				"to": "00:01:09,700"
+			},
+			"offsets": {
+				"from": 67400,
+				"to": 69700
+			},
+			"text": " Yo trabajo muchísimo menos con mi canal de YouTube que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,700",
+				"to": "00:01:11,500"
+			},
+			"offsets": {
+				"from": 69700,
+				"to": 71500
+			},
+			"text": " Instagram, pero mil veces menos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,680",
+				"to": "00:01:13,580"
+			},
+			"offsets": {
+				"from": 71680,
+				"to": 73580
+			},
+			"text": " Tú te puedes ir y el canal sigue trabajando."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,080",
+				"to": "00:01:15,580"
+			},
+			"offsets": {
+				"from": 74080,
+				"to": 75580
+			},
+			"text": " O sea, tú no tienes que postear diario."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,300",
+				"to": "00:01:18,320"
+			},
+			"offsets": {
+				"from": 76300,
+				"to": 78320
+			},
+			"text": " Claro, va a bajar el consumo, pero si tú lo construyes con"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,320",
+				"to": "00:01:20,100"
+			},
+			"offsets": {
+				"from": 78320,
+				"to": 80100
+			},
+			"text": " propiedades digitales y cambia."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,200",
+				"to": "00:01:22,340"
+			},
+			"offsets": {
+				"from": 80200,
+				"to": 82340
+			},
+			"text": " Iman Gatsi es un gran referente."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,500",
+				"to": "00:01:22,660"
+			},
+			"offsets": {
+				"from": 82500,
+				"to": 82660
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,880",
+				"to": "00:01:24,940"
+			},
+			"offsets": {
+				"from": 82880,
+				"to": 84940
+			},
+			"text": " Dice que él se puede ir de vacaciones dos meses y el canal"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,940",
+				"to": "00:01:26,820"
+			},
+			"offsets": {
+				"from": 84940,
+				"to": 86820
+			},
+			"text": " de YouTube puede tener las mismas vistas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,380",
+				"to": "00:01:27,660"
+			},
+			"offsets": {
+				"from": 87380,
+				"to": 87660
+			},
+			"text": " ¿Por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,740",
+				"to": "00:01:30,370"
+			},
+			"offsets": {
+				"from": 87740,
+				"to": 90370
+			},
+			"text": " Porque le cambia las miniaturas y cambia la interacción en"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,370",
+				"to": "00:01:31,100"
+			},
+			"offsets": {
+				"from": 90370,
+				"to": 91100
+			},
+			"text": " las listas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,580",
+				"to": "00:01:32,700"
+			},
+			"offsets": {
+				"from": 91580,
+				"to": 92700
+			},
+			"text": " Y esto está bien interesante."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,280",
+				"to": "00:01:34,080"
+			},
+			"offsets": {
+				"from": 93280,
+				"to": 94080
+			},
+			"text": " Yo creo que nunca lo he dicho."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,160",
+				"to": "00:01:34,720"
+			},
+			"offsets": {
+				"from": 94160,
+				"to": 94720
+			},
+			"text": " Es un propiedades digitales."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,140",
+				"to": "00:01:39,050"
+			},
+			"offsets": {
+				"from": 95140,
+				"to": 99050
+			},
+			"text": " Nosotros llegamos a vivir en el año pasado el 70% más o"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,050",
+				"to": "00:01:42,080"
+			},
+			"offsets": {
+				"from": 99050,
+				"to": 102080
+			},
+			"text": " menos de la monetización del canal."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,320",
+				"to": "00:01:45,360"
+			},
+			"offsets": {
+				"from": 102320,
+				"to": 105360
+			},
+			"text": " Era de episodios antiguos, no nuevos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,640",
+				"to": "00:01:45,900"
+			},
+			"offsets": {
+				"from": 105640,
+				"to": 105900
+			},
+			"text": " Por supuesto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,900",
+				"to": "00:01:46,760"
+			},
+			"offsets": {
+				"from": 105900,
+				"to": 106760
+			},
+			"text": " Y eso es una chulada."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,440",
+				"to": "00:01:50,790"
+			},
+			"offsets": {
+				"from": 107440,
+				"to": 110790
+			},
+			"text": " Hay una estadística que dice 60% del consumo de YouTube se"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,790",
+				"to": "00:01:52,640"
+			},
+			"offsets": {
+				"from": 110790,
+				"to": 112640
+			},
+			"text": " da después de los 30 días."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,960",
+				"to": "00:01:53,760"
+			},
+			"offsets": {
+				"from": 112960,
+				"to": 113760
+			},
+			"text": " ¿Qué otra red lo hace?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,280",
+				"to": "00:01:54,840"
+			},
+			"offsets": {
+				"from": 114280,
+				"to": 114840
+			},
+			"text": " No, se mueren."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,180",
+				"to": "00:01:55,500"
+			},
+			"offsets": {
+				"from": 115180,
+				"to": 115500
+			},
+			"text": " Se mueren."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,780",
+				"to": "00:01:58,620"
+			},
+			"offsets": {
+				"from": 115780,
+				"to": 118620
+			},
+			"text": " No, YouTube estás construyendo activos digitales que trabajan"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,620",
+				"to": "00:02:00,400"
+			},
+			"offsets": {
+				"from": 118620,
+				"to": 120400
+			},
+			"text": " contigo por ti, pero hay una cosa."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,780",
+				"to": "00:02:02,580"
+			},
+			"offsets": {
+				"from": 120780,
+				"to": 122580
+			},
+			"text": " Si miras los datos, aprendes."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,960",
+				"to": "00:02:06,420"
+			},
+			"offsets": {
+				"from": 122960,
+				"to": 126420
+			},
+			"text": " Y vas a ver para tomar decisiones y trabajar mucho menos."
+		}
+	]
+}

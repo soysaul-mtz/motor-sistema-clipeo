@@ -1,0 +1,879 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,570"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3570
+			},
+			"text": " Es mejor que algún empleado tuyo haga algo al 70% bien a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,570",
+				"to": "00:00:05,580"
+			},
+			"offsets": {
+				"from": 3570,
+				"to": 5580
+			},
+			"text": " que tú lo hagas al 100% bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,880",
+				"to": "00:00:08,820"
+			},
+			"offsets": {
+				"from": 6880,
+				"to": 8820
+			},
+			"text": " Porque a ver, si tú lo hagas al 100% bien, ¿cuánto puedes"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,820",
+				"to": "00:00:10,260"
+			},
+			"offsets": {
+				"from": 8820,
+				"to": 10260
+			},
+			"text": " hacer? 100%."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,260",
+				"to": "00:00:13,380"
+			},
+			"offsets": {
+				"from": 10260,
+				"to": 13380
+			},
+			"text": " Si tienes 5 empleados, cada uno haciéndolo al 70%, ¿cuánto"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,380",
+				"to": "00:00:14,920"
+			},
+			"offsets": {
+				"from": 13380,
+				"to": 14920
+			},
+			"text": " haces? 350."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,720",
+				"to": "00:00:16,780"
+			},
+			"offsets": {
+				"from": 15720,
+				"to": 16780
+			},
+			"text": " Es mucho más poderoso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,280",
+				"to": "00:00:23,320"
+			},
+			"offsets": {
+				"from": 18280,
+				"to": 23320
+			},
+			"text": " Me pasa mucho que me hablan clientes, los empleados desesperados."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,640",
+				"to": "00:00:26,790"
+			},
+			"offsets": {
+				"from": 23640,
+				"to": 26790
+			},
+			"text": " No sé las vocativas que el equipo me dice, Daniel, quítame"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,790",
+				"to": "00:00:28,220"
+			},
+			"offsets": {
+				"from": 26790,
+				"to": 28220
+			},
+			"text": " a mi jefe de encima."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,860",
+				"to": "00:00:31,400"
+			},
+			"offsets": {
+				"from": 28860,
+				"to": 31400
+			},
+			"text": " Ya me contrató, ya me dijo que quiere que haga, ya me dio"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,400",
+				"to": "00:00:32,320"
+			},
+			"offsets": {
+				"from": 31400,
+				"to": 32320
+			},
+			"text": " los KPIs, ya todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,000",
+				"to": "00:00:34,740"
+			},
+			"offsets": {
+				"from": 33000,
+				"to": 34740
+			},
+			"text": " Y encima, está encima de mí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,080",
+				"to": "00:00:37,910"
+			},
+			"offsets": {
+				"from": 35080,
+				"to": 37910
+			},
+			"text": " Oye, llévalas el email, pero yo quiero ver el email, quiero"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,910",
+				"to": "00:00:39,000"
+			},
+			"offsets": {
+				"from": 37910,
+				"to": 39000
+			},
+			"text": " autorizar el copy."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,340",
+				"to": "00:00:41,890"
+			},
+			"offsets": {
+				"from": 39340,
+				"to": 41890
+			},
+			"text": " Y este no sé qué, y está encima de ti, quítame a mi jefe de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,890",
+				"to": "00:00:42,480"
+			},
+			"offsets": {
+				"from": 41890,
+				"to": 42480
+			},
+			"text": " encima."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,700",
+				"to": "00:00:45,640"
+			},
+			"offsets": {
+				"from": 42700,
+				"to": 45640
+			},
+			"text": " Entonces, el problema con el líder, es que el líder me"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,640",
+				"to": "00:00:46,540"
+			},
+			"offsets": {
+				"from": 45640,
+				"to": 46540
+			},
+			"text": " habla y me dice,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,060",
+				"to": "00:00:49,230"
+			},
+			"offsets": {
+				"from": 47060,
+				"to": 49230
+			},
+			"text": " es que el empleado me presentó un email y estaba mal"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,230",
+				"to": "00:00:51,080"
+			},
+			"offsets": {
+				"from": 49230,
+				"to": 51080
+			},
+			"text": " escrito, yo me sentí y lo volví a escribir."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,400",
+				"to": "00:00:54,400"
+			},
+			"offsets": {
+				"from": 52400,
+				"to": 54400
+			},
+			"text": " Y le dije, hiciste dos problemas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,060",
+				"to": "00:00:56,740"
+			},
+			"offsets": {
+				"from": 55060,
+				"to": 56740
+			},
+			"text": " Primero, perdiste tu tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,500",
+				"to": "00:00:59,060"
+			},
+			"offsets": {
+				"from": 57500,
+				"to": 59060
+			},
+			"text": " Y segundo, ¿qué le dijiste a tu empleado?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,820",
+				"to": "00:01:02,620"
+			},
+			"offsets": {
+				"from": 59820,
+				"to": 62620
+			},
+			"text": " Como que tú sabes que él no puede, tú lo vas a hacer mejor."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,960",
+				"to": "00:01:05,070"
+			},
+			"offsets": {
+				"from": 62960,
+				"to": 65070
+			},
+			"text": " El siguiente email que él tenga que escribir, ¿tú crees que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,070",
+				"to": "00:01:06,920"
+			},
+			"offsets": {
+				"from": 65070,
+				"to": 66920
+			},
+			"text": " lo vas a escribir con calma, con confianza?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,020",
+				"to": "00:01:07,240"
+			},
+			"offsets": {
+				"from": 67020,
+				"to": 67240
+			},
+			"text": " No."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,060",
+				"to": "00:01:10,320"
+			},
+			"offsets": {
+				"from": 68060,
+				"to": 70320
+			},
+			"text": " O le va a tener miedo, o va a venir contigo y te dice, yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,320",
+				"to": "00:01:11,880"
+			},
+			"offsets": {
+				"from": 70320,
+				"to": 71880
+			},
+			"text": " tengo que mandar un email, me lo mandas tú, por favor."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,840",
+				"to": "00:01:15,900"
+			},
+			"offsets": {
+				"from": 72840,
+				"to": 75900
+			},
+			"text": " Hay una cosa que le llama Carpen, el triángulo del drama."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,640",
+				"to": "00:01:20,290"
+			},
+			"offsets": {
+				"from": 77640,
+				"to": 80290
+			},
+			"text": " Una persona llega contigo y te dice, tengo un problema,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,290",
+				"to": "00:01:22,780"
+			},
+			"offsets": {
+				"from": 80290,
+				"to": 82780
+			},
+			"text": " necesito que me digas qué hacer o me lo resuelvas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,320",
+				"to": "00:01:25,860"
+			},
+			"offsets": {
+				"from": 83320,
+				"to": 85860
+			},
+			"text": " Entonces, te dice, yo soy una víctima, me está persiguiendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,860",
+				"to": "00:01:28,840"
+			},
+			"offsets": {
+				"from": 85860,
+				"to": 88840
+			},
+			"text": " un problema o una situación y necesito que tú me rescates."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,560",
+				"to": "00:01:31,710"
+			},
+			"offsets": {
+				"from": 89560,
+				"to": 91710
+			},
+			"text": " Y si tú lo rescatas y le dices qué hacer, o le dices, no te"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,710",
+				"to": "00:01:33,440"
+			},
+			"offsets": {
+				"from": 91710,
+				"to": 93440
+			},
+			"text": " preocupes, yo me encargo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,540",
+				"to": "00:01:35,800"
+			},
+			"offsets": {
+				"from": 93540,
+				"to": 95800
+			},
+			"text": " Le hablas a la persona, o tú le mandas el email, lo que sea,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,800",
+				"to": "00:01:38,750"
+			},
+			"offsets": {
+				"from": 95800,
+				"to": 98750
+			},
+			"text": " y tú resuelves el problema, la persona que dice, ay, qué"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,750",
+				"to": "00:01:40,520"
+			},
+			"offsets": {
+				"from": 98750,
+				"to": 100520
+			},
+			"text": " padre, ya no tengo el problema, se siente muy bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,420",
+				"to": "00:01:42,900"
+			},
+			"offsets": {
+				"from": 101420,
+				"to": 102900
+			},
+			"text": " Pero tú causaste un problema más grande."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,480",
+				"to": "00:01:46,020"
+			},
+			"offsets": {
+				"from": 103480,
+				"to": 106020
+			},
+			"text": " Le dijiste, tú viniste como víctima conmigo, y al yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,020",
+				"to": "00:01:48,360"
+			},
+			"offsets": {
+				"from": 106020,
+				"to": 108360
+			},
+			"text": " resolverlo para ti, ¿qué te estoy diciendo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,960",
+				"to": "00:01:50,740"
+			},
+			"offsets": {
+				"from": 108960,
+				"to": 110740
+			},
+			"text": " Yo también estoy de acuerdo que tú eres una víctima."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,260",
+				"to": "00:01:54,580"
+			},
+			"offsets": {
+				"from": 111260,
+				"to": 114580
+			},
+			"text": " Y entonces lo metes en el asiento victimario más."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,420",
+				"to": "00:01:57,040"
+			},
+			"offsets": {
+				"from": 115420,
+				"to": 117040
+			},
+			"text": " Entonces, lo que tienes que hacer ahí es decir, a ver, yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,040",
+				"to": "00:02:01,380"
+			},
+			"offsets": {
+				"from": 117040,
+				"to": 121380
+			},
+			"text": " sé que tienes un problema, y es tu responsabilidad resolverlo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,380",
+				"to": "00:02:02,260"
+			},
+			"offsets": {
+				"from": 121380,
+				"to": 122260
+			},
+			"text": " y yo por eso te contraté."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,620",
+				"to": "00:02:04,220"
+			},
+			"offsets": {
+				"from": 122620,
+				"to": 124220
+			},
+			"text": " Porque yo sé que tú tienes la capacidad para hacerlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,740",
+				"to": "00:02:07,180"
+			},
+			"offsets": {
+				"from": 124740,
+				"to": 127180
+			},
+			"text": " Yo te voy a coachar, pero tú lo vas a resolver."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,560",
+				"to": "00:02:08,500"
+			},
+			"offsets": {
+				"from": 127560,
+				"to": 128500
+			},
+			"text": " Yo no lo voy a resolver por ti."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,860",
+				"to": "00:02:09,800"
+			},
+			"offsets": {
+				"from": 128860,
+				"to": 129800
+			},
+			"text": " A ver, ¿qué problema tienes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,800",
+				"to": "00:02:13,970"
+			},
+			"offsets": {
+				"from": 129800,
+				"to": 133970
+			},
+			"text": " Y empieza a platicar con preguntas para, digamos, retar su"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,970",
+				"to": "00:02:16,300"
+			},
+			"offsets": {
+				"from": 133970,
+				"to": 136300
+			},
+			"text": " forma de pensar para que viera tal."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,960",
+				"to": "00:02:19,350"
+			},
+			"offsets": {
+				"from": 136960,
+				"to": 139350
+			},
+			"text": " Y ya que llegas, él y tú, a una solución correcta, le dices,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,350",
+				"to": "00:02:21,780"
+			},
+			"offsets": {
+				"from": 139350,
+				"to": 141780
+			},
+			"text": " oye, suena muy bien, suena muy bien eso que estás pensando,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,780",
+				"to": "00:02:22,700"
+			},
+			"offsets": {
+				"from": 141780,
+				"to": 142700
+			},
+			"text": " ve a hacerlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,080",
+				"to": "00:02:26,540"
+			},
+			"offsets": {
+				"from": 143080,
+				"to": 146540
+			},
+			"text": " Y esa persona, ¿qué aprendió?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,060",
+				"to": "00:02:29,600"
+			},
+			"offsets": {
+				"from": 147060,
+				"to": 149600
+			},
+			"text": " Aprendió el motor y las preguntas que haces, para luego"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,600",
+				"to": "00:02:30,760"
+			},
+			"offsets": {
+				"from": 149600,
+				"to": 150760
+			},
+			"text": " venir ellos a hacerlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,200",
+				"to": "00:02:32,940"
+			},
+			"offsets": {
+				"from": 151200,
+				"to": 152940
+			},
+			"text": " Si ellos le dieran ese problema, en vez de venir contigo, ¿qué"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,940",
+				"to": "00:02:33,560"
+			},
+			"offsets": {
+				"from": 152940,
+				"to": 153560
+			},
+			"text": " van a decir?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,420",
+				"to": "00:02:35,120"
+			},
+			"offsets": {
+				"from": 154420,
+				"to": 155120
+			},
+			"text": " A ver, ¿qué me dijo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,380",
+				"to": "00:02:35,920"
+			},
+			"offsets": {
+				"from": 155380,
+				"to": 155920
+			},
+			"text": " ¿Qué pregunta?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,340",
+				"to": "00:02:37,280"
+			},
+			"offsets": {
+				"from": 156340,
+				"to": 157280
+			},
+			"text": " ¿Tus misos, los secretarios?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,380",
+				"to": "00:02:37,820"
+			},
+			"offsets": {
+				"from": 157380,
+				"to": 157820
+			},
+			"text": " Ah, ok, ya."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,940",
+				"to": "00:02:38,560"
+			},
+			"offsets": {
+				"from": 157940,
+				"to": 158560
+			},
+			"text": " Y va, ve, lo hacen."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,240",
+				"to": "00:02:41,640"
+			},
+			"offsets": {
+				"from": 159240,
+				"to": 161640
+			},
+			"text": " Eso es poderosísimo, en vez de tú hacerlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,140",
+				"to": "00:02:44,680"
+			},
+			"offsets": {
+				"from": 162140,
+				"to": 164680
+			},
+			"text": " El mayor problema es cómo emprendedores llegan y te dicen,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,680",
+				"to": "00:02:45,440"
+			},
+			"offsets": {
+				"from": 164680,
+				"to": 165440
+			},
+			"text": " ¿qué hago?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,680",
+				"to": "00:02:46,180"
+			},
+			"offsets": {
+				"from": 165680,
+				"to": 166180
+			},
+			"text": " ¿Y qué le dices?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,400",
+				"to": "00:02:46,880"
+			},
+			"offsets": {
+				"from": 166400,
+				"to": 166880
+			},
+			"text": " Haz esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,400",
+				"to": "00:02:50,040"
+			},
+			"offsets": {
+				"from": 167400,
+				"to": 170040
+			},
+			"text": " Y le estás confirmando que ellos no lo pueden hacer por ti"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,040",
+				"to": "00:02:52,150"
+			},
+			"offsets": {
+				"from": 170040,
+				"to": 172150
+			},
+			"text": " y, por lo tanto, tienen que venir contigo a la siguiente"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,150",
+				"to": "00:02:52,440"
+			},
+			"offsets": {
+				"from": 172150,
+				"to": 172440
+			},
+			"text": " vez."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,940",
+				"to": "00:02:53,420"
+			},
+			"offsets": {
+				"from": 172940,
+				"to": 173420
+			},
+			"text": " Y ahí se acaba."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,540",
+				"to": "00:02:54,360"
+			},
+			"offsets": {
+				"from": 173540,
+				"to": 174360
+			},
+			"text": " Tu empresa no puede escalar."
+		}
+	]
+}

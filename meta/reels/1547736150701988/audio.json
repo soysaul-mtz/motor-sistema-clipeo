@@ -1,0 +1,362 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,980"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2980
+			},
+			"text": " Yo dentro del vestido estaba un vestidor deshecho, todos llorando,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,980",
+				"to": "00:00:06,250"
+			},
+			"offsets": {
+				"from": 2980,
+				"to": 6250
+			},
+			"text": " todos molestos, una frustración tremenda porque la verdad"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,250",
+				"to": "00:00:08,770"
+			},
+			"offsets": {
+				"from": 6250,
+				"to": 8770
+			},
+			"text": " teníamos una ilusión de que íbamos a estar entre los ocho"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,770",
+				"to": "00:00:11,160"
+			},
+			"offsets": {
+				"from": 8770,
+				"to": 11160
+			},
+			"text": " mejores del mundo y había una gran ilusión."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,520",
+				"to": "00:00:14,290"
+			},
+			"offsets": {
+				"from": 11520,
+				"to": 14290
+			},
+			"text": " Estábamos seguros que llegamos al siguiente partido, que es"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,290",
+				"to": "00:00:17,170"
+			},
+			"offsets": {
+				"from": 14290,
+				"to": 17170
+			},
+			"text": " el quinto famoso partido y hubo mucha desilusión, mucha"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,170",
+				"to": "00:00:20,510"
+			},
+			"offsets": {
+				"from": 17170,
+				"to": 20510
+			},
+			"text": " tristeza, pero como les decía yo, hay que recuperarnos, al"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,510",
+				"to": "00:00:24,380"
+			},
+			"offsets": {
+				"from": 20510,
+				"to": 24380
+			},
+			"text": " final de cuentas esto ya pasó y cada ida levantar a uno y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,380",
+				"to": "00:00:28,200"
+			},
+			"offsets": {
+				"from": 24380,
+				"to": 28200
+			},
+			"text": " vamos, dale, cabezas arriba, nos matamos en la cancha,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,200",
+				"to": "00:00:31,940"
+			},
+			"offsets": {
+				"from": 28200,
+				"to": 31940
+			},
+			"text": " conseguimos demostrar que estamos vivos, que la expectativa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,940",
+				"to": "00:00:34,620"
+			},
+			"offsets": {
+				"from": 31940,
+				"to": 34620
+			},
+			"text": " era poca y que nos vamos con la cabeza en alto y que nos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,620",
+				"to": "00:00:37,990"
+			},
+			"offsets": {
+				"from": 34620,
+				"to": 37990
+			},
+			"text": " vamos entregando todo en la cancha contra una selección que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,990",
+				"to": "00:00:39,720"
+			},
+			"offsets": {
+				"from": 37990,
+				"to": 39720
+			},
+			"text": " nos supera en historia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,940",
+				"to": "00:00:43,170"
+			},
+			"offsets": {
+				"from": 39940,
+				"to": 43170
+			},
+			"text": " Entonces, sí fue difícil y lo único que nos medio tranquilizó"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,170",
+				"to": "00:00:46,230"
+			},
+			"offsets": {
+				"from": 43170,
+				"to": 46230
+			},
+			"text": " fue que de repente llegó Justino, con lo cual estoy muy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,230",
+				"to": "00:00:48,990"
+			},
+			"offsets": {
+				"from": 46230,
+				"to": 48990
+			},
+			"text": " agradeciendo a Justino Compián, que era presidente de la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,990",
+				"to": "00:00:49,360"
+			},
+			"offsets": {
+				"from": 48990,
+				"to": 49360
+			},
+			"text": " federación,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,100",
+				"to": "00:00:51,720"
+			},
+			"offsets": {
+				"from": 50100,
+				"to": 51720
+			},
+			"text": " y dice, a ver, diles a los chavos que hay un charter para"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,720",
+				"to": "00:00:54,150"
+			},
+			"offsets": {
+				"from": 51720,
+				"to": 54150
+			},
+			"text": " regresar a México y que llámenle a todas sus familias y nos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,150",
+				"to": "00:00:55,620"
+			},
+			"offsets": {
+				"from": 54150,
+				"to": 55620
+			},
+			"text": " regresamos todos con ellos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,960",
+				"to": "00:00:58,590"
+			},
+			"offsets": {
+				"from": 55960,
+				"to": 58590
+			},
+			"text": " Entonces, sí sé que todos regresaban con sus familias a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,590",
+				"to": "00:01:01,200"
+			},
+			"offsets": {
+				"from": 58590,
+				"to": 61200
+			},
+			"text": " México, entonces, como que fue un aliciente, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,200",
+				"to": "00:01:01,380"
+			},
+			"offsets": {
+				"from": 61200,
+				"to": 61380
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,160",
+				"to": "00:01:05,790"
+			},
+			"offsets": {
+				"from": 62160,
+				"to": 65790
+			},
+			"text": " Todos en el avión, solos, los jugadores con sus familias,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,790",
+				"to": "00:01:10,200"
+			},
+			"offsets": {
+				"from": 65790,
+				"to": 70200
+			},
+			"text": " entonces, creo que fue algo bonito para ellos decir, bueno,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,200",
+				"to": "00:01:12,420"
+			},
+			"offsets": {
+				"from": 70200,
+				"to": 72420
+			},
+			"text": " estoy triste, pero vienen todos los seres que yo quiero,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,420",
+				"to": "00:01:13,240"
+			},
+			"offsets": {
+				"from": 72420,
+				"to": 73240
+			},
+			"text": " están aquí, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,580",
+				"to": "00:01:15,690"
+			},
+			"offsets": {
+				"from": 73580,
+				"to": 75690
+			},
+			"text": " La familia que formamos como selección y, por supuesto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,690",
+				"to": "00:01:17,500"
+			},
+			"offsets": {
+				"from": 75690,
+				"to": 77500
+			},
+			"text": " nuestra familia, en lo personal, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,960",
+				"to": "00:01:21,640"
+			},
+			"offsets": {
+				"from": 77960,
+				"to": 81640
+			},
+			"text": " Gracias por ver el video."
+		}
+	]
+}

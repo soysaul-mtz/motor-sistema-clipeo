@@ -1,0 +1,17 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 5.3,
+  "texto": "Imagínate un niño que recibe apoyo excesivo y dice quiero esto, toma mi hijito,"
+ },
+ {
+  "ini": 5.3,
+  "fin": 10.8,
+  "texto": "quiero un caramelo, toma cinco bolsas de caramelo, quiero un cochecito, te regalo un go-kart o te regalo ya un coche"
+ },
+ {
+  "ini": 10.8,
+  "fin": 15.0,
+  "texto": "y le dan, le dan, le dan, y nada más hace así y le dan y lo vuelve en un inundado."
+ }
+]

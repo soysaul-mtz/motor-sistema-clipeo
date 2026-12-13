@@ -1,0 +1,37 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 1.4,
+  "texto": "¿Se puede revertir la diabetes?"
+ },
+ {
+  "ini": 1.4,
+  "fin": 3.2,
+  "texto": "Sí, claro, claro."
+ },
+ {
+  "ini": 3.2,
+  "fin": 5.2,
+  "texto": "En 20 de 15 días."
+ },
+ {
+  "ini": 5.2,
+  "fin": 6.6,
+  "texto": "¿Cómo?"
+ },
+ {
+  "ini": 6.6,
+  "fin": 9.0,
+  "texto": "Alimentación, ayuno intermitente,"
+ },
+ {
+  "ini": 9.0,
+  "fin": 11.2,
+  "texto": "cero harinas, cero arroz,"
+ },
+ {
+  "ini": 11.2,
+  "fin": 13.6,
+  "texto": "cero carbohidratos, carbohidratos sanos."
+ }
+]

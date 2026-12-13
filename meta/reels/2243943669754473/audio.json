@@ -1,0 +1,241 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,250"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2250
+			},
+			"text": " Cuando inicié la idea del movimiento, le platicaba a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,250",
+				"to": "00:00:05,620"
+			},
+			"offsets": {
+				"from": 2250,
+				"to": 5620
+			},
+			"text": " algunos socios que íbamos a hacer un movimiento llamado Sinergéticos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,620",
+				"to": "00:00:08,320"
+			},
+			"offsets": {
+				"from": 5620,
+				"to": 8320
+			},
+			"text": " y que así se iba a llamar el podcast y me dijeron, estás loco,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,320",
+				"to": "00:00:11,320"
+			},
+			"offsets": {
+				"from": 8320,
+				"to": 11320
+			},
+			"text": " esa madre no va a jalar, suena como la Comisión Federal de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,320",
+				"to": "00:00:11,780"
+			},
+			"offsets": {
+				"from": 11320,
+				"to": 11780
+			},
+			"text": " Electricidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,920",
+				"to": "00:00:15,840"
+			},
+			"offsets": {
+				"from": 11920,
+				"to": 15840
+			},
+			"text": " Hoy el podcast tiene más de 120 mil calificaciones positivas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,840",
+				"to": "00:00:18,600"
+			},
+			"offsets": {
+				"from": 15840,
+				"to": 18600
+			},
+			"text": " ha estado en múltiples semanas como podcast número uno de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,600",
+				"to": "00:00:19,180"
+			},
+			"offsets": {
+				"from": 18600,
+				"to": 19180
+			},
+			"text": " negocios"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,180",
+				"to": "00:00:23,120"
+			},
+			"offsets": {
+				"from": 19180,
+				"to": 23120
+			},
+			"text": " y estamos bien felices de que Spotify nos dio la distinción"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,120",
+				"to": "00:00:27,080"
+			},
+			"offsets": {
+				"from": 23120,
+				"to": 27080
+			},
+			"text": " de nominarnos como podcast de negocios y tecnología."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,080",
+				"to": "00:00:29,990"
+			},
+			"offsets": {
+				"from": 27080,
+				"to": 29990
+			},
+			"text": " Esto es por una votación que es del 20 de abril al 4 de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,990",
+				"to": "00:00:32,140"
+			},
+			"offsets": {
+				"from": 29990,
+				"to": 32140
+			},
+			"text": " mayo, son dos semanas de votación."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,540",
+				"to": "00:00:35,110"
+			},
+			"offsets": {
+				"from": 32540,
+				"to": 35110
+			},
+			"text": " Si te apareció este video, si nos sigues, si has visto un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,110",
+				"to": "00:00:38,270"
+			},
+			"offsets": {
+				"from": 35110,
+				"to": 38270
+			},
+			"text": " clip del podcast y te ha aportado valor, comparte este"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,270",
+				"to": "00:00:39,360"
+			},
+			"offsets": {
+				"from": 38270,
+				"to": 39360
+			},
+			"text": " video con alguien más,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,480",
+				"to": "00:00:42,030"
+			},
+			"offsets": {
+				"from": 39480,
+				"to": 42030
+			},
+			"text": " pero sobre todo dale click aquí para que vayas a la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,030",
+				"to": "00:00:45,220"
+			},
+			"offsets": {
+				"from": 42030,
+				"to": 45220
+			},
+			"text": " plataforma de Spotify porque el ganador será por la mayor"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,220",
+				"to": "00:00:46,500"
+			},
+			"offsets": {
+				"from": 45220,
+				"to": 46500
+			},
+			"text": " cantidad de votos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,820",
+				"to": "00:00:49,600"
+			},
+			"offsets": {
+				"from": 46820,
+				"to": 49600
+			},
+			"text": " Gracias por tu sinergia, por compartir. Dios te bendiga."
+		}
+	]
+}

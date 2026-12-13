@@ -1,0 +1,428 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,880"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2880
+			},
+			"text": " La libertad financiera, aunque tiene una fórmula, no es la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,880",
+				"to": "00:00:05,480"
+			},
+			"offsets": {
+				"from": 2880,
+				"to": 5480
+			},
+			"text": " misma para un hombre que para una mujer."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,580",
+				"to": "00:00:08,250"
+			},
+			"offsets": {
+				"from": 5580,
+				"to": 8250
+			},
+			"text": " Tienes que aprender a administrar el dinero, bien sea el de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,250",
+				"to": "00:00:09,340"
+			},
+			"offsets": {
+				"from": 8250,
+				"to": 9340
+			},
+			"text": " ella o el de su hogar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,420",
+				"to": "00:00:12,000"
+			},
+			"offsets": {
+				"from": 9420,
+				"to": 12000
+			},
+			"text": " porque una mujer puede hacer a un hombre multimillonario y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,000",
+				"to": "00:00:13,620"
+			},
+			"offsets": {
+				"from": 12000,
+				"to": 13620
+			},
+			"text": " dejarlo en las ruinas en un mes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,620",
+				"to": "00:00:16,500"
+			},
+			"offsets": {
+				"from": 14620,
+				"to": 16500
+			},
+			"text": " Ese es el poder de una mujer en la vida de un hombre."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,120",
+				"to": "00:00:19,690"
+			},
+			"offsets": {
+				"from": 17120,
+				"to": 19690
+			},
+			"text": " ¿Qué pasa? Que si la mujer no sabe administrar su propio"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,690",
+				"to": "00:00:21,820"
+			},
+			"offsets": {
+				"from": 19690,
+				"to": 21820
+			},
+			"text": " dinero, mucho menos el de su hogar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,000",
+				"to": "00:00:25,140"
+			},
+			"offsets": {
+				"from": 22000,
+				"to": 25140
+			},
+			"text": " Entonces tienes que educarte financieramente, tienes que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,140",
+				"to": "00:00:26,700"
+			},
+			"offsets": {
+				"from": 25140,
+				"to": 26700
+			},
+			"text": " aprender a producir dinero,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,700",
+				"to": "00:00:29,350"
+			},
+			"offsets": {
+				"from": 26700,
+				"to": 29350
+			},
+			"text": " pero no tienes que hacer millones de dólares, amiga, porque"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,350",
+				"to": "00:00:31,280"
+			},
+			"offsets": {
+				"from": 29350,
+				"to": 31280
+			},
+			"text": " si los quieres hacer, bienvenida,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,400",
+				"to": "00:00:33,970"
+			},
+			"offsets": {
+				"from": 31400,
+				"to": 33970
+			},
+			"text": " sí los puedes hacer, pero no necesita una mujer tener"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,970",
+				"to": "00:00:37,020"
+			},
+			"offsets": {
+				"from": 33970,
+				"to": 37020
+			},
+			"text": " millones de dólares para ser libre financieramente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,160",
+				"to": "00:00:40,260"
+			},
+			"offsets": {
+				"from": 37160,
+				"to": 40260
+			},
+			"text": " Ella sí tiene que aprender a hacer dinero, a multiplicarlo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,260",
+				"to": "00:00:41,160"
+			},
+			"offsets": {
+				"from": 40260,
+				"to": 41160
+			},
+			"text": " a invertirlo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,440",
+				"to": "00:00:43,940"
+			},
+			"offsets": {
+				"from": 41440,
+				"to": 43940
+			},
+			"text": " porque esa es la libertad que le va a dar a ella la vida de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,940",
+				"to": "00:00:46,520"
+			},
+			"offsets": {
+				"from": 43940,
+				"to": 46520
+			},
+			"text": " poder tomar decisiones en base a lo que quiere"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,520",
+				"to": "00:00:49,330"
+			},
+			"offsets": {
+				"from": 46520,
+				"to": 49330
+			},
+			"text": " y la va a sacar de relaciones en las que no quiere estar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,330",
+				"to": "00:00:50,980"
+			},
+			"offsets": {
+				"from": 49330,
+				"to": 50980
+			},
+			"text": " porque la están maltratando"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,980",
+				"to": "00:00:54,220"
+			},
+			"offsets": {
+				"from": 50980,
+				"to": 54220
+			},
+			"text": " y la va a sacar de trabajos laborales en los que la están"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,220",
+				"to": "00:00:55,960"
+			},
+			"offsets": {
+				"from": 54220,
+				"to": 55960
+			},
+			"text": " manoseando, la están ultrajando"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,960",
+				"to": "00:00:58,360"
+			},
+			"offsets": {
+				"from": 55960,
+				"to": 58360
+			},
+			"text": " porque le toca estar, porque no tiene opción."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,500",
+				"to": "00:01:00,820"
+			},
+			"offsets": {
+				"from": 58500,
+				"to": 60820
+			},
+			"text": " No, el dinero te va a dar la oportunidad, la inteligencia"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,820",
+				"to": "00:01:02,200"
+			},
+			"offsets": {
+				"from": 60820,
+				"to": 62200
+			},
+			"text": " financiera te da la oportunidad"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,200",
+				"to": "00:01:04,500"
+			},
+			"offsets": {
+				"from": 62200,
+				"to": 64500
+			},
+			"text": " de salirte de ese trabajo, te da la oportunidad de salirte"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,500",
+				"to": "00:01:06,040"
+			},
+			"offsets": {
+				"from": 64500,
+				"to": 66040
+			},
+			"text": " de ese amigo, de esa amiga,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,160",
+				"to": "00:01:07,760"
+			},
+			"offsets": {
+				"from": 66160,
+				"to": 67760
+			},
+			"text": " de esa relación, de cualquier sitio."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,100",
+				"to": "00:01:10,240"
+			},
+			"offsets": {
+				"from": 68100,
+				"to": 70240
+			},
+			"text": " Pero no tienes que ser millonaria, tienes que tener los"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,240",
+				"to": "00:01:11,580"
+			},
+			"offsets": {
+				"from": 70240,
+				"to": 71580
+			},
+			"text": " recursos y la inteligencia"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,580",
+				"to": "00:01:13,360"
+			},
+			"offsets": {
+				"from": 71580,
+				"to": 73360
+			},
+			"text": " para no estar en esas situaciones."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,920",
+				"to": "00:01:17,060"
+			},
+			"offsets": {
+				"from": 73920,
+				"to": 77060
+			},
+			"text": " En cambio el hombre sí, esencialmente es la fuerza."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,520",
+				"to": "00:01:20,120"
+			},
+			"offsets": {
+				"from": 77520,
+				"to": 80120
+			},
+			"text": " El hombre por naturaleza sale a cazar, entonces el hombre"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,120",
+				"to": "00:01:22,640"
+			},
+			"offsets": {
+				"from": 80120,
+				"to": 82640
+			},
+			"text": " por naturaleza debe cuidar y proteger su hogar"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,640",
+				"to": "00:01:24,520"
+			},
+			"offsets": {
+				"from": 82640,
+				"to": 84520
+			},
+			"text": " y la mujer se encarga de otras áreas."
+		}
+	]
+}

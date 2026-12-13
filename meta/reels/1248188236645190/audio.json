@@ -1,0 +1,2551 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,900"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2900
+			},
+			"text": " el masa, no te la sabes"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,900",
+				"to": "00:00:04,820"
+			},
+			"offsets": {
+				"from": 2900,
+				"to": 4820
+			},
+			"text": " tenía un amante"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,820",
+				"to": "00:00:08,140"
+			},
+			"offsets": {
+				"from": 4820,
+				"to": 8140
+			},
+			"text": " cuando era vago"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,140",
+				"to": "00:00:10,740"
+			},
+			"offsets": {
+				"from": 8140,
+				"to": 10740
+			},
+			"text": " imagínate que hiciera redes"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,740",
+				"to": "00:00:12,700"
+			},
+			"offsets": {
+				"from": 10740,
+				"to": 12700
+			},
+			"text": " en esos años, salgo yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,700",
+				"to": "00:00:14,320"
+			},
+			"offsets": {
+				"from": 12700,
+				"to": 14320
+			},
+			"text": " y me dejaron una ruedita"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,320",
+				"to": "00:00:15,680"
+			},
+			"offsets": {
+				"from": 14320,
+				"to": 15680
+			},
+			"text": " nomás así, una ruedita"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,680",
+				"to": "00:00:18,100"
+			},
+			"offsets": {
+				"from": 15680,
+				"to": 18100
+			},
+			"text": " te recuerdo así como diciendo, más falta que me dejaran"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,100",
+				"to": "00:00:18,280"
+			},
+			"offsets": {
+				"from": 18100,
+				"to": 18280
+			},
+			"text": " este"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,280",
+				"to": "00:00:19,500"
+			},
+			"offsets": {
+				"from": 18280,
+				"to": 19500
+			},
+			"text": " te lo ganaste, cabrón"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,500",
+				"to": "00:00:20,840"
+			},
+			"offsets": {
+				"from": 19500,
+				"to": 20840
+			},
+			"text": " yo tengo la teoría"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,840",
+				"to": "00:00:22,820"
+			},
+			"offsets": {
+				"from": 20840,
+				"to": 22820
+			},
+			"text": " era vago"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,820",
+				"to": "00:00:26,560"
+			},
+			"offsets": {
+				"from": 22820,
+				"to": 26560
+			},
+			"text": " y ya me portó bien, pero en ese entonces"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,560",
+				"to": "00:00:28,640"
+			},
+			"offsets": {
+				"from": 26560,
+				"to": 28640
+			},
+			"text": " pues tenía"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,640",
+				"to": "00:00:30,700"
+			},
+			"offsets": {
+				"from": 28640,
+				"to": 30700
+			},
+			"text": " pues tenía dos novias"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,700",
+				"to": "00:00:31,860"
+			},
+			"offsets": {
+				"from": 30700,
+				"to": 31860
+			},
+			"text": " tenía dos muchachas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,860",
+				"to": "00:00:35,020"
+			},
+			"offsets": {
+				"from": 31860,
+				"to": 35020
+			},
+			"text": " era joven y la juventud es un defecto"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,020",
+				"to": "00:00:36,940"
+			},
+			"offsets": {
+				"from": 35020,
+				"to": 36940
+			},
+			"text": " que se quita con el tiempo, yo pensé que no me iban a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,940",
+				"to": "00:00:37,360"
+			},
+			"offsets": {
+				"from": 36940,
+				"to": 37360
+			},
+			"text": " descubrir"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,360",
+				"to": "00:00:38,680"
+			},
+			"offsets": {
+				"from": 37360,
+				"to": 38680
+			},
+			"text": " y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,680",
+				"to": "00:00:40,760"
+			},
+			"offsets": {
+				"from": 38680,
+				"to": 40760
+			},
+			"text": " me cacharon y una de ellas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,760",
+				"to": "00:00:42,780"
+			},
+			"offsets": {
+				"from": 40760,
+				"to": 42780
+			},
+			"text": " pues se hace cuenta que estaba yo con"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,780",
+				"to": "00:00:44,740"
+			},
+			"offsets": {
+				"from": 42780,
+				"to": 44740
+			},
+			"text": " una de estas chavas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,740",
+				"to": "00:00:47,160"
+			},
+			"offsets": {
+				"from": 44740,
+				"to": 47160
+			},
+			"text": " trato de ser muy prudente y no decir sus nombres"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,160",
+				"to": "00:00:49,040"
+			},
+			"offsets": {
+				"from": 47160,
+				"to": 49040
+			},
+			"text": " porque no creo que sea conveniente en la actualidad que diga"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,040",
+				"to": "00:00:49,380"
+			},
+			"offsets": {
+				"from": 49040,
+				"to": 49380
+			},
+			"text": " un nombre"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,380",
+				"to": "00:00:51,160"
+			},
+			"offsets": {
+				"from": 49380,
+				"to": 51160
+			},
+			"text": " y pues estábamos viendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,160",
+				"to": "00:00:52,680"
+			},
+			"offsets": {
+				"from": 51160,
+				"to": 52680
+			},
+			"text": " una película, como se utiliza hoy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,680",
+				"to": "00:00:54,260"
+			},
+			"offsets": {
+				"from": 52680,
+				"to": 54260
+			},
+			"text": " vamos a ver una película de Netflix"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,260",
+				"to": "00:00:57,320"
+			},
+			"offsets": {
+				"from": 54260,
+				"to": 57320
+			},
+			"text": " y en eso llega la otra"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,320",
+				"to": "00:00:59,200"
+			},
+			"offsets": {
+				"from": 57320,
+				"to": 59200
+			},
+			"text": " chava y pa, pa, pa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,200",
+				"to": "00:01:00,060"
+			},
+			"offsets": {
+				"from": 59200,
+				"to": 60060
+			},
+			"text": " tocando la puerta"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,060",
+				"to": "00:01:01,180"
+			},
+			"offsets": {
+				"from": 60060,
+				"to": 61180
+			},
+			"text": " entonces imagínate esta escena"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,180",
+				"to": "00:01:03,540"
+			},
+			"offsets": {
+				"from": 61180,
+				"to": 63540
+			},
+			"text": " yo en el cuarto viendo películas de Netflix"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,540",
+				"to": "00:01:05,300"
+			},
+			"offsets": {
+				"from": 63540,
+				"to": 65300
+			},
+			"text": " y tocándome la puerta"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,300",
+				"to": "00:01:06,900"
+			},
+			"offsets": {
+				"from": 65300,
+				"to": 66900
+			},
+			"text": " sal, sal, sal"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,900",
+				"to": "00:01:09,320"
+			},
+			"offsets": {
+				"from": 66900,
+				"to": 69320
+			},
+			"text": " ¿qué le dices a la otra?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,120",
+				"to": "00:01:10,820"
+			},
+			"offsets": {
+				"from": 70120,
+				"to": 70820
+			},
+			"text": " ¿qué haces?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,280",
+				"to": "00:01:13,480"
+			},
+			"offsets": {
+				"from": 71280,
+				"to": 73480
+			},
+			"text": " ¿arreglas este tema o te sales a arreglar a la otra?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,820",
+				"to": "00:01:16,440"
+			},
+			"offsets": {
+				"from": 74820,
+				"to": 76440
+			},
+			"text": " entonces lo que yo opté es decir"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,440",
+				"to": "00:01:17,820"
+			},
+			"offsets": {
+				"from": 76440,
+				"to": 77820
+			},
+			"text": " malamente"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,820",
+				"to": "00:01:19,700"
+			},
+			"offsets": {
+				"from": 77820,
+				"to": 79700
+			},
+			"text": " le dije no, pues no sé quién es"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,700",
+				"to": "00:01:20,920"
+			},
+			"offsets": {
+				"from": 79700,
+				"to": 80920
+			},
+			"text": " está loca, está despechada"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,920",
+				"to": "00:01:22,160"
+			},
+			"offsets": {
+				"from": 80920,
+				"to": 82160
+			},
+			"text": " y me quedé en el cuarto"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,160",
+				"to": "00:01:23,940"
+			},
+			"offsets": {
+				"from": 82160,
+				"to": 83940
+			},
+			"text": " acto seguido"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,940",
+				"to": "00:01:27,080"
+			},
+			"offsets": {
+				"from": 83940,
+				"to": 87080
+			},
+			"text": " amanezco sin carro"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,080",
+				"to": "00:01:29,600"
+			},
+			"offsets": {
+				"from": 87080,
+				"to": 89600
+			},
+			"text": " me robaron el carro"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,600",
+				"to": "00:01:31,500"
+			},
+			"offsets": {
+				"from": 89600,
+				"to": 91500
+			},
+			"text": " a lo mejor fue una coincidencia"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,500",
+				"to": "00:01:32,920"
+			},
+			"offsets": {
+				"from": 91500,
+				"to": 92920
+			},
+			"text": " me dejaron una tuerquita"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,920",
+				"to": "00:01:34,160"
+			},
+			"offsets": {
+				"from": 92920,
+				"to": 94160
+			},
+			"text": " yo fui, lo reporté"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,160",
+				"to": "00:01:35,220"
+			},
+			"offsets": {
+				"from": 94160,
+				"to": 95220
+			},
+			"text": " me lo pagó el seguro"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,220",
+				"to": "00:01:36,260"
+			},
+			"offsets": {
+				"from": 95220,
+				"to": 96260
+			},
+			"text": " creo que a los 60 días"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,260",
+				"to": "00:01:36,640"
+			},
+			"offsets": {
+				"from": 96260,
+				"to": 96640
+			},
+			"text": " pero"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,640",
+				"to": "00:01:38,200"
+			},
+			"offsets": {
+				"from": 96640,
+				"to": 98200
+			},
+			"text": " yo siempre he creído"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,200",
+				"to": "00:01:41,300"
+			},
+			"offsets": {
+				"from": 98200,
+				"to": 101300
+			},
+			"text": " que esa persona que me estuvo tocando la puerta"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,300",
+				"to": "00:01:42,940"
+			},
+			"offsets": {
+				"from": 101300,
+				"to": 102940
+			},
+			"text": " me quiso dar una lección"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,940",
+				"to": "00:01:44,020"
+			},
+			"offsets": {
+				"from": 102940,
+				"to": 104020
+			},
+			"text": " y este"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,020",
+				"to": "00:01:46,280"
+			},
+			"offsets": {
+				"from": 104020,
+				"to": 106280
+			},
+			"text": " y invitó a personas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,280",
+				"to": "00:01:48,020"
+			},
+			"offsets": {
+				"from": 106280,
+				"to": 108020
+			},
+			"text": " a que tomaran prestado el carro"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,020",
+				"to": "00:01:48,900"
+			},
+			"offsets": {
+				"from": 108020,
+				"to": 108900
+			},
+			"text": " el carro nunca apareció"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,900",
+				"to": "00:01:49,860"
+			},
+			"offsets": {
+				"from": 108900,
+				"to": 109860
+			},
+			"text": " era un Mazda Blanco"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,860",
+				"to": "00:01:51,160"
+			},
+			"offsets": {
+				"from": 109860,
+				"to": 111160
+			},
+			"text": " estaba bien bonito"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,160",
+				"to": "00:01:52,700"
+			},
+			"offsets": {
+				"from": 111160,
+				"to": 112700
+			},
+			"text": " el carro que más cariño le tenía"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,700",
+				"to": "00:01:53,460"
+			},
+			"offsets": {
+				"from": 112700,
+				"to": 113460
+			},
+			"text": " y me lo robaron"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,460",
+				"to": "00:01:54,580"
+			},
+			"offsets": {
+				"from": 113460,
+				"to": 114580
+			},
+			"text": " ¿y ella tenía las llaves?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,700",
+				"to": "00:01:55,240"
+			},
+			"offsets": {
+				"from": 114700,
+				"to": 115240
+			},
+			"text": " ¿o tú las tenías?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,540",
+				"to": "00:01:56,320"
+			},
+			"offsets": {
+				"from": 115540,
+				"to": 116320
+			},
+			"text": " no, no las tenía"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,320",
+				"to": "00:01:57,300"
+			},
+			"offsets": {
+				"from": 116320,
+				"to": 117300
+			},
+			"text": " o sea, literalmente"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,300",
+				"to": "00:01:58,380"
+			},
+			"offsets": {
+				"from": 117300,
+				"to": 118380
+			},
+			"text": " si buscó malandrinos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,380",
+				"to": "00:01:59,520"
+			},
+			"offsets": {
+				"from": 118380,
+				"to": 119520
+			},
+			"text": " no, yo creo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,520",
+				"to": "00:02:00,420"
+			},
+			"offsets": {
+				"from": 119520,
+				"to": 120420
+			},
+			"text": " si era esa morra"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,420",
+				"to": "00:02:01,040"
+			},
+			"offsets": {
+				"from": 120420,
+				"to": 121040
+			},
+			"text": " esa morra"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,040",
+				"to": "00:02:02,580"
+			},
+			"offsets": {
+				"from": 121040,
+				"to": 122580
+			},
+			"text": " estaba trincadísima"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,580",
+				"to": "00:02:03,200"
+			},
+			"offsets": {
+				"from": 122580,
+				"to": 123200
+			},
+			"text": " o sea"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,200",
+				"to": "00:02:06,760"
+			},
+			"offsets": {
+				"from": 123200,
+				"to": 126760
+			},
+			"text": " sí, o sea"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,760",
+				"to": "00:02:07,240"
+			},
+			"offsets": {
+				"from": 126760,
+				"to": 127240
+			},
+			"text": " yo creo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,240",
+				"to": "00:02:08,680"
+			},
+			"offsets": {
+				"from": 127240,
+				"to": 128680
+			},
+			"text": " porque la morra era de este"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,680",
+				"to": "00:02:10,360"
+			},
+			"offsets": {
+				"from": 128680,
+				"to": 130360
+			},
+			"text": " o sea, este"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,360",
+				"to": "00:02:11,700"
+			},
+			"offsets": {
+				"from": 130360,
+				"to": 131700
+			},
+			"text": " este se va a casar conmigo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,700",
+				"to": "00:02:12,360"
+			},
+			"offsets": {
+				"from": 131700,
+				"to": 132360
+			},
+			"text": " quiera o no"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,360",
+				"to": "00:02:13,540"
+			},
+			"offsets": {
+				"from": 132360,
+				"to": 133540
+			},
+			"text": " usted es su nena"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,540",
+				"to": "00:02:15,160"
+			},
+			"offsets": {
+				"from": 133540,
+				"to": 135160
+			},
+			"text": " y a su nena la atiende"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,160",
+				"to": "00:02:15,720"
+			},
+			"offsets": {
+				"from": 135160,
+				"to": 135720
+			},
+			"text": " ¿sí?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,760",
+				"to": "00:02:16,860"
+			},
+			"offsets": {
+				"from": 135760,
+				"to": 136860
+			},
+			"text": " el que quiere una tienda"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,860",
+				"to": "00:02:17,580"
+			},
+			"offsets": {
+				"from": 136860,
+				"to": 137580
+			},
+			"text": " que la atiende"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,580",
+				"to": "00:02:18,320"
+			},
+			"offsets": {
+				"from": 137580,
+				"to": 138320
+			},
+			"text": " y si no llegaba"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,320",
+				"to": "00:02:19,700"
+			},
+			"offsets": {
+				"from": 138320,
+				"to": 139700
+			},
+			"text": " me aventaba la factura del Nextel"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,700",
+				"to": "00:02:20,500"
+			},
+			"offsets": {
+				"from": 139700,
+				"to": 140500
+			},
+			"text": " págamelo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,500",
+				"to": "00:02:21,280"
+			},
+			"offsets": {
+				"from": 140500,
+				"to": 141280
+			},
+			"text": " y me decía"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,280",
+				"to": "00:02:22,400"
+			},
+			"offsets": {
+				"from": 141280,
+				"to": 142400
+			},
+			"text": " el que quiere mami"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,400",
+				"to": "00:02:24,280"
+			},
+			"offsets": {
+				"from": 142400,
+				"to": 144280
+			},
+			"text": " tiene que cooperar"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,280",
+				"to": "00:02:25,680"
+			},
+			"offsets": {
+				"from": 144280,
+				"to": 145680
+			},
+			"text": " o sea, era la conocida"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,680",
+				"to": "00:02:27,080"
+			},
+			"offsets": {
+				"from": 145680,
+				"to": 147080
+			},
+			"text": " bravísima, bravísima"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,080",
+				"to": "00:02:28,340"
+			},
+			"offsets": {
+				"from": 147080,
+				"to": 148340
+			},
+			"text": " yo me divertía mucho con ella"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,340",
+				"to": "00:02:29,360"
+			},
+			"offsets": {
+				"from": 148340,
+				"to": 149360
+			},
+			"text": " entonces"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,360",
+				"to": "00:02:30,580"
+			},
+			"offsets": {
+				"from": 149360,
+				"to": 150580
+			},
+			"text": " yo pienso"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,580",
+				"to": "00:02:32,740"
+			},
+			"offsets": {
+				"from": 150580,
+				"to": 152740
+			},
+			"text": " yo pienso que sí tenía las armas"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,740",
+				"to": "00:02:34,160"
+			},
+			"offsets": {
+				"from": 152740,
+				"to": 154160
+			},
+			"text": " y las cartas credenciales"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,160",
+				"to": "00:02:34,600"
+			},
+			"offsets": {
+				"from": 154160,
+				"to": 154600
+			},
+			"text": " como para decir"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,600",
+				"to": "00:02:35,160"
+			},
+			"offsets": {
+				"from": 154600,
+				"to": 155160
+			},
+			"text": " ah, mi madre"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,160",
+				"to": "00:02:36,180"
+			},
+			"offsets": {
+				"from": 155160,
+				"to": 156180
+			},
+			"text": " pues bueno"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,180",
+				"to": "00:02:37,360"
+			},
+			"offsets": {
+				"from": 156180,
+				"to": 157360
+			},
+			"text": " para que le cueste"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,360",
+				"to": "00:02:38,560"
+			},
+			"offsets": {
+				"from": 157360,
+				"to": 158560
+			},
+			"text": " se lleva en el carro"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,560",
+				"to": "00:02:39,700"
+			},
+			"offsets": {
+				"from": 158560,
+				"to": 159700
+			},
+			"text": " no creo que se lo haya llevado la grúa"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,700",
+				"to": "00:02:40,700"
+			},
+			"offsets": {
+				"from": 159700,
+				"to": 160700
+			},
+			"text": " pero nunca se me olvida"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,700",
+				"to": "00:02:41,740"
+			},
+			"offsets": {
+				"from": 160700,
+				"to": 161740
+			},
+			"text": " que me dejaron una tuerquita"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,740",
+				"to": "00:02:42,720"
+			},
+			"offsets": {
+				"from": 161740,
+				"to": 162720
+			},
+			"text": " así bien acomodadita"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,720",
+				"to": "00:02:43,460"
+			},
+			"offsets": {
+				"from": 162720,
+				"to": 163460
+			},
+			"text": " así una tuerquita"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,460",
+				"to": "00:02:44,340"
+			},
+			"offsets": {
+				"from": 163460,
+				"to": 164340
+			},
+			"text": " fue lo único que quedó"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,340",
+				"to": "00:02:45,280"
+			},
+			"offsets": {
+				"from": 164340,
+				"to": 165280
+			},
+			"text": " en el carro"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,280",
+				"to": "00:02:45,920"
+			},
+			"offsets": {
+				"from": 165280,
+				"to": 165920
+			},
+			"text": " ¿eh?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,160",
+				"to": "00:02:47,040"
+			},
+			"offsets": {
+				"from": 166160,
+				"to": 167040
+			},
+			"text": " ¿de recuerdo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,340",
+				"to": "00:02:47,540"
+			},
+			"offsets": {
+				"from": 167340,
+				"to": 167540
+			},
+			"text": " ¿eh?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,680",
+				"to": "00:02:48,560"
+			},
+			"offsets": {
+				"from": 167680,
+				"to": 168560
+			},
+			"text": " ¿de recuerdo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:48,760",
+				"to": "00:02:49,400"
+			},
+			"offsets": {
+				"from": 168760,
+				"to": 169400
+			},
+			"text": " ¿de recuerdo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,400",
+				"to": "00:02:49,440"
+			},
+			"offsets": {
+				"from": 169400,
+				"to": 169440
+			},
+			"text": " ¿de recuerdo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,520",
+				"to": "00:02:50,620"
+			},
+			"offsets": {
+				"from": 169520,
+				"to": 170620
+			},
+			"text": " sí, me dejaron una tuerquita"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,620",
+				"to": "00:02:50,780"
+			},
+			"offsets": {
+				"from": 170620,
+				"to": 170780
+			},
+			"text": " así"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,780",
+				"to": "00:02:52,700"
+			},
+			"offsets": {
+				"from": 170780,
+				"to": 172700
+			},
+			"text": " en el cajón 7"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,700",
+				"to": "00:02:53,100"
+			},
+			"offsets": {
+				"from": 172700,
+				"to": 173100
+			},
+			"text": " te das de cuenta"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,100",
+				"to": "00:02:53,740"
+			},
+			"offsets": {
+				"from": 173100,
+				"to": 173740
+			},
+			"text": " que estaba el 7"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,740",
+				"to": "00:02:55,040"
+			},
+			"offsets": {
+				"from": 173740,
+				"to": 175040
+			},
+			"text": " yo tenía un departamento"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,040",
+				"to": "00:02:56,240"
+			},
+			"offsets": {
+				"from": 175040,
+				"to": 176240
+			},
+			"text": " rentado enfrente de Kodak"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:56,240",
+				"to": "00:02:57,520"
+			},
+			"offsets": {
+				"from": 176240,
+				"to": 177520
+			},
+			"text": " en Pleiades"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,520",
+				"to": "00:02:58,540"
+			},
+			"offsets": {
+				"from": 177520,
+				"to": 178540
+			},
+			"text": " sobre"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,540",
+				"to": "00:03:00,220"
+			},
+			"offsets": {
+				"from": 178540,
+				"to": 180220
+			},
+			"text": " sobre sí Pleiades"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:00,220",
+				"to": "00:03:00,940"
+			},
+			"offsets": {
+				"from": 180220,
+				"to": 180940
+			},
+			"text": " y Mariano Otero"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:00,940",
+				"to": "00:03:01,780"
+			},
+			"offsets": {
+				"from": 180940,
+				"to": 181780
+			},
+			"text": " es una avenida famosa"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,780",
+				"to": "00:03:02,440"
+			},
+			"offsets": {
+				"from": 181780,
+				"to": 182440
+			},
+			"text": " aquí en Guadalajara"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,440",
+				"to": "00:03:03,060"
+			},
+			"offsets": {
+				"from": 182440,
+				"to": 183060
+			},
+			"text": " enfrente estaba"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:03,060",
+				"to": "00:03:03,820"
+			},
+			"offsets": {
+				"from": 183060,
+				"to": 183820
+			},
+			"text": " la fábrica Kodak"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:03,820",
+				"to": "00:03:05,280"
+			},
+			"offsets": {
+				"from": 183820,
+				"to": 185280
+			},
+			"text": " hoy ahí hay una"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:05,280",
+				"to": "00:03:07,100"
+			},
+			"offsets": {
+				"from": 185280,
+				"to": 187100
+			},
+			"text": " una plaza La Perla"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,100",
+				"to": "00:03:07,580"
+			},
+			"offsets": {
+				"from": 187100,
+				"to": 187580
+			},
+			"text": " muy grande"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,580",
+				"to": "00:03:09,020"
+			},
+			"offsets": {
+				"from": 187580,
+				"to": 189020
+			},
+			"text": " bueno"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:09,020",
+				"to": "00:03:09,740"
+			},
+			"offsets": {
+				"from": 189020,
+				"to": 189740
+			},
+			"text": " enfrente"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:09,740",
+				"to": "00:03:10,680"
+			},
+			"offsets": {
+				"from": 189740,
+				"to": 190680
+			},
+			"text": " yo tenía el departamento"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,680",
+				"to": "00:03:11,480"
+			},
+			"offsets": {
+				"from": 190680,
+				"to": 191480
+			},
+			"text": " era el planta abajo"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:11,480",
+				"to": "00:03:12,060"
+			},
+			"offsets": {
+				"from": 191480,
+				"to": 192060
+			},
+			"text": " era el 7"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,060",
+				"to": "00:03:12,900"
+			},
+			"offsets": {
+				"from": 192060,
+				"to": 192900
+			},
+			"text": " entonces mi cajón"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,900",
+				"to": "00:03:13,520"
+			},
+			"offsets": {
+				"from": 192900,
+				"to": 193520
+			},
+			"text": " de estacionamiento"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,520",
+				"to": "00:03:14,000"
+			},
+			"offsets": {
+				"from": 193520,
+				"to": 194000
+			},
+			"text": " era el 7"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:14,000",
+				"to": "00:03:14,680"
+			},
+			"offsets": {
+				"from": 194000,
+				"to": 194680
+			},
+			"text": " la tuerquita"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:14,680",
+				"to": "00:03:15,600"
+			},
+			"offsets": {
+				"from": 194680,
+				"to": 195600
+			},
+			"text": " me la dejó en el 7"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:15,600",
+				"to": "00:03:16,760"
+			},
+			"offsets": {
+				"from": 195600,
+				"to": 196760
+			},
+			"text": " así mira como decorándolo"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,760",
+				"to": "00:03:17,680"
+			},
+			"offsets": {
+				"from": 196760,
+				"to": 197680
+			},
+			"text": " así como cuando le pones"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:17,680",
+				"to": "00:03:18,180"
+			},
+			"offsets": {
+				"from": 197680,
+				"to": 198180
+			},
+			"text": " un pastel"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:18,180",
+				"to": "00:03:18,800"
+			},
+			"offsets": {
+				"from": 198180,
+				"to": 198800
+			},
+			"text": " una vela"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:18,800",
+				"to": "00:03:19,480"
+			},
+			"offsets": {
+				"from": 198800,
+				"to": 199480
+			},
+			"text": " así"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:19,480",
+				"to": "00:03:21,360"
+			},
+			"offsets": {
+				"from": 199480,
+				"to": 201360
+			},
+			"text": " si ubicas esos mensajes"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:21,360",
+				"to": "00:03:22,100"
+			},
+			"offsets": {
+				"from": 201360,
+				"to": 202100
+			},
+			"text": " como diciendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:22,100",
+				"to": "00:03:24,780"
+			},
+			"offsets": {
+				"from": 202100,
+				"to": 204780
+			},
+			"text": " Brooke was here"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:24,780",
+				"to": "00:03:25,680"
+			},
+			"offsets": {
+				"from": 204780,
+				"to": 205680
+			},
+			"text": " como la película"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:25,680",
+				"to": "00:03:27,320"
+			},
+			"offsets": {
+				"from": 205680,
+				"to": 207320
+			},
+			"text": " nunca dije nada"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:27,320",
+				"to": "00:03:27,780"
+			},
+			"offsets": {
+				"from": 207320,
+				"to": 207780
+			},
+			"text": " este"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:27,780",
+				"to": "00:03:29,140"
+			},
+			"offsets": {
+				"from": 207780,
+				"to": 209140
+			},
+			"text": " pero"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:29,140",
+				"to": "00:03:31,100"
+			},
+			"offsets": {
+				"from": 209140,
+				"to": 211100
+			},
+			"text": " pero pues así pasó"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:31,100",
+				"to": "00:03:32,400"
+			},
+			"offsets": {
+				"from": 211100,
+				"to": 212400
+			},
+			"text": " ¿nunca la buscaste?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:32,600",
+				"to": "00:03:33,200"
+			},
+			"offsets": {
+				"from": 212600,
+				"to": 213200
+			},
+			"text": " ¿nunca intentaste"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:33,200",
+				"to": "00:03:34,100"
+			},
+			"offsets": {
+				"from": 213200,
+				"to": 214100
+			},
+			"text": " hacer una demanda?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:34,200",
+				"to": "00:03:34,300"
+			},
+			"offsets": {
+				"from": 214200,
+				"to": 214300
+			},
+			"text": " ¿nada?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:35,520",
+				"to": "00:03:36,240"
+			},
+			"offsets": {
+				"from": 215520,
+				"to": 216240
+			},
+			"text": " no, no"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:36,240",
+				"to": "00:03:37,460"
+			},
+			"offsets": {
+				"from": 216240,
+				"to": 217460
+			},
+			"text": " pues el que trae cola"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:37,460",
+				"to": "00:03:37,960"
+			},
+			"offsets": {
+				"from": 217460,
+				"to": 217960
+			},
+			"text": " que le pisen"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:37,960",
+				"to": "00:03:38,540"
+			},
+			"offsets": {
+				"from": 217960,
+				"to": 218540
+			},
+			"text": " porque va a andar"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:38,540",
+				"to": "00:03:38,860"
+			},
+			"offsets": {
+				"from": 218540,
+				"to": 218860
+			},
+			"text": " este"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:38,860",
+				"to": "00:03:40,720"
+			},
+			"offsets": {
+				"from": 218860,
+				"to": 220720
+			},
+			"text": " buscando me podía salir"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:40,720",
+				"to": "00:03:41,300"
+			},
+			"offsets": {
+				"from": 220720,
+				"to": 221300
+			},
+			"text": " más caro"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:41,300",
+				"to": "00:03:42,360"
+			},
+			"offsets": {
+				"from": 221300,
+				"to": 222360
+			},
+			"text": " de lo servido"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:42,360",
+				"to": "00:03:42,900"
+			},
+			"offsets": {
+				"from": 222360,
+				"to": 222900
+			},
+			"text": " que lo comido"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:42,900",
+				"to": "00:03:43,480"
+			},
+			"offsets": {
+				"from": 222900,
+				"to": 223480
+			},
+			"text": " entonces dije"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,480",
+				"to": "00:03:43,980"
+			},
+			"offsets": {
+				"from": 223480,
+				"to": 223980
+			},
+			"text": " no ya"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,980",
+				"to": "00:03:45,780"
+			},
+			"offsets": {
+				"from": 223980,
+				"to": 225780
+			},
+			"text": " ¿mande?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:46,420",
+				"to": "00:03:47,500"
+			},
+			"offsets": {
+				"from": 226420,
+				"to": 227500
+			},
+			"text": " no la he vuelto a ver"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:47,500",
+				"to": "00:03:49,160"
+			},
+			"offsets": {
+				"from": 227500,
+				"to": 229160
+			},
+			"text": " y no quisiera"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:49,160",
+				"to": "00:03:49,600"
+			},
+			"offsets": {
+				"from": 229160,
+				"to": 229600
+			},
+			"text": " que este video"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:49,600",
+				"to": "00:03:50,080"
+			},
+			"offsets": {
+				"from": 229600,
+				"to": 230080
+			},
+			"text": " te llegue"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:50,080",
+				"to": "00:03:52,520"
+			},
+			"offsets": {
+				"from": 230080,
+				"to": 232520
+			},
+			"text": " no dije tu nombre"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:52,520",
+				"to": "00:03:53,500"
+			},
+			"offsets": {
+				"from": 232520,
+				"to": 233500
+			},
+			"text": " pero"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:53,500",
+				"to": "00:03:55,800"
+			},
+			"offsets": {
+				"from": 233500,
+				"to": 235800
+			},
+			"text": " no, nunca la volví a ver"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:55,800",
+				"to": "00:03:56,720"
+			},
+			"offsets": {
+				"from": 235800,
+				"to": 236720
+			},
+			"text": " te van tomando saludos"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:56,720",
+				"to": "00:03:57,220"
+			},
+			"offsets": {
+				"from": 236720,
+				"to": 237220
+			},
+			"text": " ¿eh?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:57,300",
+				"to": "00:03:58,300"
+			},
+			"offsets": {
+				"from": 237300,
+				"to": 238300
+			},
+			"text": " pero guardo la tuerquita"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:58,300",
+				"to": "00:03:59,680"
+			},
+			"offsets": {
+				"from": 238300,
+				"to": 239680
+			},
+			"text": " pero guardo la tuerquita"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:59,680",
+				"to": "00:04:00,380"
+			},
+			"offsets": {
+				"from": 239680,
+				"to": 240380
+			},
+			"text": " no, nunca más"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:00,380",
+				"to": "00:04:01,420"
+			},
+			"offsets": {
+				"from": 240380,
+				"to": 241420
+			},
+			"text": " nunca más la volví a ver"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:01,420",
+				"to": "00:04:03,060"
+			},
+			"offsets": {
+				"from": 241420,
+				"to": 243060
+			},
+			"text": " fue mi tapa de vago"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:03,060",
+				"to": "00:04:04,360"
+			},
+			"offsets": {
+				"from": 243060,
+				"to": 244360
+			},
+			"text": " fue mi tapa de vago"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:04,360",
+				"to": "00:04:04,860"
+			},
+			"offsets": {
+				"from": 244360,
+				"to": 244860
+			},
+			"text": " y pues"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:04,860",
+				"to": "00:04:06,640"
+			},
+			"offsets": {
+				"from": 244860,
+				"to": 246640
+			},
+			"text": " pues que te digo"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:06,640",
+				"to": "00:04:08,520"
+			},
+			"offsets": {
+				"from": 246640,
+				"to": 248520
+			},
+			"text": " yo creo que si"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:08,520",
+				"to": "00:04:10,340"
+			},
+			"offsets": {
+				"from": 248520,
+				"to": 250340
+			},
+			"text": " si hay una cosa"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:10,340",
+				"to": "00:04:11,380"
+			},
+			"offsets": {
+				"from": 250340,
+				"to": 251380
+			},
+			"text": " de las que me arrepiento"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:11,380",
+				"to": "00:04:11,900"
+			},
+			"offsets": {
+				"from": 251380,
+				"to": 251900
+			},
+			"text": " actualmente"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:11,900",
+				"to": "00:04:12,380"
+			},
+			"offsets": {
+				"from": 251900,
+				"to": 252380
+			},
+			"text": " es eso"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:12,380",
+				"to": "00:04:14,260"
+			},
+			"offsets": {
+				"from": 252380,
+				"to": 254260
+			},
+			"text": " yo me arrepiento"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:14,260",
+				"to": "00:04:14,820"
+			},
+			"offsets": {
+				"from": 254260,
+				"to": 254820
+			},
+			"text": " de muchas cosas"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:14,820",
+				"to": "00:04:15,340"
+			},
+			"offsets": {
+				"from": 254820,
+				"to": 255340
+			},
+			"text": " solo de eso"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:15,340",
+				"to": "00:04:15,780"
+			},
+			"offsets": {
+				"from": 255340,
+				"to": 255780
+			},
+			"text": " de decir"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:15,780",
+				"to": "00:04:17,820"
+			},
+			"offsets": {
+				"from": 255780,
+				"to": 257820
+			},
+			"text": " en mis carencias"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:17,820",
+				"to": "00:04:18,620"
+			},
+			"offsets": {
+				"from": 257820,
+				"to": 258620
+			},
+			"text": " y en mis miedos"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:18,620",
+				"to": "00:04:19,760"
+			},
+			"offsets": {
+				"from": 258620,
+				"to": 259760
+			},
+			"text": " y en mis inseguridades"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:19,760",
+				"to": "00:04:21,260"
+			},
+			"offsets": {
+				"from": 259760,
+				"to": 261260
+			},
+			"text": " pues en algún momento"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:21,260",
+				"to": "00:04:21,940"
+			},
+			"offsets": {
+				"from": 261260,
+				"to": 261940
+			},
+			"text": " me compré la idea"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:21,940",
+				"to": "00:04:23,100"
+			},
+			"offsets": {
+				"from": 261940,
+				"to": 263100
+			},
+			"text": " que era más hombre"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:23,100",
+				"to": "00:04:23,980"
+			},
+			"offsets": {
+				"from": 263100,
+				"to": 263980
+			},
+			"text": " el que tenía más mujeres"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:23,980",
+				"to": "00:04:26,860"
+			},
+			"offsets": {
+				"from": 263980,
+				"to": 266860
+			},
+			"text": " y pues fui muy cabrón"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:26,860",
+				"to": "00:04:27,300"
+			},
+			"offsets": {
+				"from": 266860,
+				"to": 267300
+			},
+			"text": " entonces"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:27,300",
+				"to": "00:04:29,260"
+			},
+			"offsets": {
+				"from": 267300,
+				"to": 269260
+			},
+			"text": " y seguramente lastimé"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:29,260",
+				"to": "00:04:30,440"
+			},
+			"offsets": {
+				"from": 269260,
+				"to": 270440
+			},
+			"text": " y seguramente ofendí"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:30,440",
+				"to": "00:04:31,660"
+			},
+			"offsets": {
+				"from": 270440,
+				"to": 271660
+			},
+			"text": " y seguramente dañé"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:31,660",
+				"to": "00:04:32,400"
+			},
+			"offsets": {
+				"from": 271660,
+				"to": 272400
+			},
+			"text": " y seguramente"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:32,400",
+				"to": "00:04:33,880"
+			},
+			"offsets": {
+				"from": 272400,
+				"to": 273880
+			},
+			"text": " hice muchas cosas"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:33,880",
+				"to": "00:04:34,160"
+			},
+			"offsets": {
+				"from": 273880,
+				"to": 274160
+			},
+			"text": " que"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:34,160",
+				"to": "00:04:36,000"
+			},
+			"offsets": {
+				"from": 274160,
+				"to": 276000
+			},
+			"text": " pues que no están bien"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:36,000",
+				"to": "00:04:36,360"
+			},
+			"offsets": {
+				"from": 276000,
+				"to": 276360
+			},
+			"text": " pero"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:36,360",
+				"to": "00:04:37,900"
+			},
+			"offsets": {
+				"from": 276360,
+				"to": 277900
+			},
+			"text": " era joven"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:37,900",
+				"to": "00:04:38,440"
+			},
+			"offsets": {
+				"from": 277900,
+				"to": 278440
+			},
+			"text": " y era joven"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:38,440",
+				"to": "00:04:39,460"
+			},
+			"offsets": {
+				"from": 278440,
+				"to": 279460
+			},
+			"text": " y este"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:39,460",
+				"to": "00:04:40,280"
+			},
+			"offsets": {
+				"from": 279460,
+				"to": 280280
+			},
+			"text": " y era tonto"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:40,280",
+				"to": "00:04:41,040"
+			},
+			"offsets": {
+				"from": 280280,
+				"to": 281040
+			},
+			"text": " y era soberbio"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:41,040",
+				"to": "00:04:42,820"
+			},
+			"offsets": {
+				"from": 281040,
+				"to": 282820
+			},
+			"text": " y eso fue lo que pasó"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:42,820",
+				"to": "00:04:44,200"
+			},
+			"offsets": {
+				"from": 282820,
+				"to": 284200
+			},
+			"text": " haya sido"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:44,200",
+				"to": "00:04:45,020"
+			},
+			"offsets": {
+				"from": 284200,
+				"to": 285020
+			},
+			"text": " como haya sido"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:45,020",
+				"to": "00:04:46,600"
+			},
+			"offsets": {
+				"from": 285020,
+				"to": 286600
+			},
+			"text": " como dijo Felipe Ferra Gómez"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:46,600",
+				"to": "00:04:47,240"
+			},
+			"offsets": {
+				"from": 286600,
+				"to": 287240
+			},
+			"text": " pues ya lo hice"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:47,240",
+				"to": "00:04:48,680"
+			},
+			"offsets": {
+				"from": 287240,
+				"to": 288680
+			},
+			"text": " a donde voy a ir"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:48,680",
+				"to": "00:04:49,600"
+			},
+			"offsets": {
+				"from": 288680,
+				"to": 289600
+			},
+			"text": " a donde voy a correr"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:49,600",
+				"to": "00:04:50,280"
+			},
+			"offsets": {
+				"from": 289600,
+				"to": 290280
+			},
+			"text": " ya quedó"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 5.0,
+  "texto": "De los 0 a los 10 años, de los 11 a los 20, de los 21 a los 30, de los 31 a los 40."
+ },
+ {
+  "ini": 5.0,
+  "fin": 8.0,
+  "texto": "Entonces decía, son cuatro décadas, es lo que tienes para hacer tu vida."
+ },
+ {
+  "ini": 10.5,
+  "fin": 15.0,
+  "texto": "Entonces, de los 0 a los 10, aprendes valores."
+ }
+]

@@ -1,0 +1,714 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,700"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2700
+			},
+			"text": " Llega un momento que te retiras y lo que gana un futbolista"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,700",
+				"to": "00:00:04,360"
+			},
+			"offsets": {
+				"from": 2700,
+				"to": 4360
+			},
+			"text": " a la vida actual, a la vida real,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,940",
+				"to": "00:00:06,140"
+			},
+			"offsets": {
+				"from": 4940,
+				"to": 6140
+			},
+			"text": " pues obviamente te das un tope, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,140",
+				"to": "00:00:07,640"
+			},
+			"offsets": {
+				"from": 6140,
+				"to": 7640
+			},
+			"text": " Dices, bueno, ya dejé de ganar estas bolsas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,900",
+				"to": "00:00:10,400"
+			},
+			"offsets": {
+				"from": 7900,
+				"to": 10400
+			},
+			"text": " Y la bronca de eso, del futbolista, es que sigue gastando,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,560",
+				"to": "00:00:14,050"
+			},
+			"offsets": {
+				"from": 10560,
+				"to": 14050
+			},
+			"text": " sigues manteniendo una vida de un top y ya no entra y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,050",
+				"to": "00:00:15,660"
+			},
+			"offsets": {
+				"from": 14050,
+				"to": 15660
+			},
+			"text": " empieza a salir, a salir."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,080",
+				"to": "00:00:18,580"
+			},
+			"offsets": {
+				"from": 16080,
+				"to": 18580
+			},
+			"text": " Y esos son los que terminan fundidos, si no lo invierten"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,580",
+				"to": "00:00:20,840"
+			},
+			"offsets": {
+				"from": 18580,
+				"to": 20840
+			},
+			"text": " bien, si no hacen sus cosas bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,260",
+				"to": "00:00:22,820"
+			},
+			"offsets": {
+				"from": 21260,
+				"to": 22820
+			},
+			"text": " Ahora, eso que dices es muy cierto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,000",
+				"to": "00:00:27,050"
+			},
+			"offsets": {
+				"from": 23000,
+				"to": 27050
+			},
+			"text": " Yo tengo algunos amigos futbolistas que lo hicieron muy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,050",
+				"to": "00:00:27,460"
+			},
+			"offsets": {
+				"from": 27050,
+				"to": 27460
+			},
+			"text": " bien"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,460",
+				"to": "00:00:30,140"
+			},
+			"offsets": {
+				"from": 27460,
+				"to": 30140
+			},
+			"text": " y que lo han hecho también muy mal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,540",
+				"to": "00:00:33,440"
+			},
+			"offsets": {
+				"from": 30540,
+				"to": 33440
+			},
+			"text": " Hubo un momento de mi vida donde yo tenía equipos de fútbol,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,880",
+				"to": "00:00:35,680"
+			},
+			"offsets": {
+				"from": 33880,
+				"to": 35680
+			},
+			"text": " de esos equipos de fútbol ahí en Guadalajara."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,260",
+				"to": "00:00:38,420"
+			},
+			"offsets": {
+				"from": 36260,
+				"to": 38420
+			},
+			"text": " Lo hacía por networking como empresario."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,420",
+				"to": "00:00:42,280"
+			},
+			"offsets": {
+				"from": 38420,
+				"to": 42280
+			},
+			"text": " Tenía tres equipos, daba clases en las principales universidades."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,460",
+				"to": "00:00:44,360"
+			},
+			"offsets": {
+				"from": 42460,
+				"to": 44360
+			},
+			"text": " Entonces, a los seleccionados de cada universidad,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,840",
+				"to": "00:00:47,000"
+			},
+			"offsets": {
+				"from": 44840,
+				"to": 47000
+			},
+			"text": " vénganse en el equipo y era por puro esparcimiento."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,560",
+				"to": "00:00:50,800"
+			},
+			"offsets": {
+				"from": 47560,
+				"to": 50800
+			},
+			"text": " Y me tocó coincidir con gente que le llamaban los famosos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,800",
+				"to": "00:00:51,960"
+			},
+			"offsets": {
+				"from": 50800,
+				"to": 51960
+			},
+			"text": " mercenarios."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,100",
+				"to": "00:00:52,940"
+			},
+			"offsets": {
+				"from": 52100,
+				"to": 52940
+			},
+			"text": " Estoy hablando de Llega."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,520",
+				"to": "00:00:54,840"
+			},
+			"offsets": {
+				"from": 53520,
+				"to": 54840
+			},
+			"text": " Sí, la talacha."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,220",
+				"to": "00:00:56,400"
+			},
+			"offsets": {
+				"from": 55220,
+				"to": 56400
+			},
+			"text": " Y les pagaban."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,460",
+				"to": "00:00:58,580"
+			},
+			"offsets": {
+				"from": 57460,
+				"to": 58580
+			},
+			"text": " Cinco mil pesos por partido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,620",
+				"to": "00:01:02,600"
+			},
+			"offsets": {
+				"from": 59620,
+				"to": 62600
+			},
+			"text": " Gente que jugó la selección mexicana de fútbol."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,800",
+				"to": "00:01:05,880"
+			},
+			"offsets": {
+				"from": 62800,
+				"to": 65880
+			},
+			"text": " Que cuando me tocó verlos, dije, ¿cómo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,060",
+				"to": "00:01:06,680"
+			},
+			"offsets": {
+				"from": 66060,
+				"to": 66680
+			},
+			"text": " O sea, esto..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,680",
+				"to": "00:01:07,980"
+			},
+			"offsets": {
+				"from": 66680,
+				"to": 67980
+			},
+			"text": " ¿Cómo terminan ahí?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,820",
+				"to": "00:01:09,180"
+			},
+			"offsets": {
+				"from": 68820,
+				"to": 69180
+			},
+			"text": " Pues así."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,640",
+				"to": "00:01:10,740"
+			},
+			"offsets": {
+				"from": 69640,
+				"to": 70740
+			},
+			"text": " Pues porque te gastas todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,140",
+				"to": "00:01:14,840"
+			},
+			"offsets": {
+				"from": 71140,
+				"to": 74840
+			},
+			"text": " O sea, el futbolista, y se lo he dicho a mí desde Ecuador,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,940",
+				"to": "00:01:16,060"
+			},
+			"offsets": {
+				"from": 74940,
+				"to": 76060
+			},
+			"text": " es que a mí me toca dirigir jóvenes."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,320",
+				"to": "00:01:18,890"
+			},
+			"offsets": {
+				"from": 76320,
+				"to": 78890
+			},
+			"text": " Lo primero que hace cuando recibes sueldo es empezar a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,890",
+				"to": "00:01:20,320"
+			},
+			"offsets": {
+				"from": 78890,
+				"to": 80320
+			},
+			"text": " buscar comprar un coche."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,660",
+				"to": "00:01:23,820"
+			},
+			"offsets": {
+				"from": 81660,
+				"to": 83820
+			},
+			"text": " Y ese es el peor ahorro."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,120",
+				"to": "00:01:26,110"
+			},
+			"offsets": {
+				"from": 84120,
+				"to": 86110
+			},
+			"text": " No quiere decir que no sea importante, porque hoy el"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,110",
+				"to": "00:01:27,540"
+			},
+			"offsets": {
+				"from": 86110,
+				"to": 87540
+			},
+			"text": " transportarte en un coche"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,540",
+				"to": "00:01:31,600"
+			},
+			"offsets": {
+				"from": 87540,
+				"to": 91600
+			},
+			"text": " es mucho mejor que transportarte en camiones, brincar, bajar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,600",
+				"to": "00:01:33,180"
+			},
+			"offsets": {
+				"from": 91600,
+				"to": 93180
+			},
+			"text": " subir, ir parado."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,460",
+				"to": "00:01:33,780"
+			},
+			"offsets": {
+				"from": 93460,
+				"to": 93780
+			},
+			"text": " Muchas cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,200",
+				"to": "00:01:36,300"
+			},
+			"offsets": {
+				"from": 94200,
+				"to": 96300
+			},
+			"text": " Es una situación necesaria."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,820",
+				"to": "00:01:38,440"
+			},
+			"offsets": {
+				"from": 96820,
+				"to": 98440
+			},
+			"text": " Se ha vuelto una situación necesaria."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,860",
+				"to": "00:01:40,690"
+			},
+			"offsets": {
+				"from": 98860,
+				"to": 100690
+			},
+			"text": " Pero como yo les digo, igual te llevo un Volkswagen que te"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,690",
+				"to": "00:01:41,580"
+			},
+			"offsets": {
+				"from": 100690,
+				"to": 101580
+			},
+			"text": " llevo un Ferrari."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,200",
+				"to": "00:01:44,600"
+			},
+			"offsets": {
+				"from": 102200,
+				"to": 104600
+			},
+			"text": " Y en este tráfico de aquí, de Guadalajara, de Monterrey,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,100",
+				"to": "00:01:47,320"
+			},
+			"offsets": {
+				"from": 105100,
+				"to": 107320
+			},
+			"text": " llegarás dos o tres minutos antes con el Ferrari."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,320",
+				"to": "00:01:49,860"
+			},
+			"offsets": {
+				"from": 107320,
+				"to": 109860
+			},
+			"text": " Y a lo mejor no, porque todos te quedan bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,580",
+				"to": "00:01:53,380"
+			},
+			"offsets": {
+				"from": 110580,
+				"to": 113380
+			},
+			"text": " Y con el bochito vas a todos lados y llegas igual."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,940",
+				"to": "00:01:55,200"
+			},
+			"offsets": {
+				"from": 113940,
+				"to": 115200
+			},
+			"text": " O sea, ¿qué hay de diferencia?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,360",
+				"to": "00:01:56,260"
+			},
+			"offsets": {
+				"from": 115360,
+				"to": 116260
+			},
+			"text": " Pues gastar un dineral."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,660",
+				"to": "00:02:00,480"
+			},
+			"offsets": {
+				"from": 116660,
+				"to": 120480
+			},
+			"text": " Y la verdad es que los muchachos, yo trato de inculcarles,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,680",
+				"to": "00:02:02,950"
+			},
+			"offsets": {
+				"from": 120680,
+				"to": 122950
+			},
+			"text": " lo primero que deben comprar, lo primero que deben gastar"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,950",
+				"to": "00:02:03,560"
+			},
+			"offsets": {
+				"from": 122950,
+				"to": 123560
+			},
+			"text": " es una casa."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,100",
+				"to": "00:02:04,660"
+			},
+			"offsets": {
+				"from": 124100,
+				"to": 124660
+			},
+			"text": " Una casa."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,060",
+				"to": "00:02:06,280"
+			},
+			"offsets": {
+				"from": 125060,
+				"to": 126280
+			},
+			"text": " O cómprense un carro cualquiera."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,480",
+				"to": "00:02:08,680"
+			},
+			"offsets": {
+				"from": 126480,
+				"to": 128680
+			},
+			"text": " No compren, van y compran el carro último modelo, el del"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,680",
+				"to": "00:02:09,040"
+			},
+			"offsets": {
+				"from": 128680,
+				"to": 129040
+			},
+			"text": " año."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,680",
+				"to": "00:02:10,400"
+			},
+			"offsets": {
+				"from": 129680,
+				"to": 130400
+			},
+			"text": " Y lo entiendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,060",
+				"to": "00:02:14,100"
+			},
+			"offsets": {
+				"from": 131060,
+				"to": 134100
+			},
+			"text": " Lo entiendo, pero se los explico para que ellos lo entiendan"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,100",
+				"to": "00:02:14,780"
+			},
+			"offsets": {
+				"from": 134100,
+				"to": 134780
+			},
+			"text": " mejor."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,320",
+				"to": "00:02:18,320"
+			},
+			"offsets": {
+				"from": 137320,
+				"to": 138320
+			},
+			"text": " Gracias."
+		}
+	]
+}

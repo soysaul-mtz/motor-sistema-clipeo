@@ -1,0 +1,879 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,950"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2950
+			},
+			"text": " Yo había tenido noviecitos de esos hermanitas sudadas y besitos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,950",
+				"to": "00:00:03,640"
+			},
+			"offsets": {
+				"from": 2950,
+				"to": 3640
+			},
+			"text": " en el cachete."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,980",
+				"to": "00:00:04,720"
+			},
+			"offsets": {
+				"from": 3980,
+				"to": 4720
+			},
+			"text": " Ah, ¿tuviste novios?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,900",
+				"to": "00:00:05,560"
+			},
+			"offsets": {
+				"from": 4900,
+				"to": 5560
+			},
+			"text": " Yo tuve novios."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,740",
+				"to": "00:00:07,800"
+			},
+			"offsets": {
+				"from": 5740,
+				"to": 7800
+			},
+			"text": " ¿Y por qué si te gustaban las mujeres?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,760",
+				"to": "00:00:14,910"
+			},
+			"offsets": {
+				"from": 10760,
+				"to": 14910
+			},
+			"text": " Digamos que durante ese periodo de mi vida, muy niña, yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,910",
+				"to": "00:00:16,160"
+			},
+			"offsets": {
+				"from": 14910,
+				"to": 16160
+			},
+			"text": " decía, esto es lo normal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,780",
+				"to": "00:00:18,960"
+			},
+			"offsets": {
+				"from": 16780,
+				"to": 18960
+			},
+			"text": " Y yo no puedo decir que no me gustaron mis novios. No, no,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,960",
+				"to": "00:00:19,260"
+			},
+			"offsets": {
+				"from": 18960,
+				"to": 19260
+			},
+			"text": " cero."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,700",
+				"to": "00:00:22,750"
+			},
+			"offsets": {
+				"from": 19700,
+				"to": 22750
+			},
+			"text": " O sea, muy lindos. Yo nunca he tenido temas con hombres de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,750",
+				"to": "00:00:25,340"
+			},
+			"offsets": {
+				"from": 22750,
+				"to": 25340
+			},
+			"text": " que no, que si violento, que si me..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,340",
+				"to": "00:00:27,940"
+			},
+			"offsets": {
+				"from": 25340,
+				"to": 27940
+			},
+			"text": " Nada, a mí mucha gente se me acercaba y me decía, tú eres"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,940",
+				"to": "00:00:30,440"
+			},
+			"offsets": {
+				"from": 27940,
+				"to": 30440
+			},
+			"text": " así porque te hicieron algo de niña, no, cero."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,080",
+				"to": "00:00:34,260"
+			},
+			"offsets": {
+				"from": 31080,
+				"to": 34260
+			},
+			"text": " Los hombres más increíbles los he tenido yo en mi vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,460",
+				"to": "00:00:38,440"
+			},
+			"offsets": {
+				"from": 34460,
+				"to": 38440
+			},
+			"text": " Mi papá, mi tío, mis amigos, mis exnoviositos, caballerosos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,440",
+				"to": "00:00:40,760"
+			},
+			"offsets": {
+				"from": 38440,
+				"to": 40760
+			},
+			"text": " de abre puerta, de vamos aquí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,920",
+				"to": "00:00:42,680"
+			},
+			"offsets": {
+				"from": 40920,
+				"to": 42680
+			},
+			"text": " O sea, nunca he tenido quejas de eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,160",
+				"to": "00:00:46,840"
+			},
+			"offsets": {
+				"from": 43160,
+				"to": 46840
+			},
+			"text": " Pero dentro de mí, sí decía yo, qué chido se siente estar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,840",
+				"to": "00:00:48,680"
+			},
+			"offsets": {
+				"from": 46840,
+				"to": 48680
+			},
+			"text": " con él, porque todo el mundo..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,680",
+				"to": "00:00:53,440"
+			},
+			"offsets": {
+				"from": 48680,
+				"to": 53440
+			},
+			"text": " Todo el mundo orgulloso, es lo que todo el mundo espera."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,440",
+				"to": "00:00:57,230"
+			},
+			"offsets": {
+				"from": 53440,
+				"to": 57230
+			},
+			"text": " Encaja, está perfecto, porque mami te ve orgullosa, papá"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,230",
+				"to": "00:01:00,400"
+			},
+			"offsets": {
+				"from": 57230,
+				"to": 60400
+			},
+			"text": " está orgulloso, porque aparte tuvo un noviecito que era"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,400",
+				"to": "00:01:03,400"
+			},
+			"offsets": {
+				"from": 60400,
+				"to": 63400
+			},
+			"text": " hijo de un gran amigo de mi papá."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,500",
+				"to": "00:01:06,120"
+			},
+			"offsets": {
+				"from": 63500,
+				"to": 66120
+			},
+			"text": " Y ese fue, o sea, en esa temporada de mi vida, fue la pareja"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,120",
+				"to": "00:01:06,720"
+			},
+			"offsets": {
+				"from": 66120,
+				"to": 66720
+			},
+			"text": " del año."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,920",
+				"to": "00:01:07,060"
+			},
+			"offsets": {
+				"from": 66920,
+				"to": 67060
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,560",
+				"to": "00:01:10,240"
+			},
+			"offsets": {
+				"from": 67560,
+				"to": 70240
+			},
+			"text": " O sea, todo el mundo, wow, Nery, no, el hijo de... Oh,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,240",
+				"to": "00:01:10,880"
+			},
+			"offsets": {
+				"from": 70240,
+				"to": 70880
+			},
+			"text": " increíble."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,260",
+				"to": "00:01:15,080"
+			},
+			"offsets": {
+				"from": 71260,
+				"to": 75080
+			},
+			"text": " Y maravilloso, le mando saludos, gran amigo hoy."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,800",
+				"to": "00:01:18,940"
+			},
+			"offsets": {
+				"from": 75800,
+				"to": 78940
+			},
+			"text": " Pero, en esas temporadas en que yo estaba sola y a lo mejor"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,940",
+				"to": "00:01:22,260"
+			},
+			"offsets": {
+				"from": 78940,
+				"to": 82260
+			},
+			"text": " no estaba distrayéndome con chicos para poder encajar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,220",
+				"to": "00:01:24,950"
+			},
+			"offsets": {
+				"from": 83220,
+				"to": 84950
+			},
+			"text": " sí había en esas temporadas en donde yo veía a alguna chica"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,950",
+				"to": "00:01:27,600"
+			},
+			"offsets": {
+				"from": 84950,
+				"to": 87600
+			},
+			"text": " y decía, ay Dios, esto no está bien, y me alejaba."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,560",
+				"to": "00:01:30,930"
+			},
+			"offsets": {
+				"from": 88560,
+				"to": 90930
+			},
+			"text": " A lo mejor, no sé, alguna que quisiera ser amiga y yo decía,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,930",
+				"to": "00:01:31,600"
+			},
+			"offsets": {
+				"from": 90930,
+				"to": 91600
+			},
+			"text": " ay, no."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,540",
+				"to": "00:01:35,670"
+			},
+			"offsets": {
+				"from": 92540,
+				"to": 95670
+			},
+			"text": " Yo decía, tú para allá, yo para acá y para no sentir, no"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,670",
+				"to": "00:01:38,500"
+			},
+			"offsets": {
+				"from": 95670,
+				"to": 98500
+			},
+			"text": " ver, no pensar que hay algo, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,940",
+				"to": "00:01:42,440"
+			},
+			"offsets": {
+				"from": 98940,
+				"to": 102440
+			},
+			"text": " Pero cuando llego al último de secundaria, pasa que no pude"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,440",
+				"to": "00:01:43,640"
+			},
+			"offsets": {
+				"from": 102440,
+				"to": 103640
+			},
+			"text": " hacer esa jugada."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,740",
+				"to": "00:01:44,060"
+			},
+			"offsets": {
+				"from": 103740,
+				"to": 104060
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,640",
+				"to": "00:01:47,920"
+			},
+			"offsets": {
+				"from": 104640,
+				"to": 107920
+			},
+			"text": " Porque resulta que no era solo yo, era mutuo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,960",
+				"to": "00:01:51,760"
+			},
+			"offsets": {
+				"from": 108960,
+				"to": 111760
+			},
+			"text": " O sea, ella me veía y yo la veía."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,520",
+				"to": "00:01:55,810"
+			},
+			"offsets": {
+				"from": 112520,
+				"to": 115810
+			},
+			"text": " Y eso fue uno de los años más caóticos de mi vida en ese"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,810",
+				"to": "00:01:56,860"
+			},
+			"offsets": {
+				"from": 115810,
+				"to": 116860
+			},
+			"text": " sentido."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,640",
+				"to": "00:01:59,690"
+			},
+			"offsets": {
+				"from": 117640,
+				"to": 119690
+			},
+			"text": " Porque yo, uno, estaba luchando con que no decepcionara a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,690",
+				"to": "00:02:01,380"
+			},
+			"offsets": {
+				"from": 119690,
+				"to": 121380
+			},
+			"text": " mi mamá, no se diera cuenta."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,540",
+				"to": "00:02:06,050"
+			},
+			"offsets": {
+				"from": 121540,
+				"to": 126050
+			},
+			"text": " Mi mamá sí es una madre muy amorosa, pero muy... las cosas"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,050",
+				"to": "00:02:06,500"
+			},
+			"offsets": {
+				"from": 126050,
+				"to": 126500
+			},
+			"text": " como son."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,080",
+				"to": "00:02:11,360"
+			},
+			"offsets": {
+				"from": 127080,
+				"to": 131360
+			},
+			"text": " Hoy han cambiado mucho esas cosas, pero en ese momento..."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,360",
+				"to": "00:02:12,840"
+			},
+			"offsets": {
+				"from": 131360,
+				"to": 132840
+			},
+			"text": " ¿Trabajaste este tema en terapia?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,460",
+				"to": "00:02:13,860"
+			},
+			"offsets": {
+				"from": 133460,
+				"to": 133860
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,380",
+				"to": "00:02:15,080"
+			},
+			"offsets": {
+				"from": 134380,
+				"to": 135080
+			},
+			"text": " ¿Cómo te fue?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,080",
+				"to": "00:02:21,640"
+			},
+			"offsets": {
+				"from": 138080,
+				"to": 141640
+			},
+			"text": " Digamos que me fue bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,240",
+				"to": "00:02:26,880"
+			},
+			"offsets": {
+				"from": 143240,
+				"to": 146880
+			},
+			"text": " Yo salí muy contenta porque, primero que nada, yo no busqué"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,880",
+				"to": "00:02:28,220"
+			},
+			"offsets": {
+				"from": 146880,
+				"to": 148220
+			},
+			"text": " la terapia."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,460",
+				"to": "00:02:31,360"
+			},
+			"offsets": {
+				"from": 148460,
+				"to": 151360
+			},
+			"text": " Fue como que cuando mi mamá me descubrió en el colegio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,500",
+				"to": "00:02:34,280"
+			},
+			"offsets": {
+				"from": 152500,
+				"to": 154280
+			},
+			"text": " que fue como que, ¿qué pasa contigo esta niña?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,620",
+				"to": "00:02:34,900"
+			},
+			"offsets": {
+				"from": 154620,
+				"to": 154900
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,900",
+				"to": "00:02:38,000"
+			},
+			"offsets": {
+				"from": 154900,
+				"to": 158000
+			},
+			"text": " Y yo le dije que si pasa algo, ¿qué pasa?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,680",
+				"to": "00:02:40,310"
+			},
+			"offsets": {
+				"from": 158680,
+				"to": 160310
+			},
+			"text": " Entonces ahí fue cuando ella me dijo que va a pensar la"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,310",
+				"to": "00:02:41,520"
+			},
+			"offsets": {
+				"from": 160310,
+				"to": 161520
+			},
+			"text": " familia, que va a pensar tu tío."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,660",
+				"to": "00:02:42,920"
+			},
+			"offsets": {
+				"from": 161660,
+				"to": 162920
+			},
+			"text": " Y ahí fue un desmadre, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,040",
+				"to": "00:02:47,180"
+			},
+			"offsets": {
+				"from": 164040,
+				"to": 167180
+			},
+			"text": " Después de eso, es cuando llega consenso, el..."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:48,180",
+				"to": "00:02:50,220"
+			},
+			"offsets": {
+				"from": 168180,
+				"to": 170220
+			},
+			"text": " Te voy a llevar al psicólogo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:51,260",
+				"to": "00:02:52,780"
+			},
+			"offsets": {
+				"from": 171260,
+				"to": 172780
+			},
+			"text": " Porque esto hay que verlo, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,840",
+				"to": "00:02:54,020"
+			},
+			"offsets": {
+				"from": 172840,
+				"to": 174020
+			},
+			"text": " O sea, tú nunca has sido así."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,080",
+				"to": "00:02:58,200"
+			},
+			"offsets": {
+				"from": 175080,
+				"to": 178200
+			},
+			"text": " Claro, el hecho de que no te haya hecho ver que yo era así"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,200",
+				"to": "00:02:59,880"
+			},
+			"offsets": {
+				"from": 178200,
+				"to": 179880
+			},
+			"text": " no quiere decir que no haya estado pasando desde antes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,960",
+				"to": "00:03:00,980"
+			},
+			"offsets": {
+				"from": 179960,
+				"to": 180980
+			},
+			"text": " que no tenía esa lucha antes."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,880",
+				"to": "00:03:05,950"
+			},
+			"offsets": {
+				"from": 181880,
+				"to": 185950
+			},
+			"text": " Pero no puse resistencia a ir al psicólogo, porque incluso"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:05,950",
+				"to": "00:03:07,700"
+			},
+			"offsets": {
+				"from": 185950,
+				"to": 187700
+			},
+			"text": " yo también quería encontrar respuestas."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:08,860",
+				"to": "00:03:11,100"
+			},
+			"offsets": {
+				"from": 188860,
+				"to": 191100
+			},
+			"text": " Entonces yo nunca fui una niña de..."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:11,100",
+				"to": "00:03:13,370"
+			},
+			"offsets": {
+				"from": 191100,
+				"to": 193370
+			},
+			"text": " No, me voy a poner rebelde, no voy a ir al psicólogo, no"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,370",
+				"to": "00:03:15,620"
+			},
+			"offsets": {
+				"from": 193370,
+				"to": 195620
+			},
+			"text": " voy a ir a esto, no voy a colaborar con esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:15,700",
+				"to": "00:03:17,680"
+			},
+			"offsets": {
+				"from": 195700,
+				"to": 197680
+			},
+			"text": " No, porque yo también estaba en ese mood de..."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:17,680",
+				"to": "00:03:18,100"
+			},
+			"offsets": {
+				"from": 197680,
+				"to": 198100
+			},
+			"text": " ¿Quién soy?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:19,480",
+				"to": "00:03:21,880"
+			},
+			"offsets": {
+				"from": 199480,
+				"to": 201880
+			},
+			"text": " ¿Quién soy?"
+		}
+	]
+}

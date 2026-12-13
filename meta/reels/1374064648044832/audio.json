@@ -1,0 +1,241 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,320"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2320
+			},
+			"text": " Si les empezamos a decir ahora mismo a nuestros niños"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,320",
+				"to": "00:00:05,760"
+			},
+			"offsets": {
+				"from": 2320,
+				"to": 5760
+			},
+			"text": " mire cuando esté el mercado por acá vamos a comprar estas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,760",
+				"to": "00:00:06,180"
+			},
+			"offsets": {
+				"from": 5760,
+				"to": 6180
+			},
+			"text": " acciones"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,180",
+				"to": "00:00:08,240"
+			},
+			"offsets": {
+				"from": 6180,
+				"to": 8240
+			},
+			"text": " no importa si es una, si son 10 o son 100"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,240",
+				"to": "00:00:10,160"
+			},
+			"offsets": {
+				"from": 8240,
+				"to": 10160
+			},
+			"text": " ya hacen la diferencia"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,160",
+				"to": "00:00:12,320"
+			},
+			"offsets": {
+				"from": 10160,
+				"to": 12320
+			},
+			"text": " y si mi papá me hubiera dado solamente esa lección que yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,320",
+				"to": "00:00:12,940"
+			},
+			"offsets": {
+				"from": 12320,
+				"to": 12940
+			},
+			"text": " estoy dando"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,940",
+				"to": "00:00:16,970"
+			},
+			"offsets": {
+				"from": 12940,
+				"to": 16970
+			},
+			"text": " eventualmente hubiese tenido un efecto exponencial mucho"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,970",
+				"to": "00:00:17,960"
+			},
+			"offsets": {
+				"from": 16970,
+				"to": 17960
+			},
+			"text": " mayor del que tengo ahora"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,960",
+				"to": "00:00:20,460"
+			},
+			"offsets": {
+				"from": 17960,
+				"to": 20460
+			},
+			"text": " es eso, no te gastes la plata"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,460",
+				"to": "00:00:25,620"
+			},
+			"offsets": {
+				"from": 20460,
+				"to": 25620
+			},
+			"text": " no vayas al supermercado y a comprar cosas que no necesitas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,620",
+				"to": "00:00:28,860"
+			},
+			"offsets": {
+				"from": 25620,
+				"to": 28860
+			},
+			"text": " sino que aparta un porcentaje como buen administrador"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,860",
+				"to": "00:00:31,820"
+			},
+			"offsets": {
+				"from": 28860,
+				"to": 31820
+			},
+			"text": " y lo empiezas a colocar en estas compañías"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,820",
+				"to": "00:00:34,460"
+			},
+			"offsets": {
+				"from": 31820,
+				"to": 34460
+			},
+			"text": " que vamos a estudiar de pronto en el próximo seminario"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,460",
+				"to": "00:00:37,600"
+			},
+			"offsets": {
+				"from": 34460,
+				"to": 37600
+			},
+			"text": " y ahí vas apartando tu plan de largo plazo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,600",
+				"to": "00:00:39,680"
+			},
+			"offsets": {
+				"from": 37600,
+				"to": 39680
+			},
+			"text": " con las opciones es más rápido"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,680",
+				"to": "00:00:44,600"
+			},
+			"offsets": {
+				"from": 39680,
+				"to": 44600
+			},
+			"text": " entonces yo coloco 1000 dólares acá y se volvió 2000 o 3000"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,600",
+				"to": "00:00:46,820"
+			},
+			"offsets": {
+				"from": 44600,
+				"to": 46820
+			},
+			"text": " o una cantidad menor y esto"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,820",
+				"to": "00:00:50,100"
+			},
+			"offsets": {
+				"from": 46820,
+				"to": 50100
+			},
+			"text": " de repente sale una cantidad interesante"
+		}
+	]
+}

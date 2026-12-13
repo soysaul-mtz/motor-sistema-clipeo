@@ -1,0 +1,791 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,120"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1120
+			},
+			"text": " ¿Cuántos hijos quieres tener?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,700",
+				"to": "00:00:02,420"
+			},
+			"offsets": {
+				"from": 1700,
+				"to": 2420
+			},
+			"text": " La lana."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,920",
+				"to": "00:00:03,840"
+			},
+			"offsets": {
+				"from": 2920,
+				"to": 3840
+			},
+			"text": " ¿Vas a dejar de trabajar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,120",
+				"to": "00:00:04,940"
+			},
+			"offsets": {
+				"from": 4120,
+				"to": 4940
+			},
+			"text": " ¿Sí voy a dejar de trabajar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,140",
+				"to": "00:00:05,980"
+			},
+			"offsets": {
+				"from": 5140,
+				"to": 5980
+			},
+			"text": " ¿Cuáles son las condiciones?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,600",
+				"to": "00:00:08,060"
+			},
+			"offsets": {
+				"from": 6600,
+				"to": 8060
+			},
+			"text": " Por ejemplo, mi esposa me puso una condición que se me hizo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,060",
+				"to": "00:00:08,640"
+			},
+			"offsets": {
+				"from": 8060,
+				"to": 8640
+			},
+			"text": " bien interesante."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,180",
+				"to": "00:00:11,920"
+			},
+			"offsets": {
+				"from": 9180,
+				"to": 11920
+			},
+			"text": " Me decía, Jorge, yo quiero trabajar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,080",
+				"to": "00:00:14,220"
+			},
+			"offsets": {
+				"from": 12080,
+				"to": 14220
+			},
+			"text": " Mi esposa es abogada, tiene maestría en Derecho Fiscal,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,400",
+				"to": "00:00:16,240"
+			},
+			"offsets": {
+				"from": 14400,
+				"to": 16240
+			},
+			"text": " es una excelente abogada, excelente fiscalista."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,840",
+				"to": "00:00:18,770"
+			},
+			"offsets": {
+				"from": 16840,
+				"to": 18770
+			},
+			"text": " Entonces ella empezó a trabajar en un despacho de mucho"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,770",
+				"to": "00:00:19,220"
+			},
+			"offsets": {
+				"from": 18770,
+				"to": 19220
+			},
+			"text": " prestigio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,300",
+				"to": "00:00:20,640"
+			},
+			"offsets": {
+				"from": 19300,
+				"to": 20640
+			},
+			"text": " Ella empezó muy bien, empezó a escalar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,240",
+				"to": "00:00:22,500"
+			},
+			"offsets": {
+				"from": 21240,
+				"to": 22500
+			},
+			"text": " De pronto yo empiezo a viajar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,340",
+				"to": "00:00:24,340"
+			},
+			"offsets": {
+				"from": 23340,
+				"to": 24340
+			},
+			"text": " Me empieza muy bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,640",
+				"to": "00:00:26,820"
+			},
+			"offsets": {
+				"from": 24640,
+				"to": 26820
+			},
+			"text": " Mi socio, oye, pues vámonos a cruceros, vámonos a viajar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,820",
+				"to": "00:00:28,860"
+			},
+			"offsets": {
+				"from": 26820,
+				"to": 28860
+			},
+			"text": " Ella se la pasaba pidiendo días en el trabajo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,180",
+				"to": "00:00:31,620"
+			},
+			"offsets": {
+				"from": 29180,
+				"to": 31620
+			},
+			"text": " Hasta que llegaron, le dijeron, oye, mija, pues no se puede"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,620",
+				"to": "00:00:32,400"
+			},
+			"offsets": {
+				"from": 31620,
+				"to": 32400
+			},
+			"text": " tantos días."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,860",
+				"to": "00:00:33,780"
+			},
+			"offsets": {
+				"from": 32860,
+				"to": 33780
+			},
+			"text": " Entonces yo le dije, renuncia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,040",
+				"to": "00:00:36,900"
+			},
+			"offsets": {
+				"from": 34040,
+				"to": 36900
+			},
+			"text": " Para poder viajar, o sea, yo viajo como dos meses al año."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,440",
+				"to": "00:00:39,700"
+			},
+			"offsets": {
+				"from": 37440,
+				"to": 39700
+			},
+			"text": " Si juntas todos los días que yo de Cotorrao me aviento dos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,700",
+				"to": "00:00:39,980"
+			},
+			"offsets": {
+				"from": 39700,
+				"to": 39980
+			},
+			"text": " viajes"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,980",
+				"to": "00:00:42,040"
+			},
+			"offsets": {
+				"from": 39980,
+				"to": 42040
+			},
+			"text": " dos meses al año sin problema."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,020",
+				"to": "00:00:47,660"
+			},
+			"offsets": {
+				"from": 44020,
+				"to": 47660
+			},
+			"text": " Renuncia ya, me dijo en las pláticas prematrimoniales."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,740",
+				"to": "00:00:50,100"
+			},
+			"offsets": {
+				"from": 47740,
+				"to": 50100
+			},
+			"text": " Me dijo, yo la única forma que yo renunciaría"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,100",
+				"to": "00:00:52,360"
+			},
+			"offsets": {
+				"from": 50100,
+				"to": 52360
+			},
+			"text": " es que el día que yo me salga de trabajar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,260",
+				"to": "00:00:58,100"
+			},
+			"offsets": {
+				"from": 53260,
+				"to": 58100
+			},
+			"text": " tú me pagues el sueldo con el que yo estaba pagando."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,360",
+				"to": "00:00:59,240"
+			},
+			"offsets": {
+				"from": 58360,
+				"to": 59240
+			},
+			"text": " Yo no quiero chivo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,620",
+				"to": "00:01:01,840"
+			},
+			"offsets": {
+				"from": 59620,
+				"to": 61840
+			},
+			"text": " Yo quiero el sueldo para sentir que yo tengo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,900",
+				"to": "00:01:02,680"
+			},
+			"offsets": {
+				"from": 61900,
+				"to": 62680
+			},
+			"text": " y que no me lo quites."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,240",
+				"to": "00:01:05,580"
+			},
+			"offsets": {
+				"from": 63240,
+				"to": 65580
+			},
+			"text": " Para que no me digas nada si me lo quiero gastar en esto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,660",
+				"to": "00:01:06,600"
+			},
+			"offsets": {
+				"from": 65660,
+				"to": 66600
+			},
+			"text": " en esto, en esto, en esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,900",
+				"to": "00:01:08,880"
+			},
+			"offsets": {
+				"from": 66900,
+				"to": 68880
+			},
+			"text": " Entonces, eso lo acordamos y yo lo tenía muy claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,020",
+				"to": "00:01:10,140"
+			},
+			"offsets": {
+				"from": 69020,
+				"to": 70140
+			},
+			"text": " Entonces, cuando le dije, salte a trabajar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,620",
+				"to": "00:01:13,620"
+			},
+			"offsets": {
+				"from": 70620,
+				"to": 73620
+			},
+			"text": " yo ya sabía lo que implicaba decirle a mi esposa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,740",
+				"to": "00:01:14,360"
+			},
+			"offsets": {
+				"from": 73740,
+				"to": 74360
+			},
+			"text": " salte a trabajar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,460",
+				"to": "00:01:15,720"
+			},
+			"offsets": {
+				"from": 74460,
+				"to": 75720
+			},
+			"text": " Ok, ya estaba desde antes."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,860",
+				"to": "00:01:17,240"
+			},
+			"offsets": {
+				"from": 75860,
+				"to": 77240
+			},
+			"text": " Había que ponerle esa nómina."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,520",
+				"to": "00:01:19,160"
+			},
+			"offsets": {
+				"from": 77520,
+				"to": 79160
+			},
+			"text": " Y yo me siento cómodo y ya se sentía cómodo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,220",
+				"to": "00:01:20,860"
+			},
+			"offsets": {
+				"from": 79220,
+				"to": 80860
+			},
+			"text": " Entonces, hicimos como una serie de acuerdos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,400",
+				"to": "00:01:22,540"
+			},
+			"offsets": {
+				"from": 81400,
+				"to": 82540
+			},
+			"text": " Yo quería llenar una suburban."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,300",
+				"to": "00:01:25,000"
+			},
+			"offsets": {
+				"from": 83300,
+				"to": 85000
+			},
+			"text": " Yo quería tener cuatro o cinco hijos, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,000",
+				"to": "00:01:26,440"
+			},
+			"offsets": {
+				"from": 85000,
+				"to": 86440
+			},
+			"text": " Y que digan, ahí vienen los cerratos, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,840",
+				"to": "00:01:27,760"
+			},
+			"offsets": {
+				"from": 86840,
+				"to": 87760
+			},
+			"text": " Se bajen de una suburban."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,060",
+				"to": "00:01:30,080"
+			},
+			"offsets": {
+				"from": 88060,
+				"to": 90080
+			},
+			"text": " Y mi esposa dijo, tenemos el primero."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,740",
+				"to": "00:01:34,320"
+			},
+			"offsets": {
+				"from": 90740,
+				"to": 94320
+			},
+			"text": " Si nos va bien, vemos el segundo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,600",
+				"to": "00:01:36,020"
+			},
+			"offsets": {
+				"from": 94600,
+				"to": 96020
+			},
+			"text": " Pero más de dos, no."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,480",
+				"to": "00:01:37,300"
+			},
+			"offsets": {
+				"from": 96480,
+				"to": 97300
+			},
+			"text": " Te quieres casar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,380",
+				"to": "00:01:39,000"
+			},
+			"offsets": {
+				"from": 97380,
+				"to": 99000
+			},
+			"text": " Y yo, y las urban."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,080",
+				"to": "00:01:42,160"
+			},
+			"offsets": {
+				"from": 100080,
+				"to": 102160
+			},
+			"text": " Bueno, está bien, estoy de acuerdo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,260",
+				"to": "00:01:44,920"
+			},
+			"offsets": {
+				"from": 102260,
+				"to": 104920
+			},
+			"text": " Entonces, empiezas a tener como ese tipo de situaciones."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,060",
+				"to": "00:01:46,360"
+			},
+			"offsets": {
+				"from": 105060,
+				"to": 106360
+			},
+			"text": " Sí, realmente te plantas en la realidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,580",
+				"to": "00:01:48,140"
+			},
+			"offsets": {
+				"from": 106580,
+				"to": 108140
+			},
+			"text": " O sea, lo incómodo que mucha gente no hace."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,420",
+				"to": "00:01:50,340"
+			},
+			"offsets": {
+				"from": 108420,
+				"to": 110340
+			},
+			"text": " Y eso se tiene que hablar en las sociedades."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,900",
+				"to": "00:01:54,160"
+			},
+			"offsets": {
+				"from": 111900,
+				"to": 114160
+			},
+			"text": " El hecho de, yo tengo mucha claridad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,360",
+				"to": "00:01:56,560"
+			},
+			"offsets": {
+				"from": 114360,
+				"to": 116560
+			},
+			"text": " Oye, hay matrimonios que se divorcian"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,560",
+				"to": "00:01:59,120"
+			},
+			"offsets": {
+				"from": 116560,
+				"to": 119120
+			},
+			"text": " porque de repente al esposo le sale trabajo en el extranjero."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,640",
+				"to": "00:01:59,960"
+			},
+			"offsets": {
+				"from": 119640,
+				"to": 119960
+			},
+			"text": " Vámonos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,020",
+				"to": "00:02:02,300"
+			},
+			"offsets": {
+				"from": 120020,
+				"to": 122300
+			},
+			"text": " Dicen, no, es que yo estoy aquí cerca de mi mamá, de mi papá."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,700",
+				"to": "00:02:03,460"
+			},
+			"offsets": {
+				"from": 122700,
+				"to": 123460
+			},
+			"text": " Yo me crié en Guadalajara."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,980",
+				"to": "00:02:04,980"
+			},
+			"offsets": {
+				"from": 123980,
+				"to": 124980
+			},
+			"text": " Yo me crié aquí con mis amigos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,080",
+				"to": "00:02:05,560"
+			},
+			"offsets": {
+				"from": 125080,
+				"to": 125560
+			},
+			"text": " Yo me crié."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,000",
+				"to": "00:02:08,040"
+			},
+			"offsets": {
+				"from": 126000,
+				"to": 128040
+			},
+			"text": " Y se empiezan a enojar."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,460",
+				"to": "00:02:11,420"
+			},
+			"offsets": {
+				"from": 128460,
+				"to": 131420
+			},
+			"text": " Ana me dijo, yo sé que te voy a seguir hasta el fin del"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,420",
+				"to": "00:02:11,640"
+			},
+			"offsets": {
+				"from": 131420,
+				"to": 131640
+			},
+			"text": " mundo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,860",
+				"to": "00:02:13,600"
+			},
+			"offsets": {
+				"from": 131860,
+				"to": 133600
+			},
+			"text": " Donde tú tengas trabajo, yo ahí voy contigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,660",
+				"to": "00:02:14,860"
+			},
+			"offsets": {
+				"from": 133660,
+				"to": 134860
+			},
+			"text": " Ah, yo tengo esa tranquilidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,200",
+				"to": "00:02:16,520"
+			},
+			"offsets": {
+				"from": 135200,
+				"to": 136520
+			},
+			"text": " Entonces, así hicimos muchos acuerdos."
+		}
+	]
+}

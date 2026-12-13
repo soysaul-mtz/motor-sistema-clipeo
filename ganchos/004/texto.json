@@ -1,0 +1,32 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 3.5,
+  "texto": "El azúcar te embrutece, te envejece y nadie te lo agradece."
+ },
+ {
+  "ini": 3.5,
+  "fin": 7.2,
+  "texto": "O sea, el azúcar genera Alzheimer, diabetes tipo 3."
+ },
+ {
+  "ini": 7.2,
+  "fin": 10.5,
+  "texto": "El azúcar se roba tus fibras de colágeno, genera una cosa que se llama"
+ },
+ {
+  "ini": 10.5,
+  "fin": 11.5,
+  "texto": "Glicación."
+ },
+ {
+  "ini": 11.5,
+  "fin": 14.2,
+  "texto": "Oxida y envejece tu tejido y tu célula."
+ },
+ {
+  "ini": 14.2,
+  "fin": 15.0,
+  "texto": "Genera inflación."
+ }
+]

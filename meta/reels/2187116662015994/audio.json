@@ -1,0 +1,263 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:05,680"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 5680
+			},
+			"text": " Que cuando tú estás deseando y pidiendo detrás, hay escasez."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,680",
+				"to": "00:00:08,080"
+			},
+			"offsets": {
+				"from": 5680,
+				"to": 8080
+			},
+			"text": " Pero para ti es normal tener buena salud, ¿cierto?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,340",
+				"to": "00:00:08,960"
+			},
+			"offsets": {
+				"from": 8340,
+				"to": 8960
+			},
+			"text": " Ya es normal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,980",
+				"to": "00:00:09,480"
+			},
+			"offsets": {
+				"from": 8980,
+				"to": 9480
+			},
+			"text": " Ya es normal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,540",
+				"to": "00:00:10,040"
+			},
+			"offsets": {
+				"from": 9540,
+				"to": 10040
+			},
+			"text": " Hoy es normal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,200",
+				"to": "00:00:11,480"
+			},
+			"offsets": {
+				"from": 10200,
+				"to": 11480
+			},
+			"text": " Y lo mismo es en la riqueza."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,640",
+				"to": "00:00:15,440"
+			},
+			"offsets": {
+				"from": 11640,
+				"to": 15440
+			},
+			"text": " Cuando tú ya estás viviendo en abundancia, entonces uno"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,440",
+				"to": "00:00:18,000"
+			},
+			"offsets": {
+				"from": 15440,
+				"to": 18000
+			},
+			"text": " dice, ok, esto ya es normal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,480",
+				"to": "00:00:21,170"
+			},
+			"offsets": {
+				"from": 18480,
+				"to": 21170
+			},
+			"text": " Cuando uno piensa mucho en qué tengo, en qué lo logré, en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,170",
+				"to": "00:00:21,860"
+			},
+			"offsets": {
+				"from": 21170,
+				"to": 21860
+			},
+			"text": " qué esto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,160",
+				"to": "00:00:25,470"
+			},
+			"offsets": {
+				"from": 22160,
+				"to": 25470
+			},
+			"text": " de alguna forma estás aceptando que esa no es tu condición"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,470",
+				"to": "00:00:26,220"
+			},
+			"offsets": {
+				"from": 25470,
+				"to": 26220
+			},
+			"text": " normal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,420",
+				"to": "00:00:29,520"
+			},
+			"offsets": {
+				"from": 26420,
+				"to": 29520
+			},
+			"text": " Yo no estoy como pidiendo desde un punto de escasez."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,580",
+				"to": "00:00:31,380"
+			},
+			"offsets": {
+				"from": 29580,
+				"to": 31380
+			},
+			"text": " Mira, pidiendo, pidiendo es un mendigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,380",
+				"to": "00:00:34,020"
+			},
+			"offsets": {
+				"from": 31380,
+				"to": 34020
+			},
+			"text": " Pidiendo a tu papá, o sea, tu papá te da."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,120",
+				"to": "00:00:36,740"
+			},
+			"offsets": {
+				"from": 34120,
+				"to": 36740
+			},
+			"text": " Y eres parte de una conexión de que es dueño del oro y de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,740",
+				"to": "00:00:37,380"
+			},
+			"offsets": {
+				"from": 36740,
+				"to": 37380
+			},
+			"text": " la plata."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,500",
+				"to": "00:00:38,160"
+			},
+			"offsets": {
+				"from": 37500,
+				"to": 38160
+			},
+			"text": " ¿Sabes qué es?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,380",
+				"to": "00:00:39,520"
+			},
+			"offsets": {
+				"from": 38380,
+				"to": 39520
+			},
+			"text": " Mantener agradecido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,740",
+				"to": "00:00:42,380"
+			},
+			"offsets": {
+				"from": 39740,
+				"to": 42380
+			},
+			"text": " Una cosa es estar agradecido y en gratitud."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,280",
+				"to": "00:00:46,340"
+			},
+			"offsets": {
+				"from": 43280,
+				"to": 46340
+			},
+			"text": " Y otra cosa es pedir desde un punto de escasez."
+		}
+	]
+}

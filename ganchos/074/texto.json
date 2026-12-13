@@ -1,0 +1,32 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 4.5,
+  "texto": "Hoy les digo a mis hijas, tú hablas con tu pareja, con tu novio que tienes ahorita"
+ },
+ {
+  "ini": 4.5,
+  "fin": 6.0,
+  "texto": "y pregúntale por su mamá."
+ },
+ {
+  "ini": 6.0,
+  "fin": 7.2,
+  "texto": "Háblame de tu mamá."
+ },
+ {
+  "ini": 7.2,
+  "fin": 8.2,
+  "texto": "¿Cómo es tu mamá?"
+ },
+ {
+  "ini": 8.2,
+  "fin": 12.5,
+  "texto": "Y si el muchacho te empieza a hablar mal de su mamá, sal corriendo de ahí."
+ },
+ {
+  "ini": 12.5,
+  "fin": 15.0,
+  "texto": "Porque si habla mal de su mamá, trata mal a su mamá."
+ }
+]

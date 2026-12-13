@@ -1,0 +1,956 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,150"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3150
+			},
+			"text": " Pues mira, yo creo que la humildad es algo que, con lo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,150",
+				"to": "00:00:07,960"
+			},
+			"offsets": {
+				"from": 3150,
+				"to": 7960
+			},
+			"text": " debemos traer todos y nacer, no debe de ser un adjetivo calificativo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,960",
+				"to": "00:00:11,290"
+			},
+			"offsets": {
+				"from": 7960,
+				"to": 11290
+			},
+			"text": " yo creo que todos somos humildes por dentro, si queremos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,290",
+				"to": "00:00:14,570"
+			},
+			"offsets": {
+				"from": 11290,
+				"to": 14570
+			},
+			"text": " la humildad es eso, es no creerte más que nadie, porque no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,570",
+				"to": "00:00:18,780"
+			},
+			"offsets": {
+				"from": 14570,
+				"to": 18780
+			},
+			"text": " lo somos, para mí trabajar la humildad fue, mis mejores éxitos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,780",
+				"to": "00:00:21,870"
+			},
+			"offsets": {
+				"from": 18780,
+				"to": 21870
+			},
+			"text": " es cuando menos tengo que pensar, cuando menos me lo tengo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,870",
+				"to": "00:00:25,020"
+			},
+			"offsets": {
+				"from": 21870,
+				"to": 25020
+			},
+			"text": " que creer, cuando más me tengo que frenar y no decir, ahora"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,020",
+				"to": "00:00:27,190"
+			},
+			"offsets": {
+				"from": 25020,
+				"to": 27190
+			},
+			"text": " sí ya llegué, ahora sí ya estoy acá, ya tengo la mejor"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,190",
+				"to": "00:00:29,670"
+			},
+			"offsets": {
+				"from": 27190,
+				"to": 29670
+			},
+			"text": " película, ya trabajé con Del Toro, Iñárritu y Cuarón, Diego"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,670",
+				"to": "00:00:29,960"
+			},
+			"offsets": {
+				"from": 29670,
+				"to": 29960
+			},
+			"text": " y Gael,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:32,920"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 32920
+			},
+			"text": " y yo soy el antagónico, soy el mejor, no way, it's easy to"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,920",
+				"to": "00:00:36,090"
+			},
+			"offsets": {
+				"from": 32920,
+				"to": 36090
+			},
+			"text": " get to the top, the question is, can you handle it, es"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,090",
+				"to": "00:00:39,670"
+			},
+			"offsets": {
+				"from": 36090,
+				"to": 39670
+			},
+			"text": " fácil llegar a la cima, la pregunta es, te puedes mantener"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,670",
+				"to": "00:00:43,610"
+			},
+			"offsets": {
+				"from": 39670,
+				"to": 43610
+			},
+			"text": " ahí, entonces cuando te des cuenta que mantener te cuesta"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,610",
+				"to": "00:00:46,970"
+			},
+			"offsets": {
+				"from": 43610,
+				"to": 46970
+			},
+			"text": " un huevo y la mitad del otro, y que no te puedes andar con"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,970",
+				"to": "00:00:50,280"
+			},
+			"offsets": {
+				"from": 46970,
+				"to": 50280
+			},
+			"text": " rodeos, no gastar de más y no pretender ser lo que no eres,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,280",
+				"to": "00:00:55,000"
+			},
+			"offsets": {
+				"from": 50280,
+				"to": 55000
+			},
+			"text": " y que un éxito es un éxito nada más, eso es todo, entonces"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,000",
+				"to": "00:00:58,260"
+			},
+			"offsets": {
+				"from": 55000,
+				"to": 58260
+			},
+			"text": " ahí comienzas a entender la verdad de la vida,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,260",
+				"to": "00:01:01,670"
+			},
+			"offsets": {
+				"from": 58260,
+				"to": 61670
+			},
+			"text": " ahí es cuando el Ferrari que traías dices, pues me da igual"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,670",
+				"to": "00:01:04,260"
+			},
+			"offsets": {
+				"from": 61670,
+				"to": 64260
+			},
+			"text": " wey, llévanme y tráeme, tráeme una pinche camioneta y que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,260",
+				"to": "00:01:06,900"
+			},
+			"offsets": {
+				"from": 64260,
+				"to": 66900
+			},
+			"text": " me lleve ya, o andamos en Uber, tuve los weyes más ricos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,900",
+				"to": "00:01:10,350"
+			},
+			"offsets": {
+				"from": 66900,
+				"to": 70350
+			},
+			"text": " del mundo, andan de jeans y playera negra, y de chanclas, o"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,350",
+				"to": "00:01:12,830"
+			},
+			"offsets": {
+				"from": 70350,
+				"to": 72830
+			},
+			"text": " sea no andan viendo que me voy a poner, y ahora que voy a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,830",
+				"to": "00:01:13,260"
+			},
+			"offsets": {
+				"from": 72830,
+				"to": 73260
+			},
+			"text": " sacar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,260",
+				"to": "00:01:15,730"
+			},
+			"offsets": {
+				"from": 73260,
+				"to": 75730
+			},
+			"text": " esa sencillez es cuando realmente tienes, y cuando"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,730",
+				"to": "00:01:18,470"
+			},
+			"offsets": {
+				"from": 75730,
+				"to": 78470
+			},
+			"text": " realmente tienes es cuando más te calles porque sabes que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,470",
+				"to": "00:01:21,380"
+			},
+			"offsets": {
+				"from": 78470,
+				"to": 81380
+			},
+			"text": " lo tienes, y no tienes que presumirle a nadie ni echarle en"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,380",
+				"to": "00:01:24,820"
+			},
+			"offsets": {
+				"from": 81380,
+				"to": 84820
+			},
+			"text": " cara, al contrario, dales trabajo, invítalos, súmales, atraelos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,820",
+				"to": "00:01:28,330"
+			},
+			"offsets": {
+				"from": 84820,
+				"to": 88330
+			},
+			"text": " haz movimientos, apoya la fauna, la flora, yo que sé, hay"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,330",
+				"to": "00:01:29,680"
+			},
+			"offsets": {
+				"from": 88330,
+				"to": 89680
+			},
+			"text": " muchas cosas que hacer en la vida, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,260",
+				"to": "00:01:32,740"
+			},
+			"offsets": {
+				"from": 90260,
+				"to": 92740
+			},
+			"text": " Entonces, esa humildad se tiene que mantener cuando"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,740",
+				"to": "00:01:35,320"
+			},
+			"offsets": {
+				"from": 92740,
+				"to": 95320
+			},
+			"text": " realmente te conozcas a ti, tú vete para adentro, observa"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,320",
+				"to": "00:01:37,890"
+			},
+			"offsets": {
+				"from": 95320,
+				"to": 97890
+			},
+			"text": " hacia adentro, en vez de para afuera, afuera cada quien"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,890",
+				"to": "00:01:40,210"
+			},
+			"offsets": {
+				"from": 97890,
+				"to": 100210
+			},
+			"text": " tiene su vida, tú no eres nadie para juzgar, por eso hay"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,210",
+				"to": "00:01:43,260"
+			},
+			"offsets": {
+				"from": 100210,
+				"to": 103260
+			},
+			"text": " Dios, Buda, Changó, Alá, en quien creas, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,260",
+				"to": "00:01:46,400"
+			},
+			"offsets": {
+				"from": 103260,
+				"to": 106400
+			},
+			"text": " El Corán, la Biblia, da igual, pero hay que observarse para"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,400",
+				"to": "00:01:49,440"
+			},
+			"offsets": {
+				"from": 106400,
+				"to": 109440
+			},
+			"text": " adentro, ¿no? Antes de querer ser mejor que alguien."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,440",
+				"to": "00:01:52,440"
+			},
+			"offsets": {
+				"from": 109440,
+				"to": 112440
+			},
+			"text": " Entonces, cerrando tu pregunta, cuando me pidieron una foto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,440",
+				"to": "00:01:55,460"
+			},
+			"offsets": {
+				"from": 112440,
+				"to": 115460
+			},
+			"text": " yo me siento halagado, güey, no me siento mejor, digo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,460",
+				"to": "00:01:57,500"
+			},
+			"offsets": {
+				"from": 115460,
+				"to": 117500
+			},
+			"text": " porque quieren una foto conmigo, si supieran todos los pinches"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,500",
+				"to": "00:02:00,630"
+			},
+			"offsets": {
+				"from": 117500,
+				"to": 120630
+			},
+			"text": " demonios que yo traigo adentro, todas las mamadas, las inseguridades,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,630",
+				"to": "00:02:03,390"
+			},
+			"offsets": {
+				"from": 120630,
+				"to": 123390
+			},
+			"text": " los llantos, el sufrimiento que traigo, no mames, no me"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,390",
+				"to": "00:02:05,260"
+			},
+			"offsets": {
+				"from": 123390,
+				"to": 125260
+			},
+			"text": " pedirían ninguna foto, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,260",
+				"to": "00:02:09,750"
+			},
+			"offsets": {
+				"from": 126260,
+				"to": 129750
+			},
+			"text": " Entonces, eso es todo, ¿no? Simplemente apapachar, abrazar"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,750",
+				"to": "00:02:13,260"
+			},
+			"offsets": {
+				"from": 129750,
+				"to": 133260
+			},
+			"text": " y agradecer. Todos los días, yo soy católico personalmente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,260",
+				"to": "00:02:16,200"
+			},
+			"offsets": {
+				"from": 133260,
+				"to": 136200
+			},
+			"text": " yo creo en Dios y trato de nunca pedirle nada, yo trato de"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,200",
+				"to": "00:02:19,430"
+			},
+			"offsets": {
+				"from": 136200,
+				"to": 139430
+			},
+			"text": " no pedir sino agradecer. A mí, Diosito, dame salud y yo me"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,430",
+				"to": "00:02:21,990"
+			},
+			"offsets": {
+				"from": 139430,
+				"to": 141990
+			},
+			"text": " encargo del resto, ¿no? Yo veo cómo le chingo porque la"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,990",
+				"to": "00:02:24,970"
+			},
+			"offsets": {
+				"from": 141990,
+				"to": 144970
+			},
+			"text": " tierra es de quien la trabaja. Entonces, trabajando puedes"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,970",
+				"to": "00:02:28,010"
+			},
+			"offsets": {
+				"from": 144970,
+				"to": 148010
+			},
+			"text": " obtener lo que tú quieras y agradeciendo siempre, siempre"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,010",
+				"to": "00:02:31,120"
+			},
+			"offsets": {
+				"from": 148010,
+				"to": 151120
+			},
+			"text": " la educación, la ética, principios y moral ante todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,260",
+				"to": "00:02:34,960"
+			},
+			"offsets": {
+				"from": 151260,
+				"to": 154960
+			},
+			"text": " ¿Cómo te preparas? Poniendo atención a todo, tratando de"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,960",
+				"to": "00:02:38,660"
+			},
+			"offsets": {
+				"from": 154960,
+				"to": 158660
+			},
+			"text": " construirte como un mejor ser humano, teniendo la empatía y"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,660",
+				"to": "00:02:42,340"
+			},
+			"offsets": {
+				"from": 158660,
+				"to": 162340
+			},
+			"text": " dejando de juzgar, ¿no? Yo siempre, algo que me ha ayudado"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,340",
+				"to": "00:02:45,560"
+			},
+			"offsets": {
+				"from": 162340,
+				"to": 165560
+			},
+			"text": " a mí a darle para adelante es no atreverme a juzgar a nadie."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,980",
+				"to": "00:02:49,120"
+			},
+			"offsets": {
+				"from": 165980,
+				"to": 169120
+			},
+			"text": " ¿Por qué chingos te voy a juzgar yo a ti? O sea, yo no, no,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,120",
+				"to": "00:02:52,530"
+			},
+			"offsets": {
+				"from": 169120,
+				"to": 172530
+			},
+			"text": " no, no. Hay que pensar antes cómo te levantaste tú hace rato"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,530",
+				"to": "00:02:55,710"
+			},
+			"offsets": {
+				"from": 172530,
+				"to": 175710
+			},
+			"text": " en la mañana, si te levantaste del lado izquierdo, si te"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,710",
+				"to": "00:02:58,830"
+			},
+			"offsets": {
+				"from": 175710,
+				"to": 178830
+			},
+			"text": " sucedió algo, si terminaste con tu mujer o perdiste una"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,830",
+				"to": "00:03:02,600"
+			},
+			"offsets": {
+				"from": 178830,
+				"to": 182600
+			},
+			"text": " cuenta de banco o viste un asesinato o tu madre está enferma."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,980",
+				"to": "00:03:05,730"
+			},
+			"offsets": {
+				"from": 182980,
+				"to": 185730
+			},
+			"text": " O sea, entonces, a lo mejor vienes de malas o andas de mamila"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:05,730",
+				"to": "00:03:08,630"
+			},
+			"offsets": {
+				"from": 185730,
+				"to": 188630
+			},
+			"text": " o andas por acá sangrón, pues no hay pedo, güey, ¿no? Hay"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:08,630",
+				"to": "00:03:11,380"
+			},
+			"offsets": {
+				"from": 188630,
+				"to": 191380
+			},
+			"text": " que ponernos en tus zapatos y entender que la gente, cada"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:11,380",
+				"to": "00:03:13,800"
+			},
+			"offsets": {
+				"from": 191380,
+				"to": 193800
+			},
+			"text": " quien tiene una maleta que está cargando, cabrón, un caparazón"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,800",
+				"to": "00:03:14,600"
+			},
+			"offsets": {
+				"from": 193800,
+				"to": 194600
+			},
+			"text": " impresionante."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:14,980",
+				"to": "00:03:17,940"
+			},
+			"offsets": {
+				"from": 194980,
+				"to": 197940
+			},
+			"text": " Entonces, antes de atreverte a decir, ay, es que este vato"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:17,940",
+				"to": "00:03:21,300"
+			},
+			"offsets": {
+				"from": 197940,
+				"to": 201300
+			},
+			"text": " es cagapalo y no sé qué, dale, güey, respira, respira profundo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:21,300",
+				"to": "00:03:24,090"
+			},
+			"offsets": {
+				"from": 201300,
+				"to": 204090
+			},
+			"text": " velo en los ojos, dale una sonrisa, aliviano en el día y"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:24,090",
+				"to": "00:03:27,400"
+			},
+			"offsets": {
+				"from": 204090,
+				"to": 207400
+			},
+			"text": " mañana será otro día porque todo cambia y todo evoluciona."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:27,540",
+				"to": "00:03:30,950"
+			},
+			"offsets": {
+				"from": 207540,
+				"to": 210950
+			},
+			"text": " Pero mientras tú no juzgues, puedes entender más a la gente"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:30,950",
+				"to": "00:03:34,680"
+			},
+			"offsets": {
+				"from": 210950,
+				"to": 214680
+			},
+			"text": " y mientras dejes de ver y comiences a observar, mientras dejes"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:34,680",
+				"to": "00:03:38,450"
+			},
+			"offsets": {
+				"from": 214680,
+				"to": 218450
+			},
+			"text": " de hablar y empieces a no oír, sino escuchar, esas pequeñas"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:38,450",
+				"to": "00:03:40,960"
+			},
+			"offsets": {
+				"from": 218450,
+				"to": 220960
+			},
+			"text": " diferencias sutiles, ¿me entiendes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:40,980",
+				"to": "00:03:43,970"
+			},
+			"offsets": {
+				"from": 220980,
+				"to": 223970
+			},
+			"text": " Es de oír y escuchar, una cosa es oír y otra cosa es escuchar."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,970",
+				"to": "00:03:46,530"
+			},
+			"offsets": {
+				"from": 223970,
+				"to": 226530
+			},
+			"text": " Entonces, eso te hace entender más la vida a la gente y de"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:46,530",
+				"to": "00:03:49,320"
+			},
+			"offsets": {
+				"from": 226530,
+				"to": 229320
+			},
+			"text": " esa manera puedes trascender y empoderarte más tú."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:49,580",
+				"to": "00:03:51,850"
+			},
+			"offsets": {
+				"from": 229580,
+				"to": 231850
+			},
+			"text": " Porque mientras más quieres a la gente, mientras más"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:51,850",
+				"to": "00:03:54,190"
+			},
+			"offsets": {
+				"from": 231850,
+				"to": 234190
+			},
+			"text": " quieres a todo ser humano que te rodee, más te vas a"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:54,190",
+				"to": "00:03:56,760"
+			},
+			"offsets": {
+				"from": 234190,
+				"to": 236760
+			},
+			"text": " entender tú, más te vas a empoderar tú, más los puedes"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:56,760",
+				"to": "00:03:58,860"
+			},
+			"offsets": {
+				"from": 236760,
+				"to": 238860
+			},
+			"text": " ayudar y más vas a crecer en tu ámbito."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:59,240",
+				"to": "00:04:01,520"
+			},
+			"offsets": {
+				"from": 239240,
+				"to": 241520
+			},
+			"text": " Sea tu carrera, sea tu pasión, sea tu amor, sea tu matrimonio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:01,520",
+				"to": "00:04:02,460"
+			},
+			"offsets": {
+				"from": 241520,
+				"to": 242460
+			},
+			"text": " lo que tú quieras."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:02,920",
+				"to": "00:04:05,500"
+			},
+			"offsets": {
+				"from": 242920,
+				"to": 245500
+			},
+			"text": " Entonces, yo siempre creo que la empatía y no juzgar es"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:05,500",
+				"to": "00:04:07,540"
+			},
+			"offsets": {
+				"from": 245500,
+				"to": 247540
+			},
+			"text": " algo que nos puede ayudar mucho."
+		}
+	]
+}

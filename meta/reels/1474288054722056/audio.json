@@ -1,0 +1,318 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,500"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1500
+			},
+			"text": " ¿De dónde nace el apodo El Piojo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,860",
+				"to": "00:00:04,180"
+			},
+			"offsets": {
+				"from": 1860,
+				"to": 4180
+			},
+			"text": " Pues me lo puse la porra del Atlante cuando yo era jugador."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,340",
+				"to": "00:00:05,580"
+			},
+			"offsets": {
+				"from": 4340,
+				"to": 5580
+			},
+			"text": " La verdad, nunca les pregunté."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,500",
+				"to": "00:00:08,240"
+			},
+			"offsets": {
+				"from": 6500,
+				"to": 8240
+			},
+			"text": " Y los que me pusieron ya se murieron."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,760",
+				"to": "00:00:11,270"
+			},
+			"offsets": {
+				"from": 8760,
+				"to": 11270
+			},
+			"text": " Algunos porque la porra del Atlante y Tito Tepito son muy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,270",
+				"to": "00:00:11,760"
+			},
+			"offsets": {
+				"from": 11270,
+				"to": 11760
+			},
+			"text": " viejos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,080",
+				"to": "00:00:14,840"
+			},
+			"offsets": {
+				"from": 12080,
+				"to": 14840
+			},
+			"text": " Hoy están los nietos, yo creo, ya son los que manejan"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,840",
+				"to": "00:00:17,340"
+			},
+			"offsets": {
+				"from": 14840,
+				"to": 17340
+			},
+			"text": " porque la porra Tito Tepito sigue existiendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,940",
+				"to": "00:00:20,570"
+			},
+			"offsets": {
+				"from": 17940,
+				"to": 20570
+			},
+			"text": " Pero voy a investigar, Jorge, me han preguntado últimamente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,570",
+				"to": "00:00:20,960"
+			},
+			"offsets": {
+				"from": 20570,
+				"to": 20960
+			},
+			"text": " eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,440",
+				"to": "00:00:24,800"
+			},
+			"offsets": {
+				"from": 21440,
+				"to": 24800
+			},
+			"text": " Voy a investigar si alguno de esos antiguos que me pusieron"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,800",
+				"to": "00:00:25,460"
+			},
+			"offsets": {
+				"from": 24800,
+				"to": 25460
+			},
+			"text": " el apodo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,460",
+				"to": "00:00:27,480"
+			},
+			"offsets": {
+				"from": 25460,
+				"to": 27480
+			},
+			"text": " preguntarles por qué, porque yo siempre he dicho,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,480",
+				"to": "00:00:29,990"
+			},
+			"offsets": {
+				"from": 27480,
+				"to": 29990
+			},
+			"text": " bueno, el piojo es un animal chiquitito negro, sí que anda"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,990",
+				"to": "00:00:30,420"
+			},
+			"offsets": {
+				"from": 29990,
+				"to": 30420
+			},
+			"text": " brincando,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,500",
+				"to": "00:00:32,520"
+			},
+			"offsets": {
+				"from": 30500,
+				"to": 32520
+			},
+			"text": " sí que anda brincando por todos lados, pero es negro."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,040",
+				"to": "00:00:35,060"
+			},
+			"offsets": {
+				"from": 33040,
+				"to": 35060
+			},
+			"text": " En todo caso sería aliendre, porque el aliendre es la blanca,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,220",
+				"to": "00:00:38,300"
+			},
+			"offsets": {
+				"from": 35220,
+				"to": 38300
+			},
+			"text": " pero al final de cuentas, pues ya hoy es parte de mi vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,420",
+				"to": "00:00:41,860"
+			},
+			"offsets": {
+				"from": 38420,
+				"to": 41860
+			},
+			"text": " Ya tengo prácticamente 25 años o más con ese apodo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,100",
+				"to": "00:00:43,820"
+			},
+			"offsets": {
+				"from": 42100,
+				"to": 43820
+			},
+			"text": " El Atlante, ¿qué significa para ti el Atlante?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,920",
+				"to": "00:00:44,900"
+			},
+			"offsets": {
+				"from": 43920,
+				"to": 44900
+			},
+			"text": " El Atlante para mí todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,160",
+				"to": "00:00:48,220"
+			},
+			"offsets": {
+				"from": 45160,
+				"to": 48220
+			},
+			"text": " La verdad es que mi primera vez en un estadio fue el Atlante,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,000",
+				"to": "00:00:53,040"
+			},
+			"offsets": {
+				"from": 49000,
+				"to": 53040
+			},
+			"text": " estar arriba, donde hoy son las pantallas del estadio Azteca,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,100",
+				"to": "00:00:55,600"
+			},
+			"offsets": {
+				"from": 53100,
+				"to": 55600
+			},
+			"text": " Banor, como quieran llamarle, allí había tribuna,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,600",
+				"to": "00:00:57,700"
+			},
+			"offsets": {
+				"from": 55600,
+				"to": 57700
+			},
+			"text": " no había pantallas y ahí veíamos el fútbol."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,860",
+				"to": "00:00:59,920"
+			},
+			"offsets": {
+				"from": 57860,
+				"to": 59920
+			},
+			"text": " Nosotros costaba tres pesos el boleto allá arriba."
+		}
+	]
+}

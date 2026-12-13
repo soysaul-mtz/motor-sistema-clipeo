@@ -1,0 +1,1341 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,980"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3980
+			},
+			"text": " El 97% de la población de las personas no es feliz."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,480",
+				"to": "00:00:05,660"
+			},
+			"offsets": {
+				"from": 4480,
+				"to": 5660
+			},
+			"text": " ¿Por qué la gente no es feliz?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,480",
+				"to": "00:00:09,840"
+			},
+			"offsets": {
+				"from": 6480,
+				"to": 9840
+			},
+			"text": " Para mí es porque lo busca afuera, siempre le falta algo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,080",
+				"to": "00:00:13,080"
+			},
+			"offsets": {
+				"from": 10080,
+				"to": 13080
+			},
+			"text": " porque va comprando, va atrayendo en su vida,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,300",
+				"to": "00:00:15,370"
+			},
+			"offsets": {
+				"from": 13300,
+				"to": 15370
+			},
+			"text": " pero después se da cuenta que no es eso y ya está en la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,370",
+				"to": "00:00:15,960"
+			},
+			"offsets": {
+				"from": 15370,
+				"to": 15960
+			},
+			"text": " próxima."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,160",
+				"to": "00:00:17,900"
+			},
+			"offsets": {
+				"from": 16160,
+				"to": 17900
+			},
+			"text": " Entonces lo seguimos buscando afuera."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,020",
+				"to": "00:00:19,400"
+			},
+			"offsets": {
+				"from": 18020,
+				"to": 19400
+			},
+			"text": " Yo por lo menos es lo que me pasó."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,880",
+				"to": "00:00:22,780"
+			},
+			"offsets": {
+				"from": 19880,
+				"to": 22780
+			},
+			"text": " Y lo otro es que todos trabajamos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,500",
+				"to": "00:00:26,440"
+			},
+			"offsets": {
+				"from": 23500,
+				"to": 26440
+			},
+			"text": " Trabajamos por el dinero, trabajamos en algo que no nos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,440",
+				"to": "00:00:26,760"
+			},
+			"offsets": {
+				"from": 26440,
+				"to": 26760
+			},
+			"text": " gusta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,940",
+				"to": "00:00:29,800"
+			},
+			"offsets": {
+				"from": 26940,
+				"to": 29800
+			},
+			"text": " Porque alguien nos dijo cuando éramos chiquitos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,800",
+				"to": "00:00:32,200"
+			},
+			"offsets": {
+				"from": 29800,
+				"to": 32200
+			},
+			"text": " y dijimos lo que queríamos hacer cuando éramos grandes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,540",
+				"to": "00:00:34,280"
+			},
+			"offsets": {
+				"from": 32540,
+				"to": 34280
+			},
+			"text": " nos dijeron, uy, te vas a morir de hambre."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,660",
+				"to": "00:00:35,960"
+			},
+			"offsets": {
+				"from": 34660,
+				"to": 35960
+			},
+			"text": " Tienes que conseguirte un trabajo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,840",
+				"to": "00:00:39,960"
+			},
+			"offsets": {
+				"from": 36840,
+				"to": 39960
+			},
+			"text": " Entonces todo el mundo trabaja en cosas que no les gustan"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,960",
+				"to": "00:00:43,140"
+			},
+			"offsets": {
+				"from": 39960,
+				"to": 43140
+			},
+			"text": " y la mayor parte del tiempo se la pasan en el trabajo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,360",
+				"to": "00:00:47,440"
+			},
+			"offsets": {
+				"from": 44360,
+				"to": 47440
+			},
+			"text": " Entonces yo pienso que lo principal para mí es encontrar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,440",
+				"to": "00:00:48,280"
+			},
+			"offsets": {
+				"from": 47440,
+				"to": 48280
+			},
+			"text": " nuestra misión,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,460",
+				"to": "00:00:49,320"
+			},
+			"offsets": {
+				"from": 48460,
+				"to": 49320
+			},
+			"text": " nuestro propósito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,800",
+				"to": "00:00:52,000"
+			},
+			"offsets": {
+				"from": 49800,
+				"to": 52000
+			},
+			"text": " A mí me hicieron una pregunta muy importante."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,140",
+				"to": "00:00:54,880"
+			},
+			"offsets": {
+				"from": 52140,
+				"to": 54880
+			},
+			"text": " Yo era especialista en impuestos y alguien me preguntó,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,880",
+				"to": "00:00:55,600"
+			},
+			"offsets": {
+				"from": 54880,
+				"to": 55600
+			},
+			"text": " ¿qué harías?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,980",
+				"to": "00:00:59,090"
+			},
+			"offsets": {
+				"from": 55980,
+				"to": 59090
+			},
+			"text": " Yo ya estaba en mi camino espiritual, había empezado en mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,090",
+				"to": "00:00:59,800"
+			},
+			"offsets": {
+				"from": 59090,
+				"to": 59800
+			},
+			"text": " búsqueda"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,800",
+				"to": "00:01:04,900"
+			},
+			"offsets": {
+				"from": 59800,
+				"to": 64900
+			},
+			"text": " y alguien me dijo, ¿qué harías aunque no te pagasen porque"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,900",
+				"to": "00:01:05,420"
+			},
+			"offsets": {
+				"from": 64900,
+				"to": 65420
+			},
+			"text": " te encanta?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,120",
+				"to": "00:01:09,320"
+			},
+			"offsets": {
+				"from": 66120,
+				"to": 69320
+			},
+			"text": " Y yo escribí algo que en ese momento, Jorge, era tan ridículo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,320",
+				"to": "00:01:11,200"
+			},
+			"offsets": {
+				"from": 69320,
+				"to": 71200
+			},
+			"text": " que te podías reír también."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,640",
+				"to": "00:01:14,570"
+			},
+			"offsets": {
+				"from": 71640,
+				"to": 74570
+			},
+			"text": " Escribí, viajar por el mundo compartiendo con otros lo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,570",
+				"to": "00:01:15,260"
+			},
+			"offsets": {
+				"from": 74570,
+				"to": 75260
+			},
+			"text": " me ayudó a mí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,060",
+				"to": "00:01:18,580"
+			},
+			"offsets": {
+				"from": 76060,
+				"to": 78580
+			},
+			"text": " Y eso es lo que vengo haciendo hace 26 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,860",
+				"to": "00:01:20,000"
+			},
+			"offsets": {
+				"from": 78860,
+				"to": 80000
+			},
+			"text": " ¿Viajar por el mundo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,280",
+				"to": "00:01:24,210"
+			},
+			"offsets": {
+				"from": 81280,
+				"to": 84210
+			},
+			"text": " Escribí, viajar por el mundo compartiendo con otros lo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,210",
+				"to": "00:01:25,060"
+			},
+			"offsets": {
+				"from": 84210,
+				"to": 85060
+			},
+			"text": " me ayudó a mí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,420",
+				"to": "00:01:28,970"
+			},
+			"offsets": {
+				"from": 85420,
+				"to": 88970
+			},
+			"text": " Porque mi cambio fue tan de 180 grados que yo dije, esto lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,970",
+				"to": "00:01:30,560"
+			},
+			"offsets": {
+				"from": 88970,
+				"to": 90560
+			},
+			"text": " tengo que compartir."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,120",
+				"to": "00:01:32,420"
+			},
+			"offsets": {
+				"from": 91120,
+				"to": 92420
+			},
+			"text": " O por ejemplo con los jóvenes."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,700",
+				"to": "00:01:34,930"
+			},
+			"offsets": {
+				"from": 92700,
+				"to": 94930
+			},
+			"text": " Me encanta trabajar con niños, me encanta trabajar con"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,930",
+				"to": "00:01:36,500"
+			},
+			"offsets": {
+				"from": 94930,
+				"to": 96500
+			},
+			"text": " jóvenes porque les digo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,620",
+				"to": "00:01:37,920"
+			},
+			"offsets": {
+				"from": 96620,
+				"to": 97920
+			},
+			"text": " ustedes pueden ser felices ahora."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,100",
+				"to": "00:01:40,640"
+			},
+			"offsets": {
+				"from": 98100,
+				"to": 100640
+			},
+			"text": " Ni nos miren a nosotros, nosotros andamos más perdidos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,360",
+				"to": "00:01:44,980"
+			},
+			"offsets": {
+				"from": 101360,
+				"to": 104980
+			},
+			"text": " Hacemos lo mejor que podemos, pero todos estamos aquí en"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,980",
+				"to": "00:01:47,200"
+			},
+			"offsets": {
+				"from": 104980,
+				"to": 107200
+			},
+			"text": " una escuela, la escuela de la tierra."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,680",
+				"to": "00:01:49,040"
+			},
+			"offsets": {
+				"from": 107680,
+				"to": 109040
+			},
+			"text": " Y todos estamos aprendiendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,480",
+				"to": "00:01:51,800"
+			},
+			"offsets": {
+				"from": 109480,
+				"to": 111800
+			},
+			"text": " ¿Tú eres especialista en impuestos? ¿Te dedicas a eso?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,860",
+				"to": "00:01:52,320"
+			},
+			"offsets": {
+				"from": 111860,
+				"to": 112320
+			},
+			"text": " Era, era, era."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,540",
+				"to": "00:01:53,700"
+			},
+			"offsets": {
+				"from": 112540,
+				"to": 113700
+			},
+			"text": " Bueno, eras."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,820",
+				"to": "00:01:54,060"
+			},
+			"offsets": {
+				"from": 113820,
+				"to": 114060
+			},
+			"text": " Era."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,340",
+				"to": "00:01:55,040"
+			},
+			"offsets": {
+				"from": 114340,
+				"to": 115040
+			},
+			"text": " ¿Y qué pasó?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,180",
+				"to": "00:01:55,980"
+			},
+			"offsets": {
+				"from": 115180,
+				"to": 115980
+			},
+			"text": " Háblame de esa historia."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,260",
+				"to": "00:01:57,920"
+			},
+			"offsets": {
+				"from": 116260,
+				"to": 117920
+			},
+			"text": " ¿Cómo pivoteaste?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,160",
+				"to": "00:02:00,710"
+			},
+			"offsets": {
+				"from": 118160,
+				"to": 120710
+			},
+			"text": " Primero te quiero decir que yo era muy feliz en mi parte"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,710",
+				"to": "00:02:01,660"
+			},
+			"offsets": {
+				"from": 120710,
+				"to": 121660
+			},
+			"text": " profesional."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,120",
+				"to": "00:02:04,280"
+			},
+			"offsets": {
+				"from": 122120,
+				"to": 124280
+			},
+			"text": " Siempre tuve trabajo, nunca me faltó."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,340",
+				"to": "00:02:07,540"
+			},
+			"offsets": {
+				"from": 124340,
+				"to": 127540
+			},
+			"text": " Es una carrera realmente muy estable."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,480",
+				"to": "00:02:12,400"
+			},
+			"offsets": {
+				"from": 128480,
+				"to": 132400
+			},
+			"text": " Y aparte yo como que ayudaba a mis clientes, les daba paz"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,400",
+				"to": "00:02:13,580"
+			},
+			"offsets": {
+				"from": 132400,
+				"to": 133580
+			},
+			"text": " de alguna forma."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,820",
+				"to": "00:02:16,180"
+			},
+			"offsets": {
+				"from": 133820,
+				"to": 136180
+			},
+			"text": " Y a mí me gustaba, yo era buena para eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,740",
+				"to": "00:02:21,010"
+			},
+			"offsets": {
+				"from": 138740,
+				"to": 141010
+			},
+			"text": " Cuando aparece Ho'oponopono en mi vida, o sea, porque antes"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,010",
+				"to": "00:02:22,620"
+			},
+			"offsets": {
+				"from": 141010,
+				"to": 142620
+			},
+			"text": " de Ho'oponopono,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,740",
+				"to": "00:02:25,360"
+			},
+			"offsets": {
+				"from": 142740,
+				"to": 145360
+			},
+			"text": " bueno, me aparece la espiritualidad, hago muchas cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,540",
+				"to": "00:02:28,460"
+			},
+			"offsets": {
+				"from": 145540,
+				"to": 148460
+			},
+			"text": " Yo decía, tiene que haber un camino más fácil y más corto."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,100",
+				"to": "00:02:31,890"
+			},
+			"offsets": {
+				"from": 149100,
+				"to": 151890
+			},
+			"text": " Cuando llego a Ho'oponopono me doy cuenta que es ese camino"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,890",
+				"to": "00:02:33,920"
+			},
+			"offsets": {
+				"from": 151890,
+				"to": 153920
+			},
+			"text": " más fácil y más corto que estaba buscando."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,460",
+				"to": "00:02:37,230"
+			},
+			"offsets": {
+				"from": 154460,
+				"to": 157230
+			},
+			"text": " Por Ho'oponopono, bueno, termino divorciándome, dejando"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,230",
+				"to": "00:02:38,000"
+			},
+			"offsets": {
+				"from": 157230,
+				"to": 158000
+			},
+			"text": " familia."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,340",
+				"to": "00:02:42,040"
+			},
+			"offsets": {
+				"from": 158340,
+				"to": 162040
+			},
+			"text": " Y en un momento donde yo necesitaba mucha seguridad, digo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,040",
+				"to": "00:02:44,540"
+			},
+			"offsets": {
+				"from": 162040,
+				"to": 164540
+			},
+			"text": " no, voy a empezar mi propia práctica."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,680",
+				"to": "00:02:47,340"
+			},
+			"offsets": {
+				"from": 164680,
+				"to": 167340
+			},
+			"text": " Yo siempre había trabajado en relación de dependencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:48,400",
+				"to": "00:02:50,760"
+			},
+			"offsets": {
+				"from": 168400,
+				"to": 170760
+			},
+			"text": " Y empiezo mi propia práctica."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,900",
+				"to": "00:02:53,910"
+			},
+			"offsets": {
+				"from": 170900,
+				"to": 173910
+			},
+			"text": " Me empiezan a venir un montón de clientes con problemas con"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,910",
+				"to": "00:02:54,820"
+			},
+			"offsets": {
+				"from": 173910,
+				"to": 174820
+			},
+			"text": " el gobierno."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,980",
+				"to": "00:02:58,310"
+			},
+			"offsets": {
+				"from": 174980,
+				"to": 178310
+			},
+			"text": " Los tengo que representar ante el gobierno en Estados"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,310",
+				"to": "00:02:59,080"
+			},
+			"offsets": {
+				"from": 178310,
+				"to": 179080
+			},
+			"text": " Unidos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,620",
+				"to": "00:03:02,200"
+			},
+			"offsets": {
+				"from": 179620,
+				"to": 182200
+			},
+			"text": " Empiezo a practicar Ho'oponopono con eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,440",
+				"to": "00:03:05,280"
+			},
+			"offsets": {
+				"from": 182440,
+				"to": 185280
+			},
+			"text": " Empiezo a ver unos resultados que ni mis clientes se lo creían."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:05,900",
+				"to": "00:03:09,360"
+			},
+			"offsets": {
+				"from": 185900,
+				"to": 189360
+			},
+			"text": " Y hasta algunos les devolvían dinero, otros no debían."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:09,500",
+				"to": "00:03:11,400"
+			},
+			"offsets": {
+				"from": 189500,
+				"to": 191400
+			},
+			"text": " Me decían, Mabel, no me llegó la cuenta."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:11,580",
+				"to": "00:03:13,280"
+			},
+			"offsets": {
+				"from": 191580,
+				"to": 193280
+			},
+			"text": " Yo le decía, no le va a llegar porque no debe."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:14,260",
+				"to": "00:03:16,660"
+			},
+			"offsets": {
+				"from": 194260,
+				"to": 196660
+			},
+			"text": " Y empecé a ver cómo todo esto funcionaba."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:17,040",
+				"to": "00:03:21,830"
+			},
+			"offsets": {
+				"from": 197040,
+				"to": 201830
+			},
+			"text": " Inclusive, te digo, uno de los dueños del estudio contable"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:21,830",
+				"to": "00:03:23,380"
+			},
+			"offsets": {
+				"from": 201830,
+				"to": 203380
+			},
+			"text": " donde yo trabajaba,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:24,260",
+				"to": "00:03:27,440"
+			},
+			"offsets": {
+				"from": 204260,
+				"to": 207440
+			},
+			"text": " me decía, Mabel, ¿no será la crisis de los 40?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:28,320",
+				"to": "00:03:31,340"
+			},
+			"offsets": {
+				"from": 208320,
+				"to": 211340
+			},
+			"text": " Y yo decía, la crisis de los 40, me encanta."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:31,480",
+				"to": "00:03:33,080"
+			},
+			"offsets": {
+				"from": 211480,
+				"to": 213080
+			},
+			"text": " Soy feliz por primera vez en mi vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:34,240",
+				"to": "00:03:39,540"
+			},
+			"offsets": {
+				"from": 214240,
+				"to": 219540
+			},
+			"text": " Entonces, Ho'oponopono me llevó a esa seguridad de soltar y"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:39,540",
+				"to": "00:03:41,700"
+			},
+			"offsets": {
+				"from": 219540,
+				"to": 221700
+			},
+			"text": " confiar, como yo digo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:41,980",
+				"to": "00:03:43,480"
+			},
+			"offsets": {
+				"from": 221980,
+				"to": 223480
+			},
+			"text": " para empezar mi propia práctica."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,920",
+				"to": "00:03:47,320"
+			},
+			"offsets": {
+				"from": 223920,
+				"to": 227320
+			},
+			"text": " Y luego, un día, estoy preparando impuestos, estoy enfrente"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:47,320",
+				"to": "00:03:48,300"
+			},
+			"offsets": {
+				"from": 227320,
+				"to": 228300
+			},
+			"text": " de la compu y digo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:49,400",
+				"to": "00:03:50,440"
+			},
+			"offsets": {
+				"from": 229400,
+				"to": 230440
+			},
+			"text": " ¿cómo era esto?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:50,760",
+				"to": "00:03:54,460"
+			},
+			"offsets": {
+				"from": 230760,
+				"to": 234460
+			},
+			"text": " Y Jorge me di cuenta que mi cerebro ya no conectaba igual."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:55,120",
+				"to": "00:03:55,520"
+			},
+			"offsets": {
+				"from": 235120,
+				"to": 235520
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:55,840",
+				"to": "00:03:56,660"
+			},
+			"offsets": {
+				"from": 235840,
+				"to": 236660
+			},
+			"text": " Eso es interesante."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:56,880",
+				"to": "00:03:58,320"
+			},
+			"offsets": {
+				"from": 236880,
+				"to": 238320
+			},
+			"text": " Para mí fue interesantísimo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:58,900",
+				"to": "00:04:01,520"
+			},
+			"offsets": {
+				"from": 238900,
+				"to": 241520
+			},
+			"text": " O sea, viste que te dicen lo que no usas, se atrofia."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:02,020",
+				"to": "00:04:05,920"
+			},
+			"offsets": {
+				"from": 242020,
+				"to": 245920
+			},
+			"text": " Entonces, quiere decir que sí, hay canales o, no sé,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:05,920",
+				"to": "00:04:09,320"
+			},
+			"offsets": {
+				"from": 245920,
+				"to": 249320
+			},
+			"text": " circuitos que no usamos y están atrofiados."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:09,720",
+				"to": "00:04:13,200"
+			},
+			"offsets": {
+				"from": 249720,
+				"to": 253200
+			},
+			"text": " Cuando empiezas, después yo dije, soy más peligrosa que"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:13,200",
+				"to": "00:04:15,840"
+			},
+			"offsets": {
+				"from": 253200,
+				"to": 255840
+			},
+			"text": " mono con revólver preparando impuestos."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:16,380",
+				"to": "00:04:18,960"
+			},
+			"offsets": {
+				"from": 256380,
+				"to": 258960
+			},
+			"text": " Y dije, no preparo más impuestos."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:19,100",
+				"to": "00:04:21,100"
+			},
+			"offsets": {
+				"from": 259100,
+				"to": 261100
+			},
+			"text": " Al otro día llamé a mis hijos y le dije, tienen que"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:21,100",
+				"to": "00:04:24,240"
+			},
+			"offsets": {
+				"from": 261100,
+				"to": 264240
+			},
+			"text": " conseguirse otro contador porque yo no preparo más impuestos."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:24,440",
+				"to": "00:04:27,100"
+			},
+			"offsets": {
+				"from": 264440,
+				"to": 267100
+			},
+			"text": " Quería que el universo supiera que yo estaba segura de mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:27,100",
+				"to": "00:04:29,480"
+			},
+			"offsets": {
+				"from": 267100,
+				"to": 269480
+			},
+			"text": " decisión, ¿no es cierto?, que estaba seria."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:30,400",
+				"to": "00:04:35,200"
+			},
+			"offsets": {
+				"from": 270400,
+				"to": 275200
+			},
+			"text": " Y me tiré, como diríamos, ¿no?, me aventé a dedicarme a"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:35,200",
+				"to": "00:04:38,640"
+			},
+			"offsets": {
+				"from": 275200,
+				"to": 278640
+			},
+			"text": " esto 100%, confiar, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:38,680",
+				"to": "00:04:39,420"
+			},
+			"offsets": {
+				"from": 278680,
+				"to": 279420
+			},
+			"text": " ¿Qué edad tenías, Mabel?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:40,040",
+				"to": "00:04:40,440"
+			},
+			"offsets": {
+				"from": 280040,
+				"to": 280440
+			},
+			"text": " Wow."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:41,320",
+				"to": "00:04:43,520"
+			},
+			"offsets": {
+				"from": 281320,
+				"to": 283520
+			},
+			"text": " Espera, eso fue en el 2009."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:43,820",
+				"to": "00:04:44,140"
+			},
+			"offsets": {
+				"from": 283820,
+				"to": 284140
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:44,140",
+				"to": "00:04:48,800"
+			},
+			"offsets": {
+				"from": 284140,
+				"to": 288800
+			},
+			"text": " En el 2009, es que 2008, 2008 empiezo a viajar mucho."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:49,180",
+				"to": "00:04:51,210"
+			},
+			"offsets": {
+				"from": 289180,
+				"to": 291210
+			},
+			"text": " Me empiezan a llegar muchas invitaciones de diferentes"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:51,210",
+				"to": "00:04:52,180"
+			},
+			"offsets": {
+				"from": 291210,
+				"to": 292180
+			},
+			"text": " partes del mundo."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:52,320",
+				"to": "00:04:53,660"
+			},
+			"offsets": {
+				"from": 292320,
+				"to": 293660
+			},
+			"text": " Entonces, ya no podía."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:54,920",
+				"to": "00:04:58,580"
+			},
+			"offsets": {
+				"from": 294920,
+				"to": 298580
+			},
+			"text": " Y en el 2008, a ver, hace la cuenta, nací en el 1955."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:59,560",
+				"to": "00:05:00,760"
+			},
+			"offsets": {
+				"from": 299560,
+				"to": 300760
+			},
+			"text": " 1955, ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:00,760",
+				"to": "00:05:02,460"
+			},
+			"offsets": {
+				"from": 300760,
+				"to": 302460
+			},
+			"text": " La semana que viene compro 71."
+		}
+	]
+}

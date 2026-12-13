@@ -1,0 +1,461 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,940"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3940
+			},
+			"text": " esta frase me reventaba, puede ser mucho más de lo que eres,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,940",
+				"to": "00:00:07,260"
+			},
+			"offsets": {
+				"from": 3940,
+				"to": 7260
+			},
+			"text": " y lo repetía, puede ser mucho más de lo que eres, y me dolió"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,260",
+				"to": "00:00:10,460"
+			},
+			"offsets": {
+				"from": 7260,
+				"to": 10460
+			},
+			"text": " la cabeza, y yo decía, es que es injusto, estaba yo estudiando"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,460",
+				"to": "00:00:15,980"
+			},
+			"offsets": {
+				"from": 10460,
+				"to": 15980
+			},
+			"text": " en la secundaria, y me tocó el taller de electrónica,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,980",
+				"to": "00:00:19,380"
+			},
+			"offsets": {
+				"from": 15980,
+				"to": 19380
+			},
+			"text": " electrónica, algo así, pero yo no entendía nada que el cautín,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,380",
+				"to": "00:00:22,700"
+			},
+			"offsets": {
+				"from": 19380,
+				"to": 22700
+			},
+			"text": " y había un ejercicio en donde tenías que llevar una tabla,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,700",
+				"to": "00:00:25,900"
+			},
+			"offsets": {
+				"from": 22700,
+				"to": 25900
+			},
+			"text": " lo recuerdo muy bien, y pegabas unos como clavos por la tabla,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,900",
+				"to": "00:00:29,080"
+			},
+			"offsets": {
+				"from": 25900,
+				"to": 29080
+			},
+			"text": " y los tenías que armar, y tenías que hacer como resistencias,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,080",
+				"to": "00:00:32,650"
+			},
+			"offsets": {
+				"from": 29080,
+				"to": 32650
+			},
+			"text": " era una práctica para pasar, y la verdad es que mi tabla"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,650",
+				"to": "00:00:36,270"
+			},
+			"offsets": {
+				"from": 32650,
+				"to": 36270
+			},
+			"text": " estaba muy bonita, pero bonita la tabla, y me quedó muy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,270",
+				"to": "00:00:40,210"
+			},
+			"offsets": {
+				"from": 36270,
+				"to": 40210
+			},
+			"text": " bien, y el maestro me puso ocho, y yo me encabroné, y dije,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,210",
+				"to": "00:00:44,420"
+			},
+			"offsets": {
+				"from": 40210,
+				"to": 44420
+			},
+			"text": " ¿por qué me pones ocho? y había un bagazo, que fue mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,420",
+				"to": "00:00:48,940"
+			},
+			"offsets": {
+				"from": 44420,
+				"to": 48940
+			},
+			"text": " compañero, y él agarraba la tabla, fíjense bien esto, la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,940",
+				"to": "00:00:53,430"
+			},
+			"offsets": {
+				"from": 48940,
+				"to": 53430
+			},
+			"text": " tabla se la robó, los clavos los tomó prestados, el cautín"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,430",
+				"to": "00:00:56,580"
+			},
+			"offsets": {
+				"from": 53430,
+				"to": 56580
+			},
+			"text": " para soldar no era de él, y le puso diez,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,160",
+				"to": "00:01:01,560"
+			},
+			"offsets": {
+				"from": 58160,
+				"to": 61560
+			},
+			"text": " me acerqué con él, me enojé tanto, recuerdo que tenía un"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,560",
+				"to": "00:01:03,840"
+			},
+			"offsets": {
+				"from": 61560,
+				"to": 63840
+			},
+			"text": " pinche coraje, decía, oye, ¿por qué? ¿por qué me pusiste"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,840",
+				"to": "00:01:07,480"
+			},
+			"offsets": {
+				"from": 63840,
+				"to": 67480
+			},
+			"text": " diez? y las palabras que me dijo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,480",
+				"to": "00:01:11,080"
+			},
+			"offsets": {
+				"from": 67480,
+				"to": 71080
+			},
+			"text": " mi padrino David, que en ese momento no era mi padrino, era"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,080",
+				"to": "00:01:14,960"
+			},
+			"offsets": {
+				"from": 71080,
+				"to": 74960
+			},
+			"text": " mi profesor, y me caía gordo, fue, es que tú puedes dar más"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,960",
+				"to": "00:01:18,120"
+			},
+			"offsets": {
+				"from": 74960,
+				"to": 78120
+			},
+			"text": " de lo que eres actualmente, él lo dio todo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,680",
+				"to": "00:01:20,890"
+			},
+			"offsets": {
+				"from": 78680,
+				"to": 80890
+			},
+			"text": " por eso le puse diez, pero tú tienes una capacidad más"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,890",
+				"to": "00:01:25,030"
+			},
+			"offsets": {
+				"from": 80890,
+				"to": 85030
+			},
+			"text": " grande, tú puedes ser, y me dio, ya saben, el choro mareador"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,030",
+				"to": "00:01:28,020"
+			},
+			"offsets": {
+				"from": 85030,
+				"to": 88020
+			},
+			"text": " del profesor, no, puede ser mucho más de lo que buscas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,460",
+				"to": "00:01:31,000"
+			},
+			"offsets": {
+				"from": 88460,
+				"to": 91000
+			},
+			"text": " puede ser mucho más de lo que eres ahora, y todo lo que tú"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,000",
+				"to": "00:01:34,710"
+			},
+			"offsets": {
+				"from": 91000,
+				"to": 94710
+			},
+			"text": " te propongas lo puedes lograr, tú tienes un ocho, porque no"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,710",
+				"to": "00:01:36,900"
+			},
+			"offsets": {
+				"from": 94710,
+				"to": 96900
+			},
+			"text": " te enfocaste en todo lo que eres,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,400",
+				"to": "00:01:41,430"
+			},
+			"offsets": {
+				"from": 97400,
+				"to": 101430
+			},
+			"text": " no, no, no metiste tu mejor versión en esta práctica, en"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,430",
+				"to": "00:01:45,480"
+			},
+			"offsets": {
+				"from": 101430,
+				"to": 105480
+			},
+			"text": " este momento de la historia, no me quedó más que hacerle"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,480",
+				"to": "00:01:46,760"
+			},
+			"offsets": {
+				"from": 105480,
+				"to": 106760
+			},
+			"text": " con la mano así, me fui a la vuelta,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,900",
+				"to": "00:01:51,790"
+			},
+			"offsets": {
+				"from": 106900,
+				"to": 111790
+			},
+			"text": " pero hoy que estoy por cumplir casi cuarenta años, me doy"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,790",
+				"to": "00:01:56,670"
+			},
+			"offsets": {
+				"from": 111790,
+				"to": 116670
+			},
+			"text": " cuenta que no estaba dando mi mayor potencial, y que a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,670",
+				"to": "00:02:00,700"
+			},
+			"offsets": {
+				"from": 116670,
+				"to": 120700
+			},
+			"text": " veces la vida te lastima, y que a veces es injusta,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,040",
+				"to": "00:02:04,300"
+			},
+			"offsets": {
+				"from": 121040,
+				"to": 124300
+			},
+			"text": " que a veces en los trabajos tú dices, ¿por qué a mí no se"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,300",
+				"to": "00:02:07,900"
+			},
+			"offsets": {
+				"from": 124300,
+				"to": 127900
+			},
+			"text": " me reconoce? y él lava un plato y todo el mundo le da al"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,900",
+				"to": "00:02:09,300"
+			},
+			"offsets": {
+				"from": 127900,
+				"to": 129300
+			},
+			"text": " empleado del mes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,700",
+				"to": "00:02:12,920"
+			},
+			"offsets": {
+				"from": 129700,
+				"to": 132920
+			},
+			"text": " quiero que veas desde este punto de vista, tal vez él está"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,920",
+				"to": "00:02:17,270"
+			},
+			"offsets": {
+				"from": 132920,
+				"to": 137270
+			},
+			"text": " dando todo lo que tiene para dar, y tú puedes ser mucho más"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,270",
+				"to": "00:02:19,840"
+			},
+			"offsets": {
+				"from": 137270,
+				"to": 139840
+			},
+			"text": " de lo que eres actualmente."
+		}
+	]
+}

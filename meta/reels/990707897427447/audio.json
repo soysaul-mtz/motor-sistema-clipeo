@@ -1,0 +1,483 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,150"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4150
+			},
+			"text": " Hay una gran noticia, todo lo que es programable se puede"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,150",
+				"to": "00:00:05,360"
+			},
+			"offsets": {
+				"from": 4150,
+				"to": 5360
+			},
+			"text": " reprogramar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,080",
+				"to": "00:00:10,450"
+			},
+			"offsets": {
+				"from": 7080,
+				"to": 10450
+			},
+			"text": " Pero la realidad es que los seres humanos somos unos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,450",
+				"to": "00:00:12,820"
+			},
+			"offsets": {
+				"from": 10450,
+				"to": 12820
+			},
+			"text": " animales que vivimos en la inconsciencia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,120",
+				"to": "00:00:15,340"
+			},
+			"offsets": {
+				"from": 13120,
+				"to": 15340
+			},
+			"text": " un hábito, y lo repetimos y lo repetimos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,380",
+				"to": "00:00:19,390"
+			},
+			"offsets": {
+				"from": 16380,
+				"to": 19390
+			},
+			"text": " Pero hoy lo que estamos generando en este momento es un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,390",
+				"to": "00:00:21,260"
+			},
+			"offsets": {
+				"from": 19390,
+				"to": 21260
+			},
+			"text": " elemento de conciencia"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,260",
+				"to": "00:00:24,720"
+			},
+			"offsets": {
+				"from": 21260,
+				"to": 24720
+			},
+			"text": " para que esa conciencia te cambie el inconsciente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,340",
+				"to": "00:00:28,320"
+			},
+			"offsets": {
+				"from": 25340,
+				"to": 28320
+			},
+			"text": " Y de otra forma, la mayoría de gentes viven en la inconsciencia"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,320",
+				"to": "00:00:29,380"
+			},
+			"offsets": {
+				"from": 28320,
+				"to": 29380
+			},
+			"text": " y le llamas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,480",
+				"to": "00:00:31,580"
+			},
+			"offsets": {
+				"from": 29480,
+				"to": 31580
+			},
+			"text": " Es el destino, es lo que me tocó vivir, ¿verdad?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,540",
+				"to": "00:00:36,320"
+			},
+			"offsets": {
+				"from": 32540,
+				"to": 36320
+			},
+			"text": " Y no es malo. Yo creo que en los siguientes 50, 100 años"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,320",
+				"to": "00:00:39,780"
+			},
+			"offsets": {
+				"from": 36320,
+				"to": 39780
+			},
+			"text": " la gente le va a dar mucho más peso a lo que siempre ha"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,780",
+				"to": "00:00:42,100"
+			},
+			"offsets": {
+				"from": 39780,
+				"to": 42100
+			},
+			"text": " estado en la persona, que es el ser."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,020",
+				"to": "00:00:46,630"
+			},
+			"offsets": {
+				"from": 43020,
+				"to": 46630
+			},
+			"text": " Y hoy, desgraciadamente, todo el capitalismo trabaja para"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,630",
+				"to": "00:00:49,480"
+			},
+			"offsets": {
+				"from": 46630,
+				"to": 49480
+			},
+			"text": " el tener, para el tener, para el acumular, para la apariencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,260",
+				"to": "00:00:53,360"
+			},
+			"offsets": {
+				"from": 50260,
+				"to": 53360
+			},
+			"text": " Y está fundamentalmente en el futuro, en crear, en metas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,960",
+				"to": "00:00:56,680"
+			},
+			"offsets": {
+				"from": 53960,
+				"to": 56680
+			},
+			"text": " Y la realidad es que el otro, la felicidad está en el hoy."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,780",
+				"to": "00:00:58,880"
+			},
+			"offsets": {
+				"from": 56780,
+				"to": 58880
+			},
+			"text": " No existe más que hoy. Y es gratitud."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,960",
+				"to": "00:01:01,700"
+			},
+			"offsets": {
+				"from": 58960,
+				"to": 61700
+			},
+			"text": " Es aceptación, es energía positiva."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,420",
+				"to": "00:01:04,480"
+			},
+			"offsets": {
+				"from": 62420,
+				"to": 64480
+			},
+			"text": " Y por diseño también el ser humano."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,000",
+				"to": "00:01:09,320"
+			},
+			"offsets": {
+				"from": 65000,
+				"to": 69320
+			},
+			"text": " El ser humano nace con una energía de corte negativo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,900",
+				"to": "00:01:11,300"
+			},
+			"offsets": {
+				"from": 69900,
+				"to": 71300
+			},
+			"text": " Estamos hechos para sobrevivir."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,880",
+				"to": "00:01:14,500"
+			},
+			"offsets": {
+				"from": 71880,
+				"to": 74500
+			},
+			"text": " Y fundamentalmente para sobrevivir, vivimos desde el miedo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,020",
+				"to": "00:01:16,700"
+			},
+			"offsets": {
+				"from": 76020,
+				"to": 76700
+			},
+			"text": " Pero eso no es vivir."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,060",
+				"to": "00:01:21,560"
+			},
+			"offsets": {
+				"from": 78060,
+				"to": 81560
+			},
+			"text": " Entonces, sí se puede reprogramar la vida, pero es un acto"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,560",
+				"to": "00:01:22,800"
+			},
+			"offsets": {
+				"from": 81560,
+				"to": 82800
+			},
+			"text": " revolucionario."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,500",
+				"to": "00:01:24,600"
+			},
+			"offsets": {
+				"from": 83500,
+				"to": 84600
+			},
+			"text": " Implica tener conciencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,820",
+				"to": "00:01:25,300"
+			},
+			"offsets": {
+				"from": 84820,
+				"to": 85300
+			},
+			"text": " ¿Revolucionario?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,440",
+				"to": "00:01:26,220"
+			},
+			"offsets": {
+				"from": 85440,
+				"to": 86220
+			},
+			"text": " Claro, claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,320",
+				"to": "00:01:27,260"
+			},
+			"offsets": {
+				"from": 86320,
+				"to": 87260
+			},
+			"text": " ¿Cómo reprogramas la vida?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,920",
+				"to": "00:01:31,460"
+			},
+			"offsets": {
+				"from": 87920,
+				"to": 91460
+			},
+			"text": " Pues fundamentalmente en haciéndote las preguntas, ¿qué es"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,460",
+				"to": "00:01:32,680"
+			},
+			"offsets": {
+				"from": 91460,
+				"to": 92680
+			},
+			"text": " lo que me da?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,100",
+				"to": "00:01:34,260"
+			},
+			"offsets": {
+				"from": 93100,
+				"to": 94260
+			},
+			"text": " ¿Qué es lo que me hace feliz?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,900",
+				"to": "00:01:36,000"
+			},
+			"offsets": {
+				"from": 94900,
+				"to": 96000
+			},
+			"text": " ¿Qué es lo que me motiva?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,560",
+				"to": "00:01:39,650"
+			},
+			"offsets": {
+				"from": 96560,
+				"to": 99650
+			},
+			"text": " Es decir, tu día ojalá estuviera lleno de puras cosas que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,650",
+				"to": "00:01:41,500"
+			},
+			"offsets": {
+				"from": 99650,
+				"to": 101500
+			},
+			"text": " te dan esa razón de ser."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,300",
+				"to": "00:01:43,800"
+			},
+			"offsets": {
+				"from": 102300,
+				"to": 103800
+			},
+			"text": " Pero hoy, ¿qué estás lleno?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,880",
+				"to": "00:01:45,520"
+			},
+			"offsets": {
+				"from": 103880,
+				"to": 105520
+			},
+			"text": " Pues de actividades que te vas llenando."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,200",
+				"to": "00:01:49,570"
+			},
+			"offsets": {
+				"from": 106200,
+				"to": 109570
+			},
+			"text": " Y estas actividades que te vas llenando, pues terminas teniendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,570",
+				"to": "00:01:51,580"
+			},
+			"offsets": {
+				"from": 109570,
+				"to": 111580
+			},
+			"text": " activities y una vida vacía."
+		}
+	]
+}

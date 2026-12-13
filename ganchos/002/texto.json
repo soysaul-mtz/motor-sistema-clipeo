@@ -1,0 +1,27 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 3.4,
+  "texto": "Un papá ausente es el que vive para trabajar nada más."
+ },
+ {
+  "ini": 3.4,
+  "fin": 7.6,
+  "texto": "Es aquel que los fines de semana se declara completamente ocupado,"
+ },
+ {
+  "ini": 7.6,
+  "fin": 10.0,
+  "texto": "que no tiene tiempo para estar con la familia."
+ },
+ {
+  "ini": 10.0,
+  "fin": 14.0,
+  "texto": "Es el que a su mujer le dice mira como tienes a tus hijos."
+ },
+ {
+  "ini": 14.0,
+  "fin": 15.0,
+  "texto": "Cuando no son..."
+ }
+]

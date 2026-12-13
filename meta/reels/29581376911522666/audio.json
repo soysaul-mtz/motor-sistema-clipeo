@@ -1,0 +1,340 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,360",
+				"to": "00:00:03,650"
+			},
+			"offsets": {
+				"from": 360,
+				"to": 3650
+			},
+			"text": " Pero el antídoto de la incertidumbre no es pararse y pensar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,650",
+				"to": "00:00:05,060"
+			},
+			"offsets": {
+				"from": 3650,
+				"to": 5060
+			},
+			"text": " es la acción, es hacer."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,240",
+				"to": "00:00:07,310"
+			},
+			"offsets": {
+				"from": 5240,
+				"to": 7310
+			},
+			"text": " Hay mucha gente que piensa que la solución es pararse y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,310",
+				"to": "00:00:07,780"
+			},
+			"offsets": {
+				"from": 7310,
+				"to": 7780
+			},
+			"text": " pensar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,980",
+				"to": "00:00:10,900"
+			},
+			"offsets": {
+				"from": 7980,
+				"to": 10900
+			},
+			"text": " Pero el antídoto de la incertidumbre no es pararse y pensar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,900",
+				"to": "00:00:12,320"
+			},
+			"offsets": {
+				"from": 10900,
+				"to": 12320
+			},
+			"text": " es la acción, es hacer."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,400",
+				"to": "00:00:14,240"
+			},
+			"offsets": {
+				"from": 12400,
+				"to": 14240
+			},
+			"text": " Porque según vas haciendo, vas aprendiendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,400",
+				"to": "00:00:17,080"
+			},
+			"offsets": {
+				"from": 14400,
+				"to": 17080
+			},
+			"text": " Y cuando vas aprendiendo, esa incertidumbre va bajando."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,600",
+				"to": "00:00:20,300"
+			},
+			"offsets": {
+				"from": 17600,
+				"to": 20300
+			},
+			"text": " Cuando aprendes y cuando tienes más datos, puedes tomar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,300",
+				"to": "00:00:22,600"
+			},
+			"offsets": {
+				"from": 20300,
+				"to": 22600
+			},
+			"text": " mejores decisiones de hacia dónde vas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,720",
+				"to": "00:00:25,080"
+			},
+			"offsets": {
+				"from": 22720,
+				"to": 25080
+			},
+			"text": " El primer paso es aprender y aprender rápido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,280",
+				"to": "00:00:26,520"
+			},
+			"offsets": {
+				"from": 25280,
+				"to": 26520
+			},
+			"text": " Y aprender haciendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,740",
+				"to": "00:00:29,420"
+			},
+			"offsets": {
+				"from": 26740,
+				"to": 29420
+			},
+			"text": " Muchas veces, mirar, leer un libro, está muy bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,420",
+				"to": "00:00:32,060"
+			},
+			"offsets": {
+				"from": 29420,
+				"to": 32060
+			},
+			"text": " Pero hasta que no te lanzas y haces, no aprendes de verdad."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,240",
+				"to": "00:00:33,500"
+			},
+			"offsets": {
+				"from": 32240,
+				"to": 33500
+			},
+			"text": " Segundo, poder decidir mejor."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,640",
+				"to": "00:00:36,450"
+			},
+			"offsets": {
+				"from": 33640,
+				"to": 36450
+			},
+			"text": " Cuando tienes esa claridad estratégica de dónde quieres ir,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,450",
+				"to": "00:00:38,020"
+			},
+			"offsets": {
+				"from": 36450,
+				"to": 38020
+			},
+			"text": " de qué es lo que quieres hacer,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,160",
+				"to": "00:00:40,300"
+			},
+			"offsets": {
+				"from": 38160,
+				"to": 40300
+			},
+			"text": " las decisiones se toman solas cuando has aprendido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,420",
+				"to": "00:00:42,140"
+			},
+			"offsets": {
+				"from": 40420,
+				"to": 42140
+			},
+			"text": " Y el segundo y el último paso es actuar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,240",
+				"to": "00:00:45,160"
+			},
+			"offsets": {
+				"from": 42240,
+				"to": 45160
+			},
+			"text": " Porque mucha gente se queda en ese querer, se queda en esa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,160",
+				"to": "00:00:47,060"
+			},
+			"offsets": {
+				"from": 45160,
+				"to": 47060
+			},
+			"text": " ambición, pero no lo lleva a cabo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,360",
+				"to": "00:00:49,480"
+			},
+			"offsets": {
+				"from": 47360,
+				"to": 49480
+			},
+			"text": " Para poder llevarlo a cabo hay que ser muy flexible."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,600",
+				"to": "00:00:52,120"
+			},
+			"offsets": {
+				"from": 49600,
+				"to": 52120
+			},
+			"text": " Hay que saber decir, bueno, hoy hago esto, mañana a lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,120",
+				"to": "00:00:52,760"
+			},
+			"offsets": {
+				"from": 52120,
+				"to": 52760
+			},
+			"text": " mejor no."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,900",
+				"to": "00:00:54,900"
+			},
+			"offsets": {
+				"from": 52900,
+				"to": 54900
+			},
+			"text": " Y poder cambiar y tener esa flexibilidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,900",
+				"to": "00:00:58,460"
+			},
+			"offsets": {
+				"from": 54900,
+				"to": 58460
+			},
+			"text": " En este mundo que nos llega, la calidad principal que va a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,460",
+				"to": "00:01:01,440"
+			},
+			"offsets": {
+				"from": 58460,
+				"to": 61440
+			},
+			"text": " hacer la gente tener éxito es la flexibilidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,660",
+				"to": "00:01:03,060"
+			},
+			"offsets": {
+				"from": 61660,
+				"to": 63060
+			},
+			"text": " Porque todo va a seguir cambiando."
+		}
+	]
+}

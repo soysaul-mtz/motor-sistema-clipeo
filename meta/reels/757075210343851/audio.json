@@ -1,0 +1,813 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,420"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2420
+			},
+			"text": " No todos tienen el mismo corazón que tengo yo, punto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,540",
+				"to": "00:00:04,580"
+			},
+			"offsets": {
+				"from": 3540,
+				"to": 4580
+			},
+			"text": " Repítete esa frase."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,200",
+				"to": "00:00:07,160"
+			},
+			"offsets": {
+				"from": 5200,
+				"to": 7160
+			},
+			"text": " No todos tienen el gran corazón que tengo yo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,940",
+				"to": "00:00:09,260"
+			},
+			"offsets": {
+				"from": 7940,
+				"to": 9260
+			},
+			"text": " ¿Se oye muy soberbia? Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,500",
+				"to": "00:00:11,140"
+			},
+			"offsets": {
+				"from": 9500,
+				"to": 11140
+			},
+			"text": " ¿Se oye media sangrona? Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,980",
+				"to": "00:00:18,180"
+			},
+			"offsets": {
+				"from": 11980,
+				"to": 18180
+			},
+			"text": " Pero eso repítelo cuando alguien no es recíproco con el cariño"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,180",
+				"to": "00:00:19,660"
+			},
+			"offsets": {
+				"from": 18180,
+				"to": 19660
+			},
+			"text": " o la ayuda que tú le das."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,660",
+				"to": "00:00:23,880"
+			},
+			"offsets": {
+				"from": 19660,
+				"to": 23880
+			},
+			"text": " Si ves que esa persona no tuvo la reciprocidad contigo, repite"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,880",
+				"to": "00:00:24,720"
+			},
+			"offsets": {
+				"from": 23880,
+				"to": 24720
+			},
+			"text": " eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,380",
+				"to": "00:00:29,240"
+			},
+			"offsets": {
+				"from": 25380,
+				"to": 29240
+			},
+			"text": " No todos tienen ni la conciencia, ni el amor, ni el cariño,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,240",
+				"to": "00:00:30,760"
+			},
+			"offsets": {
+				"from": 29240,
+				"to": 30760
+			},
+			"text": " ni el corazón que tengo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,100",
+				"to": "00:00:33,920"
+			},
+			"offsets": {
+				"from": 31100,
+				"to": 33920
+			},
+			"text": " Y no esperes que la gente te pague con la misma moneda y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,920",
+				"to": "00:00:35,540"
+			},
+			"offsets": {
+				"from": 33920,
+				"to": 35540
+			},
+			"text": " mucho menos los hijos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,720",
+				"to": "00:00:40,250"
+			},
+			"offsets": {
+				"from": 36720,
+				"to": 40250
+			},
+			"text": " Que quede claro, el único amor en el cual yo no pido"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,250",
+				"to": "00:00:43,870"
+			},
+			"offsets": {
+				"from": 40250,
+				"to": 43870
+			},
+			"text": " reciprocidad como lo pediría en el amor de pareja es con"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,870",
+				"to": "00:00:44,400"
+			},
+			"offsets": {
+				"from": 43870,
+				"to": 44400
+			},
+			"text": " los hijos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,020",
+				"to": "00:00:47,540"
+			},
+			"offsets": {
+				"from": 45020,
+				"to": 47540
+			},
+			"text": " Los hijos te aman a su forma, a su manera."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,200",
+				"to": "00:00:53,110"
+			},
+			"offsets": {
+				"from": 49200,
+				"to": 53110
+			},
+			"text": " Y dices, oye, si me llama mi hijo ahorita y me dice, papi,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,110",
+				"to": "00:00:55,200"
+			},
+			"offsets": {
+				"from": 53110,
+				"to": 55200
+			},
+			"text": " se quedó mi automóvil aquí, estoy en plena avenida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,980",
+				"to": "00:00:58,390"
+			},
+			"offsets": {
+				"from": 55980,
+				"to": 58390
+			},
+			"text": " Les pido terminar la transmisión para ir por mi hijo, ¿tú"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,390",
+				"to": "00:00:59,600"
+			},
+			"offsets": {
+				"from": 58390,
+				"to": 59600
+			},
+			"text": " harías lo mismo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,940",
+				"to": "00:01:00,160"
+			},
+			"offsets": {
+				"from": 59940,
+				"to": 60160
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,260",
+				"to": "00:01:02,680"
+			},
+			"offsets": {
+				"from": 61260,
+				"to": 62680
+			},
+			"text": " Bueno, pues ya me pasó hace unos días."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,760",
+				"to": "00:01:05,370"
+			},
+			"offsets": {
+				"from": 62760,
+				"to": 65370
+			},
+			"text": " No me estoy quejando, Cesarín, mi hijo, que me va a estar"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,370",
+				"to": "00:01:07,960"
+			},
+			"offsets": {
+				"from": 65370,
+				"to": 67960
+			},
+			"text": " viendo ahorita, pero me acabé de pasar unos días."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,200",
+				"to": "00:01:10,840"
+			},
+			"offsets": {
+				"from": 68200,
+				"to": 70840
+			},
+			"text": " Mi hijito, como que prendió un foco raro aquí al coche y se"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,840",
+				"to": "00:01:11,420"
+			},
+			"offsets": {
+				"from": 70840,
+				"to": 71420
+			},
+			"text": " detuvo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,940",
+				"to": "00:01:12,820"
+			},
+			"offsets": {
+				"from": 71940,
+				"to": 72820
+			},
+			"text": " Estoy detenido aquí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,580",
+				"to": "00:01:14,280"
+			},
+			"offsets": {
+				"from": 73580,
+				"to": 74280
+			},
+			"text": " Ahorita te hablo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,740",
+				"to": "00:01:16,760"
+			},
+			"offsets": {
+				"from": 75740,
+				"to": 76760
+			},
+			"text": " Ahorita sigo esperando."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,260",
+				"to": "00:01:19,580"
+			},
+			"offsets": {
+				"from": 77260,
+				"to": 79580
+			},
+			"text": " O sea, ya para cuando llegó la grúa y todo, ya después ni"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,580",
+				"to": "00:01:20,420"
+			},
+			"offsets": {
+				"from": 79580,
+				"to": 80420
+			},
+			"text": " se acordaba."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,700",
+				"to": "00:01:22,980"
+			},
+			"offsets": {
+				"from": 81700,
+				"to": 82980
+			},
+			"text": " Oye, ¿no me hablaste?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,420",
+				"to": "00:01:24,760"
+			},
+			"offsets": {
+				"from": 83420,
+				"to": 84760
+			},
+			"text": " Ah, oye, ¿qué pasó con lo de tu carro?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,820",
+				"to": "00:01:25,400"
+			},
+			"offsets": {
+				"from": 84820,
+				"to": 85400
+			},
+			"text": " ¿Qué me decías?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,920",
+				"to": "00:01:27,620"
+			},
+			"offsets": {
+				"from": 85920,
+				"to": 87620
+			},
+			"text": " Eso no significa que no me ama."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,960",
+				"to": "00:01:28,200"
+			},
+			"offsets": {
+				"from": 87960,
+				"to": 88200
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,460",
+				"to": "00:01:29,940"
+			},
+			"offsets": {
+				"from": 88460,
+				"to": 89940
+			},
+			"text": " No significa que no me quiere."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,460",
+				"to": "00:01:31,920"
+			},
+			"offsets": {
+				"from": 90460,
+				"to": 91920
+			},
+			"text": " Se le fue la onda, hombre, ya."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,080",
+				"to": "00:01:34,720"
+			},
+			"offsets": {
+				"from": 93080,
+				"to": 94720
+			},
+			"text": " Y te contesto con el segundo punto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,060",
+				"to": "00:01:36,300"
+			},
+			"offsets": {
+				"from": 95060,
+				"to": 96300
+			},
+			"text": " Regálate el derecho de la duda."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,540",
+				"to": "00:01:41,000"
+			},
+			"offsets": {
+				"from": 97540,
+				"to": 101000
+			},
+			"text": " Es un derecho que yo me regalo todos los días con todo el"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,000",
+				"to": "00:01:41,660"
+			},
+			"offsets": {
+				"from": 101000,
+				"to": 101660
+			},
+			"text": " mundo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,120",
+				"to": "00:01:45,120"
+			},
+			"offsets": {
+				"from": 102120,
+				"to": 105120
+			},
+			"text": " Me lo regalé hace rato con Mario, bueno, ayer con Mario que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,120",
+				"to": "00:01:46,860"
+			},
+			"offsets": {
+				"from": 105120,
+				"to": 106860
+			},
+			"text": " llegó, digamos, del teatro."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,960",
+				"to": "00:01:48,960"
+			},
+			"offsets": {
+				"from": 106960,
+				"to": 108960
+			},
+			"text": " Yo terminé de cenar y él llegó todo acelerado."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,960",
+				"to": "00:01:51,800"
+			},
+			"offsets": {
+				"from": 109960,
+				"to": 111800
+			},
+			"text": " Y había una persona a un lado y le dije, Mario, tráigale de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,800",
+				"to": "00:01:52,400"
+			},
+			"offsets": {
+				"from": 111800,
+				"to": 112400
+			},
+			"text": " cenar a él."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,680",
+				"to": "00:01:53,180"
+			},
+			"offsets": {
+				"from": 112680,
+				"to": 113180
+			},
+			"text": " Y se fue."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,380",
+				"to": "00:01:57,280"
+			},
+			"offsets": {
+				"from": 115380,
+				"to": 117280
+			},
+			"text": " Y el señor se quedó así, porque ya no había cena en el"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,280",
+				"to": "00:01:58,120"
+			},
+			"offsets": {
+				"from": 117280,
+				"to": 118120
+			},
+			"text": " hotel."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,980",
+				"to": "00:02:02,440"
+			},
+			"offsets": {
+				"from": 118980,
+				"to": 122440
+			},
+			"text": " Me regalo el derecho de la duda de que no me oyó, de que"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,440",
+				"to": "00:02:04,160"
+			},
+			"offsets": {
+				"from": 122440,
+				"to": 124160
+			},
+			"text": " también viene cansado."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,620",
+				"to": "00:02:06,820"
+			},
+			"offsets": {
+				"from": 124620,
+				"to": 126820
+			},
+			"text": " Oye, él entra a trabajar a los teatros a las cuatro de la"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,820",
+				"to": "00:02:07,260"
+			},
+			"offsets": {
+				"from": 126820,
+				"to": 127260
+			},
+			"text": " tarde."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,800",
+				"to": "00:02:10,150"
+			},
+			"offsets": {
+				"from": 127800,
+				"to": 130150
+			},
+			"text": " Yo entro a las seis y media, siete, hago son check y salgo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,150",
+				"to": "00:02:11,480"
+			},
+			"offsets": {
+				"from": 130150,
+				"to": 131480
+			},
+			"text": " al escenario a las ocho."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,900",
+				"to": "00:02:13,860"
+			},
+			"offsets": {
+				"from": 131900,
+				"to": 133860
+			},
+			"text": " Pero él desde las cuatro, ya está ahí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,880",
+				"to": "00:02:16,670"
+			},
+			"offsets": {
+				"from": 134880,
+				"to": 136670
+			},
+			"text": " Cualquiera que no se regale el derecho de la duda, se"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,670",
+				"to": "00:02:18,260"
+			},
+			"offsets": {
+				"from": 136670,
+				"to": 138260
+			},
+			"text": " empieza a contar una historia."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,580",
+				"to": "00:02:20,020"
+			},
+			"offsets": {
+				"from": 138580,
+				"to": 140020
+			},
+			"text": " ¿Qué es lo peor que puedes hacer?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,740",
+				"to": "00:02:22,920"
+			},
+			"offsets": {
+				"from": 140740,
+				"to": 142920
+			},
+			"text": " Somos muy buenos para contarnos historias."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,720",
+				"to": "00:02:25,800"
+			},
+			"offsets": {
+				"from": 143720,
+				"to": 145800
+			},
+			"text": " Ah, si contestó así es porque le vale."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,920",
+				"to": "00:02:26,600"
+			},
+			"offsets": {
+				"from": 145920,
+				"to": 146600
+			},
+			"text": " Es que no puede ser."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,860",
+				"to": "00:02:29,020"
+			},
+			"offsets": {
+				"from": 146860,
+				"to": 149020
+			},
+			"text": " Es que si me dijo ella esto, ¿qué significa esto?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,380",
+				"to": "00:02:31,060"
+			},
+			"offsets": {
+				"from": 149380,
+				"to": 151060
+			},
+			"text": " Ya no te cuentes historia."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,840",
+				"to": "00:02:32,900"
+			},
+			"offsets": {
+				"from": 151840,
+				"to": 152900
+			},
+			"text": " Bájale al drama."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,120",
+				"to": "00:02:35,600"
+			},
+			"offsets": {
+				"from": 154120,
+				"to": 155600
+			},
+			"text": " Y tómate más la realidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,780",
+				"to": "00:02:39,360"
+			},
+			"offsets": {
+				"from": 156780,
+				"to": 159360
+			},
+			"text": " Porque a veces somos buenos para el drama."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,680",
+				"to": "00:02:44,530"
+			},
+			"offsets": {
+				"from": 159680,
+				"to": 164530
+			},
+			"text": " La mayor cantidad de conflictos que tenemos, te puedo asegurar"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,530",
+				"to": "00:02:47,800"
+			},
+			"offsets": {
+				"from": 164530,
+				"to": 167800
+			},
+			"text": " que es por historias que nos contamos."
+		}
+	]
+}

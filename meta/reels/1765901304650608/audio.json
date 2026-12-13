@@ -1,0 +1,373 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,360"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3360
+			},
+			"text": " Ho'oponopono es un arte ancestral hawaiano de resolución de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,360",
+				"to": "00:00:04,200"
+			},
+			"offsets": {
+				"from": 3360,
+				"to": 4200
+			},
+			"text": " problemas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,700",
+				"to": "00:00:07,860"
+			},
+			"offsets": {
+				"from": 4700,
+				"to": 7860
+			},
+			"text": " Para mí se convirtió en una filosofía de vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,980",
+				"to": "00:00:09,120"
+			},
+			"offsets": {
+				"from": 7980,
+				"to": 9120
+			},
+			"text": " ¿Cómo veo los problemas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,100",
+				"to": "00:00:12,640"
+			},
+			"offsets": {
+				"from": 10100,
+				"to": 12640
+			},
+			"text": " Primero, problemas vamos a tener siempre,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,940",
+				"to": "00:00:15,180"
+			},
+			"offsets": {
+				"from": 12940,
+				"to": 15180
+			},
+			"text": " porque esa es la consigna para crecer."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,920",
+				"to": "00:00:19,180"
+			},
+			"offsets": {
+				"from": 15920,
+				"to": 19180
+			},
+			"text": " Si no tienes problemas, entonces, bueno, primero sería muy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,180",
+				"to": "00:00:19,660"
+			},
+			"offsets": {
+				"from": 19180,
+				"to": 19660
+			},
+			"text": " aburrido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,340",
+				"to": "00:00:23,320"
+			},
+			"offsets": {
+				"from": 20340,
+				"to": 23320
+			},
+			"text": " Y segundo, no creceríamos, no aprenderíamos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,160",
+				"to": "00:00:27,030"
+			},
+			"offsets": {
+				"from": 24160,
+				"to": 27030
+			},
+			"text": " Entonces, Ho'oponopono me ayudó, que problemas van a seguir"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,030",
+				"to": "00:00:27,560"
+			},
+			"offsets": {
+				"from": 27030,
+				"to": 27560
+			},
+			"text": " viniendo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,560",
+				"to": "00:00:30,740"
+			},
+			"offsets": {
+				"from": 27560,
+				"to": 30740
+			},
+			"text": " pero el secreto es que el problema no es el problema,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,100",
+				"to": "00:00:34,180"
+			},
+			"offsets": {
+				"from": 31100,
+				"to": 34180
+			},
+			"text": " sino como yo reacciono al problema, es el problema."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,860",
+				"to": "00:00:37,920"
+			},
+			"offsets": {
+				"from": 34860,
+				"to": 37920
+			},
+			"text": " Entonces, Ho'oponopono es el poder observar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,040",
+				"to": "00:00:40,980"
+			},
+			"offsets": {
+				"from": 38040,
+				"to": 40980
+			},
+			"text": " poner un poco de distancia y no engancharte, no reaccionar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,940",
+				"to": "00:00:43,860"
+			},
+			"offsets": {
+				"from": 41940,
+				"to": 43860
+			},
+			"text": " no tomarte las cosas en forma personal,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,740",
+				"to": "00:00:48,280"
+			},
+			"offsets": {
+				"from": 44740,
+				"to": 48280
+			},
+			"text": " soltar, confiar, saber que todo pasa por alguna razón,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,400",
+				"to": "00:00:49,980"
+			},
+			"offsets": {
+				"from": 48400,
+				"to": 49980
+			},
+			"text": " que siempre hay una bendición atrás."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,680",
+				"to": "00:00:53,280"
+			},
+			"offsets": {
+				"from": 50680,
+				"to": 53280
+			},
+			"text": " Y eso a mí me ayudó a estar más en paz,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,460",
+				"to": "00:00:56,540"
+			},
+			"offsets": {
+				"from": 53460,
+				"to": 56540
+			},
+			"text": " porque no es que no tengo problemas o no tengo desafíos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,540",
+				"to": "00:00:59,720"
+			},
+			"offsets": {
+				"from": 56540,
+				"to": 59720
+			},
+			"text": " pero eso me permite estar más en paz."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,880",
+				"to": "00:01:02,200"
+			},
+			"offsets": {
+				"from": 59880,
+				"to": 62200
+			},
+			"text": " Eso, en realidad, si tú dices, ¿qué vendes, Mabel?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,320",
+				"to": "00:01:03,080"
+			},
+			"offsets": {
+				"from": 62320,
+				"to": 63080
+			},
+			"text": " Yo vendo paz."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,800",
+				"to": "00:01:07,280"
+			},
+			"offsets": {
+				"from": 63800,
+				"to": 67280
+			},
+			"text": " No vendo, porque es como puedes estar en paz"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,280",
+				"to": "00:01:10,240"
+			},
+			"offsets": {
+				"from": 67280,
+				"to": 70240
+			},
+			"text": " aún si tienes problemas, porque problemas tenemos todos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,340",
+				"to": "00:01:12,940"
+			},
+			"offsets": {
+				"from": 70340,
+				"to": 72940
+			},
+			"text": " A veces son más difíciles, entiendo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,040",
+				"to": "00:01:16,090"
+			},
+			"offsets": {
+				"from": 73040,
+				"to": 76090
+			},
+			"text": " algunos son más dolorosos, algunos queremos entender por"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,090",
+				"to": "00:01:16,460"
+			},
+			"offsets": {
+				"from": 76090,
+				"to": 76460
+			},
+			"text": " qué,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,980",
+				"to": "00:01:20,320"
+			},
+			"offsets": {
+				"from": 76980,
+				"to": 80320
+			},
+			"text": " pero cuando entregas y dices, no sé cuál es el regalo acá,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,500",
+				"to": "00:01:22,820"
+			},
+			"offsets": {
+				"from": 80500,
+				"to": 82820
+			},
+			"text": " pero Dios te lo entrega."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,540",
+				"to": "00:01:27,540"
+			},
+			"offsets": {
+				"from": 86540,
+				"to": 87540
+			},
+			"text": " Gracias."
+		}
+	]
+}

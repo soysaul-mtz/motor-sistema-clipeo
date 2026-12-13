@@ -1,0 +1,1209 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,440"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2440
+			},
+			"text": " En general, cuando la gente muestra muchos lujos o algo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,500",
+				"to": "00:00:04,660"
+			},
+			"offsets": {
+				"from": 2500,
+				"to": 4660
+			},
+			"text": " ya tiene que ser una bandera, una red flag, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,260",
+				"to": "00:00:05,880"
+			},
+			"offsets": {
+				"from": 5260,
+				"to": 5880
+			},
+			"text": " Un foco."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,440",
+				"to": "00:00:08,860"
+			},
+			"offsets": {
+				"from": 6440,
+				"to": 8860
+			},
+			"text": " O sea, el típico que sale con el Porsche, con los lujos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,160",
+				"to": "00:00:10,260"
+			},
+			"offsets": {
+				"from": 9160,
+				"to": 10260
+			},
+			"text": " yo ya sé que es muy conocido,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,340",
+				"to": "00:00:12,380"
+			},
+			"offsets": {
+				"from": 10340,
+				"to": 12380
+			},
+			"text": " pero mucha gente todavía sigue creyendo que eso es éxito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,700",
+				"to": "00:00:15,060"
+			},
+			"offsets": {
+				"from": 13700,
+				"to": 15060
+			},
+			"text": " Esa es la primera muy grande, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,500",
+				"to": "00:00:17,040"
+			},
+			"offsets": {
+				"from": 15500,
+				"to": 17040
+			},
+			"text": " O sea, es cuando te hablan."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,440",
+				"to": "00:00:20,100"
+			},
+			"offsets": {
+				"from": 17440,
+				"to": 20100
+			},
+			"text": " También a mí, y que ojo, pido disculpa pública"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,100",
+				"to": "00:00:24,880"
+			},
+			"offsets": {
+				"from": 20100,
+				"to": 24880
+			},
+			"text": " porque yo cada vez cuido mucho no vender magia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,100",
+				"to": "00:00:27,100"
+			},
+			"offsets": {
+				"from": 25100,
+				"to": 27100
+			},
+			"text": " facilidad, hacer rico, fácil, todo esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,880",
+				"to": "00:00:28,880"
+			},
+			"offsets": {
+				"from": 27880,
+				"to": 28880
+			},
+			"text": " Creo que si alguien lo hace,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,880",
+				"to": "00:00:30,200"
+			},
+			"offsets": {
+				"from": 28880,
+				"to": 30200
+			},
+			"text": " también tiene que ser una bandera roja."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,840",
+				"to": "00:00:33,400"
+			},
+			"offsets": {
+				"from": 30840,
+				"to": 33400
+			},
+			"text": " Si alguien te dice, vas a hacerte rico con esto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,740",
+				"to": "00:00:35,040"
+			},
+			"offsets": {
+				"from": 33740,
+				"to": 35040
+			},
+			"text": " no es cierto, ya aguas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,160",
+				"to": "00:00:36,660"
+			},
+			"offsets": {
+				"from": 35160,
+				"to": 36660
+			},
+			"text": " es muy probable que sea mentira, es una estafa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,740",
+				"to": "00:00:39,420"
+			},
+			"offsets": {
+				"from": 37740,
+				"to": 39420
+			},
+			"text": " El crear lana, el hacer capital,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,820",
+				"to": "00:00:41,300"
+			},
+			"offsets": {
+				"from": 39820,
+				"to": 41300
+			},
+			"text": " es un proceso y es dificilísimo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,420",
+				"to": "00:00:43,760"
+			},
+			"offsets": {
+				"from": 41420,
+				"to": 43760
+			},
+			"text": " Por más que, sí, yo te puedo dar ciertas herramientas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,760",
+				"to": "00:00:46,500"
+			},
+			"offsets": {
+				"from": 43760,
+				"to": 46500
+			},
+			"text": " en un curso de flipping para que la riegues menos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,620",
+				"to": "00:00:48,920"
+			},
+			"offsets": {
+				"from": 46620,
+				"to": 48920
+			},
+			"text": " no va a ser mágico, va a ser un proceso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,040",
+				"to": "00:00:51,660"
+			},
+			"offsets": {
+				"from": 49040,
+				"to": 51660
+			},
+			"text": " Si alguien te ofrece riqueza instantánea o fácil,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,780",
+				"to": "00:00:52,920"
+			},
+			"offsets": {
+				"from": 51780,
+				"to": 52920
+			},
+			"text": " ya es muy probable que es mentira,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,280",
+				"to": "00:00:55,160"
+			},
+			"offsets": {
+				"from": 53280,
+				"to": 55160
+			},
+			"text": " te están vendiendo humo o es falso, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,940",
+				"to": "00:00:57,720"
+			},
+			"offsets": {
+				"from": 55940,
+				"to": 57720
+			},
+			"text": " El que te quieran deslumbrar con riquezas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,720",
+				"to": "00:00:59,840"
+			},
+			"offsets": {
+				"from": 57720,
+				"to": 59840
+			},
+			"text": " pues es porque quieren llegar a tu mente y decirte,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,900",
+				"to": "00:01:01,520"
+			},
+			"offsets": {
+				"from": 59900,
+				"to": 61520
+			},
+			"text": " mira, yo soy rico por esto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,580",
+				"to": "00:01:02,220"
+			},
+			"offsets": {
+				"from": 61580,
+				"to": 62220
+			},
+			"text": " tú también puedes ser rico."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,320",
+				"to": "00:01:03,640"
+			},
+			"offsets": {
+				"from": 62320,
+				"to": 63640
+			},
+			"text": " Pues claro que no, no funciona así."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,740",
+				"to": "00:01:04,140"
+			},
+			"offsets": {
+				"from": 63740,
+				"to": 64140
+			},
+			"text": " ¿Sí me explico?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,940",
+				"to": "00:01:07,020"
+			},
+			"offsets": {
+				"from": 64940,
+				"to": 67020
+			},
+			"text": " Y así son de temas de inversiones lo que hemos hablado."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,120",
+				"to": "00:01:09,440"
+			},
+			"offsets": {
+				"from": 67120,
+				"to": 69440
+			},
+			"text": " Pues te están ofreciendo rendimientos fuera de mercado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,000",
+				"to": "00:01:10,900"
+			},
+			"offsets": {
+				"from": 70000,
+				"to": 70900
+			},
+			"text": " muy altos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,540",
+				"to": "00:01:14,860"
+			},
+			"offsets": {
+				"from": 71540,
+				"to": 74860
+			},
+			"text": " que se multiplique tu capital muchas veces,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,960",
+				"to": "00:01:16,420"
+			},
+			"offsets": {
+				"from": 74960,
+				"to": 76420
+			},
+			"text": " pues va a ser mentira."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,360",
+				"to": "00:01:18,340"
+			},
+			"offsets": {
+				"from": 77360,
+				"to": 78340
+			},
+			"text": " Y voy a decirles números."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,540",
+				"to": "00:01:19,720"
+			},
+			"offsets": {
+				"from": 78540,
+				"to": 79720
+			},
+			"text": " O sea, si alguien te dice,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,820",
+				"to": "00:01:23,240"
+			},
+			"offsets": {
+				"from": 79820,
+				"to": 83240
+			},
+			"text": " dame tu dinero y te voy a dar más del 14% al año,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,780",
+				"to": "00:01:25,000"
+			},
+			"offsets": {
+				"from": 83780,
+				"to": 85000
+			},
+			"text": " es casi seguro que es una estafa."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,880",
+				"to": "00:01:27,900"
+			},
+			"offsets": {
+				"from": 86880,
+				"to": 87900
+			},
+			"text": " Quiero que no se confundan,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,960",
+				"to": "00:01:28,580"
+			},
+			"offsets": {
+				"from": 87960,
+				"to": 88580
+			},
+			"text": " porque luego la gente dice,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,640",
+				"to": "00:01:29,660"
+			},
+			"offsets": {
+				"from": 88640,
+				"to": 89660
+			},
+			"text": " yo en mi negocio hago más."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,740",
+				"to": "00:01:31,340"
+			},
+			"offsets": {
+				"from": 89740,
+				"to": 91340
+			},
+			"text": " Sí, pero ojo, tú estás trabajando tu dinero."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,760",
+				"to": "00:01:33,840"
+			},
+			"offsets": {
+				"from": 91760,
+				"to": 93840
+			},
+			"text": " Estoy hablando de cuando le das tu dinero a alguien,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,020",
+				"to": "00:01:35,100"
+			},
+			"offsets": {
+				"from": 94020,
+				"to": 95100
+			},
+			"text": " no haces nada,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,560",
+				"to": "00:01:37,300"
+			},
+			"offsets": {
+				"from": 95560,
+				"to": 97300
+			},
+			"text": " pues no te puede dar más del 12, 14,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,420",
+				"to": "00:01:40,500"
+			},
+			"offsets": {
+				"from": 97420,
+				"to": 100500
+			},
+			"text": " porque no hay ninguna inversión que te dé eso, ¿ok?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,640",
+				"to": "00:01:41,400"
+			},
+			"offsets": {
+				"from": 100640,
+				"to": 101400
+			},
+			"text": " Sin hacer nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,000",
+				"to": "00:01:44,280"
+			},
+			"offsets": {
+				"from": 102000,
+				"to": 104280
+			},
+			"text": " O si te dicen, dame tu lana y en un año te voy a dar el doble,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,900",
+				"to": "00:01:45,660"
+			},
+			"offsets": {
+				"from": 104900,
+				"to": 105660
+			},
+			"text": " no tiene sentido."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,700",
+				"to": "00:01:51,880"
+			},
+			"offsets": {
+				"from": 106700,
+				"to": 111880
+			},
+			"text": " Pero aquí es donde estos tipejos juegan con los sesgos de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,880",
+				"to": "00:01:52,260"
+			},
+			"offsets": {
+				"from": 111880,
+				"to": 112260
+			},
+			"text": " la gente"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,260",
+				"to": "00:01:53,460"
+			},
+			"offsets": {
+				"from": 112260,
+				"to": 113460
+			},
+			"text": " y con la emoción de la gente."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,540",
+				"to": "00:01:57,820"
+			},
+			"offsets": {
+				"from": 114540,
+				"to": 117820
+			},
+			"text": " Aún gente educada, Jorge, doctores, empresarios,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,020",
+				"to": "00:01:58,380"
+			},
+			"offsets": {
+				"from": 118020,
+				"to": 118380
+			},
+			"text": " caen."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,580",
+				"to": "00:01:59,320"
+			},
+			"offsets": {
+				"from": 118580,
+				"to": 119320
+			},
+			"text": " ¿Por qué caen?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,500",
+				"to": "00:02:03,080"
+			},
+			"offsets": {
+				"from": 120500,
+				"to": 123080
+			},
+			"text": " Porque aún en el fondo nos siguen gustando las cosas fáciles,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,100",
+				"to": "00:02:03,360"
+			},
+			"offsets": {
+				"from": 123100,
+				"to": 123360
+			},
+			"text": " ¿sabes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,440",
+				"to": "00:02:05,880"
+			},
+			"offsets": {
+				"from": 123440,
+				"to": 125880
+			},
+			"text": " O sea, todavía esa facilidad es muy sexy."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,020",
+				"to": "00:02:08,140"
+			},
+			"offsets": {
+				"from": 127020,
+				"to": 128140
+			},
+			"text": " A todo mundo, o sea,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,640",
+				"to": "00:02:10,700"
+			},
+			"offsets": {
+				"from": 128640,
+				"to": 130700
+			},
+			"text": " a la mayoría de la gente quiere estar fuerte"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,700",
+				"to": "00:02:15,120"
+			},
+			"offsets": {
+				"from": 130700,
+				"to": 135120
+			},
+			"text": " o una chava que está guapa y con cinturita,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,200",
+				"to": "00:02:16,020"
+			},
+			"offsets": {
+				"from": 135200,
+				"to": 136020
+			},
+			"text": " pero no le gusta ir al gym,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,120",
+				"to": "00:02:16,600"
+			},
+			"offsets": {
+				"from": 136120,
+				"to": 136600
+			},
+			"text": " quiere ir a la operación."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,680",
+				"to": "00:02:18,020"
+			},
+			"offsets": {
+				"from": 136680,
+				"to": 138020
+			},
+			"text": " Y también en la lana funciona igual."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,500",
+				"to": "00:02:18,660"
+			},
+			"offsets": {
+				"from": 138500,
+				"to": 138660
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,900",
+				"to": "00:02:20,720"
+			},
+			"offsets": {
+				"from": 138900,
+				"to": 140720
+			},
+			"text": " La lana es lenta."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,980",
+				"to": "00:02:22,480"
+			},
+			"offsets": {
+				"from": 140980,
+				"to": 142480
+			},
+			"text": " O sea, la lana te va a dar un fondo de inversión,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,560",
+				"to": "00:02:23,740"
+			},
+			"offsets": {
+				"from": 142560,
+				"to": 143740
+			},
+			"text": " te va a dar el 8, el 9,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,800",
+				"to": "00:02:25,720"
+			},
+			"offsets": {
+				"from": 143800,
+				"to": 145720
+			},
+			"text": " un bien inmueble te va a dar el 8 al año,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,840",
+				"to": "00:02:26,580"
+			},
+			"offsets": {
+				"from": 145840,
+				"to": 146580
+			},
+			"text": " más la plusvalía."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,680",
+				"to": "00:02:28,680"
+			},
+			"offsets": {
+				"from": 146680,
+				"to": 148680
+			},
+			"text": " Y vas, claramente sí te vas a hacer,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,000",
+				"to": "00:02:31,000"
+			},
+			"offsets": {
+				"from": 149000,
+				"to": 151000
+			},
+			"text": " vas a hacer un buen patrimonio a largo plazo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,160",
+				"to": "00:02:31,340"
+			},
+			"offsets": {
+				"from": 151160,
+				"to": 151340
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,780",
+				"to": "00:02:32,420"
+			},
+			"offsets": {
+				"from": 151780,
+				"to": 152420
+			},
+			"text": " Pero la gente no."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,560",
+				"to": "00:02:33,860"
+			},
+			"offsets": {
+				"from": 152560,
+				"to": 153860
+			},
+			"text": " Si llega un ponzi,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,240",
+				"to": "00:02:35,280"
+			},
+			"offsets": {
+				"from": 154240,
+				"to": 155280
+			},
+			"text": " un esquema de ponzi te dice,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,280",
+				"to": "00:02:37,360"
+			},
+			"offsets": {
+				"from": 155280,
+				"to": 157360
+			},
+			"text": " te voy a dar el 10 mensual,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,220",
+				"to": "00:02:40,960"
+			},
+			"offsets": {
+				"from": 158220,
+				"to": 160960
+			},
+			"text": " es increíble que la gente siga creyendo que es real."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,140",
+				"to": "00:02:44,340"
+			},
+			"offsets": {
+				"from": 162140,
+				"to": 164340
+			},
+			"text": " Y gente muy educada le mete lana."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,500",
+				"to": "00:02:47,780"
+			},
+			"offsets": {
+				"from": 165500,
+				"to": 167780
+			},
+			"text": " Porque yo aprendí que puede ser con doctorados,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,940",
+				"to": "00:02:49,360"
+			},
+			"offsets": {
+				"from": 167940,
+				"to": 169360
+			},
+			"text": " pero si no tienes educación financiera,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,480",
+				"to": "00:02:49,860"
+			},
+			"offsets": {
+				"from": 169480,
+				"to": 169860
+			},
+			"text": " da igual."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,020",
+				"to": "00:02:50,860"
+			},
+			"offsets": {
+				"from": 170020,
+				"to": 170860
+			},
+			"text": " Puede ser el güey más chingo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,920",
+				"to": "00:02:52,160"
+			},
+			"offsets": {
+				"from": 170920,
+				"to": 172160
+			},
+			"text": " el doctor más fregón de México,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,600",
+				"to": "00:02:53,660"
+			},
+			"offsets": {
+				"from": 172600,
+				"to": 173660
+			},
+			"text": " pero si no tienes educación financiera,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,720",
+				"to": "00:02:54,580"
+			},
+			"offsets": {
+				"from": 173720,
+				"to": 174580
+			},
+			"text": " no entiendes eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,560",
+				"to": "00:02:56,640"
+			},
+			"offsets": {
+				"from": 175560,
+				"to": 176640
+			},
+			"text": " Porque no tiene ningún sentido."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:56,920",
+				"to": "00:02:58,180"
+			},
+			"offsets": {
+				"from": 176920,
+				"to": 178180
+			},
+			"text": " O sea, no te pueden dar el 10 mensual,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,220",
+				"to": "00:02:58,760"
+			},
+			"offsets": {
+				"from": 178220,
+				"to": 178760
+			},
+			"text": " es ilógico."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,900",
+				"to": "00:02:59,760"
+			},
+			"offsets": {
+				"from": 178900,
+				"to": 179760
+			},
+			"text": " No lo da ningún negocio."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:00,960",
+				"to": "00:03:02,020"
+			},
+			"offsets": {
+				"from": 180960,
+				"to": 182020
+			},
+			"text": " ¿Por qué te lo van a dar a ti?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,140",
+				"to": "00:03:02,480"
+			},
+			"offsets": {
+				"from": 182140,
+				"to": 182480
+			},
+			"text": " Siempre digo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,560",
+				"to": "00:03:03,440"
+			},
+			"offsets": {
+				"from": 182560,
+				"to": 183440
+			},
+			"text": " mejor que se lo queden ellos"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:03,440",
+				"to": "00:03:05,120"
+			},
+			"offsets": {
+				"from": 183440,
+				"to": 185120
+			},
+			"text": " y se harían multimillonarios."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:05,580",
+				"to": "00:03:06,480"
+			},
+			"offsets": {
+				"from": 185580,
+				"to": 186480
+			},
+			"text": " Solo te lo dan porque no,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,540",
+				"to": "00:03:07,000"
+			},
+			"offsets": {
+				"from": 186540,
+				"to": 187000
+			},
+			"text": " no lo están,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,340",
+				"to": "00:03:09,100"
+			},
+			"offsets": {
+				"from": 187340,
+				"to": 189100
+			},
+			"text": " lo están sacando de los nuevos inversionistas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:09,200",
+				"to": "00:03:09,280"
+			},
+			"offsets": {
+				"from": 189200,
+				"to": 189280
+			},
+			"text": " ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:09,840",
+				"to": "00:03:10,500"
+			},
+			"offsets": {
+				"from": 189840,
+				"to": 190500
+			},
+			"text": " Y luego te dicen,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:11,020",
+				"to": "00:03:11,620"
+			},
+			"offsets": {
+				"from": 191020,
+				"to": 191620
+			},
+			"text": " no, no, no,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,060",
+				"to": "00:03:13,060"
+			},
+			"offsets": {
+				"from": 192060,
+				"to": 193060
+			},
+			"text": " pero yo tengo un amigo"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,060",
+				"to": "00:03:14,340"
+			},
+			"offsets": {
+				"from": 193060,
+				"to": 194340
+			},
+			"text": " que ya tiene 3 años ahí."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,120",
+				"to": "00:03:18,280"
+			},
+			"offsets": {
+				"from": 196120,
+				"to": 198280
+			},
+			"text": " Pues porque un esquema de ponzi"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:18,280",
+				"to": "00:03:19,420"
+			},
+			"offsets": {
+				"from": 198280,
+				"to": 199420
+			},
+			"text": " puede durar 20 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:19,680",
+				"to": "00:03:21,240"
+			},
+			"offsets": {
+				"from": 199680,
+				"to": 201240
+			},
+			"text": " Lean la historia de Bernie Madoff."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:21,240",
+				"to": "00:03:24,980"
+			},
+			"offsets": {
+				"from": 201240,
+				"to": 204980
+			},
+			"text": " ¡Suscríbete al canal!"
+		}
+	]
+}

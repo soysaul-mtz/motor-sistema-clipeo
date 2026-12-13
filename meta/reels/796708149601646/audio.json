@@ -1,0 +1,989 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,050"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2050
+			},
+			"text": " Te voy a platicar una anécdota que yo nunca le he dicho en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,050",
+				"to": "00:00:02,420"
+			},
+			"offsets": {
+				"from": 2050,
+				"to": 2420
+			},
+			"text": " cámara."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,740",
+				"to": "00:00:03,100"
+			},
+			"offsets": {
+				"from": 2740,
+				"to": 3100
+			},
+			"text": " Cuéntamela."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,120",
+				"to": "00:00:06,460"
+			},
+			"offsets": {
+				"from": 3120,
+				"to": 6460
+			},
+			"text": " Fíjate que si yo hubiese conocido a Celia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,980",
+				"to": "00:00:08,620"
+			},
+			"offsets": {
+				"from": 6980,
+				"to": 8620
+			},
+			"text": " o sea, uno a lo mejor no me hubiese pasado esto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,740",
+				"to": "00:00:10,700"
+			},
+			"offsets": {
+				"from": 8740,
+				"to": 10700
+			},
+			"text": " pero a lo mejor le hubiese perjudicado a mi esposa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,700",
+				"to": "00:00:11,960"
+			},
+			"offsets": {
+				"from": 10700,
+				"to": 11960
+			},
+			"text": " y no me hubiera casado con ella."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,260",
+				"to": "00:00:14,100"
+			},
+			"offsets": {
+				"from": 12260,
+				"to": 14100
+			},
+			"text": " Uno nunca sabe, pero ahí te va la historia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,260",
+				"to": "00:00:14,940"
+			},
+			"offsets": {
+				"from": 14260,
+				"to": 14940
+			},
+			"text": " para que veas por qué."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,460",
+				"to": "00:00:16,700"
+			},
+			"offsets": {
+				"from": 15460,
+				"to": 16700
+			},
+			"text": " Pero no sabía yo lo de la imagen."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,420",
+				"to": "00:00:18,700"
+			},
+			"offsets": {
+				"from": 17420,
+				"to": 18700
+			},
+			"text": " Y ya era yo doctor en Derecho."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,720",
+				"to": "00:00:21,860"
+			},
+			"offsets": {
+				"from": 19720,
+				"to": 21860
+			},
+			"text": " Y daba clases en doctorado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,060",
+				"to": "00:00:23,900"
+			},
+			"offsets": {
+				"from": 22060,
+				"to": 23900
+			},
+			"text": " Y me empezaba a ir muy bien en aquel entonces."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,040",
+				"to": "00:00:27,020"
+			},
+			"offsets": {
+				"from": 24040,
+				"to": 27020
+			},
+			"text": " Y yo recuerdo que había una chava que a mí me gustaba mucho."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,160",
+				"to": "00:00:30,800"
+			},
+			"offsets": {
+				"from": 28160,
+				"to": 30800
+			},
+			"text": " Pero era como una chava que estaba como, digamos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,000",
+				"to": "00:00:33,280"
+			},
+			"offsets": {
+				"from": 31000,
+				"to": 33280
+			},
+			"text": " como en otra liga según mi pensamiento."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,400",
+				"to": "00:00:36,470"
+			},
+			"offsets": {
+				"from": 33400,
+				"to": 36470
+			},
+			"text": " Y decía, ay, si le tiro la onda y me dice que no, me va a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,470",
+				"to": "00:00:36,820"
+			},
+			"offsets": {
+				"from": 36470,
+				"to": 36820
+			},
+			"text": " dar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,000",
+				"to": "00:00:38,860"
+			},
+			"offsets": {
+				"from": 38000,
+				"to": 38860
+			},
+			"text": " Pues no me animé."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,980",
+				"to": "00:00:41,750"
+			},
+			"offsets": {
+				"from": 38980,
+				"to": 41750
+			},
+			"text": " Entonces mandé a un amigo y le dije, oye, ve y dile a esta"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,750",
+				"to": "00:00:42,140"
+			},
+			"offsets": {
+				"from": 41750,
+				"to": 42140
+			},
+			"text": " chava,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,600",
+				"to": "00:00:45,290"
+			},
+			"offsets": {
+				"from": 42600,
+				"to": 45290
+			},
+			"text": " pues que me gusta, que me encanta y que quiero salir con"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,290",
+				"to": "00:00:45,520"
+			},
+			"offsets": {
+				"from": 45290,
+				"to": 45520
+			},
+			"text": " ella,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,600",
+				"to": "00:00:46,580"
+			},
+			"offsets": {
+				"from": 45600,
+				"to": 46580
+			},
+			"text": " que estoy enamorado de ella."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,220",
+				"to": "00:00:48,500"
+			},
+			"offsets": {
+				"from": 47220,
+				"to": 48500
+			},
+			"text": " Mandé a un muy buen amigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,600",
+				"to": "00:00:50,560"
+			},
+			"offsets": {
+				"from": 49600,
+				"to": 50560
+			},
+			"text": " De confianza."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,740",
+				"to": "00:00:51,720"
+			},
+			"offsets": {
+				"from": 50740,
+				"to": 51720
+			},
+			"text": " De mucha confianza."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,820",
+				"to": "00:00:52,800"
+			},
+			"offsets": {
+				"from": 51820,
+				"to": 52800
+			},
+			"text": " ¿Sabes qué contestó la chava?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,120",
+				"to": "00:00:53,340"
+			},
+			"offsets": {
+				"from": 53120,
+				"to": 53340
+			},
+			"text": " ¿Qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,480",
+				"to": "00:00:58,060"
+			},
+			"offsets": {
+				"from": 55480,
+				"to": 58060
+			},
+			"text": " Se me hace muy parecido, se me hace buen tipo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,160",
+				"to": "00:01:01,000"
+			},
+			"offsets": {
+				"from": 59160,
+				"to": 61000
+			},
+			"text": " Pero, pero no."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,760",
+				"to": "00:01:02,600"
+			},
+			"offsets": {
+				"from": 61760,
+				"to": 62600
+			},
+			"text": " ¿Por qué no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,680",
+				"to": "00:01:06,180"
+			},
+			"offsets": {
+				"from": 63680,
+				"to": 66180
+			},
+			"text": " Porque siempre trae los zapatos sucios."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,900",
+				"to": "00:01:13,000"
+			},
+			"offsets": {
+				"from": 67900,
+				"to": 73000
+			},
+			"text": " Si como se limpia los zapatos, le contestó así, se limpia."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,460",
+				"to": "00:01:15,620"
+			},
+			"offsets": {
+				"from": 73460,
+				"to": 75620
+			},
+			"text": " No voy a terminar la frase porque eso seguramente pueda"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,620",
+				"to": "00:01:16,140"
+			},
+			"offsets": {
+				"from": 75620,
+				"to": 76140
+			},
+			"text": " salir."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,220",
+				"to": "00:01:18,560"
+			},
+			"offsets": {
+				"from": 77220,
+				"to": 78560
+			},
+			"text": " Y no me peló por eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,560",
+				"to": "00:01:21,700"
+			},
+			"offsets": {
+				"from": 79560,
+				"to": 81700
+			},
+			"text": " Y hoy en la mañana cuando se ve que iba a platicar contigo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,780",
+				"to": "00:01:22,860"
+			},
+			"offsets": {
+				"from": 81780,
+				"to": 82860
+			},
+			"text": " dije, lo tengo que platicar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,780",
+				"to": "00:01:26,900"
+			},
+			"offsets": {
+				"from": 83780,
+				"to": 86900
+			},
+			"text": " La imagen personal, a mí no me peló una persona por traer"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,900",
+				"to": "00:01:28,020"
+			},
+			"offsets": {
+				"from": 86900,
+				"to": 88020
+			},
+			"text": " los zapatos sucios."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,420",
+				"to": "00:01:29,440"
+			},
+			"offsets": {
+				"from": 88420,
+				"to": 89440
+			},
+			"text": " Dice, ¿eso qué tiene que ver?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,440",
+				"to": "00:01:34,330"
+			},
+			"offsets": {
+				"from": 91440,
+				"to": 94330
+			},
+			"text": " Todo cuenta, que es lo que, si algo te aprendí a ti y yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,330",
+				"to": "00:01:36,280"
+			},
+			"offsets": {
+				"from": 94330,
+				"to": 96280
+			},
+			"text": " cuando platicábamos de este tema,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,400",
+				"to": "00:01:37,460"
+			},
+			"offsets": {
+				"from": 96400,
+				"to": 97460
+			},
+			"text": " es todo cuenta, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,460",
+				"to": "00:01:40,120"
+			},
+			"offsets": {
+				"from": 97460,
+				"to": 100120
+			},
+			"text": " Desde el tema, cómo hay personas que te pueden descalificar"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,120",
+				"to": "00:01:41,320"
+			},
+			"offsets": {
+				"from": 100120,
+				"to": 101320
+			},
+			"text": " por las uñas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,900",
+				"to": "00:01:45,080"
+			},
+			"offsets": {
+				"from": 101900,
+				"to": 105080
+			},
+			"text": " por los dientes, por cómo te vistes."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,240",
+				"to": "00:01:46,080"
+			},
+			"offsets": {
+				"from": 105240,
+				"to": 106080
+			},
+			"text": " O sea, es todo un tema."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,600",
+				"to": "00:01:50,540"
+			},
+			"offsets": {
+				"from": 106600,
+				"to": 110540
+			},
+			"text": " Pero, poniendo esto como ejemplo, ¿qué crees tú que podamos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,540",
+				"to": "00:01:52,880"
+			},
+			"offsets": {
+				"from": 110540,
+				"to": 112880
+			},
+			"text": " englobar como un método"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,880",
+				"to": "00:01:58,100"
+			},
+			"offsets": {
+				"from": 112880,
+				"to": 118100
+			},
+			"text": " en que digas, si tú haces esto, estás cuidando tu imagen"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,100",
+				"to": "00:01:59,180"
+			},
+			"offsets": {
+				"from": 118100,
+				"to": 119180
+			},
+			"text": " personal?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,420",
+				"to": "00:02:01,530"
+			},
+			"offsets": {
+				"from": 119420,
+				"to": 121530
+			},
+			"text": " Porque no todo el mundo tiene dinero como para pagarle un"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,530",
+				"to": "00:02:02,780"
+			},
+			"offsets": {
+				"from": 121530,
+				"to": 122780
+			},
+			"text": " coach en la imagen personal"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,780",
+				"to": "00:02:04,020"
+			},
+			"offsets": {
+				"from": 122780,
+				"to": 124020
+			},
+			"text": " o para capacitarse."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,440",
+				"to": "00:02:07,330"
+			},
+			"offsets": {
+				"from": 124440,
+				"to": 127330
+			},
+			"text": " ¿Cómo sacarías esos puntos que ahorita, mientras están"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,330",
+				"to": "00:02:08,560"
+			},
+			"offsets": {
+				"from": 127330,
+				"to": 128560
+			},
+			"text": " haciendo ejercicio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,660",
+				"to": "00:02:11,660"
+			},
+			"offsets": {
+				"from": 128660,
+				"to": 131660
+			},
+			"text": " van en el carro, lo anotan y dicen, voy a escuchar este"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,660",
+				"to": "00:02:12,400"
+			},
+			"offsets": {
+				"from": 131660,
+				"to": 132400
+			},
+			"text": " podcast"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,400",
+				"to": "00:02:15,770"
+			},
+			"offsets": {
+				"from": 132400,
+				"to": 135770
+			},
+			"text": " y mejoré mi imagen personal, mi comunicación, por ende vendí"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,770",
+				"to": "00:02:16,080"
+			},
+			"offsets": {
+				"from": 135770,
+				"to": 136080
+			},
+			"text": " más,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,240",
+				"to": "00:02:18,860"
+			},
+			"offsets": {
+				"from": 136240,
+				"to": 138860
+			},
+			"text": " por ende me conecté mejor, por ende crecí más."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,980",
+				"to": "00:02:19,460"
+			},
+			"offsets": {
+				"from": 138980,
+				"to": 139460
+			},
+			"text": " ¿Cuáles son?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,680",
+				"to": "00:02:22,000"
+			},
+			"offsets": {
+				"from": 140680,
+				"to": 142000
+			},
+			"text": " Pues muy buena pregunta."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,000",
+				"to": "00:02:25,890"
+			},
+			"offsets": {
+				"from": 142000,
+				"to": 145890
+			},
+			"text": " Y creo que lo que pusiste, el ejemplo de los zapatos, sí es"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,890",
+				"to": "00:02:26,580"
+			},
+			"offsets": {
+				"from": 145890,
+				"to": 146580
+			},
+			"text": " esencial."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,240",
+				"to": "00:02:30,520"
+			},
+			"offsets": {
+				"from": 147240,
+				"to": 150520
+			},
+			"text": " Y yo les voy a platicar que yo conocí a Jorge exactamente"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,520",
+				"to": "00:02:31,780"
+			},
+			"offsets": {
+				"from": 150520,
+				"to": 151780
+			},
+			"text": " cuando él se vestía"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,780",
+				"to": "00:02:34,970"
+			},
+			"offsets": {
+				"from": 151780,
+				"to": 154970
+			},
+			"text": " de traje, corbata y bueno, era súper estructurado en su"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,970",
+				"to": "00:02:35,980"
+			},
+			"offsets": {
+				"from": 154970,
+				"to": 155980
+			},
+			"text": " vestimenta."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,980",
+				"to": "00:02:37,260"
+			},
+			"offsets": {
+				"from": 155980,
+				"to": 157260
+			},
+			"text": " Ya vieron que sí, yo usaba corbata."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,440",
+				"to": "00:02:40,690"
+			},
+			"offsets": {
+				"from": 157440,
+				"to": 160690
+			},
+			"text": " Claro, pero algo que quiero decir es que la imagen siempre"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,690",
+				"to": "00:02:41,740"
+			},
+			"offsets": {
+				"from": 160690,
+				"to": 161740
+			},
+			"text": " va a ser dinámica"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,740",
+				"to": "00:02:46,380"
+			},
+			"offsets": {
+				"from": 161740,
+				"to": 166380
+			},
+			"text": " y vamos a ir evolucionando y obviamente nos vamos adaptando"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,380",
+				"to": "00:02:47,700"
+			},
+			"offsets": {
+				"from": 166380,
+				"to": 167700
+			},
+			"text": " nosotros a nosotros mismos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,700",
+				"to": "00:02:48,580"
+			},
+			"offsets": {
+				"from": 167700,
+				"to": 168580
+			},
+			"text": " De hecho, te voy a detener ahí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:48,700",
+				"to": "00:02:49,060"
+			},
+			"offsets": {
+				"from": 168700,
+				"to": 169060
+			},
+			"text": " Sí, dígame."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,820",
+				"to": "00:02:53,440"
+			},
+			"offsets": {
+				"from": 169820,
+				"to": 173440
+			},
+			"text": " Ella es la responsable de que yo ya no usé corbata."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,520",
+				"to": "00:02:54,460"
+			},
+			"offsets": {
+				"from": 173520,
+				"to": 174460
+			},
+			"text": " Tú me quitaste la corbata."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,940",
+				"to": "00:02:55,300"
+			},
+			"offsets": {
+				"from": 174940,
+				"to": 175300
+			},
+			"text": " ¿Por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,620",
+				"to": "00:02:57,840"
+			},
+			"offsets": {
+				"from": 175620,
+				"to": 177840
+			},
+			"text": " Porque tú querías, ¿qué querías transmitir?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,380",
+				"to": "00:02:58,900"
+			},
+			"offsets": {
+				"from": 178380,
+				"to": 178900
+			},
+			"text": " Correcto."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,640",
+				"to": "00:03:02,200"
+			},
+			"offsets": {
+				"from": 179640,
+				"to": 182200
+			},
+			"text": " Entonces, con eso, punto número uno."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,940",
+				"to": "00:03:04,360"
+			},
+			"offsets": {
+				"from": 182940,
+				"to": 184360
+			},
+			"text": " Si quieres cuidar tu imagen."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:04,780",
+				"to": "00:03:06,960"
+			},
+			"offsets": {
+				"from": 184780,
+				"to": 186960
+			},
+			"text": " Pregúntate, ¿qué quieres transmitir?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,960",
+				"to": "00:03:07,840"
+			},
+			"offsets": {
+				"from": 186960,
+				"to": 187840
+			},
+			"text": " ¿Qué quieres transmitir?"
+		}
+	]
+}

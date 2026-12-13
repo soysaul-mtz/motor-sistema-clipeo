@@ -1,0 +1,329 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,600"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3600
+			},
+			"text": " tienes que ir más despacio tienes que acostumbrarte y la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,600",
+				"to": "00:00:04,680"
+			},
+			"offsets": {
+				"from": 3600,
+				"to": 4680
+			},
+			"text": " despedir ese mismo día"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,680",
+				"to": "00:00:07,950"
+			},
+			"offsets": {
+				"from": 4680,
+				"to": 7950
+			},
+			"text": " soy una persona rápida en general si hablo rápido en todos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,950",
+				"to": "00:00:08,880"
+			},
+			"offsets": {
+				"from": 7950,
+				"to": 8880
+			},
+			"text": " los idiomas por"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,880",
+				"to": "00:00:11,450"
+			},
+			"offsets": {
+				"from": 8880,
+				"to": 11450
+			},
+			"text": " cierto me muevo rápido tomo decisiones rápidas o sea soy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,450",
+				"to": "00:00:12,540"
+			},
+			"offsets": {
+				"from": 11450,
+				"to": 12540
+			},
+			"text": " una persona rápida la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,540",
+				"to": "00:00:15,700"
+			},
+			"offsets": {
+				"from": 12540,
+				"to": 15700
+			},
+			"text": " gota se colmó cuando entré a trabajar en google cuando empiezas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,700",
+				"to": "00:00:16,740"
+			},
+			"offsets": {
+				"from": 15700,
+				"to": 16740
+			},
+			"text": " y eres ejecutivo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,740",
+				"to": "00:00:20,720"
+			},
+			"offsets": {
+				"from": 16740,
+				"to": 20720
+			},
+			"text": " siempre tienes una executive coach y me acuerdo que entré y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,720",
+				"to": "00:00:21,360"
+			},
+			"offsets": {
+				"from": 20720,
+				"to": 21360
+			},
+			"text": " lo primero que me"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,360",
+				"to": "00:00:24,840"
+			},
+			"offsets": {
+				"from": 21360,
+				"to": 24840
+			},
+			"text": " dijo le dije que tal maría que tal base ramp up to boarding"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,840",
+				"to": "00:00:25,440"
+			},
+			"offsets": {
+				"from": 24840,
+				"to": 25440
+			},
+			"text": " y tal dije bien digo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,440",
+				"to": "00:00:28,480"
+			},
+			"offsets": {
+				"from": 25440,
+				"to": 28480
+			},
+			"text": " pero esto yo necesito un poco más de velocidad aquí las"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,480",
+				"to": "00:00:29,100"
+			},
+			"offsets": {
+				"from": 28480,
+				"to": 29100
+			},
+			"text": " decisiones van muy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,100",
+				"to": "00:00:32,260"
+			},
+			"offsets": {
+				"from": 29100,
+				"to": 32260
+			},
+			"text": " muy lento necesito moverme ya no no no tienes que ir más"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,260",
+				"to": "00:00:33,180"
+			},
+			"offsets": {
+				"from": 32260,
+				"to": 33180
+			},
+			"text": " despacio tienes que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,180",
+				"to": "00:00:37,720"
+			},
+			"offsets": {
+				"from": 33180,
+				"to": 37720
+			},
+			"text": " acostumbrarte y la despedir ese mismo día"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,740",
+				"to": "00:00:42,870"
+			},
+			"offsets": {
+				"from": 38740,
+				"to": 42870
+			},
+			"text": " siguen no digo si este es el primer consejo que me da no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,870",
+				"to": "00:00:43,600"
+			},
+			"offsets": {
+				"from": 42870,
+				"to": 43600
+			},
+			"text": " quiero saber nada de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,600",
+				"to": "00:00:47,410"
+			},
+			"offsets": {
+				"from": 43600,
+				"to": 47410
+			},
+			"text": " ti y la despedir toda la vida diciéndome slow down y yo hubo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,410",
+				"to": "00:00:48,420"
+			},
+			"offsets": {
+				"from": 47410,
+				"to": 48420
+			},
+			"text": " una verdad que tuve"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,420",
+				"to": "00:00:51,460"
+			},
+			"offsets": {
+				"from": 48420,
+				"to": 51460
+			},
+			"text": " que transformar que es que yo tengo muchas ideas y soy muy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,460",
+				"to": "00:00:52,820"
+			},
+			"offsets": {
+				"from": 51460,
+				"to": 52820
+			},
+			"text": " entusiasta y me"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,820",
+				"to": "00:00:55,770"
+			},
+			"offsets": {
+				"from": 52820,
+				"to": 55770
+			},
+			"text": " muevo muy rápido pero tenía que canalizar esa energía y se"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,770",
+				"to": "00:00:56,820"
+			},
+			"offsets": {
+				"from": 55770,
+				"to": 56820
+			},
+			"text": " lo esto se lo debo a mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,820",
+				"to": "00:00:58,260"
+			},
+			"offsets": {
+				"from": 56820,
+				"to": 58260
+			},
+			"text": " coach tu y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,100",
+				"to": "00:01:00,100"
+			},
+			"offsets": {
+				"from": 59100,
+				"to": 60100
+			},
+			"text": " Gracias."
+		}
+	]
+}

@@ -1,0 +1,494 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,060"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4060
+			},
+			"text": " Las personas creen que los problemas de dinero se solucionan"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,060",
+				"to": "00:00:07,140"
+			},
+			"offsets": {
+				"from": 4060,
+				"to": 7140
+			},
+			"text": " con más dinero y no hay nada más falso que eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,740",
+				"to": "00:00:09,920"
+			},
+			"offsets": {
+				"from": 7740,
+				"to": 9920
+			},
+			"text": " Los problemas de dinero no se solucionan con más dinero, se"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,920",
+				"to": "00:00:11,860"
+			},
+			"offsets": {
+				"from": 9920,
+				"to": 11860
+			},
+			"text": " solucionan con inteligencia financiera."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,600",
+				"to": "00:00:15,800"
+			},
+			"offsets": {
+				"from": 12600,
+				"to": 15800
+			},
+			"text": " Entonces, ¿por qué lo digo? Y para poner una analogía es,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,800",
+				"to": "00:00:20,700"
+			},
+			"offsets": {
+				"from": 15800,
+				"to": 20700
+			},
+			"text": " si tú tienes un vaso de agua y el vaso tiene un hueco abajo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,320",
+				"to": "00:00:23,620"
+			},
+			"offsets": {
+				"from": 21320,
+				"to": 23620
+			},
+			"text": " no importa cuánta agua le pongas, el vaso siempre va a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,620",
+				"to": "00:00:24,760"
+			},
+			"offsets": {
+				"from": 23620,
+				"to": 24760
+			},
+			"text": " terminar vacío."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,760",
+				"to": "00:00:28,690"
+			},
+			"offsets": {
+				"from": 24760,
+				"to": 28690
+			},
+			"text": " Si tú tienes un vaso de agua de manera correcta, sin ningún"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,690",
+				"to": "00:00:32,020"
+			},
+			"offsets": {
+				"from": 28690,
+				"to": 32020
+			},
+			"text": " hueco, no importa qué tan poca agua le pongas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,120",
+				"to": "00:00:34,560"
+			},
+			"offsets": {
+				"from": 32120,
+				"to": 34560
+			},
+			"text": " o sea, si está goteando o si hay un chorro, eventualmente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,560",
+				"to": "00:00:35,560"
+			},
+			"offsets": {
+				"from": 34560,
+				"to": 35560
+			},
+			"text": " terminará lleno."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,400",
+				"to": "00:00:38,240"
+			},
+			"offsets": {
+				"from": 36400,
+				"to": 38240
+			},
+			"text": " El vaso de agua es tu nivel de inteligencia financiera y el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,240",
+				"to": "00:00:41,080"
+			},
+			"offsets": {
+				"from": 38240,
+				"to": 41080
+			},
+			"text": " agua es la cantidad de dinero que tú eres capaz de poner."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,540",
+				"to": "00:00:44,150"
+			},
+			"offsets": {
+				"from": 41540,
+				"to": 44150
+			},
+			"text": " Es por eso que, por ejemplo, los futbolistas o deportistas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,150",
+				"to": "00:00:46,000"
+			},
+			"offsets": {
+				"from": 44150,
+				"to": 46000
+			},
+			"text": " o las personas que ganan la lotería,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,720",
+				"to": "00:00:49,010"
+			},
+			"offsets": {
+				"from": 46720,
+				"to": 49010
+			},
+			"text": " automáticamente terminan quebrados, no todos, pero muchos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,010",
+				"to": "00:00:51,260"
+			},
+			"offsets": {
+				"from": 49010,
+				"to": 51260
+			},
+			"text": " porque no tienen inteligencia financiera."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,260",
+				"to": "00:00:54,320"
+			},
+			"offsets": {
+				"from": 51260,
+				"to": 54320
+			},
+			"text": " Entonces, como ellos actuaban con poco dinero, actúan con"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,320",
+				"to": "00:00:55,180"
+			},
+			"offsets": {
+				"from": 54320,
+				"to": 55180
+			},
+			"text": " mucho dinero."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,880",
+				"to": "00:00:58,520"
+			},
+			"offsets": {
+				"from": 55880,
+				"to": 58520
+			},
+			"text": " Y eso es algo súper importante que tenemos que aprender."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,900",
+				"to": "00:01:01,200"
+			},
+			"offsets": {
+				"from": 58900,
+				"to": 61200
+			},
+			"text": " Yo te lo decía, el dinero amplifica lo que eres."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,660",
+				"to": "00:01:05,280"
+			},
+			"offsets": {
+				"from": 61660,
+				"to": 65280
+			},
+			"text": " Si tú te gastas todo tu sueldo, todo tu ingreso, porque dices,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,280",
+				"to": "00:01:08,420"
+			},
+			"offsets": {
+				"from": 65280,
+				"to": 68420
+			},
+			"text": " no, es sueldo mínimo, 300, 400, 500, 1000 dólares al mes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,840",
+				"to": "00:01:09,780"
+			},
+			"offsets": {
+				"from": 68840,
+				"to": 69780
+			},
+			"text": " no puedo ahorrar con esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,360",
+				"to": "00:01:13,030"
+			},
+			"offsets": {
+				"from": 70360,
+				"to": 73030
+			},
+			"text": " Cuando tengas 10.000, 20.000, 50.000, vas a encontrar la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,030",
+				"to": "00:01:13,940"
+			},
+			"offsets": {
+				"from": 73030,
+				"to": 73940
+			},
+			"text": " forma de gastártelo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,000",
+				"to": "00:01:16,960"
+			},
+			"offsets": {
+				"from": 74000,
+				"to": 76960
+			},
+			"text": " Y te lo digo, no desde una suposición."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,760",
+				"to": "00:01:20,970"
+			},
+			"offsets": {
+				"from": 77760,
+				"to": 80970
+			},
+			"text": " Yo asesoro personas que ganan 20.000, 30.000 dólares por"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,970",
+				"to": "00:01:21,240"
+			},
+			"offsets": {
+				"from": 80970,
+				"to": 81240
+			},
+			"text": " mes."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,760",
+				"to": "00:01:24,710"
+			},
+			"offsets": {
+				"from": 81760,
+				"to": 84710
+			},
+			"text": " Y yo tengo personas que el año pasado han ganado más de 200.000"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,710",
+				"to": "00:01:26,700"
+			},
+			"offsets": {
+				"from": 84710,
+				"to": 86700
+			},
+			"text": " dólares y no tienen un dólar de ahorros."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,180",
+				"to": "00:01:29,430"
+			},
+			"offsets": {
+				"from": 87180,
+				"to": 89430
+			},
+			"text": " Obviamente, después de eso me contrataron y ya estamos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,430",
+				"to": "00:01:30,180"
+			},
+			"offsets": {
+				"from": 89430,
+				"to": 90180
+			},
+			"text": " trabajando en eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,320",
+				"to": "00:01:32,000"
+			},
+			"offsets": {
+				"from": 90320,
+				"to": 92000
+			},
+			"text": " Pero es un tema de mentalidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,200",
+				"to": "00:01:35,890"
+			},
+			"offsets": {
+				"from": 92200,
+				"to": 95890
+			},
+			"text": " Y yo tengo personas que nunca han ganado más de 40.000"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,890",
+				"to": "00:01:37,460"
+			},
+			"offsets": {
+				"from": 95890,
+				"to": 97460
+			},
+			"text": " dólares al año en sus 30."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,640",
+				"to": "00:01:40,700"
+			},
+			"offsets": {
+				"from": 97640,
+				"to": 100700
+			},
+			"text": " Y tienen un patrimonio de medio millón, 700.000 dólares."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,400",
+				"to": "00:01:43,650"
+			},
+			"offsets": {
+				"from": 101400,
+				"to": 103650
+			},
+			"text": " ¿Por qué pasa esto? Porque han tomado mejores decisiones"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,650",
+				"to": "00:01:44,240"
+			},
+			"offsets": {
+				"from": 103650,
+				"to": 104240
+			},
+			"text": " financieras."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,680",
+				"to": "00:01:46,930"
+			},
+			"offsets": {
+				"from": 104680,
+				"to": 106930
+			},
+			"text": " Entonces, no importa cuánto dinero ganas, importa cuánto"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,930",
+				"to": "00:01:48,200"
+			},
+			"offsets": {
+				"from": 106930,
+				"to": 108200
+			},
+			"text": " dinero eres capaz de retener."
+		}
+	]
+}

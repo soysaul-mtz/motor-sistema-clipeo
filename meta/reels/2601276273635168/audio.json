@@ -1,0 +1,274 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,820"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2820
+			},
+			"text": " Siempre de chavos te dicen que el coche, el reloj y todo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,820",
+				"to": "00:00:04,240"
+			},
+			"offsets": {
+				"from": 2820,
+				"to": 4240
+			},
+			"text": " esto es lo que te motiva."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,520",
+				"to": "00:00:08,660"
+			},
+			"offsets": {
+				"from": 4520,
+				"to": 8660
+			},
+			"text": " Cuando nació mi hijo se reenfocó mi visión de la vida y de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,660",
+				"to": "00:00:09,980"
+			},
+			"offsets": {
+				"from": 8660,
+				"to": 9980
+			},
+			"text": " lo importante"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,980",
+				"to": "00:00:12,650"
+			},
+			"offsets": {
+				"from": 9980,
+				"to": 12650
+			},
+			"text": " y la verdad es que gracias a Dios creo que sí lo aprendí"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,650",
+				"to": "00:00:13,080"
+			},
+			"offsets": {
+				"from": 12650,
+				"to": 13080
+			},
+			"text": " rápido"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,080",
+				"to": "00:00:17,440"
+			},
+			"offsets": {
+				"from": 13080,
+				"to": 17440
+			},
+			"text": " y pues yo sí, aunque tenga el negocio más importante,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,720",
+				"to": "00:00:20,890"
+			},
+			"offsets": {
+				"from": 17720,
+				"to": 20890
+			},
+			"text": " no le quito horas a mi hijo de estar con él, de jugar con"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,890",
+				"to": "00:00:22,020"
+			},
+			"offsets": {
+				"from": 20890,
+				"to": 22020
+			},
+			"text": " él, de salir."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,700",
+				"to": "00:00:24,840"
+			},
+			"offsets": {
+				"from": 22700,
+				"to": 24840
+			},
+			"text": " Pero ahorita que mis hijas están en sanción prematura,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,840",
+				"to": "00:00:26,020"
+			},
+			"offsets": {
+				"from": 24840,
+				"to": 26020
+			},
+			"text": " están en el hospital,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,520",
+				"to": "00:00:29,220"
+			},
+			"offsets": {
+				"from": 27520,
+				"to": 29220
+			},
+			"text": " pues me di cuenta que todo lo demás no me importa, ¿sabes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,220",
+				"to": "00:00:32,960"
+			},
+			"offsets": {
+				"from": 29220,
+				"to": 32960
+			},
+			"text": " O sea, es lo que siempre escuchamos en todos lados de lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,960",
+				"to": "00:00:34,220"
+			},
+			"offsets": {
+				"from": 32960,
+				"to": 34220
+			},
+			"text": " importante, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,220",
+				"to": "00:00:37,500"
+			},
+			"offsets": {
+				"from": 34220,
+				"to": 37500
+			},
+			"text": " Que a veces no valoramos el que despertaste, el que tienes"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,500",
+				"to": "00:00:38,060"
+			},
+			"offsets": {
+				"from": 37500,
+				"to": 38060
+			},
+			"text": " una casa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,600",
+				"to": "00:00:39,660"
+			},
+			"offsets": {
+				"from": 38600,
+				"to": 39660
+			},
+			"text": " o el que tus hijos tienen salud."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,260",
+				"to": "00:00:42,580"
+			},
+			"offsets": {
+				"from": 40260,
+				"to": 42580
+			},
+			"text": " O sea, me he puesto a pensar, pues haría todo lo que tengo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,580",
+				"to": "00:00:45,200"
+			},
+			"offsets": {
+				"from": 42580,
+				"to": 45200
+			},
+			"text": " porque mis hijas estuvieran en mi casa bien ahorita."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,800",
+				"to": "00:00:48,300"
+			},
+			"offsets": {
+				"from": 46800,
+				"to": 48300
+			},
+			"text": " Y pues sí, te sirven."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,440",
+				"to": "00:00:51,140"
+			},
+			"offsets": {
+				"from": 48440,
+				"to": 51140
+			},
+			"text": " Mientras lo aprendas y no se te olvide, todo tiene algo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,400",
+				"to": "00:00:52,440"
+			},
+			"offsets": {
+				"from": 51400,
+				"to": 52440
+			},
+			"text": " Dios te lo manda por algo, ¿no?"
+		}
+	]
+}

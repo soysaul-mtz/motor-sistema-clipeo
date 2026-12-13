@@ -1,0 +1,186 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,680"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2680
+			},
+			"text": " ¿Cuál es el error número uno financiero que la mayoría de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,680",
+				"to": "00:00:06,240"
+			},
+			"offsets": {
+				"from": 2680,
+				"to": 6240
+			},
+			"text": " la gente comete y que por eso no le alcanza la lana?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,120",
+				"to": "00:00:10,160"
+			},
+			"offsets": {
+				"from": 8120,
+				"to": 10160
+			},
+			"text": " Querer una vida que no le corresponde."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,120",
+				"to": "00:00:17,000"
+			},
+			"offsets": {
+				"from": 14120,
+				"to": 17000
+			},
+			"text": " Estamos en un jueguito con la sociedad muy caño de que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,000",
+				"to": "00:00:20,500"
+			},
+			"offsets": {
+				"from": 17000,
+				"to": 20500
+			},
+			"text": " tienes que tener esto y tienes que tener lo otro."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,320",
+				"to": "00:00:23,470"
+			},
+			"offsets": {
+				"from": 21320,
+				"to": 23470
+			},
+			"text": " Entonces tienes que comprar el iPhone 15 y entonces te"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,470",
+				"to": "00:00:25,120"
+			},
+			"offsets": {
+				"from": 23470,
+				"to": 25120
+			},
+			"text": " tienes que ir de vacaciones."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,300",
+				"to": "00:00:27,280"
+			},
+			"offsets": {
+				"from": 25300,
+				"to": 27280
+			},
+			"text": " Tienes que llevar a tus hijos de vacaciones. No es cierto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,280",
+				"to": "00:00:28,420"
+			},
+			"offsets": {
+				"from": 27280,
+				"to": 28420
+			},
+			"text": " no los tienes que llevar de vacaciones."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:32,750"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 32750
+			},
+			"text": " Es que tienes que vestirte de tal forma. No es cierto, no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,750",
+				"to": "00:00:34,560"
+			},
+			"offsets": {
+				"from": 32750,
+				"to": 34560
+			},
+			"text": " tienes que vestirte de tal forma."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,420",
+				"to": "00:00:40,480"
+			},
+			"offsets": {
+				"from": 37420,
+				"to": 40480
+			},
+			"text": " La regla número uno es vivir por debajo de tus ingresos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,620",
+				"to": "00:00:43,240"
+			},
+			"offsets": {
+				"from": 40620,
+				"to": 43240
+			},
+			"text": " Entonces el mayor error que puede cometer la gente es gastar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,240",
+				"to": "00:00:44,140"
+			},
+			"offsets": {
+				"from": 43240,
+				"to": 44140
+			},
+			"text": " lo que no tiene."
+		}
+	]
+}

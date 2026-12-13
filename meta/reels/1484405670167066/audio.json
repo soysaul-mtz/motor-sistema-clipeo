@@ -1,0 +1,252 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,890"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2890
+			},
+			"text": " ¿Qué pasa cuando tú te comparas con personas que no exigen"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,890",
+				"to": "00:00:04,140"
+			},
+			"offsets": {
+				"from": 2890,
+				"to": 4140
+			},
+			"text": " a su máximo nivel?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,240",
+				"to": "00:00:06,260"
+			},
+			"offsets": {
+				"from": 5240,
+				"to": 6260
+			},
+			"text": " Que te quedas a su nivel."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,980",
+				"to": "00:00:08,850"
+			},
+			"offsets": {
+				"from": 6980,
+				"to": 8850
+			},
+			"text": " Cuando tú ves a una persona chingona y dices, ¿sabes qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,850",
+				"to": "00:00:09,600"
+			},
+			"offsets": {
+				"from": 8850,
+				"to": 9600
+			},
+			"text": " Me voy a comparar con él."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,800",
+				"to": "00:00:12,120"
+			},
+			"offsets": {
+				"from": 9800,
+				"to": 12120
+			},
+			"text": " A lo mejor algún día le gano, te vas a exigir todos los"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,120",
+				"to": "00:00:12,640"
+			},
+			"offsets": {
+				"from": 12120,
+				"to": 12640
+			},
+			"text": " días."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,740",
+				"to": "00:00:15,660"
+			},
+			"offsets": {
+				"from": 12740,
+				"to": 15660
+			},
+			"text": " Cuando tú te rodeas de personas y decides, ¿sabes qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,740",
+				"to": "00:00:17,670"
+			},
+			"offsets": {
+				"from": 15740,
+				"to": 17670
+			},
+			"text": " De este grupo de personas, como en tu mastermind, por"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,670",
+				"to": "00:00:18,380"
+			},
+			"offsets": {
+				"from": 17670,
+				"to": 18380
+			},
+			"text": " ejemplo, fue en mi caso,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,400",
+				"to": "00:00:22,330"
+			},
+			"offsets": {
+				"from": 19400,
+				"to": 22330
+			},
+			"text": " yo me estoy comparando con adultos exitosos empresarios de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,330",
+				"to": "00:00:23,360"
+			},
+			"offsets": {
+				"from": 22330,
+				"to": 23360
+			},
+			"text": " 40 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,220",
+				"to": "00:00:25,000"
+			},
+			"offsets": {
+				"from": 24220,
+				"to": 25000
+			},
+			"text": " Consecuentemente, ¿qué va a pasar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,360",
+				"to": "00:00:27,970"
+			},
+			"offsets": {
+				"from": 26360,
+				"to": 27970
+			},
+			"text": " Que yo voy a querer salir adelante, yo voy a querer tener"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,970",
+				"to": "00:00:29,160"
+			},
+			"offsets": {
+				"from": 27970,
+				"to": 29160
+			},
+			"text": " mi propio negocio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,160",
+				"to": "00:00:32,410"
+			},
+			"offsets": {
+				"from": 29160,
+				"to": 32410
+			},
+			"text": " yo voy a querer tener hambre de salir adelante porque yo no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,410",
+				"to": "00:00:33,160"
+			},
+			"offsets": {
+				"from": 32410,
+				"to": 33160
+			},
+			"text": " estoy a su nivel,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,540",
+				"to": "00:00:35,660"
+			},
+			"offsets": {
+				"from": 33540,
+				"to": 35660
+			},
+			"text": " tristemente no estoy a su nivel, pero sé que si yo me sigo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,660",
+				"to": "00:00:36,640"
+			},
+			"offsets": {
+				"from": 35660,
+				"to": 36640
+			},
+			"text": " juntando con ellos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,580",
+				"to": "00:00:39,560"
+			},
+			"offsets": {
+				"from": 37580,
+				"to": 39560
+			},
+			"text": " voy a llegar a su nivel. Eso es lo que yo hice."
+		}
+	]
+}

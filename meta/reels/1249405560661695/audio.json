@@ -1,0 +1,769 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,640"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 640
+			},
+			"text": " ¿Qué es la vaca?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,740",
+				"to": "00:00:03,600"
+			},
+			"offsets": {
+				"from": 740,
+				"to": 3600
+			},
+			"text": " La vaca es la historia de una familia que era muy pobre,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,600",
+				"to": "00:00:05,120"
+			},
+			"offsets": {
+				"from": 3600,
+				"to": 5120
+			},
+			"text": " pobre, pobre, repobre."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,760",
+				"to": "00:00:08,830"
+			},
+			"offsets": {
+				"from": 5760,
+				"to": 8830
+			},
+			"text": " Pero curiosamente, a pesar de su pobreza, eran dueños de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,830",
+				"to": "00:00:09,660"
+			},
+			"offsets": {
+				"from": 8830,
+				"to": 9660
+			},
+			"text": " una vaca."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,160",
+				"to": "00:00:13,120"
+			},
+			"offsets": {
+				"from": 10160,
+				"to": 13120
+			},
+			"text": " Eran dueños de una vaca y la vaca les daba dos cosas, aún"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,120",
+				"to": "00:00:15,540"
+			},
+			"offsets": {
+				"from": 13120,
+				"to": 15540
+			},
+			"text": " en medio de su pobreza."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,640",
+				"to": "00:00:18,260"
+			},
+			"offsets": {
+				"from": 15640,
+				"to": 18260
+			},
+			"text": " Primero, les daba la leche, que era el único alimento de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,260",
+				"to": "00:00:20,200"
+			},
+			"offsets": {
+				"from": 18260,
+				"to": 20200
+			},
+			"text": " algún valor nutricional que tenía,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,320",
+				"to": "00:00:22,580"
+			},
+			"offsets": {
+				"from": 20320,
+				"to": 22580
+			},
+			"text": " pero les daba algo más importante todavía que la leche,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,680",
+				"to": "00:00:25,130"
+			},
+			"offsets": {
+				"from": 22680,
+				"to": 25130
+			},
+			"text": " y era que les daba la certeza de que por lo menos no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,130",
+				"to": "00:00:26,900"
+			},
+			"offsets": {
+				"from": 25130,
+				"to": 26900
+			},
+			"text": " estaban en la miseria total."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,140",
+				"to": "00:00:31,540"
+			},
+			"offsets": {
+				"from": 28140,
+				"to": 31540
+			},
+			"text": " Somos pobres, pero por lo menos tenemos vaca."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,080",
+				"to": "00:00:34,040"
+			},
+			"offsets": {
+				"from": 32080,
+				"to": 34040
+			},
+			"text": " O sea, que hay otros que están peor que nosotros."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,580",
+				"to": "00:00:37,990"
+			},
+			"offsets": {
+				"from": 34580,
+				"to": 37990
+			},
+			"text": " Entonces, la vaca les hacía sentir que a pesar de lo mal"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,990",
+				"to": "00:00:40,500"
+			},
+			"offsets": {
+				"from": 37990,
+				"to": 40500
+			},
+			"text": " que estaban, podrían estar peor."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,480",
+				"to": "00:00:44,200"
+			},
+			"offsets": {
+				"from": 41480,
+				"to": 44200
+			},
+			"text": " Y un día sucede lo inimaginable."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,540",
+				"to": "00:00:45,840"
+			},
+			"offsets": {
+				"from": 44540,
+				"to": 45840
+			},
+			"text": " Alguien les puso la vaca."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,700",
+				"to": "00:00:50,330"
+			},
+			"offsets": {
+				"from": 46700,
+				"to": 50330
+			},
+			"text": " Y cuando tú piensas que si con vaca eran pobres, ahora sin"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,330",
+				"to": "00:00:50,740"
+			},
+			"offsets": {
+				"from": 50330,
+				"to": 50740
+			},
+			"text": " vaca,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,520",
+				"to": "00:00:55,560"
+			},
+			"offsets": {
+				"from": 51520,
+				"to": 55560
+			},
+			"text": " ahora sí se los va a llevar, bueno, van a terminar peor."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,280",
+				"to": "00:00:58,680"
+			},
+			"offsets": {
+				"from": 56280,
+				"to": 58680
+			},
+			"text": " Y resulta que sucede todo lo contrario."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,820",
+				"to": "00:01:01,350"
+			},
+			"offsets": {
+				"from": 58820,
+				"to": 61350
+			},
+			"text": " Al no tener su vaca, comienzan a buscar qué hacer para no"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,350",
+				"to": "00:01:02,560"
+			},
+			"offsets": {
+				"from": 61350,
+				"to": 62560
+			},
+			"text": " dejarse de hambre."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,080",
+				"to": "00:01:07,800"
+			},
+			"offsets": {
+				"from": 63080,
+				"to": 67800
+			},
+			"text": " Y en ese buscar, comienzan a encontrar el camino fuera de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,800",
+				"to": "00:01:10,380"
+			},
+			"offsets": {
+				"from": 67800,
+				"to": 70380
+			},
+			"text": " esa pobreza en que vivían."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,380",
+				"to": "00:01:15,390"
+			},
+			"offsets": {
+				"from": 71380,
+				"to": 75390
+			},
+			"text": " Comienzan a sembrar cosas que para comer, y después de eso"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,390",
+				"to": "00:01:16,660"
+			},
+			"offsets": {
+				"from": 75390,
+				"to": 76660
+			},
+			"text": " que siembran, les sobra."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,740",
+				"to": "00:01:19,670"
+			},
+			"offsets": {
+				"from": 76740,
+				"to": 79670
+			},
+			"text": " Y entonces comienzan a venderlo, y comienzan a traerles"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,670",
+				"to": "00:01:20,680"
+			},
+			"offsets": {
+				"from": 79670,
+				"to": 80680
+			},
+			"text": " dinero y todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,680",
+				"to": "00:01:24,100"
+			},
+			"offsets": {
+				"from": 80680,
+				"to": 84100
+			},
+			"text": " Y lo que ellos descubren es que su vaca, que ellos creían"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,100",
+				"to": "00:01:27,220"
+			},
+			"offsets": {
+				"from": 84100,
+				"to": 87220
+			},
+			"text": " que era su posesión más valiosa por tantos años,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,680",
+				"to": "00:01:30,520"
+			},
+			"offsets": {
+				"from": 87680,
+				"to": 90520
+			},
+			"text": " en realidad lo que había sido era una cadena que los había"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,520",
+				"to": "00:01:33,120"
+			},
+			"offsets": {
+				"from": 90520,
+				"to": 93120
+			},
+			"text": " mantenido atados a una vida de pobreza."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,400",
+				"to": "00:01:37,200"
+			},
+			"offsets": {
+				"from": 94400,
+				"to": 97200
+			},
+			"text": " Y entonces yo le digo a la gente, todos tenemos vacas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,880",
+				"to": "00:01:40,870"
+			},
+			"offsets": {
+				"from": 97880,
+				"to": 100870
+			},
+			"text": " Todos tenemos vacas que actúan como esta vaca, que parece"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,870",
+				"to": "00:01:42,520"
+			},
+			"offsets": {
+				"from": 100870,
+				"to": 102520
+			},
+			"text": " que son una gran posesión,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,660",
+				"to": "00:01:45,350"
+			},
+			"offsets": {
+				"from": 102660,
+				"to": 105350
+			},
+			"text": " pero que en realidad lo que están haciendo es que nos mantienen"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,350",
+				"to": "00:01:46,860"
+			},
+			"offsets": {
+				"from": 105350,
+				"to": 106860
+			},
+			"text": " atados a una vida de pobreza."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,480",
+				"to": "00:01:50,360"
+			},
+			"offsets": {
+				"from": 107480,
+				"to": 110360
+			},
+			"text": " Y para nosotros, la mayoría de nuestras vacas son nuestras"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,360",
+				"to": "00:01:53,640"
+			},
+			"offsets": {
+				"from": 110360,
+				"to": 113640
+			},
+			"text": " excusas, nuestros pretextos, nuestras justificaciones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,300",
+				"to": "00:01:57,060"
+			},
+			"offsets": {
+				"from": 114300,
+				"to": 117060
+			},
+			"text": " todas esas falsas creencias que no nos dejan triunfar y"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,060",
+				"to": "00:01:58,280"
+			},
+			"offsets": {
+				"from": 117060,
+				"to": 118280
+			},
+			"text": " salir adelante."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,740",
+				"to": "00:02:00,500"
+			},
+			"offsets": {
+				"from": 118740,
+				"to": 120500
+			},
+			"text": " Y yo le digo a la gente, todas esas vacas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,980",
+				"to": "00:02:03,970"
+			},
+			"offsets": {
+				"from": 120980,
+				"to": 123970
+			},
+			"text": " Y una de esas falsas creencias, por ejemplo, yo creo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,970",
+				"to": "00:02:05,660"
+			},
+			"offsets": {
+				"from": 123970,
+				"to": 125660
+			},
+			"text": " las dos más importantes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,320",
+				"to": "00:02:12,190"
+			},
+			"offsets": {
+				"from": 126320,
+				"to": 132190
+			},
+			"text": " una de ellas es esta creencia de que, de que si yo no puedo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,190",
+				"to": "00:02:14,220"
+			},
+			"offsets": {
+				"from": 132190,
+				"to": 134220
+			},
+			"text": " lograr algo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,700",
+				"to": "00:02:17,900"
+			},
+			"offsets": {
+				"from": 134700,
+				"to": 137900
+			},
+			"text": " es porque seguramente alguien más no está haciendo su"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,900",
+				"to": "00:02:18,660"
+			},
+			"offsets": {
+				"from": 137900,
+				"to": 138660
+			},
+			"text": " trabajo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,580",
+				"to": "00:02:23,650"
+			},
+			"offsets": {
+				"from": 139580,
+				"to": 143650
+			},
+			"text": " Que si yo no pude salir adelante fue la falta de apoyo de"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,650",
+				"to": "00:02:25,080"
+			},
+			"offsets": {
+				"from": 143650,
+				"to": 145080
+			},
+			"text": " mi familia."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,500",
+				"to": "00:02:30,350"
+			},
+			"offsets": {
+				"from": 145500,
+				"to": 150350
+			},
+			"text": " Fue la falta de visión de mi jefe, que no se da cuenta de"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,350",
+				"to": "00:02:31,320"
+			},
+			"offsets": {
+				"from": 150350,
+				"to": 151320
+			},
+			"text": " mi talento."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,320",
+				"to": "00:02:34,580"
+			},
+			"offsets": {
+				"from": 151320,
+				"to": 154580
+			},
+			"text": " O es la falta, el negativismo de mi pareja."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,200",
+				"to": "00:02:41,520"
+			},
+			"offsets": {
+				"from": 156200,
+				"to": 161520
+			},
+			"text": " O es la falta de oportunidades del gobierno."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,820",
+				"to": "00:02:45,690"
+			},
+			"offsets": {
+				"from": 161820,
+				"to": 165690
+			},
+			"text": " O sea, como que la mayor vaca que nosotros tenemos es que"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,690",
+				"to": "00:02:49,700"
+			},
+			"offsets": {
+				"from": 165690,
+				"to": 169700
+			},
+			"text": " creemos que si no hemos logrado ser tan felices"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,700",
+				"to": "00:02:54,110"
+			},
+			"offsets": {
+				"from": 169700,
+				"to": 174110
+			},
+			"text": " y tan exitosos como quisiéramos, la culpa es de aquel, de"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,110",
+				"to": "00:02:56,440"
+			},
+			"offsets": {
+				"from": 174110,
+				"to": 176440
+			},
+			"text": " ese de allá, de aquel que está allá,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:56,860",
+				"to": "00:02:58,560"
+			},
+			"offsets": {
+				"from": 176860,
+				"to": 178560
+			},
+			"text": " de este que está aquí, de la envidia."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,560",
+				"to": "00:03:04,660"
+			},
+			"offsets": {
+				"from": 178560,
+				"to": 184660
+			},
+			"text": " O sea, nunca aceptamos responsabilidad total por nuestro éxito."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:05,280",
+				"to": "00:03:08,910"
+			},
+			"offsets": {
+				"from": 185280,
+				"to": 188910
+			},
+			"text": " Entonces, con esa vaca, cuando tú tienes esa vaca de que"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:08,910",
+				"to": "00:03:10,840"
+			},
+			"offsets": {
+				"from": 188910,
+				"to": 190840
+			},
+			"text": " crees que tu falta de éxito"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,840",
+				"to": "00:03:16,150"
+			},
+			"offsets": {
+				"from": 190840,
+				"to": 196150
+			},
+			"text": " es la responsabilidad o la consecuencia de toda esa falta"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,150",
+				"to": "00:03:19,580"
+			},
+			"offsets": {
+				"from": 196150,
+				"to": 199580
+			},
+			"text": " de apoyo de la gente a tu alrededor,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:20,120",
+				"to": "00:03:21,460"
+			},
+			"offsets": {
+				"from": 200120,
+				"to": 201460
+			},
+			"text": " pues nunca vas a salir de ahí."
+		}
+	]
+}

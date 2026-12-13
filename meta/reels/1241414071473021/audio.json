@@ -1,0 +1,670 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,330"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3330
+			},
+			"text": " ¿Qué opinas de la frase popular que dice, a las mujeres ni"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,330",
+				"to": "00:00:04,980"
+			},
+			"offsets": {
+				"from": 3330,
+				"to": 4980
+			},
+			"text": " todo el amor ni todo el dinero?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,200",
+				"to": "00:00:09,420"
+			},
+			"offsets": {
+				"from": 5200,
+				"to": 9420
+			},
+			"text": " No, no, yo no. Y te voy a decir por qué no pienso esa frase"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,420",
+				"to": "00:00:12,980"
+			},
+			"offsets": {
+				"from": 9420,
+				"to": 12980
+			},
+			"text": " o no, o no la acepto, o no va con mi personalidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,660",
+				"to": "00:00:18,090"
+			},
+			"offsets": {
+				"from": 13660,
+				"to": 18090
+			},
+			"text": " Para mí, en la familia que me tocó crecer, mis padres, los"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,090",
+				"to": "00:00:21,740"
+			},
+			"offsets": {
+				"from": 18090,
+				"to": 21740
+			},
+			"text": " cuales estuvieron juntos toda la vida,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,820",
+				"to": "00:00:26,410"
+			},
+			"offsets": {
+				"from": 21820,
+				"to": 26410
+			},
+			"text": " mi mamá murió hace 12 años, pero mi mamá era un matriarcado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,410",
+				"to": "00:00:27,680"
+			},
+			"offsets": {
+				"from": 26410,
+				"to": 27680
+			},
+			"text": " en mi casa fue un matriarcado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,680",
+				"to": "00:00:32,260"
+			},
+			"offsets": {
+				"from": 27680,
+				"to": 32260
+			},
+			"text": " ella es una mamá muy firme, muy potente, muy derecha,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,260",
+				"to": "00:00:35,340"
+			},
+			"offsets": {
+				"from": 32260,
+				"to": 35340
+			},
+			"text": " cuando había que decir algo lo decía,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,520",
+				"to": "00:00:38,490"
+			},
+			"offsets": {
+				"from": 35520,
+				"to": 38490
+			},
+			"text": " cuando había que afretar, afretaba. Y mi papá fue un buen"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,490",
+				"to": "00:00:41,360"
+			},
+			"offsets": {
+				"from": 38490,
+				"to": 41360
+			},
+			"text": " padre, o ha sido un buen padre,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,440",
+				"to": "00:00:45,260"
+			},
+			"offsets": {
+				"from": 41440,
+				"to": 45260
+			},
+			"text": " mi papá tiene ya 82 años, ha sido un buen padre, cosa que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,260",
+				"to": "00:00:46,780"
+			},
+			"offsets": {
+				"from": 45260,
+				"to": 46780
+			},
+			"text": " agradezco ser su hijo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,520",
+				"to": "00:00:51,340"
+			},
+			"offsets": {
+				"from": 47520,
+				"to": 51340
+			},
+			"text": " pero siempre en el carácter, en el regaño, en el educar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,340",
+				"to": "00:00:52,820"
+			},
+			"offsets": {
+				"from": 51340,
+				"to": 52820
+			},
+			"text": " estaba mi mamá."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,760",
+				"to": "00:00:57,360"
+			},
+			"offsets": {
+				"from": 53760,
+				"to": 57360
+			},
+			"text": " Entonces, para mí y mis hermanos, o no es para mí, la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,360",
+				"to": "00:00:59,980"
+			},
+			"offsets": {
+				"from": 57360,
+				"to": 59980
+			},
+			"text": " imagen de mi madre ha sido muy fuerte,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,120",
+				"to": "00:01:01,420"
+			},
+			"offsets": {
+				"from": 60120,
+				"to": 61420
+			},
+			"text": " de mucho peso específico."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,720",
+				"to": "00:01:05,380"
+			},
+			"offsets": {
+				"from": 62720,
+				"to": 65380
+			},
+			"text": " Y para mí, decirle a una mujer de todo el amor y todo el"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,380",
+				"to": "00:01:07,220"
+			},
+			"offsets": {
+				"from": 65380,
+				"to": 67220
+			},
+			"text": " veneno es un error totalmente."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,220",
+				"to": "00:01:11,820"
+			},
+			"offsets": {
+				"from": 68220,
+				"to": 71820
+			},
+			"text": " A la mujer hay que quererla, hay que cuidarla, hay que respetarla,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,560",
+				"to": "00:01:15,620"
+			},
+			"offsets": {
+				"from": 72560,
+				"to": 75620
+			},
+			"text": " y hay que estar..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,620",
+				"to": "00:01:16,460"
+			},
+			"offsets": {
+				"from": 75620,
+				"to": 76460
+			},
+			"text": " ¿Hay que decirle cuánto gana?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,500",
+				"to": "00:01:19,040"
+			},
+			"offsets": {
+				"from": 76500,
+				"to": 79040
+			},
+			"text": " Hay que decirle cuánto gana, sí, claro, porque es un equipo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,040",
+				"to": "00:01:19,240"
+			},
+			"offsets": {
+				"from": 79040,
+				"to": 79240
+			},
+			"text": " ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,240",
+				"to": "00:01:21,120"
+			},
+			"offsets": {
+				"from": 79240,
+				"to": 81120
+			},
+			"text": " Cuando estás en pareja con alguien es parejo, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,560",
+				"to": "00:01:25,600"
+			},
+			"offsets": {
+				"from": 82560,
+				"to": 85600
+			},
+			"text": " Con mi mujer, a través de ella tenemos un negocio en Puebla,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,600",
+				"to": "00:01:26,880"
+			},
+			"offsets": {
+				"from": 85600,
+				"to": 86880
+			},
+			"text": " que ella administra,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,980",
+				"to": "00:01:29,900"
+			},
+			"offsets": {
+				"from": 86980,
+				"to": 89900
+			},
+			"text": " ella lo lleva exitosamente, y es una fuente de ingreso para"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,900",
+				"to": "00:01:31,280"
+			},
+			"offsets": {
+				"from": 89900,
+				"to": 91280
+			},
+			"text": " nuestra familia también."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,800",
+				"to": "00:01:36,020"
+			},
+			"offsets": {
+				"from": 91800,
+				"to": 96020
+			},
+			"text": " Entonces, la virtud que tengo con mi esposa es que nuestra"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,020",
+				"to": "00:01:38,060"
+			},
+			"offsets": {
+				"from": 96020,
+				"to": 98060
+			},
+			"text": " pareja ha sido pareja,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,640",
+				"to": "00:01:40,340"
+			},
+			"offsets": {
+				"from": 98640,
+				"to": 100340
+			},
+			"text": " ha sido bien pareja, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,120",
+				"to": "00:01:44,520"
+			},
+			"offsets": {
+				"from": 101120,
+				"to": 104520
+			},
+			"text": " Yo le trato de dar todo el apoyo cuando ella me lo pide,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,020",
+				"to": "00:01:47,510"
+			},
+			"offsets": {
+				"from": 105020,
+				"to": 107510
+			},
+			"text": " y ella trata de darme todo el apoyo cuando yo lo necesito,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,510",
+				"to": "00:01:47,660"
+			},
+			"offsets": {
+				"from": 107510,
+				"to": 107660
+			},
+			"text": " ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,660",
+				"to": "00:01:52,080"
+			},
+			"offsets": {
+				"from": 107660,
+				"to": 112080
+			},
+			"text": " Y eso creo que es algo muy valioso que, al contrario de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,080",
+				"to": "00:01:52,900"
+			},
+			"offsets": {
+				"from": 112080,
+				"to": 112900
+			},
+			"text": " decir,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,060",
+				"to": "00:01:55,470"
+			},
+			"offsets": {
+				"from": 113060,
+				"to": 115470
+			},
+			"text": " ni todo el amor ni todo el dinero, tienes que decir todo el"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,470",
+				"to": "00:01:56,120"
+			},
+			"offsets": {
+				"from": 115470,
+				"to": 116120
+			},
+			"text": " amor, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,180",
+				"to": "00:01:57,300"
+			},
+			"offsets": {
+				"from": 116180,
+				"to": 117300
+			},
+			"text": " El dinero cuando haya, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,300",
+				"to": "00:01:57,760"
+			},
+			"offsets": {
+				"from": 117300,
+				"to": 117760
+			},
+			"text": " Sí, claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,760",
+				"to": "00:01:59,860"
+			},
+			"offsets": {
+				"from": 117760,
+				"to": 119860
+			},
+			"text": " Pero todo el amor de entrada, todo el amor, claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,240",
+				"to": "00:02:05,660"
+			},
+			"offsets": {
+				"from": 120240,
+				"to": 125660
+			},
+			"text": " Claro, con el compromiso, con la empatía, con estar ahí, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,800",
+				"to": "00:02:07,780"
+			},
+			"offsets": {
+				"from": 125800,
+				"to": 127780
+			},
+			"text": " Con estar ahí juntos, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,780",
+				"to": "00:02:10,420"
+			},
+			"offsets": {
+				"from": 127780,
+				"to": 130420
+			},
+			"text": " Hombro con hombro y ver para la misma dirección, eso es fabuloso."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,580",
+				"to": "00:02:13,330"
+			},
+			"offsets": {
+				"from": 130580,
+				"to": 133330
+			},
+			"text": " Y eso, al final del día, lo acabas de transmitir con los"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,330",
+				"to": "00:02:13,760"
+			},
+			"offsets": {
+				"from": 133330,
+				"to": 133760
+			},
+			"text": " hijos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,260",
+				"to": "00:02:15,220"
+			},
+			"offsets": {
+				"from": 134260,
+				"to": 135220
+			},
+			"text": " ¿Cómo se llama tu esposa?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,520",
+				"to": "00:02:15,880"
+			},
+			"offsets": {
+				"from": 135520,
+				"to": 135880
+			},
+			"text": " Amaya."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,320",
+				"to": "00:02:16,680"
+			},
+			"offsets": {
+				"from": 136320,
+				"to": 136680
+			},
+			"text": " Amaya."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,900",
+				"to": "00:02:17,940"
+			},
+			"offsets": {
+				"from": 136900,
+				"to": 137940
+			},
+			"text": " Amaya, así es."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,960",
+				"to": "00:02:19,300"
+			},
+			"offsets": {
+				"from": 137960,
+				"to": 139300
+			},
+			"text": " Amaya, saludos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,420",
+				"to": "00:02:19,820"
+			},
+			"offsets": {
+				"from": 139420,
+				"to": 139820
+			},
+			"text": " Amaya."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,920",
+				"to": "00:02:21,640"
+			},
+			"offsets": {
+				"from": 139920,
+				"to": 141640
+			},
+			"text": " Un fuerte abrazo, aquí estamos grabando podcast."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,800",
+				"to": "00:02:22,760"
+			},
+			"offsets": {
+				"from": 141800,
+				"to": 142760
+			},
+			"text": " Deja mis videocas de hombre."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,360",
+				"to": "00:02:24,760"
+			},
+			"offsets": {
+				"from": 143360,
+				"to": 144760
+			},
+			"text": " Habla tres veces al día de ti."
+		}
+	]
+}

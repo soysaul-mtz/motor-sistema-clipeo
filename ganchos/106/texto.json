@@ -1,0 +1,27 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 5.2,
+  "texto": "¿Cómo fue ese ataque? No la persona, no decir quién fue, sino tú vas caminando,"
+ },
+ {
+  "ini": 5.2,
+  "fin": 8.4,
+  "texto": "cómo te pega, no puedes correr, cómo está esa situación?"
+ },
+ {
+  "ini": 8.4,
+  "fin": 13.6,
+  "texto": "Prácticamente todo estaba planeado, o sea todo estaba planeado, me invitan a tomar un café."
+ },
+ {
+  "ini": 13.6,
+  "fin": 14.1,
+  "texto": "Ok."
+ },
+ {
+  "ini": 14.1,
+  "fin": 14.9,
+  "texto": "Esta persona."
+ }
+]

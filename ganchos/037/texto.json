@@ -1,0 +1,32 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 1.3,
+  "texto": "La abundancia es Dios."
+ },
+ {
+  "ini": 2.9,
+  "fin": 6.4,
+  "texto": "Esta respuesta no te lo hubiese dado yo dado hace cinco años atrás."
+ },
+ {
+  "ini": 6.5,
+  "fin": 7.0,
+  "texto": "OK."
+ },
+ {
+  "ini": 7.3,
+  "fin": 11.2,
+  "texto": "Sin embargo, hoy para mí Dios está tan presente."
+ },
+ {
+  "ini": 11.2,
+  "fin": 12.3,
+  "texto": "Yo entregué todo."
+ },
+ {
+  "ini": 13.4,
+  "fin": 15.0,
+  "texto": "Jorge entregué todo."
+ }
+]

@@ -1,0 +1,648 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,000"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3000
+			},
+			"text": " No es un contenido temporal, es una propiedad digital que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,000",
+				"to": "00:00:03,920"
+			},
+			"offsets": {
+				"from": 3000,
+				"to": 3920
+			},
+			"text": " dura en el tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,300",
+				"to": "00:00:05,200"
+			},
+			"offsets": {
+				"from": 4300,
+				"to": 5200
+			},
+			"text": " ¿Tú entiendes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,400",
+				"to": "00:00:07,960"
+			},
+			"offsets": {
+				"from": 5400,
+				"to": 7960
+			},
+			"text": " Nótenle, nótenle, nótenle esa pepita porque vale mucho."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,280",
+				"to": "00:00:12,460"
+			},
+			"offsets": {
+				"from": 8280,
+				"to": 12460
+			},
+			"text": " Es una propiedad digital que trabaja en el tiempo por ti."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,640",
+				"to": "00:00:15,830"
+			},
+			"offsets": {
+				"from": 12640,
+				"to": 15830
+			},
+			"text": " Cada video largo que no es temporal, porque yo puedo hacer"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,830",
+				"to": "00:00:17,540"
+			},
+			"offsets": {
+				"from": 15830,
+				"to": 17540
+			},
+			"text": " un video de una noticia y se va a morir mañana."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,720",
+				"to": "00:00:21,620"
+			},
+			"offsets": {
+				"from": 17720,
+				"to": 21620
+			},
+			"text": " Pero si yo lo dejo trabajar, no es raro que ese mismo video"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,620",
+				"to": "00:00:23,620"
+			},
+			"offsets": {
+				"from": 21620,
+				"to": 23620
+			},
+			"text": " lo retome YouTube meses después"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,620",
+				"to": "00:00:25,950"
+			},
+			"offsets": {
+				"from": 23620,
+				"to": 25950
+			},
+			"text": " si le cambias la miniatura o si esta noticia o este"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,950",
+				"to": "00:00:27,140"
+			},
+			"offsets": {
+				"from": 25950,
+				"to": 27140
+			},
+			"text": " contenido, todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,640",
+				"to": "00:00:31,780"
+			},
+			"offsets": {
+				"from": 27640,
+				"to": 31780
+			},
+			"text": " Lo que debes de hacer es trabajar construyendo propiedades"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,780",
+				"to": "00:00:32,440"
+			},
+			"offsets": {
+				"from": 31780,
+				"to": 32440
+			},
+			"text": " digitales"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,440",
+				"to": "00:00:35,320"
+			},
+			"offsets": {
+				"from": 32440,
+				"to": 35320
+			},
+			"text": " que van a ser en el tiempo un efecto compuesto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,560",
+				"to": "00:00:38,900"
+			},
+			"offsets": {
+				"from": 35560,
+				"to": 38900
+			},
+			"text": " La mayoría de los canales se tardan en que tenga estas señales,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,600",
+				"to": "00:00:42,250"
+			},
+			"offsets": {
+				"from": 39600,
+				"to": 42250
+			},
+			"text": " pero yo lo que he visto es que después y acabas trabajando"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,250",
+				"to": "00:00:43,260"
+			},
+			"offsets": {
+				"from": 42250,
+				"to": 43260
+			},
+			"text": " mucho menos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,460",
+				"to": "00:00:44,180"
+			},
+			"offsets": {
+				"from": 43460,
+				"to": 44180
+			},
+			"text": " No, de hecho..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,180",
+				"to": "00:00:46,180"
+			},
+			"offsets": {
+				"from": 44180,
+				"to": 46180
+			},
+			"text": " Yo trabajo muchísimo menos con mi canal de YouTube que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,180",
+				"to": "00:00:48,300"
+			},
+			"offsets": {
+				"from": 46180,
+				"to": 48300
+			},
+			"text": " Instagram, pero mil veces menos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,480",
+				"to": "00:00:49,220"
+			},
+			"offsets": {
+				"from": 48480,
+				"to": 49220
+			},
+			"text": " Te la pongo así."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,220",
+				"to": "00:00:51,940"
+			},
+			"offsets": {
+				"from": 49220,
+				"to": 51940
+			},
+			"text": " En esa época cuando yo construí el canal de YouTube que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,940",
+				"to": "00:00:53,160"
+			},
+			"offsets": {
+				"from": 51940,
+				"to": 53160
+			},
+			"text": " estábamos comenzando,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,620",
+				"to": "00:00:57,260"
+			},
+			"offsets": {
+				"from": 54620,
+				"to": 57260
+			},
+			"text": " te puedo poner ejemplos de cosas que yo me acuerdo puntualmente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,240",
+				"to": "00:01:01,120"
+			},
+			"offsets": {
+				"from": 58240,
+				"to": 61120
+			},
+			"text": " Oso Traba ya era un referente y ya tenía sus seguidores"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,120",
+				"to": "00:01:03,920"
+			},
+			"offsets": {
+				"from": 61120,
+				"to": 63920
+			},
+			"text": " tanto en Instagram como Facebook."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,440",
+				"to": "00:01:07,690"
+			},
+			"offsets": {
+				"from": 65440,
+				"to": 67690
+			},
+			"text": " Pero en YouTube, un día lo platicamos en su oficina, tenía"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,690",
+				"to": "00:01:09,940"
+			},
+			"offsets": {
+				"from": 67690,
+				"to": 69940
+			},
+			"text": " muy pocos suscriptores y decía,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,160",
+				"to": "00:01:11,120"
+			},
+			"offsets": {
+				"from": 70160,
+				"to": 71120
+			},
+			"text": " es dolor de cabeza."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,800",
+				"to": "00:01:14,680"
+			},
+			"offsets": {
+				"from": 71800,
+				"to": 74680
+			},
+			"text": " Nayo Escobar tenía ya dos años haciendo entrevistas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,440",
+				"to": "00:01:16,840"
+			},
+			"offsets": {
+				"from": 75440,
+				"to": 76840
+			},
+			"text": " Ya era un fenómeno en Facebook."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,840",
+				"to": "00:01:20,980"
+			},
+			"offsets": {
+				"from": 76840,
+				"to": 80980
+			},
+			"text": " Bueno, yo tenía un montón de vistas y en YouTube tenía, lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,980",
+				"to": "00:01:22,980"
+			},
+			"offsets": {
+				"from": 80980,
+				"to": 82980
+			},
+			"text": " recuerdo muy bien, en su casa platicando,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,060",
+				"to": "00:01:24,860"
+			},
+			"offsets": {
+				"from": 83060,
+				"to": 84860
+			},
+			"text": " tenía 55 mil suscriptores."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,060",
+				"to": "00:01:25,640"
+			},
+			"offsets": {
+				"from": 85060,
+				"to": 85640
+			},
+			"text": " Pero valen más."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,840",
+				"to": "00:01:26,720"
+			},
+			"offsets": {
+				"from": 85840,
+				"to": 86720
+			},
+			"text": " Él me lo decía."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,860",
+				"to": "00:01:27,580"
+			},
+			"offsets": {
+				"from": 86860,
+				"to": 87580
+			},
+			"text": " Claro, valen más."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,740",
+				"to": "00:01:28,640"
+			},
+			"offsets": {
+				"from": 87740,
+				"to": 88640
+			},
+			"text": " Pero yo veía el número."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,940",
+				"to": "00:01:31,270"
+			},
+			"offsets": {
+				"from": 88940,
+				"to": 91270
+			},
+			"text": " En ese entonces, estoy hablando de esa época, ya tiene"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,270",
+				"to": "00:01:32,100"
+			},
+			"offsets": {
+				"from": 91270,
+				"to": 92100
+			},
+			"text": " algunos años."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,820",
+				"to": "00:01:35,340"
+			},
+			"offsets": {
+				"from": 92820,
+				"to": 95340
+			},
+			"text": " Hoy son grandes referentes y lo sé porque, por ejemplo, yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,340",
+				"to": "00:01:38,820"
+			},
+			"offsets": {
+				"from": 95340,
+				"to": 98820
+			},
+			"text": " hice podcast porque Oso Traba me regala su podcast."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,000",
+				"to": "00:01:43,600"
+			},
+			"offsets": {
+				"from": 99000,
+				"to": 103600
+			},
+			"text": " Perdón, me regala su curso que él tiene de cero a podcast."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,020",
+				"to": "00:01:46,780"
+			},
+			"offsets": {
+				"from": 104020,
+				"to": 106780
+			},
+			"text": " Y entonces empiezo a estudiarlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,880",
+				"to": "00:01:50,860"
+			},
+			"offsets": {
+				"from": 106880,
+				"to": 110860
+			},
+			"text": " Por eso, Morris, que es la misma agencia que yo, lo mismo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,960",
+				"to": "00:01:51,860"
+			},
+			"offsets": {
+				"from": 110960,
+				"to": 111860
+			},
+			"text": " Él es fabuloso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,000",
+				"to": "00:01:54,410"
+			},
+			"offsets": {
+				"from": 112000,
+				"to": 114410
+			},
+			"text": " Buenísimo, pero tenía así de suscriptores cuando sus otras"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,410",
+				"to": "00:01:55,260"
+			},
+			"offsets": {
+				"from": 114410,
+				"to": 115260
+			},
+			"text": " redes eran así."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,980",
+				"to": "00:02:01,220"
+			},
+			"offsets": {
+				"from": 115980,
+				"to": 121220
+			},
+			"text": " Entonces, ahí yo me hice la conciencia de, uff, es más duro"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,220",
+				"to": "00:02:02,060"
+			},
+			"offsets": {
+				"from": 121220,
+				"to": 122060
+			},
+			"text": " esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,280",
+				"to": "00:02:02,660"
+			},
+			"offsets": {
+				"from": 122280,
+				"to": 122660
+			},
+			"text": " ¿Qué hice?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,960",
+				"to": "00:02:06,300"
+			},
+			"offsets": {
+				"from": 122960,
+				"to": 126300
+			},
+			"text": " Trabajé las otras redes donde era más sencillo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,460",
+				"to": "00:02:09,520"
+			},
+			"offsets": {
+				"from": 126460,
+				"to": 129520
+			},
+			"text": " Hoy sí te puedo decir que tarden a arrancar."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,600",
+				"to": "00:02:11,820"
+			},
+			"offsets": {
+				"from": 129600,
+				"to": 131820
+			},
+			"text": " Y lo vi con ellos mismos, que de primera mano."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,840",
+				"to": "00:02:12,740"
+			},
+			"offsets": {
+				"from": 131840,
+				"to": 132740
+			},
+			"text": " Bueno, pueden ahorrarse tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,000",
+				"to": "00:02:14,040"
+			},
+			"offsets": {
+				"from": 133000,
+				"to": 134040
+			},
+			"text": " Pero cuando arranca."
+		}
+	]
+}

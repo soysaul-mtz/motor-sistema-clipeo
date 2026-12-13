@@ -1,0 +1,725 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,070"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3070
+			},
+			"text": " ¿Qué alimentos creemos que son saludables que realmente no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,070",
+				"to": "00:00:03,640"
+			},
+			"offsets": {
+				"from": 3070,
+				"to": 3640
+			},
+			"text": " lo son?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,740",
+				"to": "00:00:05,280"
+			},
+			"offsets": {
+				"from": 3740,
+				"to": 5280
+			},
+			"text": " ¿Cómo podemos entender eso, doctor?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,900",
+				"to": "00:00:10,020"
+			},
+			"offsets": {
+				"from": 6900,
+				"to": 10020
+			},
+			"text": " Elimina las colaciones, y sobre todo con el principio de lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,020",
+				"to": "00:00:12,940"
+			},
+			"offsets": {
+				"from": 10020,
+				"to": 12940
+			},
+			"text": " que estoy comentando en este momento de los ayunos intermitentes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,140",
+				"to": "00:00:16,900"
+			},
+			"offsets": {
+				"from": 13140,
+				"to": 16900
+			},
+			"text": " Cada vez que hacemos una colación, estamos aumentando la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,900",
+				"to": "00:00:18,800"
+			},
+			"offsets": {
+				"from": 16900,
+				"to": 18800
+			},
+			"text": " producción de insulina."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,900",
+				"to": "00:00:21,880"
+			},
+			"offsets": {
+				"from": 19900,
+				"to": 21880
+			},
+			"text": " Entonces, lo que nosotros tenemos que entender es que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,880",
+				"to": "00:00:25,200"
+			},
+			"offsets": {
+				"from": 21880,
+				"to": 25200
+			},
+			"text": " mientras menos comidas hacemos al día, menos insulina"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,200",
+				"to": "00:00:26,880"
+			},
+			"offsets": {
+				"from": 25200,
+				"to": 26880
+			},
+			"text": " tenemos que producir."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,540",
+				"to": "00:00:31,560"
+			},
+			"offsets": {
+				"from": 27540,
+				"to": 31560
+			},
+			"text": " La insulina, no la satanicemos, es un elemento fundamental"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,560",
+				"to": "00:00:35,840"
+			},
+			"offsets": {
+				"from": 31560,
+				"to": 35840
+			},
+			"text": " para nuestro organismo y tiene una enorme cantidad de funciones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,840",
+				"to": "00:00:36,620"
+			},
+			"offsets": {
+				"from": 35840,
+				"to": 36620
+			},
+			"text": " Jorge."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,340",
+				"to": "00:00:39,940"
+			},
+			"offsets": {
+				"from": 37340,
+				"to": 39940
+			},
+			"text": " Dos de ellas, desde el punto de vista metabólico, que son"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,940",
+				"to": "00:00:41,160"
+			},
+			"offsets": {
+				"from": 39940,
+				"to": 41160
+			},
+			"text": " fundamentales."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,300",
+				"to": "00:00:46,110"
+			},
+			"offsets": {
+				"from": 41300,
+				"to": 46110
+			},
+			"text": " La insulina activa receptores celulares, que son responsables"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,110",
+				"to": "00:00:50,530"
+			},
+			"offsets": {
+				"from": 46110,
+				"to": 50530
+			},
+			"text": " de captar la energía que proviene de los alimentos en forma"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,530",
+				"to": "00:00:51,460"
+			},
+			"offsets": {
+				"from": 50530,
+				"to": 51460
+			},
+			"text": " de glucosa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,460",
+				"to": "00:00:55,620"
+			},
+			"offsets": {
+				"from": 51460,
+				"to": 55620
+			},
+			"text": " para introducirla y de esta forma que el organismo la utilice"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,620",
+				"to": "00:00:56,940"
+			},
+			"offsets": {
+				"from": 55620,
+				"to": 56940
+			},
+			"text": " como gasolina."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,540",
+				"to": "00:01:02,210"
+			},
+			"offsets": {
+				"from": 57540,
+				"to": 62210
+			},
+			"text": " Entonces, esa insulina permite que esa gasolina entre a la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,210",
+				"to": "00:01:03,140"
+			},
+			"offsets": {
+				"from": 62210,
+				"to": 63140
+			},
+			"text": " célula."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,800",
+				"to": "00:01:09,120"
+			},
+			"offsets": {
+				"from": 63800,
+				"to": 69120
+			},
+			"text": " Además, la insulina produce depósitos de grasa."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,760",
+				"to": "00:01:11,100"
+			},
+			"offsets": {
+				"from": 69760,
+				"to": 71100
+			},
+			"text": " ¿Por qué depósitos de grasa?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,180",
+				"to": "00:01:14,380"
+			},
+			"offsets": {
+				"from": 71180,
+				"to": 74380
+			},
+			"text": " Porque durante el periodo de ayuno en que estamos dormidos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,380",
+				"to": "00:01:16,840"
+			},
+			"offsets": {
+				"from": 74380,
+				"to": 76840
+			},
+			"text": " no estamos consumiendo alimentos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,000",
+				"to": "00:01:19,730"
+			},
+			"offsets": {
+				"from": 77000,
+				"to": 79730
+			},
+			"text": " nuestro organismo no se detiene, todo tiene que seguir"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,730",
+				"to": "00:01:20,660"
+			},
+			"offsets": {
+				"from": 79730,
+				"to": 80660
+			},
+			"text": " funcionando."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,000",
+				"to": "00:01:24,360"
+			},
+			"offsets": {
+				"from": 81000,
+				"to": 84360
+			},
+			"text": " Entonces, tenemos que utilizar fuentes de energía y esas fuentes"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,360",
+				"to": "00:01:26,260"
+			},
+			"offsets": {
+				"from": 84360,
+				"to": 86260
+			},
+			"text": " de energía provienen de esa grasa."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,260",
+				"to": "00:01:31,110"
+			},
+			"offsets": {
+				"from": 87260,
+				"to": 91110
+			},
+			"text": " Hay dos tipos de receptores celulares para la insulina, en"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,110",
+				"to": "00:01:32,800"
+			},
+			"offsets": {
+				"from": 91110,
+				"to": 92800
+			},
+			"text": " todos nosotros."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,700",
+				"to": "00:01:37,960"
+			},
+			"offsets": {
+				"from": 93700,
+				"to": 97960
+			},
+			"text": " Un receptor es responsable de todos estos efectos metabólicos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,360",
+				"to": "00:01:41,360"
+			},
+			"offsets": {
+				"from": 98360,
+				"to": 101360
+			},
+			"text": " lo que tiene que ver con la forma en la que procesamos azúcares"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,360",
+				"to": "00:01:42,200"
+			},
+			"offsets": {
+				"from": 101360,
+				"to": 102200
+			},
+			"text": " y grasas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,840",
+				"to": "00:01:46,860"
+			},
+			"offsets": {
+				"from": 102840,
+				"to": 106860
+			},
+			"text": " El otro receptor tiene que ver con lo que se llama proliferación"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,860",
+				"to": "00:01:47,620"
+			},
+			"offsets": {
+				"from": 106860,
+				"to": 107620
+			},
+			"text": " celular."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,420",
+				"to": "00:01:50,760"
+			},
+			"offsets": {
+				"from": 108420,
+				"to": 110760
+			},
+			"text": " Esto quiere decir crecimiento de las células."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,100",
+				"to": "00:01:55,920"
+			},
+			"offsets": {
+				"from": 111100,
+				"to": 115920
+			},
+			"text": " La gente no sabe que aumento en la cantidad de insulina"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,920",
+				"to": "00:02:01,520"
+			},
+			"offsets": {
+				"from": 115920,
+				"to": 121520
+			},
+			"text": " equivale a diferentes tipos de cáncer y a demencias, entre"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,520",
+				"to": "00:02:02,540"
+			},
+			"offsets": {
+				"from": 121520,
+				"to": 122540
+			},
+			"text": " otras cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,180",
+				"to": "00:02:06,130"
+			},
+			"offsets": {
+				"from": 123180,
+				"to": 126130
+			},
+			"text": " Entonces, cuando tenemos resistencia a la insulina, y esto"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,130",
+				"to": "00:02:09,120"
+			},
+			"offsets": {
+				"from": 126130,
+				"to": 129120
+			},
+			"text": " significa que nuestra insulina no funciona bien,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,960",
+				"to": "00:02:13,320"
+			},
+			"offsets": {
+				"from": 129960,
+				"to": 133320
+			},
+			"text": " y por lo mismo, nuestro organismo lo que tiene que hacer es"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,320",
+				"to": "00:02:17,280"
+			},
+			"offsets": {
+				"from": 133320,
+				"to": 137280
+			},
+			"text": " producir más insulina para suplir esa deficiencia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,920",
+				"to": "00:02:22,820"
+			},
+			"offsets": {
+				"from": 137920,
+				"to": 142820
+			},
+			"text": " el receptor celular que se activa en ese momento de la insulina"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,820",
+				"to": "00:02:26,260"
+			},
+			"offsets": {
+				"from": 142820,
+				"to": 146260
+			},
+			"text": " es el receptor que tiene que ver con proliferación celular."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,440",
+				"to": "00:02:30,520"
+			},
+			"offsets": {
+				"from": 146440,
+				"to": 150520
+			},
+			"text": " Entonces, mientras más insulina produzco, más riesgo tengo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,520",
+				"to": "00:02:34,680"
+			},
+			"offsets": {
+				"from": 150520,
+				"to": 154680
+			},
+			"text": " de diferentes tipos de cáncer y de demencias, entre otras"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,680",
+				"to": "00:02:35,960"
+			},
+			"offsets": {
+				"from": 154680,
+				"to": 155960
+			},
+			"text": " cosas, por Alzheimer."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,420",
+				"to": "00:02:40,120"
+			},
+			"offsets": {
+				"from": 156420,
+				"to": 160120
+			},
+			"text": " Entonces, hablar de colaciones no tiene ningún sentido."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,140",
+				"to": "00:02:44,920"
+			},
+			"offsets": {
+				"from": 161140,
+				"to": 164920
+			},
+			"text": " Mientras menos veces comemos al día, menos insulina estamos"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,920",
+				"to": "00:02:46,320"
+			},
+			"offsets": {
+				"from": 164920,
+				"to": 166320
+			},
+			"text": " produciendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,640",
+				"to": "00:02:47,740"
+			},
+			"offsets": {
+				"from": 166640,
+				"to": 167740
+			},
+			"text": " Y eso es lo correcto."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:48,560",
+				"to": "00:02:53,450"
+			},
+			"offsets": {
+				"from": 168560,
+				"to": 173450
+			},
+			"text": " Ahora, la fruta es nociva de ninguna manera, pero la fruta"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,450",
+				"to": "00:02:54,280"
+			},
+			"offsets": {
+				"from": 173450,
+				"to": 174280
+			},
+			"text": " entera."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,880",
+				"to": "00:02:59,580"
+			},
+			"offsets": {
+				"from": 174880,
+				"to": 179580
+			},
+			"text": " Te comes la fruta con la fibra, con el bagazo, porque eso"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,580",
+				"to": "00:03:02,940"
+			},
+			"offsets": {
+				"from": 179580,
+				"to": 182940
+			},
+			"text": " es lo que hace que tu absorción intestinal de carbohidratos"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,940",
+				"to": "00:03:07,040"
+			},
+			"offsets": {
+				"from": 182940,
+				"to": 187040
+			},
+			"text": " sea mucho más uniforme, más lenta, más gradual."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:08,220",
+				"to": "00:03:12,250"
+			},
+			"offsets": {
+				"from": 188220,
+				"to": 192250
+			},
+			"text": " Si esa misma fruta te la tomas en jugo, es terrible, porque"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,250",
+				"to": "00:03:17,380"
+			},
+			"offsets": {
+				"from": 192250,
+				"to": 197380
+			},
+			"text": " te estás bombardeando con cargas impresionantes de azúcar"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:17,380",
+				"to": "00:03:21,020"
+			},
+			"offsets": {
+				"from": 197380,
+				"to": 201020
+			},
+			"text": " que de ninguna forma están beneficiando a tu organismo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:21,020",
+				"to": "00:03:24,880"
+			},
+			"offsets": {
+				"from": 201020,
+				"to": 204880
+			},
+			"text": " ¡Suscríbete al canal!"
+		}
+	]
+}

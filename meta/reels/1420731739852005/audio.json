@@ -1,0 +1,791 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,240",
+				"to": "00:00:04,700"
+			},
+			"offsets": {
+				"from": 240,
+				"to": 4700
+			},
+			"text": " ¿Por qué tú sentías y pensabas que eras fea? ¿Por qué las"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,700",
+				"to": "00:00:06,900"
+			},
+			"offsets": {
+				"from": 4700,
+				"to": 6900
+			},
+			"text": " mujeres hermosas piensan que son feas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,080",
+				"to": "00:00:07,400"
+			},
+			"offsets": {
+				"from": 7080,
+				"to": 7400
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,720",
+				"to": "00:00:08,960"
+			},
+			"offsets": {
+				"from": 7720,
+				"to": 8960
+			},
+			"text": " ¿Y cómo se quita eso?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,080",
+				"to": "00:00:12,930"
+			},
+			"offsets": {
+				"from": 9080,
+				"to": 12930
+			},
+			"text": " Es que está cañón y es muy profundo. Sí, yo toda mi vida me"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,930",
+				"to": "00:00:15,040"
+			},
+			"offsets": {
+				"from": 12930,
+				"to": 15040
+			},
+			"text": " creí fea, horrible."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,200",
+				"to": "00:00:15,420"
+			},
+			"offsets": {
+				"from": 15200,
+				"to": 15420
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,700",
+				"to": "00:00:20,470"
+			},
+			"offsets": {
+				"from": 15700,
+				"to": 20470
+			},
+			"text": " Y hoy entiendo que es por muchas cosas. Uno, mucho tiene"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,470",
+				"to": "00:00:23,900"
+			},
+			"offsets": {
+				"from": 20470,
+				"to": 23900
+			},
+			"text": " que ver con lo que recibiste de cuando eras,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,220",
+				"to": "00:00:28,930"
+			},
+			"offsets": {
+				"from": 24220,
+				"to": 28930
+			},
+			"text": " desde que estabas en el vientre materno, la energía de tu"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,930",
+				"to": "00:00:30,020"
+			},
+			"offsets": {
+				"from": 28930,
+				"to": 30020
+			},
+			"text": " mamá es tú,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,720",
+				"to": "00:00:33,200"
+			},
+			"offsets": {
+				"from": 30720,
+				"to": 33200
+			},
+			"text": " desde que estás en el vientre materno hasta como tus siete"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,200",
+				"to": "00:00:33,680"
+			},
+			"offsets": {
+				"from": 33200,
+				"to": 33680
+			},
+			"text": " años,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,080",
+				"to": "00:00:38,200"
+			},
+			"offsets": {
+				"from": 34080,
+				"to": 38200
+			},
+			"text": " tú estás ahora sí pegada en el campo energético de tu mamá."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,200",
+				"to": "00:00:41,320"
+			},
+			"offsets": {
+				"from": 38200,
+				"to": 41320
+			},
+			"text": " Entonces todo lo que tu mamá, cómo funcione, cómo sea, lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,320",
+				"to": "00:00:42,600"
+			},
+			"offsets": {
+				"from": 41320,
+				"to": 42600
+			},
+			"text": " que esté experimentando,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,680",
+				"to": "00:00:44,400"
+			},
+			"offsets": {
+				"from": 42680,
+				"to": 44400
+			},
+			"text": " te va a impactar directamente a ti."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,040",
+				"to": "00:00:47,240"
+			},
+			"offsets": {
+				"from": 45040,
+				"to": 47240
+			},
+			"text": " Entonces en mi caso, para cada quien será totalmente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,240",
+				"to": "00:00:47,860"
+			},
+			"offsets": {
+				"from": 47240,
+				"to": 47860
+			},
+			"text": " diferente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,500",
+				"to": "00:00:55,230"
+			},
+			"offsets": {
+				"from": 48500,
+				"to": 55230
+			},
+			"text": " Pero mi mamá era una persona que no recibió y lo que hablamos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,230",
+				"to": "00:00:58,000"
+			},
+			"offsets": {
+				"from": 55230,
+				"to": 58000
+			},
+			"text": " antes de explicar esto"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,000",
+				"to": "00:01:00,700"
+			},
+			"offsets": {
+				"from": 58000,
+				"to": 60700
+			},
+			"text": " es que se va pasando de generación en generación, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,700",
+				"to": "00:01:03,900"
+			},
+			"offsets": {
+				"from": 60700,
+				"to": 63900
+			},
+			"text": " Cómo se van sintiendo tus antepasados y tiene un impacto en"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,900",
+				"to": "00:01:04,300"
+			},
+			"offsets": {
+				"from": 63900,
+				"to": 64300
+			},
+			"text": " ti."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,460",
+				"to": "00:01:07,560"
+			},
+			"offsets": {
+				"from": 64460,
+				"to": 67560
+			},
+			"text": " Entonces una de las cosas que yo descubrí era que mi mamá"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,560",
+				"to": "00:01:09,260"
+			},
+			"offsets": {
+				"from": 67560,
+				"to": 69260
+			},
+			"text": " no se sentía merecedora,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,420",
+				"to": "00:01:11,440"
+			},
+			"offsets": {
+				"from": 69420,
+				"to": 71440
+			},
+			"text": " mi mamá no tenía autoestima."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,580",
+				"to": "00:01:13,790"
+			},
+			"offsets": {
+				"from": 71580,
+				"to": 73790
+			},
+			"text": " Entonces no me la podía dar a mí, aunque por mucho que me"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,790",
+				"to": "00:01:14,240"
+			},
+			"offsets": {
+				"from": 73790,
+				"to": 74240
+			},
+			"text": " amara,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,760",
+				"to": "00:01:16,200"
+			},
+			"offsets": {
+				"from": 74760,
+				"to": 76200
+			},
+			"text": " tú no puedes dar algo que no eres."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,700",
+				"to": "00:01:21,500"
+			},
+			"offsets": {
+				"from": 76700,
+				"to": 81500
+			},
+			"text": " O sea, y esto lo veo con clientas que igual y aunque amen a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,500",
+				"to": "00:01:23,140"
+			},
+			"offsets": {
+				"from": 81500,
+				"to": 83140
+			},
+			"text": " sus hijos y los abracen,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,260",
+				"to": "00:01:25,900"
+			},
+			"offsets": {
+				"from": 83260,
+				"to": 85900
+			},
+			"text": " pero si ellas no se aman y no tienen esa energía, no la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,900",
+				"to": "00:01:26,860"
+			},
+			"offsets": {
+				"from": 85900,
+				"to": 86860
+			},
+			"text": " pueden transmitir"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,860",
+				"to": "00:01:29,460"
+			},
+			"offsets": {
+				"from": 86860,
+				"to": 89460
+			},
+			"text": " porque como tú educas es a través de tu esencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,080",
+				"to": "00:01:34,220"
+			},
+			"offsets": {
+				"from": 90080,
+				"to": 94220
+			},
+			"text": " Entonces yo crecí, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,280",
+				"to": "00:01:37,380"
+			},
+			"offsets": {
+				"from": 94280,
+				"to": 97380
+			},
+			"text": " Y con esa información y esa programación, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,440",
+				"to": "00:01:39,840"
+			},
+			"offsets": {
+				"from": 97440,
+				"to": 99840
+			},
+			"text": " Y también en mi energía había eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,100",
+				"to": "00:01:44,360"
+			},
+			"offsets": {
+				"from": 100100,
+				"to": 104360
+			},
+			"text": " Y obviamente se fue haciendo más grande el yo no sentirme"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,360",
+				"to": "00:01:46,080"
+			},
+			"offsets": {
+				"from": 104360,
+				"to": 106080
+			},
+			"text": " capaz y muchas cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,080",
+				"to": "00:01:49,220"
+			},
+			"offsets": {
+				"from": 106080,
+				"to": 109220
+			},
+			"text": " Y también algo que solemos hacer es que nos solemos comparar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,220",
+				"to": "00:01:50,120"
+			},
+			"offsets": {
+				"from": 109220,
+				"to": 110120
+			},
+			"text": " sobre todo las mujeres."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,420",
+				"to": "00:01:50,820"
+			},
+			"offsets": {
+				"from": 110420,
+				"to": 110820
+			},
+			"text": " Muchísimo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,680",
+				"to": "00:01:52,920"
+			},
+			"offsets": {
+				"from": 111680,
+				"to": 112920
+			},
+			"text": " Y no nos damos cuenta."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,080",
+				"to": "00:01:56,030"
+			},
+			"offsets": {
+				"from": 113080,
+				"to": 116030
+			},
+			"text": " Y también es como esta programación de esta realidad donde"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,030",
+				"to": "00:01:58,020"
+			},
+			"offsets": {
+				"from": 116030,
+				"to": 118020
+			},
+			"text": " simplemente vemos a las personas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,020",
+				"to": "00:02:02,900"
+			},
+			"offsets": {
+				"from": 118020,
+				"to": 122900
+			},
+			"text": " desde la imagen, no desde el ser que tienen."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,040",
+				"to": "00:02:05,520"
+			},
+			"offsets": {
+				"from": 123040,
+				"to": 125520
+			},
+			"text": " Yo hoy en día me doy cuenta con todo lo que hago que hay"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,520",
+				"to": "00:02:08,680"
+			},
+			"offsets": {
+				"from": 125520,
+				"to": 128680
+			},
+			"text": " mujeres que igual y pueden ser muy hermosas por fuera."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,820",
+				"to": "00:02:11,120"
+			},
+			"offsets": {
+				"from": 128820,
+				"to": 131120
+			},
+			"text": " O sea, como que cumplen con el requisito, pero su energía"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,120",
+				"to": "00:02:17,840"
+			},
+			"offsets": {
+				"from": 131120,
+				"to": 137840
+			},
+			"text": " está, pues no está lo más óptima posible."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,520",
+				"to": "00:02:22,280"
+			},
+			"offsets": {
+				"from": 138520,
+				"to": 142280
+			},
+			"text": " Y entonces puedo ver eso y no lo veo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,600",
+				"to": "00:02:25,280"
+			},
+			"offsets": {
+				"from": 142600,
+				"to": 145280
+			},
+			"text": " Y entonces no es que estén feas, pero como que algo no está,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,280",
+				"to": "00:02:26,880"
+			},
+			"offsets": {
+				"from": 145280,
+				"to": 146880
+			},
+			"text": " no está, no es coherente."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,000",
+				"to": "00:02:29,490"
+			},
+			"offsets": {
+				"from": 147000,
+				"to": 149490
+			},
+			"text": " Y entonces no pueden transmitir su belleza tal cual como"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,490",
+				"to": "00:02:29,820"
+			},
+			"offsets": {
+				"from": 149490,
+				"to": 149820
+			},
+			"text": " son."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,480",
+				"to": "00:02:33,820"
+			},
+			"offsets": {
+				"from": 150480,
+				"to": 153820
+			},
+			"text": " Entonces el tema de la belleza es 100%."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,820",
+				"to": "00:02:37,320"
+			},
+			"offsets": {
+				"from": 153820,
+				"to": 157320
+			},
+			"text": " Obviamente hay personas que tenemos rasgos, etcétera."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,520",
+				"to": "00:02:42,220"
+			},
+			"offsets": {
+				"from": 157520,
+				"to": 162220
+			},
+			"text": " Pero Jorge, de verdad, si tuvieras una foto mía antes y"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,220",
+				"to": "00:02:45,080"
+			},
+			"offsets": {
+				"from": 162220,
+				"to": 165080
+			},
+			"text": " como me veo ahora, es impresionante."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,320",
+				"to": "00:02:48,710"
+			},
+			"offsets": {
+				"from": 165320,
+				"to": 168710
+			},
+			"text": " Y todo tiene que ver con cuán feliz ahora soy, con cuán gozo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:48,710",
+				"to": "00:02:51,920"
+			},
+			"offsets": {
+				"from": 168710,
+				"to": 171920
+			},
+			"text": " mi vida, con todas las inseguridades que me he quitado."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,120",
+				"to": "00:02:54,600"
+			},
+			"offsets": {
+				"from": 172120,
+				"to": 174600
+			},
+			"text": " Y hasta una inseguridad que no tenga nada que ver con tu"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,600",
+				"to": "00:02:56,300"
+			},
+			"offsets": {
+				"from": 174600,
+				"to": 176300
+			},
+			"text": " belleza, impacte en tu belleza."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:56,400",
+				"to": "00:02:59,370"
+			},
+			"offsets": {
+				"from": 176400,
+				"to": 179370
+			},
+			"text": " O sea, por ejemplo, si yo creo que soy tonta, que igual y"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,370",
+				"to": "00:03:01,800"
+			},
+			"offsets": {
+				"from": 179370,
+				"to": 181800
+			},
+			"text": " igual no tiene nada que ver con mi belleza,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,280",
+				"to": "00:03:04,280"
+			},
+			"offsets": {
+				"from": 182280,
+				"to": 184280
+			},
+			"text": " porque dicen que hay mujeres son guapas y son tontas."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:04,340",
+				"to": "00:03:07,870"
+			},
+			"offsets": {
+				"from": 184340,
+				"to": 187870
+			},
+			"text": " Pero si yo creo que soy tonta, mi belleza no la voy a poder"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,870",
+				"to": "00:03:10,360"
+			},
+			"offsets": {
+				"from": 187870,
+				"to": 190360
+			},
+			"text": " transmitir adecuadamente, no?"
+		}
+	]
+}

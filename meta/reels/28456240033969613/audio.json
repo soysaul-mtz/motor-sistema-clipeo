@@ -1,0 +1,670 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,600"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3600
+			},
+			"text": " Hubo un esquema, ha habido varios ponzis aquí muy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,600",
+				"to": "00:00:05,020"
+			},
+			"offsets": {
+				"from": 3600,
+				"to": 5020
+			},
+			"text": " importantes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,160",
+				"to": "00:00:07,040"
+			},
+			"offsets": {
+				"from": 5160,
+				"to": 7040
+			},
+			"text": " pero hubo uno de un tema inmobiliario."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,340",
+				"to": "00:00:12,760"
+			},
+			"offsets": {
+				"from": 8340,
+				"to": 12760
+			},
+			"text": " Un tipo que se sube, no sé si lo escuchaste, hace como tres"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,760",
+				"to": "00:00:13,500"
+			},
+			"offsets": {
+				"from": 12760,
+				"to": 13500
+			},
+			"text": " años."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,380",
+				"to": "00:00:17,710"
+			},
+			"offsets": {
+				"from": 14380,
+				"to": 17710
+			},
+			"text": " A ver, este tipo, fíjate, tenía fotos con, fíjate cómo ahí"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,710",
+				"to": "00:00:19,480"
+			},
+			"offsets": {
+				"from": 17710,
+				"to": 19480
+			},
+			"text": " va la manipulación."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,760",
+				"to": "00:00:21,260"
+			},
+			"offsets": {
+				"from": 19760,
+				"to": 21260
+			},
+			"text": " No me acuerdo, era una empresa inmobiliaria."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,320",
+				"to": "00:00:23,600"
+			},
+			"offsets": {
+				"from": 22320,
+				"to": 23600
+			},
+			"text": " Te voy a decir cómo me di cuenta y después."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,600",
+				"to": "00:00:25,460"
+			},
+			"offsets": {
+				"from": 23600,
+				"to": 25460
+			},
+			"text": " Sí, sí, Luis, cómo no, yo desayuné con él."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,500",
+				"to": "00:00:26,240"
+			},
+			"offsets": {
+				"from": 25500,
+				"to": 26240
+			},
+			"text": " Ah, bueno, fue muy grande."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,580",
+				"to": "00:00:28,840"
+			},
+			"offsets": {
+				"from": 26580,
+				"to": 28840
+			},
+			"text": " Yo desayuné con él y con unos futbolistas me llevaron."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,840",
+				"to": "00:00:31,540"
+			},
+			"offsets": {
+				"from": 28840,
+				"to": 31540
+			},
+			"text": " Ah, mira, yo te voy a decir por qué me di cuenta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,900",
+				"to": "00:00:32,100"
+			},
+			"offsets": {
+				"from": 31900,
+				"to": 32100
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,720",
+				"to": "00:00:36,070"
+			},
+			"offsets": {
+				"from": 33720,
+				"to": 36070
+			},
+			"text": " Bueno, el tema es que también los estafadores son gente muy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,070",
+				"to": "00:00:38,320"
+			},
+			"offsets": {
+				"from": 36070,
+				"to": 38320
+			},
+			"text": " carismática, muy buena onda."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,580",
+				"to": "00:00:40,760"
+			},
+			"offsets": {
+				"from": 38580,
+				"to": 40760
+			},
+			"text": " Obviamente, pues, ¿cómo vas a convencer a la gente?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,280",
+				"to": "00:00:43,340"
+			},
+			"offsets": {
+				"from": 41280,
+				"to": 43340
+			},
+			"text": " Yo me di cuenta de esta estafa porque un futbolista que era"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,340",
+				"to": "00:00:44,940"
+			},
+			"offsets": {
+				"from": 43340,
+				"to": 44940
+			},
+			"text": " capitán de Chivas fue conmigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,280",
+				"to": "00:00:45,760"
+			},
+			"offsets": {
+				"from": 45280,
+				"to": 45760
+			},
+			"text": " Ah, mira."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,260",
+				"to": "00:00:47,940"
+			},
+			"offsets": {
+				"from": 46260,
+				"to": 47940
+			},
+			"text": " Y llegó conmigo, estábamos así, me preguntó."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,260",
+				"to": "00:00:50,900"
+			},
+			"offsets": {
+				"from": 49260,
+				"to": 50900
+			},
+			"text": " Oye, pues, ¿quiere invertir conmigo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,940",
+				"to": "00:00:53,620"
+			},
+			"offsets": {
+				"from": 50940,
+				"to": 53620
+			},
+			"text": " Yo le dije, oye, pues, tengo locales, depas, todo esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,780",
+				"to": "00:00:54,720"
+			},
+			"offsets": {
+				"from": 53780,
+				"to": 54720
+			},
+			"text": " ¿Y cuánto anda de rendimiento?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,800",
+				"to": "00:00:57,280"
+			},
+			"offsets": {
+				"from": 54800,
+				"to": 57280
+			},
+			"text": " Pues, como el ocho, más mira, seis, siete de plusvalía."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,400",
+				"to": "00:01:01,230"
+			},
+			"offsets": {
+				"from": 58400,
+				"to": 61230
+			},
+			"text": " Me dijo, oye, pues, yo estoy invirtiendo con un señor que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,230",
+				"to": "00:01:02,960"
+			},
+			"offsets": {
+				"from": 61230,
+				"to": 62960
+			},
+			"text": " me ofrece ocho, pero mensual."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,580",
+				"to": "00:01:06,580"
+			},
+			"offsets": {
+				"from": 64580,
+				"to": 66580
+			},
+			"text": " Digo, a ver, así, fíjate, Jorge."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,640",
+				"to": "00:01:06,740"
+			},
+			"offsets": {
+				"from": 66640,
+				"to": 66740
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,980",
+				"to": "00:01:09,120"
+			},
+			"offsets": {
+				"from": 66980,
+				"to": 69120
+			},
+			"text": " Sin saber quién era, qué hacía, nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,640",
+				"to": "00:01:12,740"
+			},
+			"offsets": {
+				"from": 69640,
+				"to": 72740
+			},
+			"text": " Le dije, eso, así, yo soy muy directo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,820",
+				"to": "00:01:14,460"
+			},
+			"offsets": {
+				"from": 72820,
+				"to": 74460
+			},
+			"text": " Eso que me acabas de decir es estafa."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,680",
+				"to": "00:01:16,640"
+			},
+			"offsets": {
+				"from": 74680,
+				"to": 76640
+			},
+			"text": " Te firmo que es una estafa en lo que estás."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,720",
+				"to": "00:01:18,920"
+			},
+			"offsets": {
+				"from": 77720,
+				"to": 78920
+			},
+			"text": " No, hombre, ¿cómo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,340",
+				"to": "00:01:22,560"
+			},
+			"offsets": {
+				"from": 79340,
+				"to": 82560
+			},
+			"text": " Tiene todos estos años, se han invertido artistas y futbolistas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,560",
+				"to": "00:01:24,240"
+			},
+			"offsets": {
+				"from": 82560,
+				"to": 84240
+			},
+			"text": " y se la lleva con el gobernador."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,360",
+				"to": "00:01:24,880"
+			},
+			"offsets": {
+				"from": 84360,
+				"to": 84880
+			},
+			"text": " Todo eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,940",
+				"to": "00:01:28,560"
+			},
+			"offsets": {
+				"from": 85940,
+				"to": 88560
+			},
+			"text": " Ah, ahí es donde entramos como una gente carismática."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,940",
+				"to": "00:01:32,780"
+			},
+			"offsets": {
+				"from": 89940,
+				"to": 92780
+			},
+			"text": " Si ya, si este güey, fíjate, el razonamiento de este futbolista."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,560",
+				"to": "00:01:35,290"
+			},
+			"offsets": {
+				"from": 93560,
+				"to": 95290
+			},
+			"text": " Ya se toma fotos con el gobernador y su amigo, con"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,290",
+				"to": "00:01:37,760"
+			},
+			"offsets": {
+				"from": 95290,
+				"to": 97760
+			},
+			"text": " presidentes municipales, con artistas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,980",
+				"to": "00:01:38,940"
+			},
+			"offsets": {
+				"from": 97980,
+				"to": 98940
+			},
+			"text": " Ya por eso es real."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,500",
+				"to": "00:01:39,760"
+			},
+			"offsets": {
+				"from": 99500,
+				"to": 99760
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,260",
+				"to": "00:01:42,060"
+			},
+			"offsets": {
+				"from": 100260,
+				"to": 102060
+			},
+			"text": " Y no les ha fallado en el pago en cuatro años."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,180",
+				"to": "00:01:44,100"
+			},
+			"offsets": {
+				"from": 103180,
+				"to": 104100
+			},
+			"text": " Y le expliqué."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,300",
+				"to": "00:01:46,860"
+			},
+			"offsets": {
+				"from": 104300,
+				"to": 106860
+			},
+			"text": " Ahí le dije, mira, esto que acabamos de explicar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,080",
+				"to": "00:01:48,900"
+			},
+			"offsets": {
+				"from": 107080,
+				"to": 108900
+			},
+			"text": " Mientras siga habiendo nuevos inversionistas, te van a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,900",
+				"to": "00:01:49,660"
+			},
+			"offsets": {
+				"from": 108900,
+				"to": 109660
+			},
+			"text": " seguir pagando."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,260",
+				"to": "00:01:50,440"
+			},
+			"offsets": {
+				"from": 110260,
+				"to": 110440
+			},
+			"text": " ¿Ok?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,520",
+				"to": "00:01:52,900"
+			},
+			"offsets": {
+				"from": 110520,
+				"to": 112900
+			},
+			"text": " Porque, pues, va a seguir existiendo lana para pagarte."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,180",
+				"to": "00:01:55,600"
+			},
+			"offsets": {
+				"from": 113180,
+				"to": 115600
+			},
+			"text": " Y no importa que sea el amigo de quien sea o lo que sea."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,440",
+				"to": "00:01:58,350"
+			},
+			"offsets": {
+				"from": 116440,
+				"to": 118350
+			},
+			"text": " Te firmo que, a ver, le dije, ¿qué negocio hace de bienes"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,350",
+				"to": "00:01:58,960"
+			},
+			"offsets": {
+				"from": 118350,
+				"to": 118960
+			},
+			"text": " raíces?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,800",
+				"to": "00:02:01,420"
+			},
+			"offsets": {
+				"from": 119800,
+				"to": 121420
+			},
+			"text": " Segunda cosa para identificar un Ponzi."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,820",
+				"to": "00:02:03,700"
+			},
+			"offsets": {
+				"from": 121820,
+				"to": 123700
+			},
+			"text": " Pues, como que remode la casa si las vende."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,780",
+				"to": "00:02:06,350"
+			},
+			"offsets": {
+				"from": 123780,
+				"to": 126350
+			},
+			"text": " Le dije, eso no tiene ningún, ahora sí te lo digo como"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,350",
+				"to": "00:02:09,240"
+			},
+			"offsets": {
+				"from": 126350,
+				"to": 129240
+			},
+			"text": " experto en inmobiliario, eso no tiene ningún sentido."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,260",
+				"to": "00:02:11,260"
+			},
+			"offsets": {
+				"from": 130260,
+				"to": 131260
+			},
+			"text": " ¡Gracias!"
+		}
+	]
+}

@@ -1,0 +1,714 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,540"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2540
+			},
+			"text": " En la vida de un hombre siempre va a haber tu primer amor,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,540",
+				"to": "00:00:05,840"
+			},
+			"offsets": {
+				"from": 2540,
+				"to": 5840
+			},
+			"text": " el amor de tu vida y tu esposa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,040",
+				"to": "00:00:09,510"
+			},
+			"offsets": {
+				"from": 7040,
+				"to": 9510
+			},
+			"text": " ¡Ah, chingado! Obviamente hasta me ofendí cuando me lo dijo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,510",
+				"to": "00:00:11,740"
+			},
+			"offsets": {
+				"from": 9510,
+				"to": 11740
+			},
+			"text": " mi tío. ¿Qué piensas de eso?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,520",
+				"to": "00:00:17,720"
+			},
+			"offsets": {
+				"from": 12520,
+				"to": 17720
+			},
+			"text": " En la vida solo tendrás tres amores. Pues es cierto hasta"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,720",
+				"to": "00:00:18,740"
+			},
+			"offsets": {
+				"from": 17720,
+				"to": 18740
+			},
+			"text": " cierto punto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,800",
+				"to": "00:00:22,240"
+			},
+			"offsets": {
+				"from": 19800,
+				"to": 22240
+			},
+			"text": " pero yo soy de la idea de que tu tercer amor se puede"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,240",
+				"to": "00:00:24,720"
+			},
+			"offsets": {
+				"from": 22240,
+				"to": 24720
+			},
+			"text": " transformar en los otros tres."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,040",
+				"to": "00:00:30,820"
+			},
+			"offsets": {
+				"from": 27040,
+				"to": 30820
+			},
+			"text": " Porque se puede llamar etapas del amor por como lo vas conociendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,000",
+				"to": "00:00:32,790"
+			},
+			"offsets": {
+				"from": 31000,
+				"to": 32790
+			},
+			"text": " O sea, la primera persona a la que te enamoras es donde te"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,790",
+				"to": "00:00:33,480"
+			},
+			"offsets": {
+				"from": 32790,
+				"to": 33480
+			},
+			"text": " das cuenta de que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,480",
+				"to": "00:00:35,520"
+			},
+			"offsets": {
+				"from": 33480,
+				"to": 35520
+			},
+			"text": " igual y no me gusta tanto que me abracen."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,040",
+				"to": "00:00:39,040"
+			},
+			"offsets": {
+				"from": 36040,
+				"to": 39040
+			},
+			"text": " O igual y, bueno, es muy celosa, pero chance así es el amor."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,780",
+				"to": "00:00:41,980"
+			},
+			"offsets": {
+				"from": 39780,
+				"to": 41980
+			},
+			"text": " El primer amor te estás amoldando, o sea, no conoces."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,520",
+				"to": "00:00:45,520"
+			},
+			"offsets": {
+				"from": 42520,
+				"to": 45520
+			},
+			"text": " El segundo, quizá ya tienes unas bases establecidas y te"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,520",
+				"to": "00:00:47,380"
+			},
+			"offsets": {
+				"from": 45520,
+				"to": 47380
+			},
+			"text": " enamoras con más intensidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,060",
+				"to": "00:00:50,450"
+			},
+			"offsets": {
+				"from": 48060,
+				"to": 50450
+			},
+			"text": " Y probablemente te vaya a lastimar o quizá está más maleado"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,450",
+				"to": "00:00:51,560"
+			},
+			"offsets": {
+				"from": 50450,
+				"to": 51560
+			},
+			"text": " o maleada que tú."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,560",
+				"to": "00:00:55,350"
+			},
+			"offsets": {
+				"from": 51560,
+				"to": 55350
+			},
+			"text": " Y el tercer amor, que por lo general es cuando ya vivimos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,350",
+				"to": "00:00:57,660"
+			},
+			"offsets": {
+				"from": 55350,
+				"to": 57660
+			},
+			"text": " experiencias por primera vez,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,080",
+				"to": "00:01:00,710"
+			},
+			"offsets": {
+				"from": 58080,
+				"to": 60710
+			},
+			"text": " es cuando ya nos lastimaron, es cuando ya sufrimos, es"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,710",
+				"to": "00:01:01,620"
+			},
+			"offsets": {
+				"from": 60710,
+				"to": 61620
+			},
+			"text": " cuando quizás ya sabes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,780",
+				"to": "00:01:04,540"
+			},
+			"offsets": {
+				"from": 61780,
+				"to": 64540
+			},
+			"text": " o ya estás harta del amor o lo estás buscando pero con cuidadito."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,220",
+				"to": "00:01:08,850"
+			},
+			"offsets": {
+				"from": 65220,
+				"to": 68850
+			},
+			"text": " Y el tercer amor es el que te adaptas, por así decirlo, ya"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,850",
+				"to": "00:01:09,380"
+			},
+			"offsets": {
+				"from": 68850,
+				"to": 69380
+			},
+			"text": " pensando en alguien,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,780",
+				"to": "00:01:12,310"
+			},
+			"offsets": {
+				"from": 69780,
+				"to": 72310
+			},
+			"text": " no tanto como un necesito, sino como un complemento, una"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,310",
+				"to": "00:01:13,040"
+			},
+			"offsets": {
+				"from": 72310,
+				"to": 73040
+			},
+			"text": " relación."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,920",
+				"to": "00:01:16,770"
+			},
+			"offsets": {
+				"from": 73920,
+				"to": 76770
+			},
+			"text": " Por eso dicen que el tercer amor es el bueno, con el que te"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,770",
+				"to": "00:01:18,980"
+			},
+			"offsets": {
+				"from": 76770,
+				"to": 78980
+			},
+			"text": " quedas, porque ya conoces, porque ya sabes."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,020",
+				"to": "00:01:22,720"
+			},
+			"offsets": {
+				"from": 80020,
+				"to": 82720
+			},
+			"text": " ¿Cómo detectarlo? ¿Cómo saber que es la persona correcta?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,140",
+				"to": "00:01:26,260"
+			},
+			"offsets": {
+				"from": 85140,
+				"to": 86260
+			},
+			"text": " Si te aman de verdad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,160",
+				"to": "00:01:30,640"
+			},
+			"offsets": {
+				"from": 87160,
+				"to": 90640
+			},
+			"text": " Y si te sientes con las ganas, llámese, de amar también."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,140",
+				"to": "00:01:31,540"
+			},
+			"offsets": {
+				"from": 91140,
+				"to": 91540
+			},
+			"text": " ¿Qué es amor?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,100",
+				"to": "00:01:34,140"
+			},
+			"offsets": {
+				"from": 92100,
+				"to": 94140
+			},
+			"text": " Amar es velar por la libertad de la otra persona."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,360",
+				"to": "00:01:38,480"
+			},
+			"offsets": {
+				"from": 96360,
+				"to": 98480
+			},
+			"text": " Si el amor, un te amo es de dos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,500",
+				"to": "00:01:43,130"
+			},
+			"offsets": {
+				"from": 99500,
+				"to": 103130
+			},
+			"text": " O sea, si yo amo a alguien, deseo que sea libre de sus espacios,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,130",
+				"to": "00:01:44,320"
+			},
+			"offsets": {
+				"from": 103130,
+				"to": 104320
+			},
+			"text": " de sus actividades."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,220",
+				"to": "00:01:46,820"
+			},
+			"offsets": {
+				"from": 105220,
+				"to": 106820
+			},
+			"text": " Yo deseo que incluso, oye, te quieres ir a hacer deporte,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,820",
+				"to": "00:01:48,120"
+			},
+			"offsets": {
+				"from": 106820,
+				"to": 108120
+			},
+			"text": " siéntete con la libertad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,220",
+				"to": "00:01:50,080"
+			},
+			"offsets": {
+				"from": 108220,
+				"to": 110080
+			},
+			"text": " No pasa nada si estamos dos días sin estar juntos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,440",
+				"to": "00:01:51,020"
+			},
+			"offsets": {
+				"from": 110440,
+				"to": 111020
+			},
+			"text": " Está increíble."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,380",
+				"to": "00:01:53,120"
+			},
+			"offsets": {
+				"from": 111380,
+				"to": 113120
+			},
+			"text": " Porque tú eres libre y porque quiero que seas feliz."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,740",
+				"to": "00:01:55,420"
+			},
+			"offsets": {
+				"from": 113740,
+				"to": 115420
+			},
+			"text": " Por eso en ocasiones hay gente que dice que amar es dejar"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,420",
+				"to": "00:01:55,740"
+			},
+			"offsets": {
+				"from": 115420,
+				"to": 115740
+			},
+			"text": " ir."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,940",
+				"to": "00:02:00,240"
+			},
+			"offsets": {
+				"from": 116940,
+				"to": 120240
+			},
+			"text": " Entonces, ¿por qué el amor tiene que ser de dos?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,280",
+				"to": "00:02:04,960"
+			},
+			"offsets": {
+				"from": 121280,
+				"to": 124960
+			},
+			"text": " Porque en sí al final, y desde mi punto de vista, lo que se"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,960",
+				"to": "00:02:09,720"
+			},
+			"offsets": {
+				"from": 124960,
+				"to": 129720
+			},
+			"text": " llama amor es ese trabajo en conjunto que pasa por el paso"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,720",
+				"to": "00:02:10,920"
+			},
+			"offsets": {
+				"from": 129720,
+				"to": 130920
+			},
+			"text": " del tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,980",
+				"to": "00:02:13,060"
+			},
+			"offsets": {
+				"from": 131980,
+				"to": 133060
+			},
+			"text": " Porque al inicio te enamoras."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,260",
+				"to": "00:02:15,100"
+			},
+			"offsets": {
+				"from": 133260,
+				"to": 135100
+			},
+			"text": " Y al inicio cualquier relación es muy sencilla."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,680",
+				"to": "00:02:15,920"
+			},
+			"offsets": {
+				"from": 135680,
+				"to": 135920
+			},
+			"text": " ¿Por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,000",
+				"to": "00:02:17,320"
+			},
+			"offsets": {
+				"from": 136000,
+				"to": 137320
+			},
+			"text": " Porque es lo nuevo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,760",
+				"to": "00:02:18,740"
+			},
+			"offsets": {
+				"from": 137760,
+				"to": 138740
+			},
+			"text": " Porque nos estamos conociendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,280",
+				"to": "00:02:20,680"
+			},
+			"offsets": {
+				"from": 139280,
+				"to": 140680
+			},
+			"text": " Porque ahorita no hay defectos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,120",
+				"to": "00:02:23,060"
+			},
+			"offsets": {
+				"from": 141120,
+				"to": 143060
+			},
+			"text": " Y con el paso del tiempo ya te das cuenta como que, ay,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,060",
+				"to": "00:02:24,540"
+			},
+			"offsets": {
+				"from": 143060,
+				"to": 144540
+			},
+			"text": " como a ti que no me caí tan bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,960",
+				"to": "00:02:26,080"
+			},
+			"offsets": {
+				"from": 144960,
+				"to": 146080
+			},
+			"text": " No es que camina bien chueco."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,560",
+				"to": "00:02:28,740"
+			},
+			"offsets": {
+				"from": 146560,
+				"to": 148740
+			},
+			"text": " Es que esos pantalones que traen no me encantan."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,740",
+				"to": "00:02:30,280"
+			},
+			"offsets": {
+				"from": 148740,
+				"to": 150280
+			},
+			"text": " Ya le comienzas a ver defectitos a tu pareja."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,180",
+				"to": "00:02:35,280"
+			},
+			"offsets": {
+				"from": 151180,
+				"to": 155280
+			},
+			"text": " Y lo que se llama amor es ese trabajo mutuo de mantener"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,280",
+				"to": "00:02:35,960"
+			},
+			"offsets": {
+				"from": 155280,
+				"to": 155960
+			},
+			"text": " algo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,140",
+				"to": "00:02:38,760"
+			},
+			"offsets": {
+				"from": 157140,
+				"to": 158760
+			},
+			"text": " Y si no hay dos, pues no es amor."
+		}
+	]
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 3.4,
+  "texto": "Ya hoy en día hay gente que viene y me dice Margarita, pero el dinero no lo es todo."
+ },
+ {
+  "ini": 3.4,
+  "fin": 4.9,
+  "texto": "Yo le digo, ¿estás quebrado, cierto?"
+ },
+ {
+  "ini": 4.9,
+  "fin": 5.8,
+  "texto": "Me dice, ¿cómo sabes?"
+ },
+ {
+  "ini": 5.8,
+  "fin": 8.1,
+  "texto": "A lo que tú no le das importancia no lo vas a tener."
+ },
+ {
+  "ini": 8.1,
+  "fin": 11.2,
+  "texto": "Si para ti no es importante el deporte, en tu casa no va a haber una bicicleta."
+ },
+ {
+  "ini": 11.2,
+  "fin": 15.0,
+  "texto": "Obviamente, obviamente, cosa más importante es que el dinero."
+ }
+]

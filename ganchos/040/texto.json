@@ -1,0 +1,27 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 5.6,
+  "texto": "Un geriatra me dijo esto, me dijo, yo cuando una persona mayor llega a mi consulta, solo"
+ },
+ {
+  "ini": 5.6,
+  "fin": 7.8,
+  "texto": "le pregunto tres cosas."
+ },
+ {
+  "ini": 7.8,
+  "fin": 10.3,
+  "texto": "Y con eso se perfecto qué males va a tener."
+ },
+ {
+  "ini": 10.3,
+  "fin": 14.8,
+  "texto": "Entonces yo le dije, ah, pues interesante, solo tres preguntas y con eso defines todo"
+ },
+ {
+  "ini": 14.8,
+  "fin": 15.3,
+  "texto": "su..."
+ }
+]

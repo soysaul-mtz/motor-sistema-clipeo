@@ -1,0 +1,549 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,420"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2420
+			},
+			"text": " Ver los problemas como oportunidades, ¿cuál es el regalo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,980",
+				"to": "00:00:06,210"
+			},
+			"offsets": {
+				"from": 2980,
+				"to": 6210
+			},
+			"text": " Ah, y algo muy importante, bueno, bueno, es 100%"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,210",
+				"to": "00:00:06,960"
+			},
+			"offsets": {
+				"from": 6210,
+				"to": 6960
+			},
+			"text": " responsabilidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,520",
+				"to": "00:00:09,860"
+			},
+			"offsets": {
+				"from": 7520,
+				"to": 9860
+			},
+			"text": " ¿Sabes? ¿Qué es lo que está dentro mío que lo atrae?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,520",
+				"to": "00:00:14,450"
+			},
+			"offsets": {
+				"from": 10520,
+				"to": 14450
+			},
+			"text": " La gente lo confunde con culpa, pero 100% responsabilidad"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,450",
+				"to": "00:00:15,420"
+			},
+			"offsets": {
+				"from": 14450,
+				"to": 15420
+			},
+			"text": " te libera."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,840",
+				"to": "00:00:19,040"
+			},
+			"offsets": {
+				"from": 15840,
+				"to": 19040
+			},
+			"text": " Eso te hace libre, porque ahora ya no dependes de los demás,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,180",
+				"to": "00:00:20,440"
+			},
+			"offsets": {
+				"from": 19180,
+				"to": 20440
+			},
+			"text": " no dependes que cambia afuera."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,980",
+				"to": "00:00:23,700"
+			},
+			"offsets": {
+				"from": 20980,
+				"to": 23700
+			},
+			"text": " Y yo aprendí que cuando yo cambio, todo cambia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,180",
+				"to": "00:00:26,400"
+			},
+			"offsets": {
+				"from": 24180,
+				"to": 26400
+			},
+			"text": " Igual, a veces me engancho y trato de cambiar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,140",
+				"to": "00:00:29,340"
+			},
+			"offsets": {
+				"from": 27140,
+				"to": 29340
+			},
+			"text": " ¿No es cierto? Pienso que sí el problema está afuera, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,340",
+				"to": "00:00:32,580"
+			},
+			"offsets": {
+				"from": 29340,
+				"to": 32580
+			},
+			"text": " Somos humanos, pero otra vez, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,580",
+				"to": "00:00:35,780"
+			},
+			"offsets": {
+				"from": 32580,
+				"to": 35780
+			},
+			"text": " Vuelvo al suelto y confío, vuelvo al estar presente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,940",
+				"to": "00:00:37,360"
+			},
+			"offsets": {
+				"from": 35940,
+				"to": 37360
+			},
+			"text": " porque nunca estamos presentes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,720",
+				"to": "00:00:40,740"
+			},
+			"offsets": {
+				"from": 37720,
+				"to": 40740
+			},
+			"text": " Entonces, para mí cambió mucho, por ejemplo, como te digo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,180",
+				"to": "00:00:45,060"
+			},
+			"offsets": {
+				"from": 41180,
+				"to": 45060
+			},
+			"text": " soltar en un momento de un divorcio y soltar la seguridad"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,060",
+				"to": "00:00:45,780"
+			},
+			"offsets": {
+				"from": 45060,
+				"to": 45780
+			},
+			"text": " económica"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,780",
+				"to": "00:00:48,980"
+			},
+			"offsets": {
+				"from": 45780,
+				"to": 48980
+			},
+			"text": " de un cheque todos los meses en Estados Unidos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,120",
+				"to": "00:00:53,170"
+			},
+			"offsets": {
+				"from": 49120,
+				"to": 53170
+			},
+			"text": " de un estudio contable, y digo, no, voy a empezar mi propia"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,170",
+				"to": "00:00:53,700"
+			},
+			"offsets": {
+				"from": 53170,
+				"to": 53700
+			},
+			"text": " práctica."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,820",
+				"to": "00:00:57,300"
+			},
+			"offsets": {
+				"from": 53820,
+				"to": 57300
+			},
+			"text": " ¿Y cómo venían? En ese momento no había celulares ni nada,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,300",
+				"to": "00:00:59,760"
+			},
+			"offsets": {
+				"from": 57300,
+				"to": 59760
+			},
+			"text": " era el teléfono que levantabas y decías,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,000",
+				"to": "00:01:03,230"
+			},
+			"offsets": {
+				"from": 60000,
+				"to": 63230
+			},
+			"text": " alguien me dio su nombre y número, me dijo que me puede"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,230",
+				"to": "00:01:03,600"
+			},
+			"offsets": {
+				"from": 63230,
+				"to": 63600
+			},
+			"text": " ayudar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,960",
+				"to": "00:01:05,020"
+			},
+			"offsets": {
+				"from": 63960,
+				"to": 65020
+			},
+			"text": " Y era todo así."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,320",
+				"to": "00:01:07,700"
+			},
+			"offsets": {
+				"from": 65320,
+				"to": 67700
+			},
+			"text": " ¿Cómo era que me mandaban esos clientes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,300",
+				"to": "00:01:13,320"
+			},
+			"offsets": {
+				"from": 68300,
+				"to": 73320
+			},
+			"text": " ¿Cómo era que yo pude ver cómo funcionaba esto en los negocios?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,740",
+				"to": "00:01:17,070"
+			},
+			"offsets": {
+				"from": 73740,
+				"to": 77070
+			},
+			"text": " ¿Sabes? La gente deja lo espiritual y piensa, no, eso es lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,070",
+				"to": "00:01:18,360"
+			},
+			"offsets": {
+				"from": 77070,
+				"to": 78360
+			},
+			"text": " personal y eso no lo hablo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,440",
+				"to": "00:01:19,660"
+			},
+			"offsets": {
+				"from": 78440,
+				"to": 79660
+			},
+			"text": " no lo cuento, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,380",
+				"to": "00:01:22,220"
+			},
+			"offsets": {
+				"from": 80380,
+				"to": 82220
+			},
+			"text": " ¿Sabes qué me dijeron una vez en Japón?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,460",
+				"to": "00:01:28,240"
+			},
+			"offsets": {
+				"from": 83460,
+				"to": 88240
+			},
+			"text": " Me dijeron, ¿por qué cuando haces seminarios de Ho'oponopono"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,240",
+				"to": "00:01:29,040"
+			},
+			"offsets": {
+				"from": 88240,
+				"to": 89040
+			},
+			"text": " para negocios,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,160",
+				"to": "00:01:33,020"
+			},
+			"offsets": {
+				"from": 89160,
+				"to": 93020
+			},
+			"text": " empresas, no le pones Ho'oponopono, no dices que tiene un"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,020",
+				"to": "00:01:34,400"
+			},
+			"offsets": {
+				"from": 93020,
+				"to": 94400
+			},
+			"text": " componente espiritual?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,400",
+				"to": "00:01:37,320"
+			},
+			"offsets": {
+				"from": 94400,
+				"to": 97320
+			},
+			"text": " Y digo, en Estados Unidos no me contrata nadie, pues piensan"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,320",
+				"to": "00:01:38,220"
+			},
+			"offsets": {
+				"from": 97320,
+				"to": 98220
+			},
+			"text": " que es religioso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,720",
+				"to": "00:01:42,210"
+			},
+			"offsets": {
+				"from": 98720,
+				"to": 102210
+			},
+			"text": " Y ellos me dijeron, en Japón no te contratamos a menos que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,210",
+				"to": "00:01:44,920"
+			},
+			"offsets": {
+				"from": 102210,
+				"to": 104920
+			},
+			"text": " sepamos que tiene un componente espiritual,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,200",
+				"to": "00:01:48,560"
+			},
+			"offsets": {
+				"from": 105200,
+				"to": 108560
+			},
+			"text": " porque en Japón sabemos que todos los negocios exitosos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,860",
+				"to": "00:01:51,920"
+			},
+			"offsets": {
+				"from": 108860,
+				"to": 111920
+			},
+			"text": " la base de un negocio exitoso es la espiritualidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,760",
+				"to": "00:01:57,120"
+			},
+			"offsets": {
+				"from": 112760,
+				"to": 117120
+			},
+			"text": " Y si te fijas, mucha gente, como te digo, no lo habla, pero"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,120",
+				"to": "00:01:59,460"
+			},
+			"offsets": {
+				"from": 117120,
+				"to": 119460
+			},
+			"text": " mucha gente es creyente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,400",
+				"to": "00:02:03,810"
+			},
+			"offsets": {
+				"from": 120400,
+				"to": 123810
+			},
+			"text": " mucha gente cree que hay algo más que esto, o que somos más"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,810",
+				"to": "00:02:05,660"
+			},
+			"offsets": {
+				"from": 123810,
+				"to": 125660
+			},
+			"text": " que esto, que este cuerpo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,680",
+				"to": "00:02:08,980"
+			},
+			"offsets": {
+				"from": 126680,
+				"to": 128980
+			},
+			"text": " o que no estamos aquí para pasarla, que esta es una"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,980",
+				"to": "00:02:10,140"
+			},
+			"offsets": {
+				"from": 128980,
+				"to": 130140
+			},
+			"text": " oportunidad."
+		}
+	]
+}

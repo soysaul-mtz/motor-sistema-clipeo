@@ -1,0 +1,1517 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,360"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3360
+			},
+			"text": " Y le dije a mi madre, mamá, dejo este trabajo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,340",
+				"to": "00:00:06,160"
+			},
+			"offsets": {
+				"from": 4340,
+				"to": 6160
+			},
+			"text": " Mi madre, ¿perdona? ¿Qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,280",
+				"to": "00:00:10,080"
+			},
+			"offsets": {
+				"from": 7280,
+				"to": 10080
+			},
+			"text": " Pero si, pero si, esto es el sueño."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,240",
+				"to": "00:00:12,820"
+			},
+			"offsets": {
+				"from": 10240,
+				"to": 12820
+			},
+			"text": " ¿Cómo sales de Zaragoza para irte a Silicon Valley?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,360",
+				"to": "00:00:14,580"
+			},
+			"offsets": {
+				"from": 13360,
+				"to": 14580
+			},
+			"text": " Uy, esa es una historia muy bonita."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,800",
+				"to": "00:00:19,260"
+			},
+			"offsets": {
+				"from": 15800,
+				"to": 19260
+			},
+			"text": " Cuando yo estaba en Zaragoza, tuve muchísimo éxito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,900",
+				"to": "00:00:22,840"
+			},
+			"offsets": {
+				"from": 19900,
+				"to": 22840
+			},
+			"text": " No era un estudiante, bueno, normal, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,840",
+				"to": "00:00:25,740"
+			},
+			"offsets": {
+				"from": 22840,
+				"to": 25740
+			},
+			"text": " Pero al final, como que terminé la carrera, la estaba"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,740",
+				"to": "00:00:27,660"
+			},
+			"offsets": {
+				"from": 25740,
+				"to": 27660
+			},
+			"text": " terminando y encontré un trabajo en ingeniería."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,660",
+				"to": "00:00:31,510"
+			},
+			"offsets": {
+				"from": 27660,
+				"to": 31510
+			},
+			"text": " En aquellos años, encontrar un trabajo en ingeniería siendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,510",
+				"to": "00:00:33,100"
+			},
+			"offsets": {
+				"from": 31510,
+				"to": 33100
+			},
+			"text": " una mujer era todo un logro."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,940",
+				"to": "00:00:37,200"
+			},
+			"offsets": {
+				"from": 33940,
+				"to": 37200
+			},
+			"text": " Había un 30% de desempleo para los jóvenes de mi edad."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,980",
+				"to": "00:00:40,040"
+			},
+			"offsets": {
+				"from": 37980,
+				"to": 40040
+			},
+			"text": " Nadie encontraba trabajo en lo suyo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,160",
+				"to": "00:00:43,150"
+			},
+			"offsets": {
+				"from": 40160,
+				"to": 43150
+			},
+			"text": " Tú terminabas una carrera y terminabas trabajando de camarero"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,150",
+				"to": "00:00:44,900"
+			},
+			"offsets": {
+				"from": 43150,
+				"to": 44900
+			},
+			"text": " o en un restaurante o lo que sea."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,820",
+				"to": "00:00:48,650"
+			},
+			"offsets": {
+				"from": 45820,
+				"to": 48650
+			},
+			"text": " Yo encontré un trabajo en una empresa muy pequeña que hacía"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,650",
+				"to": "00:00:52,560"
+			},
+			"offsets": {
+				"from": 48650,
+				"to": 52560
+			},
+			"text": " instalaciones de radios para taxis y para bomberos y para"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,560",
+				"to": "00:00:53,260"
+			},
+			"offsets": {
+				"from": 52560,
+				"to": 53260
+			},
+			"text": " policías."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,700",
+				"to": "00:00:54,740"
+			},
+			"offsets": {
+				"from": 53700,
+				"to": 54740
+			},
+			"text": " Y yo estaba allí en el laboratorio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,740",
+				"to": "00:00:59,180"
+			},
+			"offsets": {
+				"from": 55740,
+				"to": 59180
+			},
+			"text": " En todas las medidas de mi familia, yo era todo un éxito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,360",
+				"to": "00:01:02,430"
+			},
+			"offsets": {
+				"from": 59360,
+				"to": 62430
+			},
+			"text": " Imagínate, terminar la carrera de ingeniería, primera graduada"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,430",
+				"to": "00:01:05,980"
+			},
+			"offsets": {
+				"from": 62430,
+				"to": 65980
+			},
+			"text": " de mi familia, con un trabajo en lo tuyo, cerca."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,080",
+				"to": "00:01:08,800"
+			},
+			"offsets": {
+				"from": 66080,
+				"to": 68800
+			},
+			"text": " Yo tenía un novio por aquel entonces, llevábamos dos años"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,800",
+				"to": "00:01:11,910"
+			},
+			"offsets": {
+				"from": 68800,
+				"to": 71910
+			},
+			"text": " juntos, los sábados comíamos en mi casa, los domingos en la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,910",
+				"to": "00:01:12,340"
+			},
+			"offsets": {
+				"from": 71910,
+				"to": 72340
+			},
+			"text": " suya."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,720",
+				"to": "00:01:15,510"
+			},
+			"offsets": {
+				"from": 72720,
+				"to": 75510
+			},
+			"text": " Y ya veíamos que íbamos a comprar un piso en el mismo barrio"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,510",
+				"to": "00:01:16,520"
+			},
+			"offsets": {
+				"from": 75510,
+				"to": 76520
+			},
+			"text": " donde vivía."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,620",
+				"to": "00:01:19,740"
+			},
+			"offsets": {
+				"from": 76620,
+				"to": 79740
+			},
+			"text": " O sea, mi vida ya estaba perfecta."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,900",
+				"to": "00:01:23,460"
+			},
+			"offsets": {
+				"from": 79900,
+				"to": 83460
+			},
+			"text": " Ponle un lazo y mándala que ya está todo listo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,060",
+				"to": "00:01:24,880"
+			},
+			"offsets": {
+				"from": 84060,
+				"to": 84880
+			},
+			"text": " Dos años con el novio."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,020",
+				"to": "00:01:25,700"
+			},
+			"offsets": {
+				"from": 85020,
+				"to": 85700
+			},
+			"text": " Dos años con el novio."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,820",
+				"to": "00:01:26,540"
+			},
+			"offsets": {
+				"from": 85820,
+				"to": 86540
+			},
+			"text": " Bueno, lo que te da igual."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,660",
+				"to": "00:01:28,980"
+			},
+			"offsets": {
+				"from": 86660,
+				"to": 88980
+			},
+			"text": " No vamos a hablar mucho del novio porque se terminó."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,440",
+				"to": "00:01:31,640"
+			},
+			"offsets": {
+				"from": 89440,
+				"to": 91640
+			},
+			"text": " Pero todo perfecto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,820",
+				"to": "00:01:36,900"
+			},
+			"offsets": {
+				"from": 91820,
+				"to": 96900
+			},
+			"text": " Y fíjate que yo sentía por dentro que había más."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,800",
+				"to": "00:01:38,980"
+			},
+			"offsets": {
+				"from": 97800,
+				"to": 98980
+			},
+			"text": " Yo decía, ya está."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,580",
+				"to": "00:01:39,960"
+			},
+			"offsets": {
+				"from": 99580,
+				"to": 99960
+			},
+			"text": " Esto es."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,320",
+				"to": "00:01:40,600"
+			},
+			"offsets": {
+				"from": 100320,
+				"to": 100600
+			},
+			"text": " Ya está."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,060",
+				"to": "00:01:41,600"
+			},
+			"offsets": {
+				"from": 101060,
+				"to": 101600
+			},
+			"text": " Esta es mi vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,000",
+				"to": "00:01:43,400"
+			},
+			"offsets": {
+				"from": 102000,
+				"to": 103400
+			},
+			"text": " Tenía, pues eso, 21 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,540",
+				"to": "00:01:44,460"
+			},
+			"offsets": {
+				"from": 103540,
+				"to": 104460
+			},
+			"text": " 21, 22 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,900",
+				"to": "00:01:46,180"
+			},
+			"offsets": {
+				"from": 104900,
+				"to": 106180
+			},
+			"text": " Y me acuerdo perfectamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,300",
+				"to": "00:01:47,500"
+			},
+			"offsets": {
+				"from": 106300,
+				"to": 107500
+			},
+			"text": " Un día volviendo del trabajo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,680",
+				"to": "00:01:49,800"
+			},
+			"offsets": {
+				"from": 107680,
+				"to": 109800
+			},
+			"text": " Estaba parada en un semáforo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,060",
+				"to": "00:01:50,820"
+			},
+			"offsets": {
+				"from": 110060,
+				"to": 110820
+			},
+			"text": " En rojo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,680",
+				"to": "00:01:53,520"
+			},
+			"offsets": {
+				"from": 111680,
+				"to": 113520
+			},
+			"text": " Y había una canción en la radio que sonaba."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,700",
+				"to": "00:01:54,360"
+			},
+			"offsets": {
+				"from": 113700,
+				"to": 114360
+			},
+			"text": " De Pedro Guerra."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,640",
+				"to": "00:01:56,820"
+			},
+			"offsets": {
+				"from": 114640,
+				"to": 116820
+			},
+			"text": " Que se llama, la lluvia nunca vuelve hacia arriba."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,120",
+				"to": "00:01:58,300"
+			},
+			"offsets": {
+				"from": 117120,
+				"to": 118300
+			},
+			"text": " La lluvia nunca vuelve hacia arriba."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,600",
+				"to": "00:01:59,740"
+			},
+			"offsets": {
+				"from": 118600,
+				"to": 119740
+			},
+			"text": " La lluvia nunca vuelve hacia arriba."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,060",
+				"to": "00:02:03,460"
+			},
+			"offsets": {
+				"from": 120060,
+				"to": 123460
+			},
+			"text": " Y esa canción decía, hay una luz tras los que vienen y van."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,920",
+				"to": "00:02:05,820"
+			},
+			"offsets": {
+				"from": 123920,
+				"to": 125820
+			},
+			"text": " Y hay una sombra en los que buscan guarida."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,320",
+				"to": "00:02:07,640"
+			},
+			"offsets": {
+				"from": 126320,
+				"to": 127640
+			},
+			"text": " La lluvia nunca vuelve hacia arriba."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,840",
+				"to": "00:02:09,760"
+			},
+			"offsets": {
+				"from": 128840,
+				"to": 129760
+			},
+			"text": " Y yo me quedé parada."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,920",
+				"to": "00:02:13,440"
+			},
+			"offsets": {
+				"from": 129920,
+				"to": 133440
+			},
+			"text": " Y digo, estoy en la guarida."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,060",
+				"to": "00:02:14,920"
+			},
+			"offsets": {
+				"from": 134060,
+				"to": 134920
+			},
+			"text": " No, aquí no hay luz."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,180",
+				"to": "00:02:16,320"
+			},
+			"offsets": {
+				"from": 135180,
+				"to": 136320
+			},
+			"text": " No hay idas, no hay venidas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,620",
+				"to": "00:02:17,500"
+			},
+			"offsets": {
+				"from": 136620,
+				"to": 137500
+			},
+			"text": " Esto no puede ser."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,020",
+				"to": "00:02:18,600"
+			},
+			"offsets": {
+				"from": 138020,
+				"to": 138600
+			},
+			"text": " Llegué a mi casa."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,920",
+				"to": "00:02:20,240"
+			},
+			"offsets": {
+				"from": 138920,
+				"to": 140240
+			},
+			"text": " Aparqué el coche, subí a casa."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,880",
+				"to": "00:02:23,840"
+			},
+			"offsets": {
+				"from": 140880,
+				"to": 143840
+			},
+			"text": " Y le dije a mi madre, mamá, dejos de trabajo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,940",
+				"to": "00:02:26,180"
+			},
+			"offsets": {
+				"from": 144940,
+				"to": 146180
+			},
+			"text": " Mi madre, ¿perdona?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,480",
+				"to": "00:02:26,660"
+			},
+			"offsets": {
+				"from": 146480,
+				"to": 146660
+			},
+			"text": " ¿Qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,800",
+				"to": "00:02:30,600"
+			},
+			"offsets": {
+				"from": 147800,
+				"to": 150600
+			},
+			"text": " Pero si, pero si, esto es el sueño."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,740",
+				"to": "00:02:31,540"
+			},
+			"offsets": {
+				"from": 150740,
+				"to": 151540
+			},
+			"text": " ¿Pero qué estás hablando?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,200",
+				"to": "00:02:32,760"
+			},
+			"offsets": {
+				"from": 152200,
+				"to": 152760
+			},
+			"text": " Y lo dejé."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,120",
+				"to": "00:02:33,460"
+			},
+			"offsets": {
+				"from": 153120,
+				"to": 153460
+			},
+			"text": " Lo dejé."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,580",
+				"to": "00:02:34,940"
+			},
+			"offsets": {
+				"from": 153580,
+				"to": 154940
+			},
+			"text": " No tenía ningún plan."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,140",
+				"to": "00:02:35,900"
+			},
+			"offsets": {
+				"from": 155140,
+				"to": 155900
+			},
+			"text": " Ni sabía lo que iba a hacer."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,960",
+				"to": "00:02:36,340"
+			},
+			"offsets": {
+				"from": 155960,
+				"to": 156340
+			},
+			"text": " Y lo dejé."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,740",
+				"to": "00:02:37,420"
+			},
+			"offsets": {
+				"from": 156740,
+				"to": 157420
+			},
+			"text": " ¿Ah, sí lo haces?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,540",
+				"to": "00:02:37,940"
+			},
+			"offsets": {
+				"from": 157540,
+				"to": 157940
+			},
+			"text": " Y lo dejé."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,240",
+				"to": "00:02:42,380"
+			},
+			"offsets": {
+				"from": 159240,
+				"to": 162380
+			},
+			"text": " Porque yo sentía que había más."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,000",
+				"to": "00:02:45,380"
+			},
+			"offsets": {
+				"from": 163000,
+				"to": 165380
+			},
+			"text": " Me quedaba todavía una asignatura para terminar la carrera."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,560",
+				"to": "00:02:48,160"
+			},
+			"offsets": {
+				"from": 165560,
+				"to": 168160
+			},
+			"text": " Y yo sabía que si seguía en ese plan,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:48,860",
+				"to": "00:02:50,580"
+			},
+			"offsets": {
+				"from": 168860,
+				"to": 170580
+			},
+			"text": " ya estaba, ya iba a estar cerrada."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,760",
+				"to": "00:02:52,280"
+			},
+			"offsets": {
+				"from": 170760,
+				"to": 172280
+			},
+			"text": " Se me quedaba, el mundo se me quedaba pequeño."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,500",
+				"to": "00:02:54,520"
+			},
+			"offsets": {
+				"from": 173500,
+				"to": 174520
+			},
+			"text": " Y decidí dejarlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,840",
+				"to": "00:02:56,780"
+			},
+			"offsets": {
+				"from": 174840,
+				"to": 176780
+			},
+			"text": " Y fíjate que al cabo de dos o tres meses,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,660",
+				"to": "00:02:59,760"
+			},
+			"offsets": {
+				"from": 177660,
+				"to": 179760
+			},
+			"text": " fui a la universidad porque me faltaba una clase"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,760",
+				"to": "00:03:01,680"
+			},
+			"offsets": {
+				"from": 179760,
+				"to": 181680
+			},
+			"text": " y tenía que ir a tomar apuntes y eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,800",
+				"to": "00:03:05,700"
+			},
+			"offsets": {
+				"from": 181800,
+				"to": 185700
+			},
+			"text": " Fui a la universidad y vi un anuncio en la puerta de un"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:05,700",
+				"to": "00:03:06,020"
+			},
+			"offsets": {
+				"from": 185700,
+				"to": 186020
+			},
+			"text": " profesor"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,020",
+				"to": "00:03:10,730"
+			},
+			"offsets": {
+				"from": 186020,
+				"to": 190730
+			},
+			"text": " que decía, hay una beca para hacer un proyecto de imagen"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,730",
+				"to": "00:03:11,500"
+			},
+			"offsets": {
+				"from": 190730,
+				"to": 191500
+			},
+			"text": " por satélite,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:11,860",
+				"to": "00:03:13,760"
+			},
+			"offsets": {
+				"from": 191860,
+				"to": 193760
+			},
+			"text": " una cosa que yo no tenía, pero ni idea de eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:14,360",
+				"to": "00:03:17,740"
+			},
+			"offsets": {
+				"from": 194360,
+				"to": 197740
+			},
+			"text": " Hay una beca en Francia que nadie quiere y está desierta."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:18,160",
+				"to": "00:03:20,240"
+			},
+			"offsets": {
+				"from": 198160,
+				"to": 200240
+			},
+			"text": " Y la vamos a, se va a anular."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:20,500",
+				"to": "00:03:24,110"
+			},
+			"offsets": {
+				"from": 200500,
+				"to": 204110
+			},
+			"text": " O sea, última llamada al que quiera irse a Francia a hacer"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:24,110",
+				"to": "00:03:26,500"
+			},
+			"offsets": {
+				"from": 204110,
+				"to": 206500
+			},
+			"text": " un proyecto de imagen por satélite,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:26,580",
+				"to": "00:03:27,420"
+			},
+			"offsets": {
+				"from": 206580,
+				"to": 207420
+			},
+			"text": " no sé qué, no sé cuántas."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:28,640",
+				"to": "00:03:29,460"
+			},
+			"offsets": {
+				"from": 208640,
+				"to": 209460
+			},
+			"text": " Y yo dije, esta es la mía."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:30,340",
+				"to": "00:03:31,280"
+			},
+			"offsets": {
+				"from": 210340,
+				"to": 211280
+			},
+			"text": " Yo pensé, ¿sabes francés?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:31,440",
+				"to": "00:03:31,660"
+			},
+			"offsets": {
+				"from": 211440,
+				"to": 211660
+			},
+			"text": " No."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:32,160",
+				"to": "00:03:33,360"
+			},
+			"offsets": {
+				"from": 212160,
+				"to": 213360
+			},
+			"text": " ¿Sabes algo de imagen por satélite?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:33,500",
+				"to": "00:03:33,740"
+			},
+			"offsets": {
+				"from": 213500,
+				"to": 213740
+			},
+			"text": " No."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:34,580",
+				"to": "00:03:35,760"
+			},
+			"offsets": {
+				"from": 214580,
+				"to": 215760
+			},
+			"text": " Pero como que lo sentí."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:36,460",
+				"to": "00:03:41,170"
+			},
+			"offsets": {
+				"from": 216460,
+				"to": 221170
+			},
+			"text": " Sentí que esa era la oportunidad que yo a lo mejor en mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:41,170",
+				"to": "00:03:43,060"
+			},
+			"offsets": {
+				"from": 221170,
+				"to": 223060
+			},
+			"text": " cabeza estaba buscando."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,940",
+				"to": "00:03:47,000"
+			},
+			"offsets": {
+				"from": 223940,
+				"to": 227000
+			},
+			"text": " Y fui y les pregunté, vamos, les hice toda una disertación"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:47,000",
+				"to": "00:03:48,910"
+			},
+			"offsets": {
+				"from": 227000,
+				"to": 228910
+			},
+			"text": " de por qué yo era la candidata ideal y que me tenían que"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:48,910",
+				"to": "00:03:49,560"
+			},
+			"offsets": {
+				"from": 228910,
+				"to": 229560
+			},
+			"text": " dar esa beca."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:50,700",
+				"to": "00:03:54,080"
+			},
+			"offsets": {
+				"from": 230700,
+				"to": 234080
+			},
+			"text": " Y bueno, al principio mis padres me dijeron que no, que no"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:54,080",
+				"to": "00:03:54,460"
+			},
+			"offsets": {
+				"from": 234080,
+				"to": 234460
+			},
+			"text": " podía ir"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:54,460",
+				"to": "00:03:58,360"
+			},
+			"offsets": {
+				"from": 234460,
+				"to": 238360
+			},
+			"text": " porque no teníamos los medios para permitirme irme a otro"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:58,360",
+				"to": "00:03:59,520"
+			},
+			"offsets": {
+				"from": 238360,
+				"to": 239520
+			},
+			"text": " país a estudiar."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:00,160",
+				"to": "00:04:02,980"
+			},
+			"offsets": {
+				"from": 240160,
+				"to": 242980
+			},
+			"text": " Pero bueno, yo hice mi investigación, llamé a la universidad,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:03,540",
+				"to": "00:04:06,420"
+			},
+			"offsets": {
+				"from": 243540,
+				"to": 246420
+			},
+			"text": " me contaron que daban una pequeña ayuda, que podía hacer,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:06,420",
+				"to": "00:04:07,700"
+			},
+			"offsets": {
+				"from": 246420,
+				"to": 247700
+			},
+			"text": " trabajar, que podría,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:07,800",
+				"to": "00:04:10,740"
+			},
+			"offsets": {
+				"from": 247800,
+				"to": 250740
+			},
+			"text": " bueno, monté toda una historia y bueno, pedí, pedí, pedí a"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:10,740",
+				"to": "00:04:11,600"
+			},
+			"offsets": {
+				"from": 250740,
+				"to": 251600
+			},
+			"text": " mis padres"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:11,600",
+				"to": "00:04:13,840"
+			},
+			"offsets": {
+				"from": 251600,
+				"to": 253840
+			},
+			"text": " que por favor, por favor, que luego que funcionara."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:14,380",
+				"to": "00:04:17,710"
+			},
+			"offsets": {
+				"from": 254380,
+				"to": 257710
+			},
+			"text": " Y al final sí, me fui, me lo dieron, me dieron la beca y me"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:17,710",
+				"to": "00:04:18,320"
+			},
+			"offsets": {
+				"from": 257710,
+				"to": 258320
+			},
+			"text": " fui."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:18,440",
+				"to": "00:04:21,060"
+			},
+			"offsets": {
+				"from": 258440,
+				"to": 261060
+			},
+			"text": " Yo me acuerdo mi padre el día de antes de irme me dice,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:21,580",
+				"to": "00:04:22,400"
+			},
+			"offsets": {
+				"from": 261580,
+				"to": 262400
+			},
+			"text": " María, no te vayas."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:22,740",
+				"to": "00:04:25,260"
+			},
+			"offsets": {
+				"from": 262740,
+				"to": 265260
+			},
+			"text": " Digo, papá, que es solo un año, que luego vuelvo."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:25,320",
+				"to": "00:04:29,020"
+			},
+			"offsets": {
+				"from": 265320,
+				"to": 269020
+			},
+			"text": " Me dice, María, que te conozco, que si te vas no vuelves."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:30,420",
+				"to": "00:04:31,780"
+			},
+			"offsets": {
+				"from": 270420,
+				"to": 271780
+			},
+			"text": " Y yo, no, papá, que solo es un año."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:31,860",
+				"to": "00:04:32,800"
+			},
+			"offsets": {
+				"from": 271860,
+				"to": 272800
+			},
+			"text": " Y fíjate qué razón tenía."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:32,980",
+				"to": "00:04:34,380"
+			},
+			"offsets": {
+				"from": 272980,
+				"to": 274380
+			},
+			"text": " Se sentó y me dice, ¿cuánto?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:35,160",
+				"to": "00:04:36,040"
+			},
+			"offsets": {
+				"from": 275160,
+				"to": 276040
+			},
+			"text": " Digo, ¿cómo que cuánto?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:36,320",
+				"to": "00:04:37,560"
+			},
+			"offsets": {
+				"from": 276320,
+				"to": 277560
+			},
+			"text": " Digo, ¿cuánto quieres para no irte?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:38,840",
+				"to": "00:04:40,580"
+			},
+			"offsets": {
+				"from": 278840,
+				"to": 280580
+			},
+			"text": " Me iba hasta a pagar para que no me fuera."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:40,580",
+				"to": "00:04:41,560"
+			},
+			"offsets": {
+				"from": 280580,
+				"to": 281560
+			},
+			"text": " ¿Tiene más hijas tu papá?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:42,100",
+				"to": "00:04:42,780"
+			},
+			"offsets": {
+				"from": 282100,
+				"to": 282780
+			},
+			"text": " ¿Más hijas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:43,060",
+				"to": "00:04:47,140"
+			},
+			"offsets": {
+				"from": 283060,
+				"to": 287140
+			},
+			"text": " No, tengo un hermano, un hermano y la niña de papá no"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:47,140",
+				"to": "00:04:47,820"
+			},
+			"offsets": {
+				"from": 287140,
+				"to": 287820
+			},
+			"text": " quería que me fuera."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:48,500",
+				"to": "00:04:50,840"
+			},
+			"offsets": {
+				"from": 288500,
+				"to": 290840
+			},
+			"text": " Ahora está muy contento y sabe que al final yo tenía razón."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:51,220",
+				"to": "00:04:51,580"
+			},
+			"offsets": {
+				"from": 291220,
+				"to": 291580
+			},
+			"text": " Orgulloso."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:51,860",
+				"to": "00:04:52,220"
+			},
+			"offsets": {
+				"from": 291860,
+				"to": 292220
+			},
+			"text": " Orgulloso."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:52,880",
+				"to": "00:04:53,400"
+			},
+			"offsets": {
+				"from": 292880,
+				"to": 293400
+			},
+			"text": " Saludos, señor."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:54,080",
+				"to": "00:04:55,440"
+			},
+			"offsets": {
+				"from": 294080,
+				"to": 295440
+			},
+			"text": " Se llama Juan Fernández."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:55,500",
+				"to": "00:04:56,700"
+			},
+			"offsets": {
+				"from": 295500,
+				"to": 296700
+			},
+			"text": " Saludos, saludos, señor Juan."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:56,700",
+				"to": "00:05:00,220"
+			},
+			"offsets": {
+				"from": 296700,
+				"to": 300220
+			},
+			"text": " ¡Gracias por ver el video!"
+		}
+	]
+}

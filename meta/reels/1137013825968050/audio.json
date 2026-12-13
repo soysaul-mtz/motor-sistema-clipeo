@@ -1,0 +1,351 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,220",
+				"to": "00:00:01,400"
+			},
+			"offsets": {
+				"from": 220,
+				"to": 1400
+			},
+			"text": " ¿Trabajas de pie o sentada?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,480",
+				"to": "00:00:02,360"
+			},
+			"offsets": {
+				"from": 1480,
+				"to": 2360
+			},
+			"text": " Dije, abuelo, sentada."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,500",
+				"to": "00:00:02,860"
+			},
+			"offsets": {
+				"from": 2500,
+				"to": 2860
+			},
+			"text": " ¡Ah!"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,200",
+				"to": "00:00:06,480"
+			},
+			"offsets": {
+				"from": 5200,
+				"to": 6480
+			},
+			"text": " ¡Ya lo has logrado!"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,600",
+				"to": "00:00:09,110"
+			},
+			"offsets": {
+				"from": 6600,
+				"to": 9110
+			},
+			"text": " Me acuerdo cuando terminé la carrera y tuve mi primer"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,110",
+				"to": "00:00:09,460"
+			},
+			"offsets": {
+				"from": 9110,
+				"to": 9460
+			},
+			"text": " trabajo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,660",
+				"to": "00:00:11,900"
+			},
+			"offsets": {
+				"from": 9660,
+				"to": 11900
+			},
+			"text": " fui toda orgullosa a mi abuelo a decírselo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,120",
+				"to": "00:00:13,760"
+			},
+			"offsets": {
+				"from": 12120,
+				"to": 13760
+			},
+			"text": " Y le dije, abuelo José, ¿he encontrado un trabajo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,000",
+				"to": "00:00:15,680"
+			},
+			"offsets": {
+				"from": 14000,
+				"to": 15680
+			},
+			"text": " Y me dijo, qué bueno, hija."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,920",
+				"to": "00:00:16,840"
+			},
+			"offsets": {
+				"from": 15920,
+				"to": 16840
+			},
+			"text": " No tenía ni idea."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,600",
+				"to": "00:00:20,380"
+			},
+			"offsets": {
+				"from": 17600,
+				"to": 20380
+			},
+			"text": " Imagínate, el agricultor se levanta a las 5 de la mañana"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,380",
+				"to": "00:00:20,880"
+			},
+			"offsets": {
+				"from": 20380,
+				"to": 20880
+			},
+			"text": " todos los días"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,880",
+				"to": "00:00:22,560"
+			},
+			"offsets": {
+				"from": 20880,
+				"to": 22560
+			},
+			"text": " con el burro para ir a los campos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,660",
+				"to": "00:00:25,270"
+			},
+			"offsets": {
+				"from": 22660,
+				"to": 25270
+			},
+			"text": " Y me preguntó, este trabajo tuyo, hija, ¿trabajas de pie o"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,270",
+				"to": "00:00:25,840"
+			},
+			"offsets": {
+				"from": 25270,
+				"to": 25840
+			},
+			"text": " sentada?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,940",
+				"to": "00:00:26,800"
+			},
+			"offsets": {
+				"from": 25940,
+				"to": 26800
+			},
+			"text": " Dije, abuelo, sentada."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,960",
+				"to": "00:00:27,360"
+			},
+			"offsets": {
+				"from": 26960,
+				"to": 27360
+			},
+			"text": " ¡Ah!"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,420",
+				"to": "00:00:30,940"
+			},
+			"offsets": {
+				"from": 29420,
+				"to": 30940
+			},
+			"text": " Ya lo has logrado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,100",
+				"to": "00:00:34,440"
+			},
+			"offsets": {
+				"from": 31100,
+				"to": 34440
+			},
+			"text": " Esos eran todos los horizontes que tenía para mí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,000",
+				"to": "00:00:37,460"
+			},
+			"offsets": {
+				"from": 35000,
+				"to": 37460
+			},
+			"text": " Y a veces, bueno, el pobre, por supuesto, ha fallecido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,600",
+				"to": "00:00:38,920"
+			},
+			"offsets": {
+				"from": 37600,
+				"to": 38920
+			},
+			"text": " A veces lo pienso, digo, si me viera,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,160",
+				"to": "00:00:41,960"
+			},
+			"offsets": {
+				"from": 39160,
+				"to": 41960
+			},
+			"text": " no tendría ni idea tampoco de lo que hago ni de lo que dejo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,960",
+				"to": "00:00:42,540"
+			},
+			"offsets": {
+				"from": 41960,
+				"to": 42540
+			},
+			"text": " de hacer,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,700",
+				"to": "00:00:44,580"
+			},
+			"offsets": {
+				"from": 42700,
+				"to": 44580
+			},
+			"text": " pero me gustaría tanto que me vieran, pero bueno."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,660",
+				"to": "00:00:45,420"
+			},
+			"offsets": {
+				"from": 44660,
+				"to": 45420
+			},
+			"text": " Ya lo has conseguido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,480",
+				"to": "00:00:46,800"
+			},
+			"offsets": {
+				"from": 45480,
+				"to": 46800
+			},
+			"text": " Ya lo has conseguido, ya está, está sentada."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,980",
+				"to": "00:00:48,860"
+			},
+			"offsets": {
+				"from": 46980,
+				"to": 48860
+			},
+			"text": " En lugar de tener que levantarte a las 5 de la mañana para"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,860",
+				"to": "00:00:49,720"
+			},
+			"offsets": {
+				"from": 48860,
+				"to": 49720
+			},
+			"text": " ir a trabajar al campo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,840",
+				"to": "00:00:51,640"
+			},
+			"offsets": {
+				"from": 49840,
+				"to": 51640
+			},
+			"text": " Mira, hasta a mí también se me ponen los pelos de punta."
+		}
+	]
+}

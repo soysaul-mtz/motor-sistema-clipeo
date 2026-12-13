@@ -1,0 +1,340 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,260"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2260
+			},
+			"text": " Amigo, ¿es de ricos usar la tarjeta de crédito?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,940",
+				"to": "00:00:06,030"
+			},
+			"offsets": {
+				"from": 2940,
+				"to": 6030
+			},
+			"text": " Amigo, la gente verdaderamente rica ama usar la tarjeta de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,030",
+				"to": "00:00:06,560"
+			},
+			"offsets": {
+				"from": 6030,
+				"to": 6560
+			},
+			"text": " crédito"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,560",
+				"to": "00:00:08,220"
+			},
+			"offsets": {
+				"from": 6560,
+				"to": 8220
+			},
+			"text": " y jamás usaría la tarjeta de débito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,760",
+				"to": "00:00:10,760"
+			},
+			"offsets": {
+				"from": 8760,
+				"to": 10760
+			},
+			"text": " La tarjeta de débito no la tienes que usar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,320",
+				"to": "00:00:13,180"
+			},
+			"offsets": {
+				"from": 11320,
+				"to": 13180
+			},
+			"text": " La tarjeta de débito, yo nunca uso una tarjeta de débito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,520",
+				"to": "00:00:15,780"
+			},
+			"offsets": {
+				"from": 13520,
+				"to": 15780
+			},
+			"text": " Jamás en la vida. Solo uso una tarjeta de crédito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,420",
+				"to": "00:00:20,170"
+			},
+			"offsets": {
+				"from": 16420,
+				"to": 20170
+			},
+			"text": " Si me la clonan, si me la roban, si algo pasa, no es mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,170",
+				"to": "00:00:20,980"
+			},
+			"offsets": {
+				"from": 20170,
+				"to": 20980
+			},
+			"text": " dinero."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,900",
+				"to": "00:00:23,820"
+			},
+			"offsets": {
+				"from": 21900,
+				"to": 23820
+			},
+			"text": " Usaron y clonaron y robaron el dinero del banco."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,100",
+				"to": "00:00:26,040"
+			},
+			"offsets": {
+				"from": 24100,
+				"to": 26040
+			},
+			"text": " ¿Y qué crees? Yo estoy protegido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,360",
+				"to": "00:00:30,020"
+			},
+			"offsets": {
+				"from": 26360,
+				"to": 30020
+			},
+			"text": " Pero si me roban o me clonan o algo le pasa a mi tarjeta de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,020",
+				"to": "00:00:30,820"
+			},
+			"offsets": {
+				"from": 30020,
+				"to": 30820
+			},
+			"text": " débito,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,920",
+				"to": "00:00:32,040"
+			},
+			"offsets": {
+				"from": 30920,
+				"to": 32040
+			},
+			"text": " me roban todo mi dinero, amigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,180",
+				"to": "00:00:34,120"
+			},
+			"offsets": {
+				"from": 32180,
+				"to": 34120
+			},
+			"text": " Bueno, el dinero líquido que tengo en la cuenta bancaria."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,760",
+				"to": "00:00:37,890"
+			},
+			"offsets": {
+				"from": 34760,
+				"to": 37890
+			},
+			"text": " Entonces, la gente inteligente financieramente sabe usar la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,890",
+				"to": "00:00:38,620"
+			},
+			"offsets": {
+				"from": 37890,
+				"to": 38620
+			},
+			"text": " tarjeta de crédito,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,700",
+				"to": "00:00:39,280"
+			},
+			"offsets": {
+				"from": 38700,
+				"to": 39280
+			},
+			"text": " no la de débito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,720",
+				"to": "00:00:42,120"
+			},
+			"offsets": {
+				"from": 39720,
+				"to": 42120
+			},
+			"text": " Ojo, no permitas que los intereses te coman."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,180",
+				"to": "00:00:44,250"
+			},
+			"offsets": {
+				"from": 42180,
+				"to": 44250
+			},
+			"text": " Usar la tarjeta de crédito no es como para que tengas una"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,250",
+				"to": "00:00:45,240"
+			},
+			"offsets": {
+				"from": 44250,
+				"to": 45240
+			},
+			"text": " deuda en la tarjeta,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,280",
+				"to": "00:00:45,680"
+			},
+			"offsets": {
+				"from": 45280,
+				"to": 45680
+			},
+			"text": " ¿me explico?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,940",
+				"to": "00:00:48,560"
+			},
+			"offsets": {
+				"from": 45940,
+				"to": 48560
+			},
+			"text": " Y la deuda, obviamente, esté creciendo constantemente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,920",
+				"to": "00:00:49,800"
+			},
+			"offsets": {
+				"from": 48920,
+				"to": 49800
+			},
+			"text": " Y es más, te voy a decir una cosa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,900",
+				"to": "00:00:52,240"
+			},
+			"offsets": {
+				"from": 49900,
+				"to": 52240
+			},
+			"text": " Amigo, mis siguientes vacaciones de Europa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,080",
+				"to": "00:00:56,180"
+			},
+			"offsets": {
+				"from": 53080,
+				"to": 56180
+			},
+			"text": " todas pagadas por los puntos de mi tarjeta de crédito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,260",
+				"to": "00:00:57,420"
+			},
+			"offsets": {
+				"from": 56260,
+				"to": 57420
+			},
+			"text": " Eso..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,420",
+				"to": "00:00:58,520"
+			},
+			"offsets": {
+				"from": 57420,
+				"to": 58520
+			},
+			"text": " 100%, todo cubierto."
+		}
+	]
+}

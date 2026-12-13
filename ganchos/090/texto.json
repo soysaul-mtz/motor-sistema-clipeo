@@ -1,0 +1,32 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 3.0,
+  "texto": "Dime cuánta gente en nuestro país come pescado."
+ },
+ {
+  "ini": 3.2,
+  "fin": 4.8,
+  "texto": "Cuánta gente come verdura."
+ },
+ {
+  "ini": 5.1,
+  "fin": 7.3,
+  "texto": "A veces gente pasa días sin comer verdura."
+ },
+ {
+  "ini": 7.3,
+  "fin": 10.8,
+  "texto": "Y la verdura, la fibra es el alimento de tus bacterias."
+ },
+ {
+  "ini": 10.8,
+  "fin": 14.5,
+  "texto": "Entonces esa microbiota que hoy se conoce como este segundo cerebro"
+ },
+ {
+  "ini": 14.5,
+  "fin": 15.5,
+  "texto": "está"
+ }
+]

@@ -1,0 +1,329 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,940"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3940
+			},
+			"text": " Tengo una estudiante que en 27 días ya había hecho 7 mil"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,940",
+				"to": "00:00:05,220"
+			},
+			"offsets": {
+				"from": 3940,
+				"to": 5220
+			},
+			"text": " dólares con TikTok Shop."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,680",
+				"to": "00:00:07,940"
+			},
+			"offsets": {
+				"from": 5680,
+				"to": 7940
+			},
+			"text": " 27 días, desde el momento en el que comenzó."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,220",
+				"to": "00:00:08,380"
+			},
+			"offsets": {
+				"from": 8220,
+				"to": 8380
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,960",
+				"to": "00:00:10,460"
+			},
+			"offsets": {
+				"from": 8960,
+				"to": 10460
+			},
+			"text": " Y ella vendía almuerzos antes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,120",
+				"to": "00:00:13,900"
+			},
+			"offsets": {
+				"from": 11120,
+				"to": 13900
+			},
+			"text": " Tiene una hija acá en los Estados Unidos y no tenía cómo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,900",
+				"to": "00:00:15,500"
+			},
+			"offsets": {
+				"from": 13900,
+				"to": 15500
+			},
+			"text": " compartir tiempo con ella."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,640",
+				"to": "00:00:17,820"
+			},
+			"offsets": {
+				"from": 15640,
+				"to": 17820
+			},
+			"text": " Alguien más se la estaba criando, ahora está en su casa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,820",
+				"to": "00:00:19,320"
+			},
+			"offsets": {
+				"from": 17820,
+				"to": 19320
+			},
+			"text": " puede criar a su hija."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,720",
+				"to": "00:00:22,940"
+			},
+			"offsets": {
+				"from": 19720,
+				"to": 22940
+			},
+			"text": " Ella puede hacer los videos a su disposición, a sus horarios,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,940",
+				"to": "00:00:24,520"
+			},
+			"offsets": {
+				"from": 22940,
+				"to": 24520
+			},
+			"text": " pero eso sí con disciplina."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,900",
+				"to": "00:00:26,840"
+			},
+			"offsets": {
+				"from": 24900,
+				"to": 26840
+			},
+			"text": " Porque las redes sociales castigan cuando tú no eres"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,840",
+				"to": "00:00:27,560"
+			},
+			"offsets": {
+				"from": 26840,
+				"to": 27560
+			},
+			"text": " disciplinado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,560",
+				"to": "00:00:29,760"
+			},
+			"offsets": {
+				"from": 27560,
+				"to": 29760
+			},
+			"text": " Tú dejas de postear, dejas de aparecer y la gente se olvida"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,760",
+				"to": "00:00:30,160"
+			},
+			"offsets": {
+				"from": 29760,
+				"to": 30160
+			},
+			"text": " de ti."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,560",
+				"to": "00:00:32,620"
+			},
+			"offsets": {
+				"from": 30560,
+				"to": 32620
+			},
+			"text": " Cuando es tráfico orgánico."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,800",
+				"to": "00:00:36,830"
+			},
+			"offsets": {
+				"from": 32800,
+				"to": 36830
+			},
+			"text": " Y pienso también que hoy por hoy todos los negocios necesitan"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,830",
+				"to": "00:00:37,980"
+			},
+			"offsets": {
+				"from": 36830,
+				"to": 37980
+			},
+			"text": " redes sociales."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,240",
+				"to": "00:00:40,740"
+			},
+			"offsets": {
+				"from": 38240,
+				"to": 40740
+			},
+			"text": " Y empiezan al revés, empiezan pagando pautas en vez de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,740",
+				"to": "00:00:43,600"
+			},
+			"offsets": {
+				"from": 40740,
+				"to": 43600
+			},
+			"text": " hacer primero tráfico orgánico y luego pagar pautas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,080",
+				"to": "00:00:46,360"
+			},
+			"offsets": {
+				"from": 44080,
+				"to": 46360
+			},
+			"text": " Entonces yo pienso que si tú dominas el tráfico orgánico,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,360",
+				"to": "00:00:49,780"
+			},
+			"offsets": {
+				"from": 46360,
+				"to": 49780
+			},
+			"text": " que es generar videos que orgánicamente atraigan la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,780",
+				"to": "00:00:51,740"
+			},
+			"offsets": {
+				"from": 49780,
+				"to": 51740
+			},
+			"text": " atención de tu cliente prospecto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,740",
+				"to": "00:00:54,370"
+			},
+			"offsets": {
+				"from": 51740,
+				"to": 54370
+			},
+			"text": " de tu comunidad prospecta, pienso que eso va a tener un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,370",
+				"to": "00:00:55,200"
+			},
+			"offsets": {
+				"from": 54370,
+				"to": 55200
+			},
+			"text": " potencial."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,580",
+				"to": "00:00:57,320"
+			},
+			"offsets": {
+				"from": 55580,
+				"to": 57320
+			},
+			"text": " Tú con eso puedes hacer todo lo que tú quieras."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,560",
+				"to": "00:00:57,900"
+			},
+			"offsets": {
+				"from": 57560,
+				"to": 57900
+			},
+			"text": " ¡Gracias!"
+		}
+	]
+}

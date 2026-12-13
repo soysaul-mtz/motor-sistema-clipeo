@@ -1,0 +1,274 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,520"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2520
+			},
+			"text": " Y luego viene el apego desorganizado, que es el peor de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,520",
+				"to": "00:00:02,820"
+			},
+			"offsets": {
+				"from": 2520,
+				"to": 2820
+			},
+			"text": " todos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,380",
+				"to": "00:00:06,380"
+			},
+			"offsets": {
+				"from": 3380,
+				"to": 6380
+			},
+			"text": " que se da en crianzas que han venido con..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,380",
+				"to": "00:00:12,400"
+			},
+			"offsets": {
+				"from": 6380,
+				"to": 12400
+			},
+			"text": " ...de cualquier tipo, donde se vuelve muy desorganizado"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,400",
+				"to": "00:00:16,150"
+			},
+			"offsets": {
+				"from": 12400,
+				"to": 16150
+			},
+			"text": " porque el resultado de ese apego es un te quiero, pero te"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,150",
+				"to": "00:00:16,440"
+			},
+			"offsets": {
+				"from": 16150,
+				"to": 16440
+			},
+			"text": " voy."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,680",
+				"to": "00:00:18,420"
+			},
+			"offsets": {
+				"from": 16680,
+				"to": 18420
+			},
+			"text": " Te necesito, pero lárgate."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,420",
+				"to": "00:00:21,100"
+			},
+			"offsets": {
+				"from": 18420,
+				"to": 21100
+			},
+			"text": " Chiquito, no, no me hables. ¿Para qué me dejas? Ya no te"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,100",
+				"to": "00:00:22,020"
+			},
+			"offsets": {
+				"from": 21100,
+				"to": 22020
+			},
+			"text": " quiero."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,940",
+				"to": "00:00:26,080"
+			},
+			"offsets": {
+				"from": 22940,
+				"to": 26080
+			},
+			"text": " Entonces, tienen esta ambivalencia, justamente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,640",
+				"to": "00:00:30,120"
+			},
+			"offsets": {
+				"from": 26640,
+				"to": 30120
+			},
+			"text": " se comportan como ansiosos, pero acaban actuando como evitativos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,620",
+				"to": "00:00:32,960"
+			},
+			"offsets": {
+				"from": 30620,
+				"to": 32960
+			},
+			"text": " Y eso muchas veces pasa en muchas relaciones."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,080",
+				"to": "00:00:35,640"
+			},
+			"offsets": {
+				"from": 33080,
+				"to": 35640
+			},
+			"text": " Las relaciones de pareja, lo ves muy notorio ahí, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,920",
+				"to": "00:00:39,320"
+			},
+			"offsets": {
+				"from": 36920,
+				"to": 39320
+			},
+			"text": " Te quiero mucho, no puedo estar sin ti, pero lárgate, ya no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,320",
+				"to": "00:00:40,320"
+			},
+			"offsets": {
+				"from": 39320,
+				"to": 40320
+			},
+			"text": " te soporto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,500",
+				"to": "00:00:42,040"
+			},
+			"offsets": {
+				"from": 40500,
+				"to": 42040
+			},
+			"text": " Y al rato, no, no te vayas, por favor."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,140",
+				"to": "00:00:44,060"
+			},
+			"offsets": {
+				"from": 42140,
+				"to": 44060
+			},
+			"text": " Y es una locura porque dices, ¿qué le pasa a esta persona?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,060",
+				"to": "00:00:45,660"
+			},
+			"offsets": {
+				"from": 44060,
+				"to": 45660
+			},
+			"text": " Bueno, hay un apego desorganizado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,180",
+				"to": "00:00:48,370"
+			},
+			"offsets": {
+				"from": 46180,
+				"to": 48370
+			},
+			"text": " Hay personas que luego malamente dicen, es que tú eres bien"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,370",
+				"to": "00:00:48,860"
+			},
+			"offsets": {
+				"from": 48370,
+				"to": 48860
+			},
+			"text": " bipolar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,580",
+				"to": "00:00:51,880"
+			},
+			"offsets": {
+				"from": 49580,
+				"to": 51880
+			},
+			"text": " No, a ver, el trastorno bipolar es otra cosa muy distinta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,320",
+				"to": "00:00:55,820"
+			},
+			"offsets": {
+				"from": 52320,
+				"to": 55820
+			},
+			"text": " Eso nos habla de un estilo de apego desorganizado."
+		}
+	]
+}

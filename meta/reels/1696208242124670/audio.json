@@ -1,0 +1,450 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,350"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3350
+			},
+			"text": " Las redes sociales son la peor... que tienen los jóvenes"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,350",
+				"to": "00:00:03,920"
+			},
+			"offsets": {
+				"from": 3350,
+				"to": 3920
+			},
+			"text": " hoy en día."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,120",
+				"to": "00:00:06,980"
+			},
+			"offsets": {
+				"from": 4120,
+				"to": 6980
+			},
+			"text": " Para mí el reto más grande que yo he tenido ha sido dejar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,980",
+				"to": "00:00:08,040"
+			},
+			"offsets": {
+				"from": 6980,
+				"to": 8040
+			},
+			"text": " las redes sociales."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,560",
+				"to": "00:00:10,900"
+			},
+			"offsets": {
+				"from": 8560,
+				"to": 10900
+			},
+			"text": " Y quiero entrar profundo en esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,260",
+				"to": "00:00:13,670"
+			},
+			"offsets": {
+				"from": 11260,
+				"to": 13670
+			},
+			"text": " Te iría encima del alcohol y de muchas otras cosas que ni"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,670",
+				"to": "00:00:15,340"
+			},
+			"offsets": {
+				"from": 13670,
+				"to": 15340
+			},
+			"text": " siquiera quiero mencionar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,740",
+				"to": "00:00:19,200"
+			},
+			"offsets": {
+				"from": 15740,
+				"to": 19200
+			},
+			"text": " Las redes sociales, Jorge, hacen que un joven esté pegado"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,200",
+				"to": "00:00:21,420"
+			},
+			"offsets": {
+				"from": 19200,
+				"to": 21420
+			},
+			"text": " al teléfono durante 8 horas de su día."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,320",
+				"to": "00:00:23,740"
+			},
+			"offsets": {
+				"from": 22320,
+				"to": 23740
+			},
+			"text": " Durante los 7 días de su semana."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,260",
+				"to": "00:00:25,520"
+			},
+			"offsets": {
+				"from": 24260,
+				"to": 25520
+			},
+			"text": " Durante los 30 días del mes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,380",
+				"to": "00:00:28,600"
+			},
+			"offsets": {
+				"from": 26380,
+				"to": 28600
+			},
+			"text": " Les quita absolutamente todo su tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,600",
+				"to": "00:00:32,250"
+			},
+			"offsets": {
+				"from": 28600,
+				"to": 32250
+			},
+			"text": " Es una fuente de dopamina tan fuerte que nadie puede hacer"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,250",
+				"to": "00:00:33,640"
+			},
+			"offsets": {
+				"from": 32250,
+				"to": 33640
+			},
+			"text": " nada al respecto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,900",
+				"to": "00:00:37,120"
+			},
+			"offsets": {
+				"from": 33900,
+				"to": 37120
+			},
+			"text": " Los jóvenes no tienen una manera probada de poder dejar las"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,120",
+				"to": "00:00:38,340"
+			},
+			"offsets": {
+				"from": 37120,
+				"to": 38340
+			},
+			"text": " redes sociales."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,000",
+				"to": "00:00:40,610"
+			},
+			"offsets": {
+				"from": 39000,
+				"to": 40610
+			},
+			"text": " ¿A qué me refiero? Si tú quieres dejar de fumar, ¿ok? ¿Qué"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,610",
+				"to": "00:00:40,940"
+			},
+			"offsets": {
+				"from": 40610,
+				"to": 40940
+			},
+			"text": " haces?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,720",
+				"to": "00:00:43,750"
+			},
+			"offsets": {
+				"from": 41720,
+				"to": 43750
+			},
+			"text": " Bueno, voy a cursos de rehabilitación. Bueno, voy a esto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,750",
+				"to": "00:00:44,420"
+			},
+			"offsets": {
+				"from": 43750,
+				"to": 44420
+			},
+			"text": " voy a esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,020",
+				"to": "00:00:46,260"
+			},
+			"offsets": {
+				"from": 45020,
+				"to": 46260
+			},
+			"text": " ¿Tú usas tu celular todos los días?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,900",
+				"to": "00:00:47,140"
+			},
+			"offsets": {
+				"from": 46900,
+				"to": 47140
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,380",
+				"to": "00:00:50,540"
+			},
+			"offsets": {
+				"from": 48380,
+				"to": 50540
+			},
+			"text": " Es muy fácil que tú ahora mismo en 3 segundos agarres sin pérdidas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,540",
+				"to": "00:00:51,500"
+			},
+			"offsets": {
+				"from": 50540,
+				"to": 51500
+			},
+			"text": " a escolorear."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,960",
+				"to": "00:00:55,420"
+			},
+			"offsets": {
+				"from": 52960,
+				"to": 55420
+			},
+			"text": " Eso es algo que me pasaba a mí todos los días. Estaba harto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,420",
+				"to": "00:00:57,510"
+			},
+			"offsets": {
+				"from": 55420,
+				"to": 57510
+			},
+			"text": " Gente como tú, como mi mamá, no lo experimentan tanto"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,510",
+				"to": "00:00:59,990"
+			},
+			"offsets": {
+				"from": 57510,
+				"to": 59990
+			},
+			"text": " porque cuando eres joven tienes algo que se llama plasticidad"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,990",
+				"to": "00:01:00,540"
+			},
+			"offsets": {
+				"from": 59990,
+				"to": 60540
+			},
+			"text": " cerebral."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,060",
+				"to": "00:01:01,160"
+			},
+			"offsets": {
+				"from": 61060,
+				"to": 61160
+			},
+			"text": " ¿Sí?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,500",
+				"to": "00:01:03,590"
+			},
+			"offsets": {
+				"from": 61500,
+				"to": 63590
+			},
+			"text": " Todas las cosas que tú haces cuando eres joven son hábitos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,590",
+				"to": "00:01:05,900"
+			},
+			"offsets": {
+				"from": 63590,
+				"to": 65900
+			},
+			"text": " que seguramente vaya a hacer el resto de tu vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,080",
+				"to": "00:01:07,280"
+			},
+			"offsets": {
+				"from": 66080,
+				"to": 67280
+			},
+			"text": " De los 0 a los 25 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,720",
+				"to": "00:01:08,700"
+			},
+			"offsets": {
+				"from": 67720,
+				"to": 68700
+			},
+			"text": " Yo nací con las redes sociales."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,880",
+				"to": "00:01:10,160"
+			},
+			"offsets": {
+				"from": 68880,
+				"to": 70160
+			},
+			"text": " Y las nuevas generaciones más aún."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,300",
+				"to": "00:01:12,260"
+			},
+			"offsets": {
+				"from": 70300,
+				"to": 72260
+			},
+			"text": " O sea, hay niños que ven la hipa todo el día."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,800",
+				"to": "00:01:15,670"
+			},
+			"offsets": {
+				"from": 72800,
+				"to": 75670
+			},
+			"text": " Tristamente el futuro de muchos jóvenes va a ser vivir de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,670",
+				"to": "00:01:19,140"
+			},
+			"offsets": {
+				"from": 75670,
+				"to": 79140
+			},
+			"text": " sus papás y estar en su cuarto viendo videos todos los días."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,760",
+				"to": "00:01:22,280"
+			},
+			"offsets": {
+				"from": 79760,
+				"to": 82280
+			},
+			"text": " Y se dice fácil, pero ¿por qué tiene que ser así?"
+		}
+	]
+}

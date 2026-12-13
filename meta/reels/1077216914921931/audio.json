@@ -1,0 +1,560 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,640"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2640
+			},
+			"text": " El mensaje central que yo quería compartir en mi conferencia"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,640",
+				"to": "00:00:05,000"
+			},
+			"offsets": {
+				"from": 2640,
+				"to": 5000
+			},
+			"text": " es dejar a tus hijos..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,800",
+				"to": "00:00:06,660"
+			},
+			"offsets": {
+				"from": 5800,
+				"to": 6660
+			},
+			"text": " ¡Pómala!"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,300",
+				"to": "00:00:07,700"
+			},
+			"offsets": {
+				"from": 7300,
+				"to": 7700
+			},
+			"text": " ¿Por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,800",
+				"to": "00:00:09,780"
+			},
+			"offsets": {
+				"from": 8800,
+				"to": 9780
+			},
+			"text": " ¡Pónganse su casco!"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,060",
+				"to": "00:00:13,410"
+			},
+			"offsets": {
+				"from": 10060,
+				"to": 13410
+			},
+			"text": " Cuando tú sobreproteges a tu hijo, no lo haces desde el odio"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,410",
+				"to": "00:00:16,940"
+			},
+			"offsets": {
+				"from": 13410,
+				"to": 16940
+			},
+			"text": " o desde una postura mala o de tratar de hacerle daño."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,420",
+				"to": "00:00:19,990"
+			},
+			"offsets": {
+				"from": 17420,
+				"to": 19990
+			},
+			"text": " Cuando tú sobreproteges a tu hijo, lo haces desde una sola"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,990",
+				"to": "00:00:21,340"
+			},
+			"offsets": {
+				"from": 19990,
+				"to": 21340
+			},
+			"text": " postura y es el amor."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,060",
+				"to": "00:00:23,760"
+			},
+			"offsets": {
+				"from": 22060,
+				"to": 23760
+			},
+			"text": " Y es contradictorio, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,880",
+				"to": "00:00:26,550"
+			},
+			"offsets": {
+				"from": 23880,
+				"to": 26550
+			},
+			"text": " Que tú le estás dando amor a tu hijo y eso lo va a hacer"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,550",
+				"to": "00:00:28,400"
+			},
+			"offsets": {
+				"from": 26550,
+				"to": 28400
+			},
+			"text": " tener menos éxito en la vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,400",
+				"to": "00:00:32,060"
+			},
+			"offsets": {
+				"from": 28400,
+				"to": 32060
+			},
+			"text": " Si yo sobreprotejo a mi hijo, ¿va a tener menos éxito en la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,060",
+				"to": "00:00:32,720"
+			},
+			"offsets": {
+				"from": 32060,
+				"to": 32720
+			},
+			"text": " vida?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,340",
+				"to": "00:00:36,110"
+			},
+			"offsets": {
+				"from": 33340,
+				"to": 36110
+			},
+			"text": " Pues sí, porque le estás llenando el estómago, le estás"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,110",
+				"to": "00:00:39,720"
+			},
+			"offsets": {
+				"from": 36110,
+				"to": 39720
+			},
+			"text": " dando todo lo que él podría descubrir que puede hacer solo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,340",
+				"to": "00:00:42,700"
+			},
+			"offsets": {
+				"from": 40340,
+				"to": 42700
+			},
+			"text": " Es la idea central de mi conferencia, que si tú a un hijo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,700",
+				"to": "00:00:45,780"
+			},
+			"offsets": {
+				"from": 42700,
+				"to": 45780
+			},
+			"text": " no lo enseñas a esperar, no desarrolla tolerancia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,360",
+				"to": "00:00:48,720"
+			},
+			"offsets": {
+				"from": 46360,
+				"to": 48720
+			},
+			"text": " Si no lo enseñas a tener problemas, no desarrolla fortaleza."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,580",
+				"to": "00:00:52,730"
+			},
+			"offsets": {
+				"from": 49580,
+				"to": 52730
+			},
+			"text": " Si cuando él, por ejemplo, rompe con su novia, si mi mamá"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,730",
+				"to": "00:00:54,800"
+			},
+			"offsets": {
+				"from": 52730,
+				"to": 54800
+			},
+			"text": " hubiera venido conmigo y me hubiera dicho..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,980",
+				"to": "00:00:57,440"
+			},
+			"offsets": {
+				"from": 54980,
+				"to": 57440
+			},
+			"text": " No, Diego, yo te protejo. No, Diego, estate conmigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,860",
+				"to": "00:00:58,900"
+			},
+			"offsets": {
+				"from": 57860,
+				"to": 58900
+			},
+			"text": " Nunca hizo eso para nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,040",
+				"to": "00:01:02,160"
+			},
+			"offsets": {
+				"from": 60040,
+				"to": 62160
+			},
+			"text": " ¿Qué hubiera pasado? Pues me hubiera quedado ahí con ella,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,160",
+				"to": "00:01:06,240"
+			},
+			"offsets": {
+				"from": 62160,
+				"to": 66240
+			},
+			"text": " llorando, cayendo en sus hombros."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,320",
+				"to": "00:01:08,100"
+			},
+			"offsets": {
+				"from": 66320,
+				"to": 68100
+			},
+			"text": " Que está bien. Los primeros días está bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,800",
+				"to": "00:01:13,460"
+			},
+			"offsets": {
+				"from": 70800,
+				"to": 73460
+			},
+			"text": " Pero como ella me dejó caer, yo aprendí algo que se llama"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,460",
+				"to": "00:01:14,380"
+			},
+			"offsets": {
+				"from": 73460,
+				"to": 74380
+			},
+			"text": " resiliencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,020",
+				"to": "00:01:19,920"
+			},
+			"offsets": {
+				"from": 76020,
+				"to": 79920
+			},
+			"text": " Y eso es algo que nadie te lo enseña. No hay otra manera de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,920",
+				"to": "00:01:22,900"
+			},
+			"offsets": {
+				"from": 79920,
+				"to": 82900
+			},
+			"text": " aprenderlo que cagar y levantándote de ello."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,160",
+				"to": "00:01:26,310"
+			},
+			"offsets": {
+				"from": 83160,
+				"to": 86310
+			},
+			"text": " La autoestima real de los hijos, de los que nos están"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,310",
+				"to": "00:01:28,760"
+			},
+			"offsets": {
+				"from": 86310,
+				"to": 88760
+			},
+			"text": " escuchando, no nace de cuando le dices..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,760",
+				"to": "00:01:31,520"
+			},
+			"offsets": {
+				"from": 88760,
+				"to": 91520
+			},
+			"text": " No, para nada, en lo absoluto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,980",
+				"to": "00:01:34,220"
+			},
+			"offsets": {
+				"from": 91980,
+				"to": 94220
+			},
+			"text": " Nace de cuando ese cabrón quiere decir, ¿sabes qué? Yo lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,220",
+				"to": "00:01:37,260"
+			},
+			"offsets": {
+				"from": 94220,
+				"to": 97260
+			},
+			"text": " hice con mis propias manos a huevo. Yo lo hice."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,680",
+				"to": "00:01:42,060"
+			},
+			"offsets": {
+				"from": 97680,
+				"to": 102060
+			},
+			"text": " Yo entiendo que la sobreprotección de los padres nace desde"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,060",
+				"to": "00:01:44,360"
+			},
+			"offsets": {
+				"from": 102060,
+				"to": 104360
+			},
+			"text": " lo que ellos no tuvieron."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,900",
+				"to": "00:01:46,800"
+			},
+			"offsets": {
+				"from": 104900,
+				"to": 106800
+			},
+			"text": " Les gusta darles lo que ellos no tuvieron."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,220",
+				"to": "00:01:50,420"
+			},
+			"offsets": {
+				"from": 107220,
+				"to": 110420
+			},
+			"text": " Cuando un padre viene desde abajo y tiene hijos, tuvo éxito"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,420",
+				"to": "00:01:53,920"
+			},
+			"offsets": {
+				"from": 110420,
+				"to": 113920
+			},
+			"text": " y tiene hijos, lo primero que quiere hacer es..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,920",
+				"to": "00:01:57,160"
+			},
+			"offsets": {
+				"from": 113920,
+				"to": 117160
+			},
+			"text": " Le quiero dar todo a mis hijos para sobreprotegerlos, para"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,160",
+				"to": "00:01:59,580"
+			},
+			"offsets": {
+				"from": 117160,
+				"to": 119580
+			},
+			"text": " darles amor, que es algo que yo no tuve."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,920",
+				"to": "00:02:01,620"
+			},
+			"offsets": {
+				"from": 119920,
+				"to": 121620
+			},
+			"text": " Esa es la postura que adaptan todos los padres."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,000",
+				"to": "00:02:05,050"
+			},
+			"offsets": {
+				"from": 123000,
+				"to": 125050
+			},
+			"text": " La idea central de lo que yo quiero transmitir es que ese"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,050",
+				"to": "00:02:07,800"
+			},
+			"offsets": {
+				"from": 125050,
+				"to": 127800
+			},
+			"text": " es el peor error que puedes hacerle a tu hijo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,460",
+				"to": "00:02:12,840"
+			},
+			"offsets": {
+				"from": 128460,
+				"to": 132840
+			},
+			"text": " Porque estás haciendo que no tenga ambición en la vida para"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,840",
+				"to": "00:02:13,540"
+			},
+			"offsets": {
+				"from": 132840,
+				"to": 133540
+			},
+			"text": " nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,220",
+				"to": "00:02:17,500"
+			},
+			"offsets": {
+				"from": 137220,
+				"to": 137500
+			},
+			"text": " CC por Antarctica Films Argentina"
+		}
+	]
+}

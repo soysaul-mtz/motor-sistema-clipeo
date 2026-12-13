@@ -1,0 +1,131 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,430"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4430
+			},
+			"text": " Dime por qué hace algunos años no había tantos casos de cáncer"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,430",
+				"to": "00:00:07,930"
+			},
+			"offsets": {
+				"from": 4430,
+				"to": 7930
+			},
+			"text": " como hoy, hace 20 años no había tanto cáncer y hoy cáncer,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,930",
+				"to": "00:00:09,360"
+			},
+			"offsets": {
+				"from": 7930,
+				"to": 9360
+			},
+			"text": " cáncer, cáncer, ¿por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,640",
+				"to": "00:00:16,760"
+			},
+			"offsets": {
+				"from": 9640,
+				"to": 16760
+			},
+			"text": " Sí, creo que es mucho con lo que platiqué un poco, la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,760",
+				"to": "00:00:24,790"
+			},
+			"offsets": {
+				"from": 16760,
+				"to": 24790
+			},
+			"text": " alimentación era más orgánica, el ritmo de vida era más"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,790",
+				"to": "00:00:32,290"
+			},
+			"offsets": {
+				"from": 24790,
+				"to": 32290
+			},
+			"text": " tranquilo, creo que la parte emocional, la herencia ha acelerado"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,290",
+				"to": "00:00:34,140"
+			},
+			"offsets": {
+				"from": 32290,
+				"to": 34140
+			},
+			"text": " también, por supuesto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,140",
+				"to": "00:00:40,840"
+			},
+			"offsets": {
+				"from": 35140,
+				"to": 40840
+			},
+			"text": " la contaminación, radiación ha cambiado, ha aumentado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,840",
+				"to": "00:00:44,760"
+			},
+			"offsets": {
+				"from": 40840,
+				"to": 44760
+			},
+			"text": " tiene que ver las emociones muchísimo."
+		}
+	]
+}

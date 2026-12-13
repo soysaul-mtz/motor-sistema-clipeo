@@ -1,0 +1,582 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,420",
+				"to": "00:00:03,860"
+			},
+			"offsets": {
+				"from": 420,
+				"to": 3860
+			},
+			"text": " Hablas de que te liberan y luego te reprenden a los tres"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,860",
+				"to": "00:00:04,560"
+			},
+			"offsets": {
+				"from": 3860,
+				"to": 4560
+			},
+			"text": " días."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,400",
+				"to": "00:00:08,050"
+			},
+			"offsets": {
+				"from": 5400,
+				"to": 8050
+			},
+			"text": " ¿Cómo fue ese proceso de sentir un ratito la libertad y vas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,050",
+				"to": "00:00:09,040"
+			},
+			"offsets": {
+				"from": 8050,
+				"to": 9040
+			},
+			"text": " de regreso?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,540",
+				"to": "00:00:12,120"
+			},
+			"offsets": {
+				"from": 9540,
+				"to": 12120
+			},
+			"text": " Fíjate, nos traicionó nuestro abogado la primera vez que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,120",
+				"to": "00:00:12,840"
+			},
+			"offsets": {
+				"from": 12120,
+				"to": 12840
+			},
+			"text": " entramos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,960",
+				"to": "00:00:15,400"
+			},
+			"offsets": {
+				"from": 12960,
+				"to": 15400
+			},
+			"text": " mi hermano y yo entramos, nos traiciona nuestro abogado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,060",
+				"to": "00:00:21,810"
+			},
+			"offsets": {
+				"from": 16060,
+				"to": 21810
+			},
+			"text": " Un compadre mío, que era socio del proyecto, se hace pasar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,810",
+				"to": "00:00:22,940"
+			},
+			"offsets": {
+				"from": 21810,
+				"to": 22940
+			},
+			"text": " por cliente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,380",
+				"to": "00:00:25,900"
+			},
+			"offsets": {
+				"from": 23380,
+				"to": 25900
+			},
+			"text": " va con el abogado que nos había metido a la cárcel,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,900",
+				"to": "00:00:30,940"
+			},
+			"offsets": {
+				"from": 25900,
+				"to": 30940
+			},
+			"text": " en vez de usar a su abogado, va con el mismo para liberarse"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,940",
+				"to": "00:00:32,440"
+			},
+			"offsets": {
+				"from": 30940,
+				"to": 32440
+			},
+			"text": " de que no lo fuera yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,440",
+				"to": "00:00:37,100"
+			},
+			"offsets": {
+				"from": 32440,
+				"to": 37100
+			},
+			"text": " a incriminar como socio del dicho fraude, supuesto fraude."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,820",
+				"to": "00:00:43,240"
+			},
+			"offsets": {
+				"from": 37820,
+				"to": 43240
+			},
+			"text": " Entonces, pues me demanda y a los tres días que salimos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,240",
+				"to": "00:00:44,700"
+			},
+			"offsets": {
+				"from": 43240,
+				"to": 44700
+			},
+			"text": " salimos un viernes en la noche,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,240",
+				"to": "00:00:48,540"
+			},
+			"offsets": {
+				"from": 45240,
+				"to": 48540
+			},
+			"text": " el martes en la mañana el mismo juzgado nos tiene una trampa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,840",
+				"to": "00:00:53,120"
+			},
+			"offsets": {
+				"from": 49840,
+				"to": 53120
+			},
+			"text": " nos dice que quiere negociar los afectados de la primera"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,120",
+				"to": "00:00:55,560"
+			},
+			"offsets": {
+				"from": 53120,
+				"to": 55560
+			},
+			"text": " vez que habíamos estado allí,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,360",
+				"to": "00:00:59,130"
+			},
+			"offsets": {
+				"from": 56360,
+				"to": 59130
+			},
+			"text": " entonces le digo a mi hermano, no vayas tú, déjame ir yo a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,130",
+				"to": "00:00:59,980"
+			},
+			"offsets": {
+				"from": 59130,
+				"to": 59980
+			},
+			"text": " negociar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,480",
+				"to": "00:01:04,090"
+			},
+			"offsets": {
+				"from": 60480,
+				"to": 64090
+			},
+			"text": " para que no te arriesgues, voy yo y realmente hiciera una"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,090",
+				"to": "00:01:04,940"
+			},
+			"offsets": {
+				"from": 64090,
+				"to": 64940
+			},
+			"text": " trampa."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,680",
+				"to": "00:01:09,640"
+			},
+			"offsets": {
+				"from": 65680,
+				"to": 69640
+			},
+			"text": " Ahí me detienen inmediatamente, me cierran en una patrulla,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,060",
+				"to": "00:01:12,560"
+			},
+			"offsets": {
+				"from": 70060,
+				"to": 72560
+			},
+			"text": " tres horas esperando a ver si llegaba mi hermano."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,340",
+				"to": "00:01:18,500"
+			},
+			"offsets": {
+				"from": 73340,
+				"to": 78500
+			},
+			"text": " ¿Qué sentí? Para contestar tu pregunta, se siente algo agridulce."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,760",
+				"to": "00:01:20,380"
+			},
+			"offsets": {
+				"from": 78760,
+				"to": 80380
+			},
+			"text": " Ok, agridulce."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,640",
+				"to": "00:01:21,160"
+			},
+			"offsets": {
+				"from": 80640,
+				"to": 81160
+			},
+			"text": " Agridulce."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,200",
+				"to": "00:01:21,500"
+			},
+			"offsets": {
+				"from": 81200,
+				"to": 81500
+			},
+			"text": " A ver."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,040",
+				"to": "00:01:26,260"
+			},
+			"offsets": {
+				"from": 82040,
+				"to": 86260
+			},
+			"text": " Es una sensación donde dices, híjole, volver a empezar otra"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,260",
+				"to": "00:01:27,560"
+			},
+			"offsets": {
+				"from": 86260,
+				"to": 87560
+			},
+			"text": " vez todo el proceso"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,560",
+				"to": "00:01:32,320"
+			},
+			"offsets": {
+				"from": 87560,
+				"to": 92320
+			},
+			"text": " y con mi familia ahora en una situación peor económicamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,020",
+				"to": "00:01:36,740"
+			},
+			"offsets": {
+				"from": 93020,
+				"to": 96740
+			},
+			"text": " Pero dices tú, a ver, aquí hay dos ventajas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,900",
+				"to": "00:01:40,160"
+			},
+			"offsets": {
+				"from": 96900,
+				"to": 100160
+			},
+			"text": " Una, ya sé que la puedo librar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,620",
+				"to": "00:01:43,300"
+			},
+			"offsets": {
+				"from": 100620,
+				"to": 103300
+			},
+			"text": " Ya la libré una vez, voy a poderla librar otra vez."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,100",
+				"to": "00:01:48,340"
+			},
+			"offsets": {
+				"from": 104100,
+				"to": 108340
+			},
+			"text": " Segundo, voy a poder seguir escribiendo el diario en la cárcel"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,340",
+				"to": "00:01:50,160"
+			},
+			"offsets": {
+				"from": 108340,
+				"to": 110160
+			},
+			"text": " que va a servirle a mis hijos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,160",
+				"to": "00:01:54,630"
+			},
+			"offsets": {
+				"from": 110160,
+				"to": 114630
+			},
+			"text": " y le va a servir a mucha gente como una lección y voy a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,630",
+				"to": "00:01:56,480"
+			},
+			"offsets": {
+				"from": 114630,
+				"to": 116480
+			},
+			"text": " seguir aprendiendo muchas cosas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,480",
+				"to": "00:01:58,660"
+			},
+			"offsets": {
+				"from": 116480,
+				"to": 118660
+			},
+			"text": " porque me queda mucha vida por delante."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,860",
+				"to": "00:02:02,170"
+			},
+			"offsets": {
+				"from": 118860,
+				"to": 122170
+			},
+			"text": " Tengo 38 años, entonces voy a seguirle sacando provecho a"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,170",
+				"to": "00:02:04,140"
+			},
+			"offsets": {
+				"from": 122170,
+				"to": 124140
+			},
+			"text": " mi segunda estancia en la cárcel."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,540",
+				"to": "00:02:07,920"
+			},
+			"offsets": {
+				"from": 124540,
+				"to": 127920
+			},
+			"text": " Entonces, ese es el agridulce, decir, ya no vino mi hermano,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,920",
+				"to": "00:02:09,880"
+			},
+			"offsets": {
+				"from": 127920,
+				"to": 129880
+			},
+			"text": " ya estoy yo solo, es ventaja."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,540",
+				"to": "00:02:13,080"
+			},
+			"offsets": {
+				"from": 130540,
+				"to": 133080
+			},
+			"text": " El hecho de que voy a seguir aprendiendo es ventaja."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,420",
+				"to": "00:02:16,420"
+			},
+			"offsets": {
+				"from": 133420,
+				"to": 136420
+			},
+			"text": " El saber que voy a salir y demostrar mi inocencia también"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,420",
+				"to": "00:02:17,000"
+			},
+			"offsets": {
+				"from": 136420,
+				"to": 137000
+			},
+			"text": " lo es."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,400",
+				"to": "00:02:19,380"
+			},
+			"offsets": {
+				"from": 137400,
+				"to": 139380
+			},
+			"text": " Claro, a un precio muy caro."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,620",
+				"to": "00:02:20,740"
+			},
+			"offsets": {
+				"from": 139620,
+				"to": 140740
+			},
+			"text": " Y ese es el agridulce."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,140",
+				"to": "00:02:22,400"
+			},
+			"offsets": {
+				"from": 141140,
+				"to": 142400
+			},
+			"text": " Ver el lado positivo a las cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,640",
+				"to": "00:02:23,840"
+			},
+			"offsets": {
+				"from": 142640,
+				"to": 143840
+			},
+			"text": " Claro, siempre las tienen."
+		}
+	]
+}

@@ -1,0 +1,406 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,060"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3060
+			},
+			"text": " ¿Cuál dirías que es el principal error que cometen las"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,060",
+				"to": "00:00:06,050"
+			},
+			"offsets": {
+				"from": 3060,
+				"to": 6050
+			},
+			"text": " personas cuando quieren comprar su casa o quieren comprar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,050",
+				"to": "00:00:06,520"
+			},
+			"offsets": {
+				"from": 6050,
+				"to": 6520
+			},
+			"text": " una casa?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,740",
+				"to": "00:00:09,910"
+			},
+			"offsets": {
+				"from": 6740,
+				"to": 9910
+			},
+			"text": " Bueno, es que hay dos maneras, ¿no? Hay personas que compran"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,910",
+				"to": "00:00:13,190"
+			},
+			"offsets": {
+				"from": 9910,
+				"to": 13190
+			},
+			"text": " casas para vivir y hay personas que compran propiedades"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,190",
+				"to": "00:00:16,340"
+			},
+			"offsets": {
+				"from": 13190,
+				"to": 16340
+			},
+			"text": " para invertir, que es lo que hacemos en PlayBlatino, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,720",
+				"to": "00:00:20,260"
+			},
+			"offsets": {
+				"from": 16720,
+				"to": 20260
+			},
+			"text": " Pero yo diría que uno de los errores es, primero, no saber"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,260",
+				"to": "00:00:23,770"
+			},
+			"offsets": {
+				"from": 20260,
+				"to": 23770
+			},
+			"text": " lo que están comprando, ¿no? Específicamente estar haciendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,770",
+				"to": "00:00:24,480"
+			},
+			"offsets": {
+				"from": 23770,
+				"to": 24480
+			},
+			"text": " una inversión."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,260",
+				"to": "00:00:29,530"
+			},
+			"offsets": {
+				"from": 26260,
+				"to": 29530
+			},
+			"text": " Nosotros creemos que por lo menos tienes que tener un 30%"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,530",
+				"to": "00:00:32,680"
+			},
+			"offsets": {
+				"from": 29530,
+				"to": 32680
+			},
+			"text": " de equidad cada vez que compras una propiedad por gastos de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,680",
+				"to": "00:00:33,480"
+			},
+			"offsets": {
+				"from": 32680,
+				"to": 33480
+			},
+			"text": " cierre y eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,640",
+				"to": "00:00:36,970"
+			},
+			"offsets": {
+				"from": 33640,
+				"to": 36970
+			},
+			"text": " Y que cuando tú vas a hacer una ganancia, por lo menos te"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,970",
+				"to": "00:00:38,720"
+			},
+			"offsets": {
+				"from": 36970,
+				"to": 38720
+			},
+			"text": " ganas un 20%, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,140",
+				"to": "00:00:44,440"
+			},
+			"offsets": {
+				"from": 39140,
+				"to": 44440
+			},
+			"text": " Entonces, en el 2008 la gente compraba el 100% y todos perdimos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,440",
+				"to": "00:00:46,940"
+			},
+			"offsets": {
+				"from": 44440,
+				"to": 46940
+			},
+			"text": " dinero porque estabas al tope."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,600",
+				"to": "00:00:51,110"
+			},
+			"offsets": {
+				"from": 47600,
+				"to": 51110
+			},
+			"text": " Ahora el inversionista nuevo, el inversionista más educado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,110",
+				"to": "00:00:55,040"
+			},
+			"offsets": {
+				"from": 51110,
+				"to": 55040
+			},
+			"text": " está comprando propiedades de Square y que todo ya está."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,560",
+				"to": "00:00:58,770"
+			},
+			"offsets": {
+				"from": 55560,
+				"to": 58770
+			},
+			"text": " Entonces, y tener una, ahora sí que una idea de cuánto es"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,770",
+				"to": "00:01:02,700"
+			},
+			"offsets": {
+				"from": 58770,
+				"to": 62700
+			},
+			"text": " lo máximo que pueden pagar, si le vas a poner arreglos o si"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,700",
+				"to": "00:01:05,780"
+			},
+			"offsets": {
+				"from": 62700,
+				"to": 65780
+			},
+			"text": " vas a poner otro tipo de gastos, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,780",
+				"to": "00:01:09,940"
+			},
+			"offsets": {
+				"from": 65780,
+				"to": 69940
+			},
+			"text": " Entonces, si tienen una data correcta en lo que es el ETLESS,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,940",
+				"to": "00:01:13,860"
+			},
+			"offsets": {
+				"from": 69940,
+				"to": 73860
+			},
+			"text": " lo que son los comparables, pues es muy fácil decir que una"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,860",
+				"to": "00:01:17,720"
+			},
+			"offsets": {
+				"from": 73860,
+				"to": 77720
+			},
+			"text": " propiedad va a valer cierto valor, si tienen esos números."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,000",
+				"to": "00:01:22,350"
+			},
+			"offsets": {
+				"from": 78000,
+				"to": 82350
+			},
+			"text": " Y todo está basado en fórmulas, en la fórmula del 70%, está"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,350",
+				"to": "00:01:26,190"
+			},
+			"offsets": {
+				"from": 82350,
+				"to": 86190
+			},
+			"text": " basado en cuánto vas a ponerle de arreglos y cuánto va a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,190",
+				"to": "00:01:27,700"
+			},
+			"offsets": {
+				"from": 86190,
+				"to": 87700
+			},
+			"text": " valer a futuro."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,000",
+				"to": "00:01:31,370"
+			},
+			"offsets": {
+				"from": 88000,
+				"to": 91370
+			},
+			"text": " Entonces, toda esa información, tanto los realtors, el"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,370",
+				"to": "00:01:34,930"
+			},
+			"offsets": {
+				"from": 91370,
+				"to": 94930
+			},
+			"text": " inversionista, como el banco, tienen que saber, o sea, que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,930",
+				"to": "00:01:38,780"
+			},
+			"offsets": {
+				"from": 94930,
+				"to": 98780
+			},
+			"text": " si una propiedad o un número no da, el banco no te va a prestar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,500",
+				"to": "00:01:42,620"
+			},
+			"offsets": {
+				"from": 99500,
+				"to": 102620
+			},
+			"text": " Entonces, muchas personas no saben eso, no saben dónde"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,620",
+				"to": "00:01:46,900"
+			},
+			"offsets": {
+				"from": 102620,
+				"to": 106900
+			},
+			"text": " conseguir ese tipo de préstamo o no están educados para eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,440",
+				"to": "00:01:51,940"
+			},
+			"offsets": {
+				"from": 107440,
+				"to": 111940
+			},
+			"text": " Esto de invertir en bienes raíces es un sistema."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,000",
+				"to": "00:01:55,880"
+			},
+			"offsets": {
+				"from": 112000,
+				"to": 115880
+			},
+			"text": " ¡Suscríbete al canal!"
+		}
+	]
+}

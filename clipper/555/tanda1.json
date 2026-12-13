@@ -1,0 +1,246 @@
+{
+ "CLIP 1": {
+  "salida": "~/Downloads/Podcast José Carlos González/Clips y reels/CLIP 1 - Estamos viviendo el fin de los tiempos.mp4",
+  "dur": 343.9,
+  "bruto": 346.9,
+  "pedazos": 3,
+  "tomas": 6,
+  "saltos_sin_corte": 0,
+  "frases": 0,
+  "cod": "CLIP 1",
+  "formato": "clip",
+  "titulo": "¿Estamos viviendo el fin de los tiempos?",
+  "tramos": [
+   [
+    5122.62,
+    5469.91
+   ]
+  ],
+  "archivo": "CLIP 1 - Estamos viviendo el fin de los tiempos.mp4",
+  "seg_render": 180
+ },
+ "CLIP 2": {
+  "salida": "~/Downloads/Podcast José Carlos González/Clips y reels/CLIP 2 - La prueba más grande de que Jesús es Dios.mp4",
+  "dur": 347.8,
+  "bruto": 349.1,
+  "pedazos": 2,
+  "tomas": 9,
+  "saltos_sin_corte": 0,
+  "frases": 0,
+  "cod": "CLIP 2",
+  "formato": "clip",
+  "titulo": "La prueba más grande de que Jesús es Dios",
+  "tramos": [
+   [
+    3789.08,
+    4138.69
+   ]
+  ],
+  "archivo": "CLIP 2 - La prueba más grande de que Jesús es Dios.mp4",
+  "seg_render": 183
+ },
+ "CLIP 3": {
+  "salida": "~/Downloads/Podcast José Carlos González/Clips y reels/CLIP 3 - La ciencia ya demostró que Dios existe.mp4",
+  "dur": 415.2,
+  "bruto": 415.2,
+  "pedazos": 2,
+  "tomas": 9,
+  "saltos_sin_corte": 0,
+  "frases": 0,
+  "cod": "CLIP 3",
+  "formato": "clip",
+  "titulo": "La ciencia ya demostró que Dios existe",
+  "tramos": [
+   [
+    680.94,
+    925.17
+   ],
+   [
+    1811.94,
+    1982.51
+   ]
+  ],
+  "archivo": "CLIP 3 - La ciencia ya demostró que Dios existe.mp4",
+  "seg_render": 214
+ },
+ "CLIP 4": {
+  "salida": "~/Downloads/Podcast José Carlos González/Clips y reels/CLIP 4 - Si no perdonas no puedes ser feliz.mp4",
+  "dur": 380.5,
+  "bruto": 383.3,
+  "pedazos": 3,
+  "tomas": 9,
+  "saltos_sin_corte": 2,
+  "frases": 0,
+  "cod": "CLIP 4",
+  "formato": "clip",
+  "titulo": "Si no perdonas no puedes ser feliz",
+  "tramos": [
+   [
+    5530.88,
+    5914.81
+   ]
+  ],
+  "archivo": "CLIP 4 - Si no perdonas no puedes ser feliz.mp4",
+  "seg_render": 201
+ },
+ "CLIP 5": {
+  "salida": "~/Downloads/Podcast José Carlos González/Clips y reels/CLIP 5 - Le pedí 3 cosas a Dios y no me escuchó.mp4",
+  "dur": 354.8,
+  "bruto": 356.1,
+  "pedazos": 2,
+  "tomas": 3,
+  "saltos_sin_corte": 1,
+  "frases": 0,
+  "cod": "CLIP 5",
+  "formato": "clip",
+  "titulo": "Le pedí 3 cosas a Dios y no me escuchó",
+  "tramos": [
+   [
+    7148.3,
+    7503.81
+   ]
+  ],
+  "archivo": "CLIP 5 - Le pedí 3 cosas a Dios y no me escuchó.mp4",
+  "seg_render": 202
+ },
+ "CLIP 6": {
+  "salida": "~/Downloads/Podcast José Carlos González/Clips y reels/CLIP 6 - Sus enemigos confirmaron los milagros de Jesús.mp4",
+  "dur": 216.2,
+  "bruto": 217.4,
+  "pedazos": 2,
+  "tomas": 4,
+  "saltos_sin_corte": 0,
+  "frases": 0,
+  "cod": "CLIP 6",
+  "formato": "clip",
+  "titulo": "Sus enemigos confirmaron los milagros de Jesús",
+  "tramos": [
+   [
+    4903.04,
+    5120.99
+   ]
+  ],
+  "archivo": "CLIP 6 - Sus enemigos confirmaron los milagros de Jesús.mp4",
+  "seg_render": 116
+ },
+ "REEL 1": {
+  "salida": "~/Downloads/Podcast José Carlos González/Clips y reels/REEL 1 - Si eres padre esta es tu única tarea.mp4",
+  "dur": 79.1,
+  "bruto": 79.1,
+  "pedazos": 1,
+  "tomas": 3,
+  "saltos_sin_corte": 0,
+  "frases": 78,
+  "cod": "REEL 1",
+  "formato": "reel",
+  "titulo": "Si eres padre, esta es tu única tarea",
+  "tramos": [
+   [
+    1085.94,
+    1165.33
+   ]
+  ],
+  "archivo": "REEL 1 - Si eres padre esta es tu única tarea.mp4",
+  "seg_render": 48
+ },
+ "REEL 2": {
+  "salida": "~/Downloads/Podcast José Carlos González/Clips y reels/REEL 2 - Lo que a los curas no les gusta decirte.mp4",
+  "dur": 55.5,
+  "bruto": 56.8,
+  "pedazos": 2,
+  "tomas": 2,
+  "saltos_sin_corte": 0,
+  "frases": 47,
+  "cod": "REEL 2",
+  "formato": "reel",
+  "titulo": "Lo que a los curas no les gusta decirte",
+  "tramos": [
+   [
+    6317.6,
+    6374.71
+   ]
+  ],
+  "archivo": "REEL 2 - Lo que a los curas no les gusta decirte.mp4",
+  "seg_render": 35
+ },
+ "REEL 3": {
+  "salida": "~/Downloads/Podcast José Carlos González/Clips y reels/REEL 3 - Por qué la luz viaja a 300 mil km por segundo.mp4",
+  "dur": 99.0,
+  "bruto": 99.0,
+  "pedazos": 1,
+  "tomas": 5,
+  "saltos_sin_corte": 0,
+  "frases": 111,
+  "cod": "REEL 3",
+  "formato": "reel",
+  "titulo": "¿Por qué la luz viaja a 300 mil km por segundo?",
+  "tramos": [
+   [
+    2349.08,
+    2448.23
+   ]
+  ],
+  "archivo": "REEL 3 - Por qué la luz viaja a 300 mil km por segundo.mp4",
+  "seg_render": 64
+ },
+ "REEL 4": {
+  "salida": "~/Downloads/Podcast José Carlos González/Clips y reels/REEL 4 - Lo que ninguna otra religión te promete.mp4",
+  "dur": 39.9,
+  "bruto": 39.9,
+  "pedazos": 1,
+  "tomas": 1,
+  "saltos_sin_corte": 0,
+  "frases": 45,
+  "cod": "REEL 4",
+  "formato": "reel",
+  "titulo": "Lo que ninguna otra religión te promete",
+  "tramos": [
+   [
+    3062.88,
+    3102.33
+   ]
+  ],
+  "archivo": "REEL 4 - Lo que ninguna otra religión te promete.mp4",
+  "seg_render": 27
+ },
+ "REEL 5": {
+  "salida": "~/Downloads/Podcast José Carlos González/Clips y reels/REEL 5 - La pregunta de la que depende tu alma.mp4",
+  "dur": 103.2,
+  "bruto": 103.2,
+  "pedazos": 1,
+  "tomas": 2,
+  "saltos_sin_corte": 0,
+  "frases": 81,
+  "cod": "REEL 5",
+  "formato": "reel",
+  "titulo": "La pregunta de la que depende tu alma",
+  "tramos": [
+   [
+    6937.48,
+    7040.63
+   ]
+  ],
+  "archivo": "REEL 5 - La pregunta de la que depende tu alma.mp4",
+  "seg_render": 65
+ },
+ "REEL 6": {
+  "salida": "~/Downloads/Podcast José Carlos González/Clips y reels/REEL 6 - Quiero creer en Dios y no puedo.mp4",
+  "dur": 108.1,
+  "bruto": 110.6,
+  "pedazos": 3,
+  "tomas": 3,
+  "saltos_sin_corte": 0,
+  "frases": 101,
+  "cod": "REEL 6",
+  "formato": "reel",
+  "titulo": "Quiero creer en Dios y no puedo",
+  "tramos": [
+   [
+    3326.6,
+    3437.49
+   ]
+  ],
+  "archivo": "REEL 6 - Quiero creer en Dios y no puedo.mp4",
+  "seg_render": 67
+ }
+}

@@ -1,0 +1,22 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 3.0,
+  "texto": "Tú eres el promedio de las personas que te rodean."
+ },
+ {
+  "ini": 3.0,
+  "fin": 7.0,
+  "texto": "Porque si yo ando con cinco personas que hablan todo el día de abundancia, de compartir,"
+ },
+ {
+  "ini": 7.0,
+  "fin": 10.0,
+  "texto": "mi autoconcepto va a cambiar que si yo ando todo el día con personas que dicen"
+ },
+ {
+  "ini": 10.0,
+  "fin": 15.0,
+  "texto": "el mundo está podrido, plata no hay, el que tiene dinero es corrupto, ya me entiendes."
+ }
+]

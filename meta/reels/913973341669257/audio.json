@@ -1,0 +1,384 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,080"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4080
+			},
+			"text": " Y vas a llorar de alegría de que ya te regresaron las cuentas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,480",
+				"to": "00:00:07,260"
+			},
+			"offsets": {
+				"from": 4480,
+				"to": 7260
+			},
+			"text": " Me hackean un día en la madrugada y en tres, cuatro días"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,260",
+				"to": "00:00:08,880"
+			},
+			"offsets": {
+				"from": 7260,
+				"to": 8880
+			},
+			"text": " nos quitaron las cuentas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,880",
+				"to": "00:00:12,580"
+			},
+			"offsets": {
+				"from": 8880,
+				"to": 12580
+			},
+			"text": " porque en este episodio yo le quise poner la visualización"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,580",
+				"to": "00:00:13,740"
+			},
+			"offsets": {
+				"from": 12580,
+				"to": 13740
+			},
+			"text": " de forma correcta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,460",
+				"to": "00:00:18,300"
+			},
+			"offsets": {
+				"from": 14460,
+				"to": 18300
+			},
+			"text": " Y está la respuesta muy sencilla, es Dios, pero sí hay técnicas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,780",
+				"to": "00:00:23,360"
+			},
+			"offsets": {
+				"from": 18780,
+				"to": 23360
+			},
+			"text": " Alejandro me dice a mí, Jorge, ya después de que dejé de llorar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,360",
+				"to": "00:00:24,220"
+			},
+			"offsets": {
+				"from": 23360,
+				"to": 24220
+			},
+			"text": " para de llorar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,460",
+				"to": "00:00:27,700"
+			},
+			"offsets": {
+				"from": 24460,
+				"to": 27700
+			},
+			"text": " levántate, bañate y fíjate bien lo que vas a hacer."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,220",
+				"to": "00:00:30,220"
+			},
+			"offsets": {
+				"from": 28220,
+				"to": 30220
+			},
+			"text": " Confías en mí, pero confío en ti."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,020",
+				"to": "00:00:33,640"
+			},
+			"offsets": {
+				"from": 31020,
+				"to": 33640
+			},
+			"text": " Necesito que hagas exactamente lo que te voy a decir."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,300",
+				"to": "00:00:36,420"
+			},
+			"offsets": {
+				"from": 34300,
+				"to": 36420
+			},
+			"text": " Fíjense lo que me dijo, exactamente, pero no le vas a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,420",
+				"to": "00:00:37,520"
+			},
+			"offsets": {
+				"from": 36420,
+				"to": 37520
+			},
+			"text": " cambiar en nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,300",
+				"to": "00:00:41,450"
+			},
+			"offsets": {
+				"from": 38300,
+				"to": 41450
+			},
+			"text": " Métete a bañar, ya te bañaste, ya estás listo, te vas a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,450",
+				"to": "00:00:42,660"
+			},
+			"offsets": {
+				"from": 41450,
+				"to": 42660
+			},
+			"text": " subir al carro"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,660",
+				"to": "00:00:44,640"
+			},
+			"offsets": {
+				"from": 42660,
+				"to": 44640
+			},
+			"text": " y vas a poner la música que más te guste."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,080",
+				"to": "00:00:48,040"
+			},
+			"offsets": {
+				"from": 45080,
+				"to": 48040
+			},
+			"text": " Y vas a gritar y vas a llorar de alegría de que ya te"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,040",
+				"to": "00:00:50,140"
+			},
+			"offsets": {
+				"from": 48040,
+				"to": 50140
+			},
+			"text": " regresaron las cuentas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,640",
+				"to": "00:00:51,420"
+			},
+			"offsets": {
+				"from": 50640,
+				"to": 51420
+			},
+			"text": " Exacto, eso va."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,440",
+				"to": "00:00:53,800"
+			},
+			"offsets": {
+				"from": 51440,
+				"to": 53800
+			},
+			"text": " ¿Qué fue lo que yo le dije a Alejandro así rápidamente?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,800",
+				"to": "00:00:55,920"
+			},
+			"offsets": {
+				"from": 53800,
+				"to": 55920
+			},
+			"text": " Pero no me las han regresado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,360",
+				"to": "00:01:00,780"
+			},
+			"offsets": {
+				"from": 56360,
+				"to": 60780
+			},
+			"text": " No, no, no, ni lo digas, tú actúa como si ya..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,780",
+				"to": "00:01:03,280"
+			},
+			"offsets": {
+				"from": 60780,
+				"to": 63280
+			},
+			"text": " Es más, si ahorita te lo regresaron, ¿cómo te pondrías de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,280",
+				"to": "00:01:04,080"
+			},
+			"offsets": {
+				"from": 63280,
+				"to": 64080
+			},
+			"text": " contento?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,080",
+				"to": "00:01:04,500"
+			},
+			"offsets": {
+				"from": 64080,
+				"to": 64500
+			},
+			"text": " Me dijiste."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,900",
+				"to": "00:01:09,520"
+			},
+			"offsets": {
+				"from": 64900,
+				"to": 69520
+			},
+			"text": " Y automáticamente sonreí, dije, ya, ya, ya, ya, ya, ya, ya,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,520",
+				"to": "00:01:10,900"
+			},
+			"offsets": {
+				"from": 69520,
+				"to": 70900
+			},
+			"text": " ya, ya, ahí mantente, ahí mantente."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,400",
+				"to": "00:01:12,480"
+			},
+			"offsets": {
+				"from": 71400,
+				"to": 72480
+			},
+			"text": " Dije, ah, pues está fácil."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,200",
+				"to": "00:01:15,600"
+			},
+			"offsets": {
+				"from": 73200,
+				"to": 75600
+			},
+			"text": " Que si visualización, que si manifestación, que si decretos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,600",
+				"to": "00:01:16,380"
+			},
+			"offsets": {
+				"from": 75600,
+				"to": 76380
+			},
+			"text": " que si..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,380",
+				"to": "00:01:20,420"
+			},
+			"offsets": {
+				"from": 76380,
+				"to": 80420
+			},
+			"text": " Realmente el sentimiento de que ya pasó, de que ya pasó."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,420",
+				"to": "00:01:22,840"
+			},
+			"offsets": {
+				"from": 80420,
+				"to": 82840
+			},
+			"text": " Hoy hemos restaurado todas las cuentas."
+		}
+	]
+}

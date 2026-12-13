@@ -1,0 +1,98 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,650"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3650
+			},
+			"text": " Me he obsesionado con todo lo que es finanzas y crecimiento"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,650",
+				"to": "00:00:04,080"
+			},
+			"offsets": {
+				"from": 3650,
+				"to": 4080
+			},
+			"text": " personal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,940",
+				"to": "00:00:07,260"
+			},
+			"offsets": {
+				"from": 4940,
+				"to": 7260
+			},
+			"text": " Obsesionado es que no pasa un solo día en que yo no lo haga."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,480",
+				"to": "00:00:08,440"
+			},
+			"offsets": {
+				"from": 7480,
+				"to": 8440
+			},
+			"text": " Yo entreno todos los días."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,580",
+				"to": "00:00:14,390"
+			},
+			"offsets": {
+				"from": 8580,
+				"to": 14390
+			},
+			"text": " Mi mente, mis audios, mis afirmaciones, simulaciones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,390",
+				"to": "00:00:19,960"
+			},
+			"offsets": {
+				"from": 14390,
+				"to": 19960
+			},
+			"text": " gráficos, innovación, pensamientos."
+		}
+	]
+}

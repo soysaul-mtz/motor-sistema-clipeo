@@ -1,0 +1,769 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,620"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3620
+			},
+			"text": " Yo tengo ya, ya completé casi año y medio, que yo mis teléfonos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,620",
+				"to": "00:00:05,440"
+			},
+			"offsets": {
+				"from": 3620,
+				"to": 5440
+			},
+			"text": " va a ir hasta de testigo, ¿verdad? Mis teléfonos no se meten"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,440",
+				"to": "00:00:08,540"
+			},
+			"offsets": {
+				"from": 5440,
+				"to": 8540
+			},
+			"text": " a mi cuarto. Siempre que llegas tú, ¿dónde están? Afuera."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,540",
+				"to": "00:00:11,290"
+			},
+			"offsets": {
+				"from": 8540,
+				"to": 11290
+			},
+			"text": " Cargados. Mucha gente no logra hacer eso. Tú pregúntate si"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,290",
+				"to": "00:00:14,060"
+			},
+			"offsets": {
+				"from": 11290,
+				"to": 14060
+			},
+			"text": " te puedes dormir sin tus teléfonos en la cama. Pregúntale,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,060",
+				"to": "00:00:16,870"
+			},
+			"offsets": {
+				"from": 14060,
+				"to": 16870
+			},
+			"text": " Manu, si puede hacer eso. ¿Está acostado? Y lo avientan. Yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,870",
+				"to": "00:00:19,630"
+			},
+			"offsets": {
+				"from": 16870,
+				"to": 19630
+			},
+			"text": " entro a mi cuarto y a veces ya no más me voltea a ver qué"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,630",
+				"to": "00:00:22,550"
+			},
+			"offsets": {
+				"from": 19630,
+				"to": 22550
+			},
+			"text": " quedamos. Y mis teléfonos los pongo afuera. Yo me meto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,550",
+				"to": "00:00:25,750"
+			},
+			"offsets": {
+				"from": 22550,
+				"to": 25750
+			},
+			"text": " prendo la tele, leo, qué onda, estoy echando cotorrado con"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,750",
+				"to": "00:00:26,360"
+			},
+			"offsets": {
+				"from": 25750,
+				"to": 26360
+			},
+			"text": " ella."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,360",
+				"to": "00:00:30,110"
+			},
+			"offsets": {
+				"from": 26360,
+				"to": 30110
+			},
+			"text": " Eso me ha funcionado bastante. Y aprender a saber hacer ese"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,110",
+				"to": "00:00:33,790"
+			},
+			"offsets": {
+				"from": 30110,
+				"to": 33790
+			},
+			"text": " equipo. Ella entiende muy bien. Ella me lee muy bien cuando"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,790",
+				"to": "00:00:37,110"
+			},
+			"offsets": {
+				"from": 33790,
+				"to": 37110
+			},
+			"text": " ando estresado, cuando ando agüitado, cuando algo me"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,110",
+				"to": "00:00:41,460"
+			},
+			"offsets": {
+				"from": 37110,
+				"to": 41460
+			},
+			"text": " preocupa. ¿Qué tienes? ¿Qué haces? Es brillante mi esposa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,460",
+				"to": "00:00:44,410"
+			},
+			"offsets": {
+				"from": 41460,
+				"to": 44410
+			},
+			"text": " La verdad, mi esposa es brillante en eso. Es muy buena. Es"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,410",
+				"to": "00:00:45,440"
+			},
+			"offsets": {
+				"from": 44410,
+				"to": 45440
+			},
+			"text": " estratega nata."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,560",
+				"to": "00:00:49,980"
+			},
+			"offsets": {
+				"from": 46560,
+				"to": 49980
+			},
+			"text": " He tenido días complicados. Se ha juntado la chamba en ACL,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,980",
+				"to": "00:00:54,060"
+			},
+			"offsets": {
+				"from": 49980,
+				"to": 54060
+			},
+			"text": " Cinertegia, el tema de grabar contenido, porque estamos posicionando"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,060",
+				"to": "00:00:57,310"
+			},
+			"offsets": {
+				"from": 54060,
+				"to": 57310
+			},
+			"text": " ahora otra página, crecer el canal de YouTube, el tercer"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,310",
+				"to": "00:00:58,180"
+			},
+			"offsets": {
+				"from": 57310,
+				"to": 58180
+			},
+			"text": " formato."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,880",
+				"to": "00:01:01,230"
+			},
+			"offsets": {
+				"from": 58880,
+				"to": 61230
+			},
+			"text": " Ha sido, estas dos semanas está un poco saturado. ¿Sabes"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,230",
+				"to": "00:01:04,240"
+			},
+			"offsets": {
+				"from": 61230,
+				"to": 64240
+			},
+			"text": " qué hizo Ana ayer? Me compró boletos para ir al cine a ver"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,240",
+				"to": "00:01:06,620"
+			},
+			"offsets": {
+				"from": 64240,
+				"to": 66620
+			},
+			"text": " una película que jamás hubiese visto yo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,700",
+				"to": "00:01:08,840"
+			},
+			"offsets": {
+				"from": 66700,
+				"to": 68840
+			},
+			"text": " porque a mí me gustan las películas de drama para llorar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,840",
+				"to": "00:01:14,870"
+			},
+			"offsets": {
+				"from": 68840,
+				"to": 74870
+			},
+			"text": " de guerra, de las mexicanas. Me compró para ir a ver una"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,870",
+				"to": "00:01:18,010"
+			},
+			"offsets": {
+				"from": 74870,
+				"to": 78010
+			},
+			"text": " película que se llama, creo que mi papá es un peligro, una"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,010",
+				"to": "00:01:19,580"
+			},
+			"offsets": {
+				"from": 78010,
+				"to": 79580
+			},
+			"text": " cosa así, con Robert De Niro."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,360",
+				"to": "00:01:23,780"
+			},
+			"offsets": {
+				"from": 80360,
+				"to": 83780
+			},
+			"text": " Me morí de la risa, güey. Me morí de la risa, güey. ¿Sabes"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,780",
+				"to": "00:01:27,220"
+			},
+			"offsets": {
+				"from": 83780,
+				"to": 87220
+			},
+			"text": " qué me dijo Ana cuando terminamos del cine? Me dio un abrazo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,220",
+				"to": "00:01:29,600"
+			},
+			"offsets": {
+				"from": 87220,
+				"to": 89600
+			},
+			"text": " me dio un beso, me dijo, qué bueno que quisiste venir al"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,600",
+				"to": "00:01:32,400"
+			},
+			"offsets": {
+				"from": 89600,
+				"to": 92400
+			},
+			"text": " cine, te hacía falta reírte, te hacía falta reírte más."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,860",
+				"to": "00:01:35,220"
+			},
+			"offsets": {
+				"from": 92860,
+				"to": 95220
+			},
+			"text": " Te van a acordar y me dio risa. Está buenísima, güey, buenísima."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,220",
+				"to": "00:01:37,550"
+			},
+			"offsets": {
+				"from": 95220,
+				"to": 97550
+			},
+			"text": " Les voy a dar un spoiler, pero no, ¿para qué les ven? Váyanla"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,550",
+				"to": "00:01:38,740"
+			},
+			"offsets": {
+				"from": 97550,
+				"to": 98740
+			},
+			"text": " a ver, está muy buena."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,160",
+				"to": "00:01:45,500"
+			},
+			"offsets": {
+				"from": 99160,
+				"to": 105500
+			},
+			"text": " Eso, eso, amigo, es ser ese team, es darme cuenta que somos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,500",
+				"to": "00:01:51,350"
+			},
+			"offsets": {
+				"from": 105500,
+				"to": 111350
+			},
+			"text": " en nuestro anillo hay un eslogan, aquí una inscripción que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,350",
+				"to": "00:01:53,700"
+			},
+			"offsets": {
+				"from": 111350,
+				"to": 113700
+			},
+			"text": " dice somos uno solo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,680",
+				"to": "00:01:56,880"
+			},
+			"offsets": {
+				"from": 114680,
+				"to": 116880
+			},
+			"text": " El matrimonio como yo lo consigo y lo concibe ella es,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,880",
+				"to": "00:02:00,980"
+			},
+			"offsets": {
+				"from": 116880,
+				"to": 120980
+			},
+			"text": " somos súper imperfectos, a veces no quiero que se confundan,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,980",
+				"to": "00:02:03,180"
+			},
+			"offsets": {
+				"from": 120980,
+				"to": 123180
+			},
+			"text": " son bonitos y perfectos, tengo un chico de madre también."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,820",
+				"to": "00:02:06,390"
+			},
+			"offsets": {
+				"from": 123820,
+				"to": 126390
+			},
+			"text": " Pero entendemos que después de todos nuestros defectos"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,390",
+				"to": "00:02:09,730"
+			},
+			"offsets": {
+				"from": 126390,
+				"to": 129730
+			},
+			"text": " somos uno solo. Eso ha funcionado bastante bien, o sea, es,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,730",
+				"to": "00:02:13,100"
+			},
+			"offsets": {
+				"from": 129730,
+				"to": 133100
+			},
+			"text": " no se tocan las palabras, no conocemos en el vocabulario en"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,100",
+				"to": "00:02:16,360"
+			},
+			"offsets": {
+				"from": 133100,
+				"to": 136360
+			},
+			"text": " este momento, en este momento, y espero que no lleguen,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,360",
+				"to": "00:02:18,920"
+			},
+			"offsets": {
+				"from": 136360,
+				"to": 138920
+			},
+			"text": " divorcio, separación."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,260",
+				"to": "00:02:24,980"
+			},
+			"offsets": {
+				"from": 139260,
+				"to": 144980
+			},
+			"text": " Somos uno solo y vamos a sacar este tema, ¿sí? ¿Quieres"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,980",
+				"to": "00:02:27,430"
+			},
+			"offsets": {
+				"from": 144980,
+				"to": 147430
+			},
+			"text": " hacer una casa del tamaño que la vas a hacer? ¿Cuántos"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,430",
+				"to": "00:02:28,600"
+			},
+			"offsets": {
+				"from": 147430,
+				"to": 148600
+			},
+			"text": " millones va a costar tanto?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,980",
+				"to": "00:02:31,960"
+			},
+			"offsets": {
+				"from": 148980,
+				"to": 151960
+			},
+			"text": " Sí, pero si vas a estar tranquilo, si no vas a estar estresado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,960",
+				"to": "00:02:34,140"
+			},
+			"offsets": {
+				"from": 151960,
+				"to": 154140
+			},
+			"text": " si vas a hacer esto, prefiero estar aquí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,860",
+				"to": "00:02:36,100"
+			},
+			"offsets": {
+				"from": 154860,
+				"to": 156100
+			},
+			"text": " ¿Te fijas las respuestas que ella tiene?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,320",
+				"to": "00:02:38,620"
+			},
+			"offsets": {
+				"from": 157320,
+				"to": 158620
+			},
+			"text": " Amor, si me tuve que ir a Estados Unidos a hacer una"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,620",
+				"to": "00:02:42,040"
+			},
+			"offsets": {
+				"from": 158620,
+				"to": 162040
+			},
+			"text": " empresa, te irías conmigo, me iría contigo a donde tú quieras."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,700",
+				"to": "00:02:44,720"
+			},
+			"offsets": {
+				"from": 162700,
+				"to": 164720
+			},
+			"text": " Somos uno solo. ¿Te fijas las respuestas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,360",
+				"to": "00:02:47,390"
+			},
+			"offsets": {
+				"from": 165360,
+				"to": 167390
+			},
+			"text": " La otra vez le mandé un mensaje en la semana, gracias por"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,390",
+				"to": "00:02:49,940"
+			},
+			"offsets": {
+				"from": 167390,
+				"to": 169940
+			},
+			"text": " no juzgarme, por no criticarme, por..."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,940",
+				"to": "00:02:51,520"
+			},
+			"offsets": {
+				"from": 169940,
+				"to": 171520
+			},
+			"text": " Me dice, no, no, no me tienes que decir eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,800",
+				"to": "00:02:53,600"
+			},
+			"offsets": {
+				"from": 172800,
+				"to": 173600
+			},
+			"text": " Somos uno solo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,800",
+				"to": "00:02:57,590"
+			},
+			"offsets": {
+				"from": 173800,
+				"to": 177590
+			},
+			"text": " Te fijas cómo cuando tienes un propósito, es todo mucho más"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,590",
+				"to": "00:02:58,260"
+			},
+			"offsets": {
+				"from": 177590,
+				"to": 178260
+			},
+			"text": " fácil."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,360",
+				"to": "00:03:01,000"
+			},
+			"offsets": {
+				"from": 178360,
+				"to": 181000
+			},
+			"text": " Por eso creo que nos ha salido bien, pero no cantamos victoria."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,440",
+				"to": "00:03:02,960"
+			},
+			"offsets": {
+				"from": 181440,
+				"to": 182960
+			},
+			"text": " Estamos muy chavos todavía."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:03,640",
+				"to": "00:03:07,640"
+			},
+			"offsets": {
+				"from": 183640,
+				"to": 187640
+			},
+			"text": " Tenemos el deseo y la juventud todavía a nuestro favor."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:08,500",
+				"to": "00:03:11,060"
+			},
+			"offsets": {
+				"from": 188500,
+				"to": 191060
+			},
+			"text": " Espérate, espérate cuando lleguen las crisis de los 40 y de"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:11,060",
+				"to": "00:03:11,680"
+			},
+			"offsets": {
+				"from": 191060,
+				"to": 191680
+			},
+			"text": " los 50."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,700",
+				"to": "00:03:13,840"
+			},
+			"offsets": {
+				"from": 192700,
+				"to": 193840
+			},
+			"text": " Ahí me vuelves a hacer la pregunta."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:14,960",
+				"to": "00:03:16,160"
+			},
+			"offsets": {
+				"from": 194960,
+				"to": 196160
+			},
+			"text": " Espero seguirte contestando igual."
+		}
+	]
+}

@@ -1,0 +1,6 @@
+pillow
+numpy
+requests
+openpyxl
+opencv-python
+mlx-whisper; sys_platform == "darwin" and platform_machine == "arm64"

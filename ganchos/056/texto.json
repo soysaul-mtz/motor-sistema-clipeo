@@ -1,0 +1,27 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 4.0,
+  "texto": "Tú heredas de tu papá, lo quieras o no, los ojos y la nariz."
+ },
+ {
+  "ini": 4.0,
+  "fin": 8.0,
+  "texto": "Y heredas de tu abuelita materna las orejas y las rodillas."
+ },
+ {
+  "ini": 8.0,
+  "fin": 11.0,
+  "texto": "Perfecto, eso es algo biológico, lo entendemos todos, ¿no?"
+ },
+ {
+  "ini": 11.0,
+  "fin": 13.0,
+  "texto": "Pero también heredas cosas que no son biológicas."
+ },
+ {
+  "ini": 13.0,
+  "fin": 15.0,
+  "texto": "Heredas un lenguaje que no es biológico."
+ }
+]

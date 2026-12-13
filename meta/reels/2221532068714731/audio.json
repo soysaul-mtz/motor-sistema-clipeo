@@ -1,0 +1,384 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,480"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1480
+			},
+			"text": " Yo hace 15 años no veo tele."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,420",
+				"to": "00:00:02,780"
+			},
+			"offsets": {
+				"from": 2420,
+				"to": 2780
+			},
+			"text": " ¿En serio?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,920",
+				"to": "00:00:05,180"
+			},
+			"offsets": {
+				"from": 2920,
+				"to": 5180
+			},
+			"text": " O sea, sí veo películas con mi mujer, pero el sábado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,960",
+				"to": "00:00:07,860"
+			},
+			"offsets": {
+				"from": 5960,
+				"to": 7860
+			},
+			"text": " O sea, la televisión está afuera de mi cuarto y no la veo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,860",
+				"to": "00:00:08,760"
+			},
+			"offsets": {
+				"from": 7860,
+				"to": 8760
+			},
+			"text": " desde hace 15 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,840",
+				"to": "00:00:10,680"
+			},
+			"offsets": {
+				"from": 8840,
+				"to": 10680
+			},
+			"text": " No oigo radio, ni noticias hace 15 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,720",
+				"to": "00:00:12,140"
+			},
+			"offsets": {
+				"from": 10720,
+				"to": 12140
+			},
+			"text": " Las busco cuando las necesito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,260",
+				"to": "00:00:13,360"
+			},
+			"offsets": {
+				"from": 12260,
+				"to": 13360
+			},
+			"text": " Un terremoto, voy."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,420",
+				"to": "00:00:15,260"
+			},
+			"offsets": {
+				"from": 14420,
+				"to": 15260
+			},
+			"text": " Entonces, ¿qué pasa?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,020",
+				"to": "00:00:18,820"
+			},
+			"offsets": {
+				"from": 16020,
+				"to": 18820
+			},
+			"text": " Que dejé de ir al supermercado y compro un local."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,640",
+				"to": "00:00:20,440"
+			},
+			"offsets": {
+				"from": 19640,
+				"to": 20440
+			},
+			"text": " O sea, compro en las tienditas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,520",
+				"to": "00:00:22,500"
+			},
+			"offsets": {
+				"from": 20520,
+				"to": 22500
+			},
+			"text": " Yo vivo atrás de un poli que se llama Jocotanga y ahí compro."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,620",
+				"to": "00:00:23,360"
+			},
+			"offsets": {
+				"from": 22620,
+				"to": 23360
+			},
+			"text": " Entonces, ¿qué pasa?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,600",
+				"to": "00:00:26,000"
+			},
+			"offsets": {
+				"from": 23600,
+				"to": 26000
+			},
+			"text": " O sea, entra mi cuerpo, comida nutricional,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,760",
+				"to": "00:00:29,200"
+			},
+			"offsets": {
+				"from": 26760,
+				"to": 29200
+			},
+			"text": " no entran todas las redes sociales, por ejemplo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,200",
+				"to": "00:00:32,320"
+			},
+			"offsets": {
+				"from": 29200,
+				"to": 32320
+			},
+			"text": " las tengo súper copadas a un horario donde abro el teléfono,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,420",
+				"to": "00:00:33,360"
+			},
+			"offsets": {
+				"from": 32420,
+				"to": 33360
+			},
+			"text": " lo reviso y lo apago."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,820",
+				"to": "00:00:36,920"
+			},
+			"offsets": {
+				"from": 33820,
+				"to": 36920
+			},
+			"text": " Y trato de bajar la visión."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,840",
+				"to": "00:00:40,210"
+			},
+			"offsets": {
+				"from": 37840,
+				"to": 40210
+			},
+			"text": " YouTube me encanta porque es donde consumo los podcasts y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,210",
+				"to": "00:00:40,620"
+			},
+			"offsets": {
+				"from": 40210,
+				"to": 40620
+			},
+			"text": " Spotify."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,880",
+				"to": "00:00:43,700"
+			},
+			"offsets": {
+				"from": 40880,
+				"to": 43700
+			},
+			"text": " Pero entonces, cada vez que me salga un campo de interferencia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,100",
+				"to": "00:00:45,610"
+			},
+			"offsets": {
+				"from": 44100,
+				"to": 45610
+			},
+			"text": " por ejemplo, si yo voy a comprar ropa en un centro"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,610",
+				"to": "00:00:46,240"
+			},
+			"offsets": {
+				"from": 45610,
+				"to": 46240
+			},
+			"text": " comercial,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,580",
+				"to": "00:00:47,500"
+			},
+			"offsets": {
+				"from": 46580,
+				"to": 47500
+			},
+			"text": " me voy los lunes en la mañana."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,480",
+				"to": "00:00:52,060"
+			},
+			"offsets": {
+				"from": 49480,
+				"to": 52060
+			},
+			"text": " O sea, entro, entro a la tienda, no hay nadie, me atienden,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,060",
+				"to": "00:00:52,340"
+			},
+			"offsets": {
+				"from": 52060,
+				"to": 52340
+			},
+			"text": " compro,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,420",
+				"to": "00:00:55,260"
+			},
+			"offsets": {
+				"from": 52420,
+				"to": 55260
+			},
+			"text": " me salgo, listo, en dos horas compré la ropa que necesitaba,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,800",
+				"to": "00:00:58,170"
+			},
+			"offsets": {
+				"from": 55800,
+				"to": 58170
+			},
+			"text": " pero nunca, o sea, no me vas a ver nunca en un centro"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,170",
+				"to": "00:00:58,280"
+			},
+			"offsets": {
+				"from": 58170,
+				"to": 58280
+			},
+			"text": " comercial"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,280",
+				"to": "00:00:59,060"
+			},
+			"offsets": {
+				"from": 58280,
+				"to": 59060
+			},
+			"text": " en un sábado a la tarde."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,380",
+				"to": "00:01:02,680"
+			},
+			"offsets": {
+				"from": 59380,
+				"to": 62680
+			},
+			"text": " Es un campo de interferencia en lugar de irme en bicicleta"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,680",
+				"to": "00:01:03,460"
+			},
+			"offsets": {
+				"from": 62680,
+				"to": 63460
+			},
+			"text": " al campo con mi hijo."
+		}
+	]
+}

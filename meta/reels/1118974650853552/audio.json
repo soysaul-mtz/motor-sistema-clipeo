@@ -1,0 +1,461 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,120",
+				"to": "00:00:05,900"
+			},
+			"offsets": {
+				"from": 120,
+				"to": 5900
+			},
+			"text": " De la forma personal, salgo un 23 de diciembre a las 9 de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,900",
+				"to": "00:00:07,700"
+			},
+			"offsets": {
+				"from": 5900,
+				"to": 7700
+			},
+			"text": " la noche del penal,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,680",
+				"to": "00:00:13,960"
+			},
+			"offsets": {
+				"from": 8680,
+				"to": 13960
+			},
+			"text": " a punto de ya pasar hasta después del 6 de enero en prisión."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,180",
+				"to": "00:00:18,680"
+			},
+			"offsets": {
+				"from": 14180,
+				"to": 18680
+			},
+			"text": " Salí apenas librándola, mis hijos en la banqueta esperándome,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,080",
+				"to": "00:00:24,530"
+			},
+			"offsets": {
+				"from": 19080,
+				"to": 24530
+			},
+			"text": " 5 y 6 años, mis hijas adolescentes, una bienvenida emotiva"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,530",
+				"to": "00:00:26,420"
+			},
+			"offsets": {
+				"from": 24530,
+				"to": 26420
+			},
+			"text": " ya tras de imaginar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,420",
+				"to": "00:00:33,080"
+			},
+			"offsets": {
+				"from": 26420,
+				"to": 33080
+			},
+			"text": " todo lo que me extrañaba. No teníamos nada, no teníamos pertenencias,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,020",
+				"to": "00:00:38,100"
+			},
+			"offsets": {
+				"from": 34020,
+				"to": 38100
+			},
+			"text": " nos habían quitado la casa, no teníamos vehículos, no teníamos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,100",
+				"to": "00:00:40,360"
+			},
+			"offsets": {
+				"from": 38100,
+				"to": 40360
+			},
+			"text": " nada, ni siquiera los muebles."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,100",
+				"to": "00:00:45,450"
+			},
+			"offsets": {
+				"from": 41100,
+				"to": 45450
+			},
+			"text": " Nos habían quedado porque los guardó un amigo en su bodega"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,450",
+				"to": "00:00:46,580"
+			},
+			"offsets": {
+				"from": 45450,
+				"to": 46580
+			},
+			"text": " y los inundó"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,580",
+				"to": "00:00:50,410"
+			},
+			"offsets": {
+				"from": 46580,
+				"to": 50410
+			},
+			"text": " y se perdieron todos los muebles en una casa prestada sin"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,410",
+				"to": "00:00:52,160"
+			},
+			"offsets": {
+				"from": 50410,
+				"to": 52160
+			},
+			"text": " saber que íbamos a comer"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,160",
+				"to": "00:00:55,810"
+			},
+			"offsets": {
+				"from": 52160,
+				"to": 55810
+			},
+			"text": " al día siguiente que salía de la cárcel. Entonces, ¿cómo es"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,810",
+				"to": "00:00:57,340"
+			},
+			"offsets": {
+				"from": 55810,
+				"to": 57340
+			},
+			"text": " volver a empezar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,300",
+				"to": "00:01:02,380"
+			},
+			"offsets": {
+				"from": 58300,
+				"to": 62380
+			},
+			"text": " En esa situación, muy muy difícil. Y respecto a la confianza,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,380",
+				"to": "00:01:03,080"
+			},
+			"offsets": {
+				"from": 62380,
+				"to": 63080
+			},
+			"text": " obviamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,780",
+				"to": "00:01:06,590"
+			},
+			"offsets": {
+				"from": 63780,
+				"to": 66590
+			},
+			"text": " Alguien que entra dos veces a la cárcel, hace 30 años"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,590",
+				"to": "00:01:08,540"
+			},
+			"offsets": {
+				"from": 66590,
+				"to": 68540
+			},
+			"text": " estaba muy estigmatizado."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,620",
+				"to": "00:01:08,900"
+			},
+			"offsets": {
+				"from": 68620,
+				"to": 68900
+			},
+			"text": " Cierto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,440",
+				"to": "00:01:13,530"
+			},
+			"offsets": {
+				"from": 69440,
+				"to": 73530
+			},
+			"text": " No es como hoy. Tu amigo que acaba de salir de una forma u"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,530",
+				"to": "00:01:19,860"
+			},
+			"offsets": {
+				"from": 73530,
+				"to": 79860
+			},
+			"text": " otra no es ya ahorita tan mal visto"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,860",
+				"to": "00:01:23,300"
+			},
+			"offsets": {
+				"from": 79860,
+				"to": 83300
+			},
+			"text": " como hace 30 años. Es malo, pero no como hace 30 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,420",
+				"to": "00:01:26,160"
+			},
+			"offsets": {
+				"from": 83420,
+				"to": 86160
+			},
+			"text": " Hace 30 años, salir en todos los medios de comunicación,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,160",
+				"to": "00:01:27,940"
+			},
+			"offsets": {
+				"from": 86160,
+				"to": 87940
+			},
+			"text": " una empresa de acusado de fraude,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,420",
+				"to": "00:01:31,100"
+			},
+			"offsets": {
+				"from": 88420,
+				"to": 91100
+			},
+			"text": " ahorita los ves todos los días. Antes era muy difícil."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,920",
+				"to": "00:01:34,600"
+			},
+			"offsets": {
+				"from": 91920,
+				"to": 94600
+			},
+			"text": " Entonces, ¿qué pasa? Obviamente perdí la confianza."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,160",
+				"to": "00:01:38,350"
+			},
+			"offsets": {
+				"from": 95160,
+				"to": 98350
+			},
+			"text": " Todo el mundo perdió la confianza en mí. No solamente en"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,350",
+				"to": "00:01:39,500"
+			},
+			"offsets": {
+				"from": 98350,
+				"to": 99500
+			},
+			"text": " los negocios."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,000",
+				"to": "00:01:42,740"
+			},
+			"offsets": {
+				"from": 100000,
+				"to": 102740
+			},
+			"text": " Perdió la confianza en mí en todos los sentidos. No tenía"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,740",
+				"to": "00:01:46,180"
+			},
+			"offsets": {
+				"from": 102740,
+				"to": 106180
+			},
+			"text": " amigos, no tenía quien me quisiera"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,180",
+				"to": "00:01:49,570"
+			},
+			"offsets": {
+				"from": 106180,
+				"to": 109570
+			},
+			"text": " prestar un peso, no había quien se quisiera asociar conmigo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,570",
+				"to": "00:01:51,120"
+			},
+			"offsets": {
+				"from": 109570,
+				"to": 111120
+			},
+			"text": " por más ideas que tuviera"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,120",
+				"to": "00:01:55,220"
+			},
+			"offsets": {
+				"from": 111120,
+				"to": 115220
+			},
+			"text": " o buenos negocios. Nadie quería ni siquiera juntarse conmigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,220",
+				"to": "00:01:59,000"
+			},
+			"offsets": {
+				"from": 115220,
+				"to": 119000
+			},
+			"text": " Entonces, empezar de cero no es en los negocios, no es en"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,000",
+				"to": "00:02:01,460"
+			},
+			"offsets": {
+				"from": 119000,
+				"to": 121460
+			},
+			"text": " lo económico, es en lo social,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,040",
+				"to": "00:02:04,780"
+			},
+			"offsets": {
+				"from": 122040,
+				"to": 124780
+			},
+			"text": " es en todos los sentidos. Apestábamos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,460",
+				"to": "00:02:11,030"
+			},
+			"offsets": {
+				"from": 126460,
+				"to": 131030
+			},
+			"text": " Entonces, ven las arras mi señora para poder comer unos"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,030",
+				"to": "00:02:15,320"
+			},
+			"offsets": {
+				"from": 131030,
+				"to": 135320
+			},
+			"text": " días y así volvimos poco a poco a empezar."
+		}
+	]
+}

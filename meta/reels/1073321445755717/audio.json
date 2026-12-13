@@ -1,0 +1,1088 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,710"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2710
+			},
+			"text": " Nosotros estamos viviendo en una matriz llena de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,710",
+				"to": "00:00:03,580"
+			},
+			"offsets": {
+				"from": 2710,
+				"to": 3580
+			},
+			"text": " información."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,520",
+				"to": "00:00:07,540"
+			},
+			"offsets": {
+				"from": 4520,
+				"to": 7540
+			},
+			"text": " Lo que tú estás viviendo solo es un cuadrante,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,820",
+				"to": "00:00:11,800"
+			},
+			"offsets": {
+				"from": 7820,
+				"to": 11800
+			},
+			"text": " es una escena de ese campo informacional de todas las posibilidades."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,160",
+				"to": "00:00:14,640"
+			},
+			"offsets": {
+				"from": 12160,
+				"to": 14640
+			},
+			"text": " Tú y yo que somos empresarios, coaches, que nos gusta la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,640",
+				"to": "00:00:15,360"
+			},
+			"offsets": {
+				"from": 14640,
+				"to": 15360
+			},
+			"text": " comunicación,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,980",
+				"to": "00:00:18,460"
+			},
+			"offsets": {
+				"from": 15980,
+				"to": 18460
+			},
+			"text": " lo que estamos haciendo es ayudando a las personas a moverse"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,460",
+				"to": "00:00:20,540"
+			},
+			"offsets": {
+				"from": 18460,
+				"to": 20540
+			},
+			"text": " rápidamente en esa matriz."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,080",
+				"to": "00:00:21,860"
+			},
+			"offsets": {
+				"from": 21080,
+				"to": 21860
+			},
+			"text": " ¿Qué pasa?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,420",
+				"to": "00:00:24,080"
+			},
+			"offsets": {
+				"from": 22420,
+				"to": 24080
+			},
+			"text": " Si yo estoy en mi zona de confort,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,940",
+				"to": "00:00:28,060"
+			},
+			"offsets": {
+				"from": 24940,
+				"to": 28060
+			},
+			"text": " la matriz divina, haz en cuenta que es una gráfica de X y Y,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,060",
+				"to": "00:00:33,580"
+			},
+			"offsets": {
+				"from": 28060,
+				"to": 33580
+			},
+			"text": " y cada línea de vida, cada centímetro es un puntito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,280",
+				"to": "00:00:37,080"
+			},
+			"offsets": {
+				"from": 34280,
+				"to": 37080
+			},
+			"text": " Pero si tú te hubieras puesto otra camisa sería otro puntito"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,080",
+				"to": "00:00:39,840"
+			},
+			"offsets": {
+				"from": 37080,
+				"to": 39840
+			},
+			"text": " o si yo me hubiera enfermado sería otra línea de vida"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,840",
+				"to": "00:00:41,960"
+			},
+			"offsets": {
+				"from": 39840,
+				"to": 41960
+			},
+			"text": " y son millones de posibilidades."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,980",
+				"to": "00:00:44,660"
+			},
+			"offsets": {
+				"from": 42980,
+				"to": 44660
+			},
+			"text": " ¿Qué posibilidad se colapsa, Jorge?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,320",
+				"to": "00:00:47,080"
+			},
+			"offsets": {
+				"from": 45320,
+				"to": 47080
+			},
+			"text": " La que tú elijas y la que tú sostengas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,620",
+				"to": "00:00:50,520"
+			},
+			"offsets": {
+				"from": 47620,
+				"to": 50520
+			},
+			"text": " Entonces el éxito es algo que primero tengo que aprender"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,520",
+				"to": "00:00:52,740"
+			},
+			"offsets": {
+				"from": 50520,
+				"to": 52740
+			},
+			"text": " a darme la oportunidad de elegir y sostener."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,700",
+				"to": "00:00:56,990"
+			},
+			"offsets": {
+				"from": 53700,
+				"to": 56990
+			},
+			"text": " Pero la gran mayoría de los latinoamericanos no cree que es"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,990",
+				"to": "00:00:57,740"
+			},
+			"offsets": {
+				"from": 56990,
+				"to": 57740
+			},
+			"text": " posible."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,900",
+				"to": "00:01:00,340"
+			},
+			"offsets": {
+				"from": 57900,
+				"to": 60340
+			},
+			"text": " Por eso tiramos a los demás, por eso lo que nos ha pasado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,440",
+				"to": "00:01:04,150"
+			},
+			"offsets": {
+				"from": 60440,
+				"to": 64150
+			},
+			"text": " lo que te sucedió fue justamente gente que odia que el otro"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,150",
+				"to": "00:01:05,020"
+			},
+			"offsets": {
+				"from": 64150,
+				"to": 65020
+			},
+			"text": " tenga éxito."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,120",
+				"to": "00:01:08,600"
+			},
+			"offsets": {
+				"from": 65120,
+				"to": 68600
+			},
+			"text": " Entonces, una de mis enseñanzas es el campo informacional"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,600",
+				"to": "00:01:10,820"
+			},
+			"offsets": {
+				"from": 68600,
+				"to": 70820
+			},
+			"text": " tiene éxito para todos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,060",
+				"to": "00:01:11,360"
+			},
+			"offsets": {
+				"from": 71060,
+				"to": 71360
+			},
+			"text": " Me gusta."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,360",
+				"to": "00:01:14,510"
+			},
+			"offsets": {
+				"from": 71360,
+				"to": 74510
+			},
+			"text": " Los 500 millones de habitantes tienen capacidad de crear su"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,510",
+				"to": "00:01:15,900"
+			},
+			"offsets": {
+				"from": 74510,
+				"to": 75900
+			},
+			"text": " realidad abundantísimo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,000",
+				"to": "00:01:18,000"
+			},
+			"offsets": {
+				"from": 76000,
+				"to": 78000
+			},
+			"text": " De hecho, entre más levantemos la frecuencia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,180",
+				"to": "00:01:20,820"
+			},
+			"offsets": {
+				"from": 78180,
+				"to": 80820
+			},
+			"text": " todos van a querer tener y vamos a poder tener un estilo de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,820",
+				"to": "00:01:21,100"
+			},
+			"offsets": {
+				"from": 80820,
+				"to": 81100
+			},
+			"text": " vida"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,100",
+				"to": "00:01:23,080"
+			},
+			"offsets": {
+				"from": 81100,
+				"to": 83080
+			},
+			"text": " como Europa o como Estados Unidos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,260",
+				"to": "00:01:27,140"
+			},
+			"offsets": {
+				"from": 83260,
+				"to": 87140
+			},
+			"text": " Entonces, tú tienes que entender que esta matriz funciona"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,140",
+				"to": "00:01:28,580"
+			},
+			"offsets": {
+				"from": 87140,
+				"to": 88580
+			},
+			"text": " por cuadrantes."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,220",
+				"to": "00:01:33,480"
+			},
+			"offsets": {
+				"from": 89220,
+				"to": 93480
+			},
+			"text": " Si yo vivo en mi casa y me cambio dentro de Guadalajara,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,240",
+				"to": "00:01:36,820"
+			},
+			"offsets": {
+				"from": 94240,
+				"to": 96820
+			},
+			"text": " pues vamos a decir a una colonia cerca,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,620",
+				"to": "00:01:40,140"
+			},
+			"offsets": {
+				"from": 97620,
+				"to": 100140
+			},
+			"text": " pues no cambia mucho mi cuadrante en la línea de vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,220",
+				"to": "00:01:42,160"
+			},
+			"offsets": {
+				"from": 100220,
+				"to": 102160
+			},
+			"text": " Quizás sí, pero si me voy a una zona súper rica,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,460",
+				"to": "00:01:47,440"
+			},
+			"offsets": {
+				"from": 103460,
+				"to": 107440
+			},
+			"text": " la gente, los coches, la mentalidad, la abundancia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,600",
+				"to": "00:01:49,540"
+			},
+			"offsets": {
+				"from": 107600,
+				"to": 109540
+			},
+			"text": " es otra que una zona muy pobre."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,340",
+				"to": "00:01:51,860"
+			},
+			"offsets": {
+				"from": 110340,
+				"to": 111860
+			},
+			"text": " Si yo me voy a vivir a Estados Unidos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,980",
+				"to": "00:01:53,840"
+			},
+			"offsets": {
+				"from": 111980,
+				"to": 113840
+			},
+			"text": " por ejemplo, acabo de regresar de un viaje a San Francisco,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,000",
+				"to": "00:01:55,060"
+			},
+			"offsets": {
+				"from": 114000,
+				"to": 115060
+			},
+			"text": " es otra cosa, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,100",
+				"to": "00:01:58,680"
+			},
+			"offsets": {
+				"from": 115100,
+				"to": 118680
+			},
+			"text": " Nos subimos a los Guaymos y andamos en coches autónomos, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,760",
+				"to": "00:02:00,280"
+			},
+			"offsets": {
+				"from": 118760,
+				"to": 120280
+			},
+			"text": " Ya ni siquiera necesito un chofer."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,600",
+				"to": "00:02:01,360"
+			},
+			"offsets": {
+				"from": 120600,
+				"to": 121360
+			},
+			"text": " Es increíble."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,460",
+				"to": "00:02:02,220"
+			},
+			"offsets": {
+				"from": 121460,
+				"to": 122220
+			},
+			"text": " Saca de onda, ¿verdad?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,260",
+				"to": "00:02:02,880"
+			},
+			"offsets": {
+				"from": 122260,
+				"to": 122880
+			},
+			"text": " Saca de onda."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,120",
+				"to": "00:02:04,040"
+			},
+			"offsets": {
+				"from": 123120,
+				"to": 124040
+			},
+			"text": " Sí, sí, sí, me ha tocado."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,220",
+				"to": "00:02:08,360"
+			},
+			"offsets": {
+				"from": 124220,
+				"to": 128360
+			},
+			"text": " Bueno, en tu vida funciona, tu vida funciona por cuadrantes."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,040",
+				"to": "00:02:09,960"
+			},
+			"offsets": {
+				"from": 129040,
+				"to": 129960
+			},
+			"text": " ¿Cuál se va a colapsar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,040",
+				"to": "00:02:12,100"
+			},
+			"offsets": {
+				"from": 130040,
+				"to": 132100
+			},
+			"text": " El que tú tengas la capacidad de elegir."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,160",
+				"to": "00:02:14,960"
+			},
+			"offsets": {
+				"from": 132160,
+				"to": 134960
+			},
+			"text": " Esa es la palabra clave en mi programa, elegir."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,620",
+				"to": "00:02:16,800"
+			},
+			"offsets": {
+				"from": 135620,
+				"to": 136800
+			},
+			"text": " Entonces, ¿qué pasa?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,100",
+				"to": "00:02:19,440"
+			},
+			"offsets": {
+				"from": 137100,
+				"to": 139440
+			},
+			"text": " Tienes que aprender a negar tu realidad presente."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,860",
+				"to": "00:02:21,940"
+			},
+			"offsets": {
+				"from": 139860,
+				"to": 141940
+			},
+			"text": " O sea, no negarla en el sentido de rechazarla,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,020",
+				"to": "00:02:23,680"
+			},
+			"offsets": {
+				"from": 142020,
+				"to": 143680
+			},
+			"text": " sino en el sentido de esta realidad que estoy teniendo aquí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,680",
+				"to": "00:02:24,280"
+			},
+			"offsets": {
+				"from": 143680,
+				"to": 144280
+			},
+			"text": " ¿Y conformarte?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,020",
+				"to": "00:02:26,700"
+			},
+			"offsets": {
+				"from": 145020,
+				"to": 146700
+			},
+			"text": " No, ni conformarte, es aceptarla."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,380",
+				"to": "00:02:31,870"
+			},
+			"offsets": {
+				"from": 147380,
+				"to": 151870
+			},
+			"text": " Pero yo elijo que este podcast me lleve a 20, 30, 40"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,870",
+				"to": "00:02:33,040"
+			},
+			"offsets": {
+				"from": 151870,
+				"to": 153040
+			},
+			"text": " millones de personas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,140",
+				"to": "00:02:34,480"
+			},
+			"offsets": {
+				"from": 153140,
+				"to": 154480
+			},
+			"text": " Eso yo ya lo elegí antes de llegar aquí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,100",
+				"to": "00:02:38,760"
+			},
+			"offsets": {
+				"from": 155100,
+				"to": 158760
+			},
+			"text": " Entonces, esa es la línea de vida que mi ser está colapsando."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,000",
+				"to": "00:02:39,220"
+			},
+			"offsets": {
+				"from": 159000,
+				"to": 159220
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,480",
+				"to": "00:02:41,720"
+			},
+			"offsets": {
+				"from": 159480,
+				"to": 161720
+			},
+			"text": " Entonces, toda mi vida se va a orientar al éxito."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,400",
+				"to": "00:02:44,840"
+			},
+			"offsets": {
+				"from": 162400,
+				"to": 164840
+			},
+			"text": " Cada paso que dé se va a orientar a llevarme,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,840",
+				"to": "00:02:46,520"
+			},
+			"offsets": {
+				"from": 164840,
+				"to": 166520
+			},
+			"text": " ya lo voy enseñando cómo se hace,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,660",
+				"to": "00:02:48,720"
+			},
+			"offsets": {
+				"from": 166660,
+				"to": 168720
+			},
+			"text": " porque todos los otros códigos explican esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,380",
+				"to": "00:02:52,020"
+			},
+			"offsets": {
+				"from": 169380,
+				"to": 172020
+			},
+			"text": " Cómo me huevo en un cuadrante donde baje de peso,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,140",
+				"to": "00:02:53,820"
+			},
+			"offsets": {
+				"from": 172140,
+				"to": 173820
+			},
+			"text": " me sienta guapo, tenga éxito,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,300",
+				"to": "00:02:55,820"
+			},
+			"offsets": {
+				"from": 174300,
+				"to": 175820
+			},
+			"text": " tenga mi esposa que me ama."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:56,300",
+				"to": "00:02:59,060"
+			},
+			"offsets": {
+				"from": 176300,
+				"to": 179060
+			},
+			"text": " Todo eso está disponible para todos los seres humanos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,440",
+				"to": "00:03:01,180"
+			},
+			"offsets": {
+				"from": 179440,
+				"to": 181180
+			},
+			"text": " porque es una matriz que lo permite."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,300",
+				"to": "00:03:02,700"
+			},
+			"offsets": {
+				"from": 182300,
+				"to": 182700
+			},
+			"text": " ¿Me sigues?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,900",
+				"to": "00:03:03,420"
+			},
+			"offsets": {
+				"from": 182900,
+				"to": 183420
+			},
+			"text": " Sí, totalmente."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:03,540",
+				"to": "00:03:05,680"
+			},
+			"offsets": {
+				"from": 183540,
+				"to": 185680
+			},
+			"text": " O sea, si tú compras una casa y está vacía,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,260",
+				"to": "00:03:09,200"
+			},
+			"offsets": {
+				"from": 186260,
+				"to": 189200
+			},
+			"text": " esa es una matriz que te permite poner cuadros, sillones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:09,280",
+				"to": "00:03:10,340"
+			},
+			"offsets": {
+				"from": 189280,
+				"to": 190340
+			},
+			"text": " como tú quieras, tú los eliges."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,920",
+				"to": "00:03:12,780"
+			},
+			"offsets": {
+				"from": 190920,
+				"to": 192780
+			},
+			"text": " Bueno, la vida es todavía mil,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,900",
+				"to": "00:03:14,500"
+			},
+			"offsets": {
+				"from": 192900,
+				"to": 194500
+			},
+			"text": " un millón de veces más importante que lo que te estoy"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:14,500",
+				"to": "00:03:14,960"
+			},
+			"offsets": {
+				"from": 194500,
+				"to": 194960
+			},
+			"text": " diciendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:15,020",
+				"to": "00:03:16,140"
+			},
+			"offsets": {
+				"from": 195020,
+				"to": 196140
+			},
+			"text": " No lo podemos ni comprender."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,980",
+				"to": "00:03:19,670"
+			},
+			"offsets": {
+				"from": 196980,
+				"to": 199670
+			},
+			"text": " Entonces, cuando yo me di cuenta que si voy a jugar un"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:19,670",
+				"to": "00:03:20,100"
+			},
+			"offsets": {
+				"from": 199670,
+				"to": 200100
+			},
+			"text": " juego,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:20,300",
+				"to": "00:03:22,320"
+			},
+			"offsets": {
+				"from": 200300,
+				"to": 202320
+			},
+			"text": " yo lo voy a jugar para ganar, para disfrutarlo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:22,460",
+				"to": "00:03:24,500"
+			},
+			"offsets": {
+				"from": 202460,
+				"to": 204500
+			},
+			"text": " para impactar, para crecer, para llevarlo al siguiente"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:24,500",
+				"to": "00:03:24,800"
+			},
+			"offsets": {
+				"from": 204500,
+				"to": 204800
+			},
+			"text": " nivel,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:25,540",
+				"to": "00:03:26,600"
+			},
+			"offsets": {
+				"from": 205540,
+				"to": 206600
+			},
+			"text": " no me voy a quedar corto."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:27,600",
+				"to": "00:03:31,100"
+			},
+			"offsets": {
+				"from": 207600,
+				"to": 211100
+			},
+			"text": " Quiero morirme abundante, pleno, importante,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:32,220",
+				"to": "00:03:35,000"
+			},
+			"offsets": {
+				"from": 212220,
+				"to": 215000
+			},
+			"text": " no por el ego, sino porque gané el juego, ¿sabes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:35,940",
+				"to": "00:03:36,920"
+			},
+			"offsets": {
+				"from": 215940,
+				"to": 216920
+			},
+			"text": " Aquí es la realidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:37,460",
+				"to": "00:03:40,420"
+			},
+			"offsets": {
+				"from": 217460,
+				"to": 220420
+			},
+			"text": " Entonces, todos los códigos los voy enseñando como se hace,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:40,900",
+				"to": "00:03:43,240"
+			},
+			"offsets": {
+				"from": 220900,
+				"to": 223240
+			},
+			"text": " porque hay muchísimos maestros que te están enseñando esto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,440",
+				"to": "00:03:46,460"
+			},
+			"offsets": {
+				"from": 223440,
+				"to": 226460
+			},
+			"text": " pero a través de muchos libros o muchas enseñanzas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:46,560",
+				"to": "00:03:48,300"
+			},
+			"offsets": {
+				"from": 226560,
+				"to": 228300
+			},
+			"text": " y aquí lo vamos a aterrizar del código."
+		}
+	]
+}

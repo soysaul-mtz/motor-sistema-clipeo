@@ -1,0 +1,494 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,420"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3420
+			},
+			"text": " Y lo que está pasando mucho en las organizaciones es que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,420",
+				"to": "00:00:06,560"
+			},
+			"offsets": {
+				"from": 3420,
+				"to": 6560
+			},
+			"text": " pareciera que cuando entramos al trabajo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,560",
+				"to": "00:00:11,320"
+			},
+			"offsets": {
+				"from": 6560,
+				"to": 11320
+			},
+			"text": " nos piden, nos quitamos el cerebro y lo recogemos a la salida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,020",
+				"to": "00:00:16,560"
+			},
+			"offsets": {
+				"from": 13020,
+				"to": 16560
+			},
+			"text": " Nos están pagando por la actividad física que hago y por"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,560",
+				"to": "00:00:17,200"
+			},
+			"offsets": {
+				"from": 16560,
+				"to": 17200
+			},
+			"text": " una rutina."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,120",
+				"to": "00:00:21,160"
+			},
+			"offsets": {
+				"from": 18120,
+				"to": 21160
+			},
+			"text": " Y cuando trato de pensar diferente me dan manazo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,160",
+				"to": "00:00:24,720"
+			},
+			"offsets": {
+				"from": 21160,
+				"to": 24720
+			},
+			"text": " entonces ya entendí, dejo mi cerebro y lo recojo a la salida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,120",
+				"to": "00:00:25,800"
+			},
+			"offsets": {
+				"from": 25120,
+				"to": 25800
+			},
+			"text": " Es dramático."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,380",
+				"to": "00:00:32,690"
+			},
+			"offsets": {
+				"from": 28380,
+				"to": 32690
+			},
+			"text": " Pero lo que estamos haciendo ahorita es cuestionar, hacer"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,690",
+				"to": "00:00:32,740"
+			},
+			"offsets": {
+				"from": 32690,
+				"to": 32740
+			},
+			"text": " preguntas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,860",
+				"to": "00:00:33,580"
+			},
+			"offsets": {
+				"from": 32860,
+				"to": 33580
+			},
+			"text": " no hay respuestas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,560",
+				"to": "00:00:38,490"
+			},
+			"offsets": {
+				"from": 35560,
+				"to": 38490
+			},
+			"text": " Pero en las organizaciones donde tienes que entender al"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,490",
+				"to": "00:00:40,100"
+			},
+			"offsets": {
+				"from": 38490,
+				"to": 40100
+			},
+			"text": " cliente y verlo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,580",
+				"to": "00:00:43,060"
+			},
+			"offsets": {
+				"from": 40580,
+				"to": 43060
+			},
+			"text": " pues tienes que tener la organización para, oigan,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,220",
+				"to": "00:00:45,140"
+			},
+			"offsets": {
+				"from": 43220,
+				"to": 45140
+			},
+			"text": " siéntense y definan y cómo podemos mejorar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,400",
+				"to": "00:00:46,280"
+			},
+			"offsets": {
+				"from": 45400,
+				"to": 46280
+			},
+			"text": " Y ustedes decidanlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,620",
+				"to": "00:00:50,940"
+			},
+			"offsets": {
+				"from": 47620,
+				"to": 50940
+			},
+			"text": " Porque además si buscan al jefe,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,940",
+				"to": "00:00:53,510"
+			},
+			"offsets": {
+				"from": 50940,
+				"to": 53510
+			},
+			"text": " pues lo que están haciendo es quitándole el tema más valioso"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,510",
+				"to": "00:00:54,100"
+			},
+			"offsets": {
+				"from": 53510,
+				"to": 54100
+			},
+			"text": " del cliente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,100",
+				"to": "00:00:57,370"
+			},
+			"offsets": {
+				"from": 54100,
+				"to": 57370
+			},
+			"text": " y el cliente no puede ver o el director no puede ver los"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,370",
+				"to": "00:00:57,940"
+			},
+			"offsets": {
+				"from": 57370,
+				"to": 57940
+			},
+			"text": " proyectos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,380",
+				"to": "00:01:00,720"
+			},
+			"offsets": {
+				"from": 58380,
+				"to": 60720
+			},
+			"text": " cultura, transformación, los que trascienden."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,660",
+				"to": "00:01:03,120"
+			},
+			"offsets": {
+				"from": 61660,
+				"to": 63120
+			},
+			"text": " Entonces yo siempre lo que le digo a la gente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,220",
+				"to": "00:01:04,500"
+			},
+			"offsets": {
+				"from": 63220,
+				"to": 64500
+			},
+			"text": " a ver, tú eres director."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,060",
+				"to": "00:01:09,370"
+			},
+			"offsets": {
+				"from": 65060,
+				"to": 69370
+			},
+			"text": " Ten cinco cosas que el equipo tuyo creen que es lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,370",
+				"to": "00:01:10,840"
+			},
+			"offsets": {
+				"from": 69370,
+				"to": 70840
+			},
+			"text": " importante para la misión."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,400",
+				"to": "00:01:12,840"
+			},
+			"offsets": {
+				"from": 71400,
+				"to": 72840
+			},
+			"text": " Esas son tu listita."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,800",
+				"to": "00:01:15,840"
+			},
+			"offsets": {
+				"from": 73800,
+				"to": 75840
+			},
+			"text": " Y entonces cuando alguien te venga a ver algo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,500",
+				"to": "00:01:18,040"
+			},
+			"offsets": {
+				"from": 76500,
+				"to": 78040
+			},
+			"text": " a ver, está en esta listita, no está."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,360",
+				"to": "00:01:23,760"
+			},
+			"offsets": {
+				"from": 80360,
+				"to": 83760
+			},
+			"text": " No compres changos negros que son lo que te delegan para"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,760",
+				"to": "00:01:24,340"
+			},
+			"offsets": {
+				"from": 83760,
+				"to": 84340
+			},
+			"text": " arriba."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,840",
+				"to": "00:01:28,220"
+			},
+			"offsets": {
+				"from": 85840,
+				"to": 88220
+			},
+			"text": " Estas son las cosas de legado que Jorge va a hacer."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,800",
+				"to": "00:01:29,720"
+			},
+			"offsets": {
+				"from": 88800,
+				"to": 89720
+			},
+			"text": " ¿De acuerdo todos?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,860",
+				"to": "00:01:29,940"
+			},
+			"offsets": {
+				"from": 89860,
+				"to": 89940
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,860",
+				"to": "00:01:31,780"
+			},
+			"offsets": {
+				"from": 90860,
+				"to": 91780
+			},
+			"text": " Todo lo demás lo delejo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,120",
+				"to": "00:01:35,420"
+			},
+			"offsets": {
+				"from": 93120,
+				"to": 95420
+			},
+			"text": " Entonces con eso liberas mucho de tu energía."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,380",
+				"to": "00:01:38,600"
+			},
+			"offsets": {
+				"from": 96380,
+				"to": 98600
+			},
+			"text": " Y porque la gente va a buscar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,020",
+				"to": "00:01:40,020"
+			},
+			"offsets": {
+				"from": 99020,
+				"to": 100020
+			},
+			"text": " Oye, Jorge, te necesito ver."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,140",
+				"to": "00:01:41,120"
+			},
+			"offsets": {
+				"from": 100140,
+				"to": 101120
+			},
+			"text": " Oye, Jorge, te necesito ver."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,760",
+				"to": "00:01:44,540"
+			},
+			"offsets": {
+				"from": 101760,
+				"to": 104540
+			},
+			"text": " Si tú les das agenda, ya te tronaste tu vida"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,540",
+				"to": "00:01:47,500"
+			},
+			"offsets": {
+				"from": 104540,
+				"to": 107500
+			},
+			"text": " y los hicisteis autodependientes de Jorge."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,640",
+				"to": "00:01:48,300"
+			},
+			"offsets": {
+				"from": 107640,
+				"to": 108300
+			},
+			"text": " ¡Suscríbete al canal!"
+		}
+	]
+}

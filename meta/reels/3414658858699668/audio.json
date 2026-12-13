@@ -1,0 +1,1594 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,780"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2780
+			},
+			"text": " Mira, el primero, que es súper fundamental..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,780",
+				"to": "00:00:04,160"
+			},
+			"offsets": {
+				"from": 2780,
+				"to": 4160
+			},
+			"text": " Tome nota, tome nota en esto, eh."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,660",
+				"to": "00:00:05,560"
+			},
+			"offsets": {
+				"from": 4660,
+				"to": 5560
+			},
+			"text": " Los mapas del amor."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,120",
+				"to": "00:00:06,560"
+			},
+			"offsets": {
+				"from": 6120,
+				"to": 6560
+			},
+			"text": " Ándele."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,040",
+				"to": "00:00:10,080"
+			},
+			"offsets": {
+				"from": 7040,
+				"to": 10080
+			},
+			"text": " Los mapas del amor es cuando tú conoces a la otra persona y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,080",
+				"to": "00:00:10,940"
+			},
+			"offsets": {
+				"from": 10080,
+				"to": 10940
+			},
+			"text": " te conoces a ti mismo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,260",
+				"to": "00:00:12,860"
+			},
+			"offsets": {
+				"from": 11260,
+				"to": 12860
+			},
+			"text": " Conoces cómo es la sinergia entre vosotros dos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,180",
+				"to": "00:00:16,000"
+			},
+			"offsets": {
+				"from": 13180,
+				"to": 16000
+			},
+			"text": " Y fíjate que cuando nosotros conocemos a alguien diferente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,800",
+				"to": "00:00:19,300"
+			},
+			"offsets": {
+				"from": 16800,
+				"to": 19300
+			},
+			"text": " lo primero que hacemos es convertirnos en detectives privados."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,840",
+				"to": "00:00:21,060"
+			},
+			"offsets": {
+				"from": 19840,
+				"to": 21060
+			},
+			"text": " Queremos saber todo de esa persona."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,440",
+				"to": "00:00:22,900"
+			},
+			"offsets": {
+				"from": 21440,
+				"to": 22900
+			},
+			"text": " Qué es lo que piensa, qué es lo que siente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,220",
+				"to": "00:00:25,740"
+			},
+			"offsets": {
+				"from": 23220,
+				"to": 25740
+			},
+			"text": " por qué siente lo que siente, por qué piensa lo que piensa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,140",
+				"to": "00:00:28,880"
+			},
+			"offsets": {
+				"from": 26140,
+				"to": 28880
+			},
+			"text": " por qué se comporta como se comporta y nos parece fascinante,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,880",
+				"to": "00:00:30,400"
+			},
+			"offsets": {
+				"from": 28880,
+				"to": 30400
+			},
+			"text": " pero luego lo normalizamos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,060",
+				"to": "00:00:32,420"
+			},
+			"offsets": {
+				"from": 31060,
+				"to": 32420
+			},
+			"text": " Nos acostumbramos, lo aceptamos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,680",
+				"to": "00:00:35,700"
+			},
+			"offsets": {
+				"from": 32680,
+				"to": 35700
+			},
+			"text": " Es como que ya viene de serie, ya para qué seguir indagando."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,200",
+				"to": "00:00:38,760"
+			},
+			"offsets": {
+				"from": 36200,
+				"to": 38760
+			},
+			"text": " Pero en realidad las personas cambian y eso sí lo sabemos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,300",
+				"to": "00:00:41,340"
+			},
+			"offsets": {
+				"from": 39300,
+				"to": 41340
+			},
+			"text": " Tú no eres la misma persona ahora que cuando tú te casaste."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,920",
+				"to": "00:00:43,620"
+			},
+			"offsets": {
+				"from": 41920,
+				"to": 43620
+			},
+			"text": " Y tú cada mes inclusive vas cambiando."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,980",
+				"to": "00:00:46,200"
+			},
+			"offsets": {
+				"from": 43980,
+				"to": 46200
+			},
+			"text": " Porque tú cada vez te vas cultivando, vas teniendo nuevas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,200",
+				"to": "00:00:46,820"
+			},
+			"offsets": {
+				"from": 46200,
+				"to": 46820
+			},
+			"text": " experiencias,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,200",
+				"to": "00:00:49,260"
+			},
+			"offsets": {
+				"from": 47200,
+				"to": 49260
+			},
+			"text": " vas transitando la vida de nuevas formas y maneras"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,260",
+				"to": "00:00:52,220"
+			},
+			"offsets": {
+				"from": 49260,
+				"to": 52220
+			},
+			"text": " y como te vas convirtiendo en un ser humano diferente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,640",
+				"to": "00:00:55,680"
+			},
+			"offsets": {
+				"from": 52640,
+				"to": 55680
+			},
+			"text": " en algunas cosas mejor, en otras un tantito no tanto mejor,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,380",
+				"to": "00:01:00,070"
+			},
+			"offsets": {
+				"from": 56380,
+				"to": 60070
+			},
+			"text": " pues te sientes solo y muchas veces no sientes esa conexión"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,070",
+				"to": "00:01:00,840"
+			},
+			"offsets": {
+				"from": 60070,
+				"to": 60840
+			},
+			"text": " con la persona amada."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,840",
+				"to": "00:01:04,880"
+			},
+			"offsets": {
+				"from": 60840,
+				"to": 64880
+			},
+			"text": " O sea, cuando tú ves a una pareja de viejitos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,120",
+				"to": "00:01:06,820"
+			},
+			"offsets": {
+				"from": 65120,
+				"to": 66820
+			},
+			"text": " a los que admiras profundamente y te encantan,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,940",
+				"to": "00:01:09,120"
+			},
+			"offsets": {
+				"from": 66940,
+				"to": 69120
+			},
+			"text": " y que con una sola mirada pueden comunicarse y saben lo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,120",
+				"to": "00:01:09,420"
+			},
+			"offsets": {
+				"from": 69120,
+				"to": 69420
+			},
+			"text": " quieren"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,420",
+				"to": "00:01:12,020"
+			},
+			"offsets": {
+				"from": 69420,
+				"to": 72020
+			},
+			"text": " y a lo mejor se pasa la taza por cómo se ha comportado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,280",
+				"to": "00:01:14,980"
+			},
+			"offsets": {
+				"from": 72280,
+				"to": 74980
+			},
+			"text": " sin que se lo haya dicho o terciado cuando sí lo ha pensado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,580",
+				"to": "00:01:17,350"
+			},
+			"offsets": {
+				"from": 75580,
+				"to": 77350
+			},
+			"text": " es porque han tenido el primer elemento de toda relación"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,350",
+				"to": "00:01:18,240"
+			},
+			"offsets": {
+				"from": 77350,
+				"to": 78240
+			},
+			"text": " extraordinaria."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,520",
+				"to": "00:01:21,840"
+			},
+			"offsets": {
+				"from": 78520,
+				"to": 81840
+			},
+			"text": " Los mapas de amor versus una impecable amistad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,580",
+				"to": "00:01:24,550"
+			},
+			"offsets": {
+				"from": 82580,
+				"to": 84550
+			},
+			"text": " Imagínate compartir el resto de tu vida con tu mejor amigo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,550",
+				"to": "00:01:25,140"
+			},
+			"offsets": {
+				"from": 84550,
+				"to": 85140
+			},
+			"text": " o amiga."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,640",
+				"to": "00:01:27,000"
+			},
+			"offsets": {
+				"from": 86640,
+				"to": 87000
+			},
+			"text": " ¿Chingón?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,080",
+				"to": "00:01:30,360"
+			},
+			"offsets": {
+				"from": 88080,
+				"to": 90360
+			},
+			"text": " Imagínate compartirlo con tu peor enemigo o enemiga."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,220",
+				"to": "00:01:32,120"
+			},
+			"offsets": {
+				"from": 91220,
+				"to": 92120
+			},
+			"text": " Una pesadilla de terror."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,360",
+				"to": "00:01:33,660"
+			},
+			"offsets": {
+				"from": 92360,
+				"to": 93660
+			},
+			"text": " El mapa del amor es lo primero."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,120",
+				"to": "00:01:36,420"
+			},
+			"offsets": {
+				"from": 94120,
+				"to": 96420
+			},
+			"text": " Lo primero, tener una fuerte, muy fuerte amistad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,500",
+				"to": "00:01:37,500"
+			},
+			"offsets": {
+				"from": 96500,
+				"to": 97500
+			},
+			"text": " Eso es lo primero que se necesita."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,840",
+				"to": "00:01:38,220"
+			},
+			"offsets": {
+				"from": 97840,
+				"to": 98220
+			},
+			"text": " ¿Y luego?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,980",
+				"to": "00:01:40,860"
+			},
+			"offsets": {
+				"from": 98980,
+				"to": 100860
+			},
+			"text": " Lo que se necesita también es conexión emocional."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,140",
+				"to": "00:01:42,840"
+			},
+			"offsets": {
+				"from": 101140,
+				"to": 102840
+			},
+			"text": " Fíjate que aquellas relaciones que funcionan"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,840",
+				"to": "00:01:46,340"
+			},
+			"offsets": {
+				"from": 102840,
+				"to": 106340
+			},
+			"text": " son aquellas que cuando quieren tener cualquier tipo de inicio"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,340",
+				"to": "00:01:47,400"
+			},
+			"offsets": {
+				"from": 106340,
+				"to": 107400
+			},
+			"text": " de contacto emocional"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,400",
+				"to": "00:01:49,880"
+			},
+			"offsets": {
+				"from": 107400,
+				"to": 109880
+			},
+			"text": " tienen una predisposición positiva."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,000",
+				"to": "00:01:54,280"
+			},
+			"offsets": {
+				"from": 110000,
+				"to": 114280
+			},
+			"text": " Es decir, si tú a tu pareja le pides la hora, tiene tres opciones."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,640",
+				"to": "00:01:55,220"
+			},
+			"offsets": {
+				"from": 114640,
+				"to": 115220
+			},
+			"text": " Una, te ignora."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,780",
+				"to": "00:01:57,480"
+			},
+			"offsets": {
+				"from": 115780,
+				"to": 117480
+			},
+			"text": " Dos, te dice que por qué no miras tu reloj."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,820",
+				"to": "00:01:59,920"
+			},
+			"offsets": {
+				"from": 117820,
+				"to": 119920
+			},
+			"text": " Y tres, te responde afirmativamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,560",
+				"to": "00:02:01,360"
+			},
+			"offsets": {
+				"from": 120560,
+				"to": 121360
+			},
+			"text": " De cualquiera de las formas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,500",
+				"to": "00:02:03,120"
+			},
+			"offsets": {
+				"from": 121500,
+				"to": 123120
+			},
+			"text": " Dice, déjame tu reloj y te lo miro."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,260",
+				"to": "00:02:04,160"
+			},
+			"offsets": {
+				"from": 123260,
+				"to": 124160
+			},
+			"text": " O déjame lo checo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,580",
+				"to": "00:02:07,240"
+			},
+			"offsets": {
+				"from": 124580,
+				"to": 127240
+			},
+			"text": " O, en realidad, cuando buscamos esas conexiones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,240",
+				"to": "00:02:10,420"
+			},
+			"offsets": {
+				"from": 127240,
+				"to": 130420
+			},
+			"text": " porque tú ten en cuenta que hay más de 10.000 conexiones diarias,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,420",
+				"to": "00:02:11,380"
+			},
+			"offsets": {
+				"from": 130420,
+				"to": 131380
+			},
+			"text": " potenciales,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,580",
+				"to": "00:02:12,640"
+			},
+			"offsets": {
+				"from": 131580,
+				"to": 132640
+			},
+			"text": " que se pueden llegar a generar."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,060",
+				"to": "00:02:17,060"
+			},
+			"offsets": {
+				"from": 133060,
+				"to": 137060
+			},
+			"text": " Y una conexión es una mirada, es un toque en la mano, es un"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,060",
+				"to": "00:02:18,120"
+			},
+			"offsets": {
+				"from": 137060,
+				"to": 138120
+			},
+			"text": " abrazo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,380",
+				"to": "00:02:19,620"
+			},
+			"offsets": {
+				"from": 138380,
+				"to": 139620
+			},
+			"text": " Pueden ser muchas cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,800",
+				"to": "00:02:21,020"
+			},
+			"offsets": {
+				"from": 139800,
+				"to": 141020
+			},
+			"text": " No necesariamente se está buscando."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,680",
+				"to": "00:02:24,580"
+			},
+			"offsets": {
+				"from": 141680,
+				"to": 144580
+			},
+			"text": " Lo que tú buscas inconscientemente detrás de esa conexión"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,580",
+				"to": "00:02:24,780"
+			},
+			"offsets": {
+				"from": 144580,
+				"to": 144780
+			},
+			"text": " es"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,780",
+				"to": "00:02:26,760"
+			},
+			"offsets": {
+				"from": 144780,
+				"to": 146760
+			},
+			"text": " que esa persona esté ahí para ti."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,180",
+				"to": "00:02:28,100"
+			},
+			"offsets": {
+				"from": 147180,
+				"to": 148100
+			},
+			"text": " Eso es muy importante."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,800",
+				"to": "00:02:30,380"
+			},
+			"offsets": {
+				"from": 148800,
+				"to": 150380
+			},
+			"text": " Que tú sepas que tú puedes contar."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,500",
+				"to": "00:02:32,020"
+			},
+			"offsets": {
+				"from": 150500,
+				"to": 152020
+			},
+			"text": " Cuando tú a alguien le llamas amigo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,020",
+				"to": "00:02:35,020"
+			},
+			"offsets": {
+				"from": 152020,
+				"to": 155020
+			},
+			"text": " es cuando tú puedes contar con esa persona"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,020",
+				"to": "00:02:36,900"
+			},
+			"offsets": {
+				"from": 155020,
+				"to": 156900
+			},
+			"text": " llegado el punto de necesidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,980",
+				"to": "00:02:40,020"
+			},
+			"offsets": {
+				"from": 157980,
+				"to": 160020
+			},
+			"text": " Mapa, conexiones..."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,020",
+				"to": "00:02:41,320"
+			},
+			"offsets": {
+				"from": 160020,
+				"to": 161320
+			},
+			"text": " Perspectiva positiva."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,020",
+				"to": "00:02:45,240"
+			},
+			"offsets": {
+				"from": 162020,
+				"to": 165240
+			},
+			"text": " Fíjate que en cualquier sistema democrático"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,240",
+				"to": "00:02:47,640"
+			},
+			"offsets": {
+				"from": 165240,
+				"to": 167640
+			},
+			"text": " se tiene la presunción de inocencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,800",
+				"to": "00:02:50,130"
+			},
+			"offsets": {
+				"from": 167800,
+				"to": 170130
+			},
+			"text": " Es decir, tú eres inocente hasta que se demuestre lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,130",
+				"to": "00:02:50,960"
+			},
+			"offsets": {
+				"from": 170130,
+				"to": 170960
+			},
+			"text": " contrario."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:51,320",
+				"to": "00:02:51,500"
+			},
+			"offsets": {
+				"from": 171320,
+				"to": 171500
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,240",
+				"to": "00:02:54,540"
+			},
+			"offsets": {
+				"from": 172240,
+				"to": 174540
+			},
+			"text": " En una pareja, tú eres culpable hasta que se demuestre lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,540",
+				"to": "00:02:55,320"
+			},
+			"offsets": {
+				"from": 174540,
+				"to": 175320
+			},
+			"text": " contrario."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,800",
+				"to": "00:02:56,480"
+			},
+			"offsets": {
+				"from": 175800,
+				"to": 176480
+			},
+			"text": " Dime si me equivoco."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:56,640",
+				"to": "00:02:57,420"
+			},
+			"offsets": {
+				"from": 176640,
+				"to": 177420
+			},
+			"text": " No, es correcto."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,600",
+				"to": "00:02:58,380"
+			},
+			"offsets": {
+				"from": 177600,
+				"to": 178380
+			},
+			"text": " Es correcto."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,560",
+				"to": "00:02:59,660"
+			},
+			"offsets": {
+				"from": 178560,
+				"to": 179660
+			},
+			"text": " Es una faena."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,840",
+				"to": "00:03:01,900"
+			},
+			"offsets": {
+				"from": 179840,
+				"to": 181900
+			},
+			"text": " Al menos lo que conozco en la cultura mexicana, sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,380",
+				"to": "00:03:02,640"
+			},
+			"offsets": {
+				"from": 182380,
+				"to": 182640
+			},
+			"text": " Claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:03,120",
+				"to": "00:03:04,890"
+			},
+			"offsets": {
+				"from": 183120,
+				"to": 184890
+			},
+			"text": " No, hay así en el resto del mundo cuando ya llevas un"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:04,890",
+				"to": "00:03:05,720"
+			},
+			"offsets": {
+				"from": 184890,
+				"to": 185720
+			},
+			"text": " tiempo en la relación."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:05,860",
+				"to": "00:03:07,300"
+			},
+			"offsets": {
+				"from": 185860,
+				"to": 187300
+			},
+			"text": " O sea, al principio eso no es así."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,420",
+				"to": "00:03:07,660"
+			},
+			"offsets": {
+				"from": 187420,
+				"to": 187660
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,960",
+				"to": "00:03:10,860"
+			},
+			"offsets": {
+				"from": 187960,
+				"to": 190860
+			},
+			"text": " Pero cuando ya hay una convivencia, dices, no, eres chingada."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,880",
+				"to": "00:03:11,940"
+			},
+			"offsets": {
+				"from": 190880,
+				"to": 191940
+			},
+			"text": " ¿Y cómo le llamas perspectiva qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,340",
+				"to": "00:03:13,160"
+			},
+			"offsets": {
+				"from": 192340,
+				"to": 193160
+			},
+			"text": " Perspectiva positiva."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,260",
+				"to": "00:03:14,680"
+			},
+			"offsets": {
+				"from": 193260,
+				"to": 194680
+			},
+			"text": " Yo le llamo perspectiva de inocencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:15,420",
+				"to": "00:03:17,020"
+			},
+			"offsets": {
+				"from": 195420,
+				"to": 197020
+			},
+			"text": " Claro, porque tú eres abogado."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:17,080",
+				"to": "00:03:17,240"
+			},
+			"offsets": {
+				"from": 197080,
+				"to": 197240
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:17,760",
+				"to": "00:03:21,100"
+			},
+			"offsets": {
+				"from": 197760,
+				"to": 201100
+			},
+			"text": " Entonces, básicamente tú tienes que pensar siempre positivamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:21,420",
+				"to": "00:03:22,660"
+			},
+			"offsets": {
+				"from": 201420,
+				"to": 202660
+			},
+			"text": " Ante la duda, piensa bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:22,960",
+				"to": "00:03:23,620"
+			},
+			"offsets": {
+				"from": 202960,
+				"to": 203620
+			},
+			"text": " No pienses mal."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:23,920",
+				"to": "00:03:26,450"
+			},
+			"offsets": {
+				"from": 203920,
+				"to": 206450
+			},
+			"text": " Porque fíjate que cuando tú estás en una convivencia"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:26,450",
+				"to": "00:03:27,080"
+			},
+			"offsets": {
+				"from": 206450,
+				"to": 207080
+			},
+			"text": " familiar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:27,680",
+				"to": "00:03:30,160"
+			},
+			"offsets": {
+				"from": 207680,
+				"to": 210160
+			},
+			"text": " dentro de la casa, a lo mejor no se piensa tan bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:30,260",
+				"to": "00:03:33,020"
+			},
+			"offsets": {
+				"from": 210260,
+				"to": 213020
+			},
+			"text": " Pero tú te sales afuera y la gente piensa que eres un chingón."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:33,120",
+				"to": "00:03:33,320"
+			},
+			"offsets": {
+				"from": 213120,
+				"to": 213320
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:33,480",
+				"to": "00:03:34,460"
+			},
+			"offsets": {
+				"from": 213480,
+				"to": 214460
+			},
+			"text": " Y que te va súper bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:34,960",
+				"to": "00:03:37,080"
+			},
+			"offsets": {
+				"from": 214960,
+				"to": 217080
+			},
+			"text": " Y que eres un tío poca madre."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:37,440",
+				"to": "00:03:38,340"
+			},
+			"offsets": {
+				"from": 217440,
+				"to": 218340
+			},
+			"text": " Y que eres un guerrero."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:38,520",
+				"to": "00:03:39,940"
+			},
+			"offsets": {
+				"from": 218520,
+				"to": 219940
+			},
+			"text": " Y que constantemente vas para más."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:40,420",
+				"to": "00:03:42,890"
+			},
+			"offsets": {
+				"from": 220420,
+				"to": 222890
+			},
+			"text": " Y dicen, ¿cómo puede ser que a mí me vean tan bien afuera y"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:42,890",
+				"to": "00:03:43,840"
+			},
+			"offsets": {
+				"from": 222890,
+				"to": 223840
+			},
+			"text": " tan mal adentro?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,920",
+				"to": "00:03:44,080"
+			},
+			"offsets": {
+				"from": 223920,
+				"to": 224080
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:44,080",
+				"to": "00:03:45,600"
+			},
+			"offsets": {
+				"from": 224080,
+				"to": 225600
+			},
+			"text": " Entonces, genera una mala dinámica."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:45,780",
+				"to": "00:03:48,160"
+			},
+			"offsets": {
+				"from": 225780,
+				"to": 228160
+			},
+			"text": " Si tú tienes un enfoque positivo, ya estás decidiendo ver"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:48,160",
+				"to": "00:03:49,220"
+			},
+			"offsets": {
+				"from": 228160,
+				"to": 229220
+			},
+			"text": " lo mejor y no lo peor."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:49,660",
+				"to": "00:03:51,240"
+			},
+			"offsets": {
+				"from": 229660,
+				"to": 231240
+			},
+			"text": " Y ante la duda, preguntas."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:51,700",
+				"to": "00:03:52,840"
+			},
+			"offsets": {
+				"from": 231700,
+				"to": 232840
+			},
+			"text": " No generas una certeza."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:53,080",
+				"to": "00:03:53,340"
+			},
+			"offsets": {
+				"from": 233080,
+				"to": 233340
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:53,380",
+				"to": "00:03:55,970"
+			},
+			"offsets": {
+				"from": 233380,
+				"to": 235970
+			},
+			"text": " Porque esa certeza, de la misma manera que existe el efecto"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:55,970",
+				"to": "00:03:56,600"
+			},
+			"offsets": {
+				"from": 235970,
+				"to": 236600
+			},
+			"text": " Pygmalion,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:56,980",
+				"to": "00:03:58,280"
+			},
+			"offsets": {
+				"from": 236980,
+				"to": 238280
+			},
+			"text": " también existe el efecto Gollum."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:58,620",
+				"to": "00:04:00,480"
+			},
+			"offsets": {
+				"from": 238620,
+				"to": 240480
+			},
+			"text": " Si tú me estás diciendo todo el día que soy un desgraciado"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:00,480",
+				"to": "00:04:01,440"
+			},
+			"offsets": {
+				"from": 240480,
+				"to": 241440
+			},
+			"text": " y que soy un infiel,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:01,900",
+				"to": "00:04:04,500"
+			},
+			"offsets": {
+				"from": 241900,
+				"to": 244500
+			},
+			"text": " al final me voy a terminar convirtiendo en un desgraciado"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:04,500",
+				"to": "00:04:06,300"
+			},
+			"offsets": {
+				"from": 244500,
+				"to": 246300
+			},
+			"text": " porque me lo estoy terminando creyendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:07,140",
+				"to": "00:04:09,640"
+			},
+			"offsets": {
+				"from": 247140,
+				"to": 249640
+			},
+			"text": " Perspectiva positiva o de inocencia, le llamaría."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:09,760",
+				"to": "00:04:10,740"
+			},
+			"offsets": {
+				"from": 249760,
+				"to": 250740
+			},
+			"text": " ¿Cuál es el siguiente pilar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:11,740",
+				"to": "00:04:13,800"
+			},
+			"offsets": {
+				"from": 251740,
+				"to": 253800
+			},
+			"text": " Súper, súper, súper importante."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:14,500",
+				"to": "00:04:15,720"
+			},
+			"offsets": {
+				"from": 254500,
+				"to": 255720
+			},
+			"text": " Una buena comunicación."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:16,600",
+				"to": "00:04:19,250"
+			},
+			"offsets": {
+				"from": 256600,
+				"to": 259250
+			},
+			"text": " Tener una buena comunicación es súper resolutivo y lo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:19,250",
+				"to": "00:04:23,180"
+			},
+			"offsets": {
+				"from": 259250,
+				"to": 263180
+			},
+			"text": " hace es que vosotros dos podáis tener una relación permanente"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:23,180",
+				"to": "00:04:25,930"
+			},
+			"offsets": {
+				"from": 263180,
+				"to": 265930
+			},
+			"text": " donde constantemente estáis actualizando los mapas del amor"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:25,930",
+				"to": "00:04:27,940"
+			},
+			"offsets": {
+				"from": 265930,
+				"to": 267940
+			},
+			"text": " y estáis teniendo momentos de conexión."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:28,340",
+				"to": "00:04:29,300"
+			},
+			"offsets": {
+				"from": 268340,
+				"to": 269300
+			},
+			"text": " Que es vital."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:29,920",
+				"to": "00:04:32,340"
+			},
+			"offsets": {
+				"from": 269920,
+				"to": 272340
+			},
+			"text": " El siguiente punto, que es lo que me vas a comentar, es el"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:32,340",
+				"to": "00:04:32,960"
+			},
+			"offsets": {
+				"from": 272340,
+				"to": 272960
+			},
+			"text": " compromiso."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:33,420",
+				"to": "00:04:36,680"
+			},
+			"offsets": {
+				"from": 273420,
+				"to": 276680
+			},
+			"text": " Fíjate que el compromiso es cuando tú te estás comportando"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:36,680",
+				"to": "00:04:39,990"
+			},
+			"offsets": {
+				"from": 276680,
+				"to": 279990
+			},
+			"text": " de igual manera cuando estás en tu relación o cuando no"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:39,990",
+				"to": "00:04:40,520"
+			},
+			"offsets": {
+				"from": 279990,
+				"to": 280520
+			},
+			"text": " estás."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:41,260",
+				"to": "00:04:43,580"
+			},
+			"offsets": {
+				"from": 281260,
+				"to": 283580
+			},
+			"text": " De tal forma en la que esa persona se puede sentir tranquila."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:44,020",
+				"to": "00:04:47,300"
+			},
+			"offsets": {
+				"from": 284020,
+				"to": 287300
+			},
+			"text": " Porque hay una coherencia entre lo que tú piensas, sientes"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:47,300",
+				"to": "00:04:47,960"
+			},
+			"offsets": {
+				"from": 287300,
+				"to": 287960
+			},
+			"text": " y haces."
+		}
+	]
+}

@@ -1,0 +1,373 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,240"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3240
+			},
+			"text": " ¿Qué consejo le darías a un papá, a una mamá que quiera"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,240",
+				"to": "00:00:05,040"
+			},
+			"offsets": {
+				"from": 3240,
+				"to": 5040
+			},
+			"text": " alimentar mejor a sus hijos?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,820",
+				"to": "00:00:11,020"
+			},
+			"offsets": {
+				"from": 6820,
+				"to": 11020
+			},
+			"text": " Que deben de aprender a tener muy claros estos conceptos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,280",
+				"to": "00:00:14,380"
+			},
+			"offsets": {
+				"from": 11280,
+				"to": 14380
+			},
+			"text": " Hay una línea muy clara entre lo que deben de hacer los papás"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,380",
+				"to": "00:00:16,450"
+			},
+			"offsets": {
+				"from": 14380,
+				"to": 16450
+			},
+			"text": " en relación a la alimentación de sus hijos y lo que deben"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,450",
+				"to": "00:00:17,240"
+			},
+			"offsets": {
+				"from": 16450,
+				"to": 17240
+			},
+			"text": " de hacer los hijos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,900",
+				"to": "00:00:21,280"
+			},
+			"offsets": {
+				"from": 17900,
+				"to": 21280
+			},
+			"text": " Los adultos, los padres o los tutores son los responsables"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,280",
+				"to": "00:00:25,820"
+			},
+			"offsets": {
+				"from": 21280,
+				"to": 25820
+			},
+			"text": " de comprar los alimentos, de prepararlos y de presentarlos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,400",
+				"to": "00:00:30,740"
+			},
+			"offsets": {
+				"from": 26400,
+				"to": 30740
+			},
+			"text": " Repito, comprar los alimentos, prepararlos y presentarlos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,400",
+				"to": "00:00:32,980"
+			},
+			"offsets": {
+				"from": 31400,
+				"to": 32980
+			},
+			"text": " Esa es la labor que tienen que hacer los papás."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,760",
+				"to": "00:00:38,370"
+			},
+			"offsets": {
+				"from": 33760,
+				"to": 38370
+			},
+			"text": " Y los hijos tienen la labor, la única tarea, de decidir si"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,370",
+				"to": "00:00:40,240"
+			},
+			"offsets": {
+				"from": 38370,
+				"to": 40240
+			},
+			"text": " comen o no comen."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,620",
+				"to": "00:00:44,780"
+			},
+			"offsets": {
+				"from": 41620,
+				"to": 44780
+			},
+			"text": " Esto significa que si cruzamos la línea iban a empezar los"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,780",
+				"to": "00:00:46,000"
+			},
+			"offsets": {
+				"from": 44780,
+				"to": 46000
+			},
+			"text": " problemas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,180",
+				"to": "00:00:48,230"
+			},
+			"offsets": {
+				"from": 46180,
+				"to": 48230
+			},
+			"text": " Ejemplo, si tú llevas a tus hijos al supermercado y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,230",
+				"to": "00:00:51,080"
+			},
+			"offsets": {
+				"from": 48230,
+				"to": 51080
+			},
+			"text": " entonces ellos deciden compra esto, compra lo otro, cruzaron"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,080",
+				"to": "00:00:52,360"
+			},
+			"offsets": {
+				"from": 51080,
+				"to": 52360
+			},
+			"text": " la línea que no deberían de cruzar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,920",
+				"to": "00:00:55,370"
+			},
+			"offsets": {
+				"from": 52920,
+				"to": 55370
+			},
+			"text": " Ellos no deben de comprar los alimentos, ellos no deben de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,370",
+				"to": "00:00:57,540"
+			},
+			"offsets": {
+				"from": 55370,
+				"to": 57540
+			},
+			"text": " prepararlos y ellos no deben de decidir el menú."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,080",
+				"to": "00:00:59,920"
+			},
+			"offsets": {
+				"from": 58080,
+				"to": 59920
+			},
+			"text": " Eso es la labor de los tutores y de los padres."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,220",
+				"to": "00:01:02,220"
+			},
+			"offsets": {
+				"from": 60220,
+				"to": 62220
+			},
+			"text": " Entonces cuando llegan y me dicen, es que mi hija se le"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,220",
+				"to": "00:01:04,000"
+			},
+			"offsets": {
+				"from": 62220,
+				"to": 64000
+			},
+			"text": " pasa toda la tarde comiendo helado."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,080",
+				"to": "00:01:05,340"
+			},
+			"offsets": {
+				"from": 64080,
+				"to": 65340
+			},
+			"text": " Yo les digo, pues ¿quién compró el helado?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,840",
+				"to": "00:01:07,570"
+			},
+			"offsets": {
+				"from": 65840,
+				"to": 67570
+			},
+			"text": " O sea, porque o la niña de dónde sacó el poder adquisitivo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,570",
+				"to": "00:01:09,400"
+			},
+			"offsets": {
+				"from": 67570,
+				"to": 69400
+			},
+			"text": " y la habilidad para irse a comprar helado."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,480",
+				"to": "00:01:11,760"
+			},
+			"offsets": {
+				"from": 69480,
+				"to": 71760
+			},
+			"text": " Porque esa es responsabilidad de los tutores."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,560",
+				"to": "00:01:16,780"
+			},
+			"offsets": {
+				"from": 72560,
+				"to": 76780
+			},
+			"text": " Y ojo, porque cuando los papás obligan a sus hijos a comer,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,780",
+				"to": "00:01:19,720"
+			},
+			"offsets": {
+				"from": 76780,
+				"to": 79720
+			},
+			"text": " y te lo comes y no te paras hasta que te lo termines."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,800",
+				"to": "00:01:20,060"
+			},
+			"offsets": {
+				"from": 79800,
+				"to": 80060
+			},
+			"text": " ¿Y de qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,520",
+				"to": "00:01:22,850"
+			},
+			"offsets": {
+				"from": 80520,
+				"to": 82850
+			},
+			"text": " Están cruzando una línea donde ya están impidiendo que los"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,850",
+				"to": "00:01:25,140"
+			},
+			"offsets": {
+				"from": 82850,
+				"to": 85140
+			},
+			"text": " hijos tengan las señales de hambre y saciedad."
+		}
+	]
+}

@@ -1,0 +1,714 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,500",
+				"to": "00:00:03,280"
+			},
+			"offsets": {
+				"from": 500,
+				"to": 3280
+			},
+			"text": " Perdonaste, ya no te quedaste, pero hoy te llevas muy bien"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,280",
+				"to": "00:00:07,030"
+			},
+			"offsets": {
+				"from": 3280,
+				"to": 7030
+			},
+			"text": " con tu ex, platicas y con la pareja de él y no hay dolor y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,030",
+				"to": "00:00:09,120"
+			},
+			"offsets": {
+				"from": 7030,
+				"to": 9120
+			},
+			"text": " eres muy auténtica en ese tema."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,780",
+				"to": "00:00:12,030"
+			},
+			"offsets": {
+				"from": 9780,
+				"to": 12030
+			},
+			"text": " ¿Cómo se le hace? ¿Cómo se le hace para que no se genere"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,030",
+				"to": "00:00:13,860"
+			},
+			"offsets": {
+				"from": 12030,
+				"to": 13860
+			},
+			"text": " esas como puntos de fricción?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,140",
+				"to": "00:00:15,920"
+			},
+			"offsets": {
+				"from": 14140,
+				"to": 15920
+			},
+			"text": " Porque hay gente que, ya te perdoné, pero no te quiero"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,920",
+				"to": "00:00:16,600"
+			},
+			"offsets": {
+				"from": 15920,
+				"to": 16600
+			},
+			"text": " volver a ver."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,140",
+				"to": "00:00:19,470"
+			},
+			"offsets": {
+				"from": 17140,
+				"to": 19470
+			},
+			"text": " A ver, bueno, yo veo a mi ex varido y no es como que nos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,470",
+				"to": "00:00:20,800"
+			},
+			"offsets": {
+				"from": 19470,
+				"to": 20800
+			},
+			"text": " vamos de pedelillo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,140",
+				"to": "00:00:24,400"
+			},
+			"offsets": {
+				"from": 21140,
+				"to": 24400
+			},
+			"text": " No, lo veo, somos muy educados. Le cuento a todos mis galanes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,400",
+				"to": "00:00:25,100"
+			},
+			"offsets": {
+				"from": 24400,
+				"to": 25100
+			},
+			"text": " se muere de risa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,660",
+				"to": "00:00:29,180"
+			},
+			"offsets": {
+				"from": 26660,
+				"to": 29180
+			},
+			"text": " Porque me conoce quién soy y yo lo conozco quién es."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,180",
+				"to": "00:00:32,130"
+			},
+			"offsets": {
+				"from": 29180,
+				"to": 32130
+			},
+			"text": " Y me dice, ahí voy, voy a intentar y yo sé hasta dónde"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,130",
+				"to": "00:00:34,340"
+			},
+			"offsets": {
+				"from": 32130,
+				"to": 34340
+			},
+			"text": " llega y dónde topa y ya lo conozco."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,720",
+				"to": "00:00:38,050"
+			},
+			"offsets": {
+				"from": 34720,
+				"to": 38050
+			},
+			"text": " Entonces, como ya lo conozco, ya lo acomodé, yo siempre"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,050",
+				"to": "00:00:40,700"
+			},
+			"offsets": {
+				"from": 38050,
+				"to": 40700
+			},
+			"text": " digo que la gente no se va, se acomoda donde va."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,560",
+				"to": "00:00:44,310"
+			},
+			"offsets": {
+				"from": 41560,
+				"to": 44310
+			},
+			"text": " Porque ni cuando se muere se va, ¿sabes? Por ahí luego"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,310",
+				"to": "00:00:45,840"
+			},
+			"offsets": {
+				"from": 44310,
+				"to": 45840
+			},
+			"text": " aparece una foto, una imagen en ti."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,140",
+				"to": "00:00:48,510"
+			},
+			"offsets": {
+				"from": 46140,
+				"to": 48510
+			},
+			"text": " Es como cuando te lastimas la rodilla. Igual ya te la hasta"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,510",
+				"to": "00:00:50,920"
+			},
+			"offsets": {
+				"from": 48510,
+				"to": 50920
+			},
+			"text": " operaron y ya de repente caminas perfecto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,980",
+				"to": "00:00:54,020"
+			},
+			"offsets": {
+				"from": 50980,
+				"to": 54020
+			},
+			"text": " pero un día hace frío y duele. Y pues te sobas y pues sigues"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,020",
+				"to": "00:00:55,340"
+			},
+			"offsets": {
+				"from": 54020,
+				"to": 55340
+			},
+			"text": " y deja de doler, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,340",
+				"to": "00:00:59,680"
+			},
+			"offsets": {
+				"from": 56340,
+				"to": 59680
+			},
+			"text": " Entonces, fíjate que lo que yo ocupo para vivir y vivir"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,680",
+				"to": "00:01:01,340"
+			},
+			"offsets": {
+				"from": 59680,
+				"to": 61340
+			},
+			"text": " feliz es el sentido común."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,880",
+				"to": "00:01:04,420"
+			},
+			"offsets": {
+				"from": 61880,
+				"to": 64420
+			},
+			"text": " Para mí, mi gran herramienta, y no sé, seguro para ti"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,420",
+				"to": "00:01:06,480"
+			},
+			"offsets": {
+				"from": 64420,
+				"to": 66480
+			},
+			"text": " también, Jorge, es el sentido común."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,860",
+				"to": "00:01:09,600"
+			},
+			"offsets": {
+				"from": 66860,
+				"to": 69600
+			},
+			"text": " Cuando tienes sentido común, las cosas se acomodan siempre."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,000",
+				"to": "00:01:12,290"
+			},
+			"offsets": {
+				"from": 70000,
+				"to": 72290
+			},
+			"text": " Y cuando se desacomodan, las veces acomodadas y las reconoces"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,290",
+				"to": "00:01:13,240"
+			},
+			"offsets": {
+				"from": 72290,
+				"to": 73240
+			},
+			"text": " desacomodadas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,600",
+				"to": "00:01:15,770"
+			},
+			"offsets": {
+				"from": 73600,
+				"to": 75770
+			},
+			"text": " Y lo mismo que con mis hijos. ¿Por qué mis hijos son felices"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,770",
+				"to": "00:01:16,680"
+			},
+			"offsets": {
+				"from": 75770,
+				"to": 76680
+			},
+			"text": " con su papá y lo aman?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,200",
+				"to": "00:01:18,540"
+			},
+			"offsets": {
+				"from": 77200,
+				"to": 78540
+			},
+			"text": " Porque lo saben de verdad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,640",
+				"to": "00:01:23,220"
+			},
+			"offsets": {
+				"from": 79640,
+				"to": 83220
+			},
+			"text": " Yo quiero que amen a su papá, pero no a través de mis mentiras."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,420",
+				"to": "00:01:25,800"
+			},
+			"offsets": {
+				"from": 83420,
+				"to": 85800
+			},
+			"text": " Ay, es que son niños. Ay, ellos merecen ser niños."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,940",
+				"to": "00:01:26,860"
+			},
+			"offsets": {
+				"from": 85940,
+				"to": 86860
+			},
+			"text": " A ver, yo les voy a decir una cosa."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,760",
+				"to": "00:01:29,180"
+			},
+			"offsets": {
+				"from": 87760,
+				"to": 89180
+			},
+			"text": " De una, la energía no miente."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,060",
+				"to": "00:01:32,360"
+			},
+			"offsets": {
+				"from": 90060,
+				"to": 92360
+			},
+			"text": " Si tú no le vas a decir la verdad de lo que está pasando a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,360",
+				"to": "00:01:33,220"
+			},
+			"offsets": {
+				"from": 92360,
+				"to": 93220
+			},
+			"text": " tus hijos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,340",
+				"to": "00:01:35,690"
+			},
+			"offsets": {
+				"from": 93340,
+				"to": 95690
+			},
+			"text": " ellos van a completar la verdad porque saben que algo está"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,690",
+				"to": "00:01:36,280"
+			},
+			"offsets": {
+				"from": 95690,
+				"to": 96280
+			},
+			"text": " pasando."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,760",
+				"to": "00:01:38,400"
+			},
+			"offsets": {
+				"from": 96760,
+				"to": 98400
+			},
+			"text": " Lo único que no saben es qué, porque no se los estás"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,400",
+				"to": "00:01:38,980"
+			},
+			"offsets": {
+				"from": 98400,
+				"to": 98980
+			},
+			"text": " diciendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,060",
+				"to": "00:01:39,240"
+			},
+			"offsets": {
+				"from": 99060,
+				"to": 99240
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,600",
+				"to": "00:01:41,540"
+			},
+			"offsets": {
+				"from": 99600,
+				"to": 101540
+			},
+			"text": " Y cuando no les quieres decir bien, bien, qué está pasando,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,540",
+				"to": "00:01:42,240"
+			},
+			"offsets": {
+				"from": 101540,
+				"to": 102240
+			},
+			"text": " les puedes decir,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,640",
+				"to": "00:01:45,000"
+			},
+			"offsets": {
+				"from": 102640,
+				"to": 105000
+			},
+			"text": " no sé cómo decirte esto, me está costando mucho, me duele,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,000",
+				"to": "00:01:46,400"
+			},
+			"offsets": {
+				"from": 105000,
+				"to": 106400
+			},
+			"text": " voy a ver cómo te lo digo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,760",
+				"to": "00:01:48,280"
+			},
+			"offsets": {
+				"from": 106760,
+				"to": 108280
+			},
+			"text": " pero está pasando algo, no es tu culpa."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,680",
+				"to": "00:01:50,620"
+			},
+			"offsets": {
+				"from": 109680,
+				"to": 110620
+			},
+			"text": " Eso ya es la verdad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,760",
+				"to": "00:01:50,920"
+			},
+			"offsets": {
+				"from": 110760,
+				"to": 110920
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,080",
+				"to": "00:01:55,860"
+			},
+			"offsets": {
+				"from": 112080,
+				"to": 115860
+			},
+			"text": " ¿Sabes? Es ver, mi amor, pero voy a estar bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,220",
+				"to": "00:01:58,510"
+			},
+			"offsets": {
+				"from": 116220,
+				"to": 118510
+			},
+			"text": " ¿Por qué lloras, mamá? Porque me duele, mi amor, pero voy a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,510",
+				"to": "00:01:59,120"
+			},
+			"offsets": {
+				"from": 118510,
+				"to": 119120
+			},
+			"text": " estar bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,140",
+				"to": "00:02:02,540"
+			},
+			"offsets": {
+				"from": 120140,
+				"to": 122540
+			},
+			"text": " Y entonces ellos se atreven a ser seres humanos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,320",
+				"to": "00:02:07,620"
+			},
+			"offsets": {
+				"from": 123320,
+				"to": 127620
+			},
+			"text": " A los niños con la verdad siempre son inteligentísimos, son"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,620",
+				"to": "00:02:09,220"
+			},
+			"offsets": {
+				"from": 127620,
+				"to": 129220
+			},
+			"text": " genios en potencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,600",
+				"to": "00:02:13,220"
+			},
+			"offsets": {
+				"from": 129600,
+				"to": 133220
+			},
+			"text": " Todos los niños, no los tratemos como ninguna otra cosa."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,820",
+				"to": "00:02:15,990"
+			},
+			"offsets": {
+				"from": 133820,
+				"to": 135990
+			},
+			"text": " Porque ellos van a completar entonces la verdad con la"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,990",
+				"to": "00:02:18,260"
+			},
+			"offsets": {
+				"from": 135990,
+				"to": 138260
+			},
+			"text": " capacidad mental que tienen de su edad."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,740",
+				"to": "00:02:20,240"
+			},
+			"offsets": {
+				"from": 138740,
+				"to": 140240
+			},
+			"text": " Y eso los va a lastimar para toda su vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,420",
+				"to": "00:02:22,880"
+			},
+			"offsets": {
+				"from": 140420,
+				"to": 142880
+			},
+			"text": " Y lo sabemos, porque muchos somos niños lastimados de falta"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,880",
+				"to": "00:02:23,540"
+			},
+			"offsets": {
+				"from": 142880,
+				"to": 143540
+			},
+			"text": " de verdad."
+		}
+	]
+}

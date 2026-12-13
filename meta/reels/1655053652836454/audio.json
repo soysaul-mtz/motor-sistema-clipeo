@@ -1,0 +1,307 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,380"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4380
+			},
+			"text": " Es que pareciera que cuando entramos al trabajo nos piden,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,380",
+				"to": "00:00:06,980"
+			},
+			"offsets": {
+				"from": 4380,
+				"to": 6980
+			},
+			"text": " nos quitamos el cerebro y lo recogemos a la salida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,200",
+				"to": "00:00:10,430"
+			},
+			"offsets": {
+				"from": 7200,
+				"to": 10430
+			},
+			"text": " Fundamentalmente encontrar un propósito, al final venir a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,430",
+				"to": "00:00:13,690"
+			},
+			"offsets": {
+				"from": 10430,
+				"to": 13690
+			},
+			"text": " hacer alguna actividad simplemente por hacerla no tiene"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,690",
+				"to": "00:00:14,580"
+			},
+			"offsets": {
+				"from": 13690,
+				"to": 14580
+			},
+			"text": " sentido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,040",
+				"to": "00:00:16,640"
+			},
+			"offsets": {
+				"from": 15040,
+				"to": 16640
+			},
+			"text": " Y pongo un ejemplo muy sencillo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,760",
+				"to": "00:00:19,960"
+			},
+			"offsets": {
+				"from": 16760,
+				"to": 19960
+			},
+			"text": " Había dos albañiles que estaban construyendo una catedral"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,960",
+				"to": "00:00:21,260"
+			},
+			"offsets": {
+				"from": 19960,
+				"to": 21260
+			},
+			"text": " poniendo tabicas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,540",
+				"to": "00:00:23,940"
+			},
+			"offsets": {
+				"from": 21540,
+				"to": 23940
+			},
+			"text": " Llegas con uno y le preguntas, y a lo mejor pasó ahí 10"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,940",
+				"to": "00:00:25,320"
+			},
+			"offsets": {
+				"from": 23940,
+				"to": 25320
+			},
+			"text": " años de su vida, ¿qué haces?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,320",
+				"to": "00:00:26,220"
+			},
+			"offsets": {
+				"from": 25320,
+				"to": 26220
+			},
+			"text": " Pongo tabicas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,460",
+				"to": "00:00:28,930"
+			},
+			"offsets": {
+				"from": 26460,
+				"to": 28930
+			},
+			"text": " Y el otro dice, estoy construyendo la catedral más bella"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,930",
+				"to": "00:00:29,660"
+			},
+			"offsets": {
+				"from": 28930,
+				"to": 29660
+			},
+			"text": " del mundo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,800",
+				"to": "00:00:33,440"
+			},
+			"offsets": {
+				"from": 29800,
+				"to": 33440
+			},
+			"text": " Uno ve su trabajo con una mística, con un legado va a dejar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,440",
+				"to": "00:00:37,090"
+			},
+			"offsets": {
+				"from": 33440,
+				"to": 37090
+			},
+			"text": " algo grande y el otro en aburrimiento, no ve más que lo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,090",
+				"to": "00:00:38,060"
+			},
+			"offsets": {
+				"from": 37090,
+				"to": 38060
+			},
+			"text": " está haciendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,220",
+				"to": "00:00:41,280"
+			},
+			"offsets": {
+				"from": 38220,
+				"to": 41280
+			},
+			"text": " Y lo que está pasando mucho en las organizaciones es que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,280",
+				"to": "00:00:44,690"
+			},
+			"offsets": {
+				"from": 41280,
+				"to": 44690
+			},
+			"text": " pareciera que cuando entramos al trabajo nos piden, nos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,690",
+				"to": "00:00:47,060"
+			},
+			"offsets": {
+				"from": 44690,
+				"to": 47060
+			},
+			"text": " quitamos el cerebro y lo recogemos a la salida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,160",
+				"to": "00:00:50,330"
+			},
+			"offsets": {
+				"from": 47160,
+				"to": 50330
+			},
+			"text": " Nos están pagando por la actividad física que hago y por"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,330",
+				"to": "00:00:51,200"
+			},
+			"offsets": {
+				"from": 50330,
+				"to": 51200
+			},
+			"text": " una rutina."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,200",
+				"to": "00:00:54,430"
+			},
+			"offsets": {
+				"from": 51200,
+				"to": 54430
+			},
+			"text": " Y cuando trato de pensar diferente me dan manazo, entonces"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,430",
+				"to": "00:00:57,440"
+			},
+			"offsets": {
+				"from": 54430,
+				"to": 57440
+			},
+			"text": " ya entendí, dejo mi cerebro y lo recojo a la salida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,900",
+				"to": "00:00:58,520"
+			},
+			"offsets": {
+				"from": 57900,
+				"to": 58520
+			},
+			"text": " Es dramático."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,600",
+				"to": "00:01:01,380"
+			},
+			"offsets": {
+				"from": 59600,
+				"to": 61380
+			},
+			"text": " CC por Antarctica Films Argentina"
+		}
+	]
+}

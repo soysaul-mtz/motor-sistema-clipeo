@@ -1,0 +1,241 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,210"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4210
+			},
+			"text": " mi padre era militar, y mi madre también, o sea, vengo de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,210",
+				"to": "00:00:07,060"
+			},
+			"offsets": {
+				"from": 4210,
+				"to": 7060
+			},
+			"text": " dos generaciones, mi abuelo por parte de mamá era militar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,060",
+				"to": "00:00:09,790"
+			},
+			"offsets": {
+				"from": 7060,
+				"to": 9790
+			},
+			"text": " mi abuelo por parte del papá también era militar, así que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,790",
+				"to": "00:00:14,140"
+			},
+			"offsets": {
+				"from": 9790,
+				"to": 14140
+			},
+			"text": " los dos venían como con ese, o sea, con la palabra..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,140",
+				"to": "00:00:14,980"
+			},
+			"offsets": {
+				"from": 14140,
+				"to": 14980
+			},
+			"text": " Militar por ambos lados."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,000",
+				"to": "00:00:18,800"
+			},
+			"offsets": {
+				"from": 15000,
+				"to": 18800
+			},
+			"text": " Militar por ambos lados, entonces, por parte de mi papá, mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,800",
+				"to": "00:00:20,540"
+			},
+			"offsets": {
+				"from": 18800,
+				"to": 20540
+			},
+			"text": " papá retoma la carrera militar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,540",
+				"to": "00:00:24,400"
+			},
+			"offsets": {
+				"from": 21540,
+				"to": 24400
+			},
+			"text": " y mi mamá ya viene con celajes de su papá, que también fue"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,400",
+				"to": "00:00:28,770"
+			},
+			"offsets": {
+				"from": 24400,
+				"to": 28770
+			},
+			"text": " militar, de hecho fue hasta guardaespaldas del presidente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,770",
+				"to": "00:00:29,600"
+			},
+			"offsets": {
+				"from": 28770,
+				"to": 29600
+			},
+			"text": " de la República de Venezuela."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,740",
+				"to": "00:00:33,220"
+			},
+			"offsets": {
+				"from": 30740,
+				"to": 33220
+			},
+			"text": " Entonces, te puedes imaginar dos niñas creciendo en un entorno"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,220",
+				"to": "00:00:36,060"
+			},
+			"offsets": {
+				"from": 33220,
+				"to": 36060
+			},
+			"text": " totalmente, no restrictivo, vamos a decir,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,180",
+				"to": "00:00:40,760"
+			},
+			"offsets": {
+				"from": 36180,
+				"to": 40760
+			},
+			"text": " pero sí un poco más organizado de lo normal, entonces,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,760",
+				"to": "00:00:45,340"
+			},
+			"offsets": {
+				"from": 40760,
+				"to": 45340
+			},
+			"text": " digamos que es un entorno que tenía que ser perfecto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,600",
+				"to": "00:00:50,410"
+			},
+			"offsets": {
+				"from": 45600,
+				"to": 50410
+			},
+			"text": " entonces, me puedo definir como una persona que hoy entiende"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,410",
+				"to": "00:00:51,980"
+			},
+			"offsets": {
+				"from": 50410,
+				"to": 51980
+			},
+			"text": " y honra ese mundo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,840",
+				"to": "00:00:55,370"
+			},
+			"offsets": {
+				"from": 52840,
+				"to": 55370
+			},
+			"text": " pero sobre todo orgullosa de haber construido la Nery que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,370",
+				"to": "00:00:56,100"
+			},
+			"offsets": {
+				"from": 55370,
+				"to": 56100
+			},
+			"text": " soy hoy."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,000",
+				"to": "00:01:00,760"
+			},
+			"offsets": {
+				"from": 60000,
+				"to": 60760
+			},
+			"text": " CC por Antarctica Films Argentina"
+		}
+	]
+}

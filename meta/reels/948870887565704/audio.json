@@ -1,0 +1,857 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,100",
+				"to": "00:00:01,220"
+			},
+			"offsets": {
+				"from": 100,
+				"to": 1220
+			},
+			"text": " ¿Cuánto duraste casada?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,800",
+				"to": "00:00:08,400"
+			},
+			"offsets": {
+				"from": 1800,
+				"to": 8400
+			},
+			"text": " 18 años. Yo me casé con mi primer novio, lo tuve a los 13"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,400",
+				"to": "00:00:09,200"
+			},
+			"offsets": {
+				"from": 8400,
+				"to": 9200
+			},
+			"text": " años."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,040",
+				"to": "00:00:12,000"
+			},
+			"offsets": {
+				"from": 10040,
+				"to": 12000
+			},
+			"text": " Mi familia era disfuncional."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,700",
+				"to": "00:00:14,380"
+			},
+			"offsets": {
+				"from": 12700,
+				"to": 14380
+			},
+			"text": " O sea, literal, te casaste con el primer novio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,560",
+				"to": "00:00:15,360"
+			},
+			"offsets": {
+				"from": 14560,
+				"to": 15360
+			},
+			"text": " Con el primer novio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,540",
+				"to": "00:00:20,160"
+			},
+			"offsets": {
+				"from": 15540,
+				"to": 20160
+			},
+			"text": " Sí, sí, sí. Además, yo fui educada muy a la antigua, ¿eh?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,620",
+				"to": "00:00:23,840"
+			},
+			"offsets": {
+				"from": 20620,
+				"to": 23840
+			},
+			"text": " Yo fui educada para casarme."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,040",
+				"to": "00:00:27,740"
+			},
+			"offsets": {
+				"from": 25040,
+				"to": 27740
+			},
+			"text": " Y no estamos hablando de hace muchísimo tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,740",
+				"to": "00:00:32,620"
+			},
+			"offsets": {
+				"from": 27740,
+				"to": 32620
+			},
+			"text": " Eso fue hace, Dios, sí, mucho tiempo, 33 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,540",
+				"to": "00:00:38,740"
+			},
+			"offsets": {
+				"from": 33540,
+				"to": 38740
+			},
+			"text": " Hace 33 años me casé a los 15, pero fui educada en una"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,740",
+				"to": "00:00:40,000"
+			},
+			"offsets": {
+				"from": 38740,
+				"to": 40000
+			},
+			"text": " familia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,160",
+				"to": "00:00:42,610"
+			},
+			"offsets": {
+				"from": 41160,
+				"to": 42610
+			},
+			"text": " ¿Sabes? También el tema de las generaciones es bien"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,610",
+				"to": "00:00:44,360"
+			},
+			"offsets": {
+				"from": 42610,
+				"to": 44360
+			},
+			"text": " importante en nuestra historia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,340",
+				"to": "00:00:47,580"
+			},
+			"offsets": {
+				"from": 45340,
+				"to": 47580
+			},
+			"text": " Mi mamá se casó a los 16."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,380",
+				"to": "00:00:48,860"
+			},
+			"offsets": {
+				"from": 48380,
+				"to": 48860
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,340",
+				"to": "00:00:52,190"
+			},
+			"offsets": {
+				"from": 49340,
+				"to": 52190
+			},
+			"text": " Y en las mismas condiciones que yo. Ahorita te cuento esas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,190",
+				"to": "00:00:53,020"
+			},
+			"offsets": {
+				"from": 52190,
+				"to": 53020
+			},
+			"text": " condiciones."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,980",
+				"to": "00:00:55,420"
+			},
+			"offsets": {
+				"from": 53980,
+				"to": 55420
+			},
+			"text": " Mi abuela se casó a los 15."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,420",
+				"to": "00:00:58,950"
+			},
+			"offsets": {
+				"from": 55420,
+				"to": 58950
+			},
+			"text": " Entonces, mucho tema generacional traigo yo en herencia de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,950",
+				"to": "00:00:59,860"
+			},
+			"offsets": {
+				"from": 58950,
+				"to": 59860
+			},
+			"text": " ese tipo, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,600",
+				"to": "00:01:03,940"
+			},
+			"offsets": {
+				"from": 60600,
+				"to": 63940
+			},
+			"text": " Entonces, pues, me educaron para casarme."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,400",
+				"to": "00:01:04,720"
+			},
+			"offsets": {
+				"from": 64400,
+				"to": 64720
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,880",
+				"to": "00:01:08,420"
+			},
+			"offsets": {
+				"from": 64880,
+				"to": 68420
+			},
+			"text": " Y me educaron para que mi esposo trabajara y yo me quedara"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,420",
+				"to": "00:01:09,980"
+			},
+			"offsets": {
+				"from": 68420,
+				"to": 69980
+			},
+			"text": " en casa con los hijos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,240",
+				"to": "00:01:10,680"
+			},
+			"offsets": {
+				"from": 70240,
+				"to": 70680
+			},
+			"text": " Y así fue."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,680",
+				"to": "00:01:10,820"
+			},
+			"offsets": {
+				"from": 70680,
+				"to": 70820
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,460",
+				"to": "00:01:12,860"
+			},
+			"offsets": {
+				"from": 71460,
+				"to": 72860
+			},
+			"text": " Así fue. Me caso a los 15."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,980",
+				"to": "00:01:15,920"
+			},
+			"offsets": {
+				"from": 73980,
+				"to": 75920
+			},
+			"text": " Tengo a mi primer hijo a los 16."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,240",
+				"to": "00:01:19,140"
+			},
+			"offsets": {
+				"from": 77240,
+				"to": 79140
+			},
+			"text": " Actualmente, Poncho tiene 31 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,260",
+				"to": "00:01:20,940"
+			},
+			"offsets": {
+				"from": 79260,
+				"to": 80940
+			},
+			"text": " Ya está por cumplir 32 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,540",
+				"to": "00:01:22,240"
+			},
+			"offsets": {
+				"from": 81540,
+				"to": 82240
+			},
+			"text": " Parece mi novio."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,040",
+				"to": "00:01:24,520"
+			},
+			"offsets": {
+				"from": 83040,
+				"to": 84520
+			},
+			"text": " Porque además él se ve más grande."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,980",
+				"to": "00:01:25,180"
+			},
+			"offsets": {
+				"from": 84980,
+				"to": 85180
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,740",
+				"to": "00:01:28,300"
+			},
+			"offsets": {
+				"from": 85740,
+				"to": 88300
+			},
+			"text": " Entonces, prácticamente está como, no se ve mucha"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,300",
+				"to": "00:01:30,600"
+			},
+			"offsets": {
+				"from": 88300,
+				"to": 90600
+			},
+			"text": " diferencia entre él y yo, creo yo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,880",
+				"to": "00:01:33,040"
+			},
+			"offsets": {
+				"from": 90880,
+				"to": 93040
+			},
+			"text": " Capaz que lo conoces y dices, no, sí se nota, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,140",
+				"to": "00:01:33,380"
+			},
+			"offsets": {
+				"from": 93140,
+				"to": 93380
+			},
+			"text": " Bueno."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,420",
+				"to": "00:01:33,720"
+			},
+			"offsets": {
+				"from": 93420,
+				"to": 93720
+			},
+			"text": " ¿Qué edad tiene?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,720",
+				"to": "00:01:34,340"
+			},
+			"offsets": {
+				"from": 93720,
+				"to": 94340
+			},
+			"text": " Es mi fantasía."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,460",
+				"to": "00:01:36,060"
+			},
+			"offsets": {
+				"from": 94460,
+				"to": 96060
+			},
+			"text": " 31, casi 32."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,220",
+				"to": "00:01:38,580"
+			},
+			"offsets": {
+				"from": 97220,
+				"to": 98580
+			},
+			"text": " 16 años menos que yo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,100",
+				"to": "00:01:45,920"
+			},
+			"offsets": {
+				"from": 100100,
+				"to": 105920
+			},
+			"text": " A los 23 tengo a mi segunda niña y a los 24 a la tercera."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,320",
+				"to": "00:01:46,540"
+			},
+			"offsets": {
+				"from": 106320,
+				"to": 106540
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,620",
+				"to": "00:01:47,720"
+			},
+			"offsets": {
+				"from": 106620,
+				"to": 107720
+			},
+			"text": " Y ya, yo era ama de casa."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,040",
+				"to": "00:01:48,820"
+			},
+			"offsets": {
+				"from": 108040,
+				"to": 108820
+			},
+			"text": " Era ama de casa."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,940",
+				"to": "00:01:52,480"
+			},
+			"offsets": {
+				"from": 108940,
+				"to": 112480
+			},
+			"text": " Vivía para ellos, para limpiar casita, para hacer comida,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,480",
+				"to": "00:01:55,080"
+			},
+			"offsets": {
+				"from": 112480,
+				"to": 115080
+			},
+			"text": " para llevarlos al colegio, regresarlos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,260",
+				"to": "00:01:57,200"
+			},
+			"offsets": {
+				"from": 115260,
+				"to": 117200
+			},
+			"text": " pasar con ellos, etcétera, etcétera."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,720",
+				"to": "00:02:00,680"
+			},
+			"offsets": {
+				"from": 117720,
+				"to": 120680
+			},
+			"text": " Y así cumplí 18 años casada y me divorcio."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,860",
+				"to": "00:02:04,060"
+			},
+			"offsets": {
+				"from": 120860,
+				"to": 124060
+			},
+			"text": " Y fue un tema de, oh my God, ¿y ahora qué voy a hacer?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,120",
+				"to": "00:02:05,320"
+			},
+			"offsets": {
+				"from": 124120,
+				"to": 125320
+			},
+			"text": " Porque no sabía hacer nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,940",
+				"to": "00:02:06,960"
+			},
+			"offsets": {
+				"from": 125940,
+				"to": 126960
+			},
+			"text": " Nada, nada, nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,140",
+				"to": "00:02:09,180"
+			},
+			"offsets": {
+				"from": 127140,
+				"to": 129180
+			},
+			"text": " Fuiste ama de casa los casi 18 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,260",
+				"to": "00:02:10,280"
+			},
+			"offsets": {
+				"from": 129260,
+				"to": 130280
+			},
+			"text": " Los 18 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,280",
+				"to": "00:02:14,600"
+			},
+			"offsets": {
+				"from": 130280,
+				"to": 134600
+			},
+			"text": " Cuando me divorcio, me doy cuenta de que tengo un retraso"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,600",
+				"to": "00:02:17,720"
+			},
+			"offsets": {
+				"from": 134600,
+				"to": 137720
+			},
+			"text": " laboral y profesional de 18 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,480",
+				"to": "00:02:20,340"
+			},
+			"offsets": {
+				"from": 138480,
+				"to": 140340
+			},
+			"text": " ¿Cómo te recuperas de eso, no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,120",
+				"to": "00:02:22,440"
+			},
+			"offsets": {
+				"from": 141120,
+				"to": 142440
+			},
+			"text": " Fue complicado."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,620",
+				"to": "00:02:22,880"
+			},
+			"offsets": {
+				"from": 142620,
+				"to": 142880
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,080",
+				"to": "00:02:26,620"
+			},
+			"offsets": {
+				"from": 143080,
+				"to": 146620
+			},
+			"text": " Fue complicado darme cuenta de que tenía que salir a"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,620",
+				"to": "00:02:29,720"
+			},
+			"offsets": {
+				"from": 146620,
+				"to": 149720
+			},
+			"text": " trabajar, pero ni siquiera sabía qué podía hacer."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,300",
+				"to": "00:02:32,160"
+			},
+			"offsets": {
+				"from": 150300,
+				"to": 152160
+			},
+			"text": " No sabía cuál era mi talento."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,460",
+				"to": "00:02:34,180"
+			},
+			"offsets": {
+				"from": 152460,
+				"to": 154180
+			},
+			"text": " No sabía nada de mí, de hecho."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,280",
+				"to": "00:02:35,100"
+			},
+			"offsets": {
+				"from": 154280,
+				"to": 155100
+			},
+			"text": " No me conocía."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,880",
+				"to": "00:02:38,740"
+			},
+			"offsets": {
+				"from": 155880,
+				"to": 158740
+			},
+			"text": " Había crecido, pues, con el que era mi esposo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,040",
+				"to": "00:02:39,300"
+			},
+			"offsets": {
+				"from": 159040,
+				"to": 159300
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,820",
+				"to": "00:02:40,080"
+			},
+			"offsets": {
+				"from": 159820,
+				"to": 160080
+			},
+			"text": " ¿No?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,280",
+				"to": "00:02:41,520"
+			},
+			"offsets": {
+				"from": 160280,
+				"to": 161520
+			},
+			"text": " Él también era un niño."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,920",
+				"to": "00:02:43,640"
+			},
+			"offsets": {
+				"from": 161920,
+				"to": 163640
+			},
+			"text": " Tenía 20 años cuando nos casamos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,240",
+				"to": "00:02:48,500"
+			},
+			"offsets": {
+				"from": 164240,
+				"to": 168500
+			},
+			"text": " Entonces empezamos a crecer juntos y no crecimos, no crecimos"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:48,500",
+				"to": "00:02:49,780"
+			},
+			"offsets": {
+				"from": 168500,
+				"to": 169780
+			},
+			"text": " derechitos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:51,180",
+				"to": "00:02:53,860"
+			},
+			"offsets": {
+				"from": 171180,
+				"to": 173860
+			},
+			"text": " Crecimos, pues, en pareja, imagínate, y con hijos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,720",
+				"to": "00:02:58,480"
+			},
+			"offsets": {
+				"from": 174720,
+				"to": 178480
+			},
+			"text": " Entonces fue complicado divorciarme y ver que no sabía"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,480",
+				"to": "00:02:59,760"
+			},
+			"offsets": {
+				"from": 178480,
+				"to": 179760
+			},
+			"text": " hacer nada."
+		}
+	]
+}

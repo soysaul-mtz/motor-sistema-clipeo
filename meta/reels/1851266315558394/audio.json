@@ -1,0 +1,219 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,520"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 520
+			},
+			"text": " Literal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,980",
+				"to": "00:00:01,500"
+			},
+			"offsets": {
+				"from": 980,
+				"to": 1500
+			},
+			"text": " ¿En el orgasmo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,500",
+				"to": "00:00:03,700"
+			},
+			"offsets": {
+				"from": 1500,
+				"to": 3700
+			},
+			"text": " Estás en la cúspide del orgasmo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,820",
+				"to": "00:00:06,160"
+			},
+			"offsets": {
+				"from": 3820,
+				"to": 6160
+			},
+			"text": " Estás ahí en el orgasmo y puedes..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,160",
+				"to": "00:00:09,260"
+			},
+			"offsets": {
+				"from": 6160,
+				"to": 9260
+			},
+			"text": " A mí me gusta gritarlo, gritar literal, o sea, gritar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,440",
+				"to": "00:00:10,500"
+			},
+			"offsets": {
+				"from": 9440,
+				"to": 10500
+			},
+			"text": " ¡Un millón de dólares!"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,940",
+				"to": "00:00:12,200"
+			},
+			"offsets": {
+				"from": 10940,
+				"to": 12200
+			},
+			"text": " Lo que quieras, no sé."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,720",
+				"to": "00:00:14,020"
+			},
+			"offsets": {
+				"from": 12720,
+				"to": 14020
+			},
+			"text": " ¿En el plan orgasmo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,160",
+				"to": "00:00:15,620"
+			},
+			"offsets": {
+				"from": 14160,
+				"to": 15620
+			},
+			"text": " Sí, y si lo estás haciendo en pareja,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,720",
+				"to": "00:00:17,770"
+			},
+			"offsets": {
+				"from": 15720,
+				"to": 17770
+			},
+			"text": " usualmente pues la pareja grita lo que quiera estar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,770",
+				"to": "00:00:18,560"
+			},
+			"offsets": {
+				"from": 17770,
+				"to": 18560
+			},
+			"text": " manifestando."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,800",
+				"to": "00:00:19,060"
+			},
+			"offsets": {
+				"from": 18800,
+				"to": 19060
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,060",
+				"to": "00:00:22,740"
+			},
+			"offsets": {
+				"from": 20060,
+				"to": 22740
+			},
+			"text": " A mí me encanta llegar al orgasmo al mismo tiempo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,880",
+				"to": "00:00:24,660"
+			},
+			"offsets": {
+				"from": 22880,
+				"to": 24660
+			},
+			"text": " o sea, me parece que si uno lo logra es divino."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,960",
+				"to": "00:00:27,200"
+			},
+			"offsets": {
+				"from": 24960,
+				"to": 27200
+			},
+			"text": " Entonces ahí lo puedes hacer súper bien los dos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,300",
+				"to": "00:00:28,140"
+			},
+			"offsets": {
+				"from": 27300,
+				"to": 28140
+			},
+			"text": " Así es como lo hago yo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:30,500"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 30500
+			},
+			"text": " ¡Gracias!"
+		}
+	]
+}

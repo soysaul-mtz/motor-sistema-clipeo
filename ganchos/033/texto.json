@@ -1,0 +1,27 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 2.0,
+  "texto": "¿Se puede dejar de ser diabético?"
+ },
+ {
+  "ini": 2.0,
+  "fin": 3.3,
+  "texto": "Al 100%."
+ },
+ {
+  "ini": 3.3,
+  "fin": 6.8,
+  "texto": "Yo entré a estudiar Medicina a los 17 años."
+ },
+ {
+  "ini": 6.8,
+  "fin": 11.8,
+  "texto": "Y me dijeron la diabetes es una enfermedad primero genética."
+ },
+ {
+  "ini": 11.8,
+  "fin": 14.8,
+  "texto": "Se hereda en el 50% la diabetes tipo 2."
+ }
+]

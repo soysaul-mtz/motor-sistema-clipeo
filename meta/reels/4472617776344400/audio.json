@@ -1,0 +1,373 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,760"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3760
+			},
+			"text": " El tiempo está cambiando y últimamente se está haciendo tan"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,760",
+				"to": "00:00:04,880"
+			},
+			"offsets": {
+				"from": 3760,
+				"to": 4880
+			},
+			"text": " caro comprar propiedades"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,880",
+				"to": "00:00:08,510"
+			},
+			"offsets": {
+				"from": 4880,
+				"to": 8510
+			},
+			"text": " que la mayoría de las personas está tratando de ir por las"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,510",
+				"to": "00:00:09,000"
+			},
+			"offsets": {
+				"from": 8510,
+				"to": 9000
+			},
+			"text": " retas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,360",
+				"to": "00:00:12,960"
+			},
+			"offsets": {
+				"from": 9360,
+				"to": 12960
+			},
+			"text": " Porque es mucho más económico, no tienes que tener gastos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,960",
+				"to": "00:00:13,560"
+			},
+			"offsets": {
+				"from": 12960,
+				"to": 13560
+			},
+			"text": " extras,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,820",
+				"to": "00:00:16,360"
+			},
+			"offsets": {
+				"from": 13820,
+				"to": 16360
+			},
+			"text": " comportar el pasto, la nieve, quitar la nieve."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,780",
+				"to": "00:00:19,200"
+			},
+			"offsets": {
+				"from": 16780,
+				"to": 19200
+			},
+			"text": " Y todos esos gastos se van acumulando."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,640",
+				"to": "00:00:23,530"
+			},
+			"offsets": {
+				"from": 19640,
+				"to": 23530
+			},
+			"text": " Entonces, la mayoría de las personas está sobregirada, no gana"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,530",
+				"to": "00:00:24,580"
+			},
+			"offsets": {
+				"from": 23530,
+				"to": 24580
+			},
+			"text": " tanto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,580",
+				"to": "00:00:27,940"
+			},
+			"offsets": {
+				"from": 24580,
+				"to": 27940
+			},
+			"text": " no puede comprar una casa más grande o no puede calificar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,940",
+				"to": "00:00:29,060"
+			},
+			"offsets": {
+				"from": 27940,
+				"to": 29060
+			},
+			"text": " para una propiedad"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,060",
+				"to": "00:00:30,440"
+			},
+			"offsets": {
+				"from": 29060,
+				"to": 30440
+			},
+			"text": " en el lado residencial."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,880",
+				"to": "00:00:34,030"
+			},
+			"offsets": {
+				"from": 30880,
+				"to": 34030
+			},
+			"text": " Pero cuando hablan del lado comercial, en el lado donde hay"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,030",
+				"to": "00:00:35,140"
+			},
+			"offsets": {
+				"from": 34030,
+				"to": 35140
+			},
+			"text": " inversionistas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,140",
+				"to": "00:00:37,780"
+			},
+			"offsets": {
+				"from": 35140,
+				"to": 37780
+			},
+			"text": " comprando propiedades, es mucho más fácil."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,080",
+				"to": "00:00:39,520"
+			},
+			"offsets": {
+				"from": 38080,
+				"to": 39520
+			},
+			"text": " Pero tienen que empezar por algo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,640",
+				"to": "00:00:42,610"
+			},
+			"offsets": {
+				"from": 39640,
+				"to": 42610
+			},
+			"text": " Entonces, yo usualmente les recomiendo a las personas que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,610",
+				"to": "00:00:44,120"
+			},
+			"offsets": {
+				"from": 42610,
+				"to": 44120
+			},
+			"text": " empiecen con su primera propiedad"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,120",
+				"to": "00:00:47,860"
+			},
+			"offsets": {
+				"from": 44120,
+				"to": 47860
+			},
+			"text": " porque es su primera inversión y usualmente que compren esa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,860",
+				"to": "00:00:48,580"
+			},
+			"offsets": {
+				"from": 47860,
+				"to": 48580
+			},
+			"text": " propiedad,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,860",
+				"to": "00:00:51,080"
+			},
+			"offsets": {
+				"from": 48860,
+				"to": 51080
+			},
+			"text": " que le falte un poquito, que no la compren tan nueva,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,080",
+				"to": "00:00:54,140"
+			},
+			"offsets": {
+				"from": 51080,
+				"to": 54140
+			},
+			"text": " porque si la compras nueva, alguien más ya hizo el dinero,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,140",
+				"to": "00:00:54,360"
+			},
+			"offsets": {
+				"from": 54140,
+				"to": 54360
+			},
+			"text": " ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,840",
+				"to": "00:00:58,080"
+			},
+			"offsets": {
+				"from": 54840,
+				"to": 58080
+			},
+			"text": " Pero si la compras un poquito, que todavía puedas pintarla,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,120",
+				"to": "00:01:01,740"
+			},
+			"offsets": {
+				"from": 58120,
+				"to": 61740
+			},
+			"text": " arreglarle lo que tú quieres y que vaya a subir de valor,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,260",
+				"to": "00:01:05,300"
+			},
+			"offsets": {
+				"from": 62260,
+				"to": 65300
+			},
+			"text": " ahí es donde está la equidad, lo que le llaman en inglés,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,440",
+				"to": "00:01:07,100"
+			},
+			"offsets": {
+				"from": 65440,
+				"to": 67100
+			},
+			"text": " el trade equity o equity,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,560",
+				"to": "00:01:10,520"
+			},
+			"offsets": {
+				"from": 67560,
+				"to": 70520
+			},
+			"text": " o ahora sí que la equidad de sudor, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,760",
+				"to": "00:01:13,930"
+			},
+			"offsets": {
+				"from": 70760,
+				"to": 73930
+			},
+			"text": " Tú vas a pintar, tú vas a hacer pequeñas cosas que le vas a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,930",
+				"to": "00:01:14,640"
+			},
+			"offsets": {
+				"from": 73930,
+				"to": 74640
+			},
+			"text": " subir de valor."
+		}
+	]
+}

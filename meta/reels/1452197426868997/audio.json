@@ -1,0 +1,318 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,450"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3450
+			},
+			"text": " Y me pregunto, este trabajo tuyo, hija, ¿trabajas de pie o"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,450",
+				"to": "00:00:04,040"
+			},
+			"offsets": {
+				"from": 3450,
+				"to": 4040
+			},
+			"text": " sentada?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,400",
+				"to": "00:00:08,760"
+			},
+			"offsets": {
+				"from": 4400,
+				"to": 8760
+			},
+			"text": " Vengo de una familia muy humilde, de un barrio obrero, mis"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,760",
+				"to": "00:00:11,740"
+			},
+			"offsets": {
+				"from": 8760,
+				"to": 11740
+			},
+			"text": " abuelos son agricultores."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,140",
+				"to": "00:00:14,250"
+			},
+			"offsets": {
+				"from": 12140,
+				"to": 14250
+			},
+			"text": " No teníamos ninguna conexión con la tecnología, ni con la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,250",
+				"to": "00:00:15,920"
+			},
+			"offsets": {
+				"from": 14250,
+				"to": 15920
+			},
+			"text": " ingeniería, ni con nada de nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,000",
+				"to": "00:00:18,340"
+			},
+			"offsets": {
+				"from": 17000,
+				"to": 18340
+			},
+			"text": " ¿Quién más había estudiado en tu familia?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,640",
+				"to": "00:00:22,020"
+			},
+			"offsets": {
+				"from": 18640,
+				"to": 22020
+			},
+			"text": " Nadie, o sea, nadie, ni siquiera en institutos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,220",
+				"to": "00:00:25,160"
+			},
+			"offsets": {
+				"from": 22220,
+				"to": 25160
+			},
+			"text": " Yo he sido la primera siempre, la primera avanzadilla de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,160",
+				"to": "00:00:26,640"
+			},
+			"offsets": {
+				"from": 25160,
+				"to": 26640
+			},
+			"text": " todo, he sido la primera que se ha ido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,640",
+				"to": "00:00:29,540"
+			},
+			"offsets": {
+				"from": 26640,
+				"to": 29540
+			},
+			"text": " Me acuerdo cuando terminé la carrera y tuve mi primer"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,540",
+				"to": "00:00:32,760"
+			},
+			"offsets": {
+				"from": 29540,
+				"to": 32760
+			},
+			"text": " trabajo, fui toda orgullosa a mi abuelo a decírselo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,980",
+				"to": "00:00:34,860"
+			},
+			"offsets": {
+				"from": 32980,
+				"to": 34860
+			},
+			"text": " Y le dije a abuelo, José, he encontrado un trabajo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,140",
+				"to": "00:00:39,000"
+			},
+			"offsets": {
+				"from": 35140,
+				"to": 39000
+			},
+			"text": " Y me dijo, qué bueno, hija, no tenía ni idea."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,720",
+				"to": "00:00:42,040"
+			},
+			"offsets": {
+				"from": 39720,
+				"to": 42040
+			},
+			"text": " Imagínate, el agricultor se levanta a las 5 de la mañana"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,040",
+				"to": "00:00:44,740"
+			},
+			"offsets": {
+				"from": 42040,
+				"to": 44740
+			},
+			"text": " todos los días con el burro para ir a los campos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,380",
+				"to": "00:00:48,110"
+			},
+			"offsets": {
+				"from": 45380,
+				"to": 48110
+			},
+			"text": " Y me pregunto, este trabajo tuyo, hija, ¿trabajas de pie o"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,110",
+				"to": "00:00:48,920"
+			},
+			"offsets": {
+				"from": 48110,
+				"to": 48920
+			},
+			"text": " sentada?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,200",
+				"to": "00:00:50,060"
+			},
+			"offsets": {
+				"from": 49200,
+				"to": 50060
+			},
+			"text": " Y dijo, abuelo, sentada."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,460",
+				"to": "00:00:50,860"
+			},
+			"offsets": {
+				"from": 50460,
+				"to": 50860
+			},
+			"text": " ¡Ah!"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,080",
+				"to": "00:00:57,100"
+			},
+			"offsets": {
+				"from": 53080,
+				"to": 57100
+			},
+			"text": " Ya lo has logrado, ya esos eran todos los horizontes que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,100",
+				"to": "00:00:58,460"
+			},
+			"offsets": {
+				"from": 57100,
+				"to": 58460
+			},
+			"text": " tenían para mí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,000",
+				"to": "00:01:01,920"
+			},
+			"offsets": {
+				"from": 59000,
+				"to": 61920
+			},
+			"text": " Y a veces, bueno, el pobre, por supuesto, ha fallecido."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,280",
+				"to": "00:01:04,610"
+			},
+			"offsets": {
+				"from": 62280,
+				"to": 64610
+			},
+			"text": " Y a veces lo pienso, digo, si me viera, no tendría ni idea"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,610",
+				"to": "00:01:07,220"
+			},
+			"offsets": {
+				"from": 64610,
+				"to": 67220
+			},
+			"text": " tampoco de lo que hago, ni de lo que dejo de hacer,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,380",
+				"to": "00:01:09,240"
+			},
+			"offsets": {
+				"from": 67380,
+				"to": 69240
+			},
+			"text": " pero me gustaría tanto que me vieran."
+		}
+	]
+}

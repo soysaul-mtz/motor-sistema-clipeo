@@ -1,0 +1,329 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,150"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4150
+			},
+			"text": " Porque la realidad es que parte de estas desconexiones que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,150",
+				"to": "00:00:07,740"
+			},
+			"offsets": {
+				"from": 4150,
+				"to": 7740
+			},
+			"text": " tenemos, de soledad, es porque no tenemos conexiones humanas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,620",
+				"to": "00:00:11,340"
+			},
+			"offsets": {
+				"from": 8620,
+				"to": 11340
+			},
+			"text": " La realidad es que la felicidad, fíjate lo que está pasando."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,040",
+				"to": "00:00:14,210"
+			},
+			"offsets": {
+				"from": 12040,
+				"to": 14210
+			},
+			"text": " Cuando ves los índices de por qué la felicidad en los"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,210",
+				"to": "00:00:17,760"
+			},
+			"offsets": {
+				"from": 14210,
+				"to": 17760
+			},
+			"text": " países es mayor, porque los vínculos reales de conexión son"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,760",
+				"to": "00:00:18,700"
+			},
+			"offsets": {
+				"from": 17760,
+				"to": 18700
+			},
+			"text": " importantes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,700",
+				"to": "00:00:22,360"
+			},
+			"offsets": {
+				"from": 19700,
+				"to": 22360
+			},
+			"text": " Y México está en el lugar número 12 como país feliz, a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,360",
+				"to": "00:00:25,340"
+			},
+			"offsets": {
+				"from": 22360,
+				"to": 25340
+			},
+			"text": " pesar de que tenemos una economía no muy buena."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,840",
+				"to": "00:00:29,810"
+			},
+			"offsets": {
+				"from": 25840,
+				"to": 29810
+			},
+			"text": " Estados Unidos está en 25, Corea está en 50, Japón, es"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,810",
+				"to": "00:00:34,000"
+			},
+			"offsets": {
+				"from": 29810,
+				"to": 34000
+			},
+			"text": " decir, porque son países que no están logrando las conexiones."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,100",
+				"to": "00:00:38,890"
+			},
+			"offsets": {
+				"from": 35100,
+				"to": 38890
+			},
+			"text": " Yo recuerdo, estuvimos en Corea hace poco, o en Japón, y me"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,890",
+				"to": "00:00:42,960"
+			},
+			"offsets": {
+				"from": 38890,
+				"to": 42960
+			},
+			"text": " decía la guía, que es mexicana, me decía, yo tengo dos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,960",
+				"to": "00:00:43,340"
+			},
+			"offsets": {
+				"from": 42960,
+				"to": 43340
+			},
+			"text": " hijos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,160",
+				"to": "00:00:46,820"
+			},
+			"offsets": {
+				"from": 44160,
+				"to": 46820
+			},
+			"text": " y de un hijo no logro que me dé un abrazo, porque en la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,820",
+				"to": "00:00:49,780"
+			},
+			"offsets": {
+				"from": 46820,
+				"to": 49780
+			},
+			"text": " cultura aquí el abrazo no está bien visto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,020",
+				"to": "00:00:52,560"
+			},
+			"offsets": {
+				"from": 50020,
+				"to": 52560
+			},
+			"text": " Y el otro sí, he logrado que entre a la cultura."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,880",
+				"to": "00:00:58,580"
+			},
+			"offsets": {
+				"from": 54880,
+				"to": 58580
+			},
+			"text": " Entonces, ¿qué pasa con estos países? Por lograr la eficiencia"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,580",
+				"to": "00:01:01,630"
+			},
+			"offsets": {
+				"from": 58580,
+				"to": 61630
+			},
+			"text": " y la productividad, que está muy bien, no le quitemos desde"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,630",
+				"to": "00:01:02,440"
+			},
+			"offsets": {
+				"from": 61630,
+				"to": 62440
+			},
+			"text": " el capitalismo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,400",
+				"to": "00:01:06,920"
+			},
+			"offsets": {
+				"from": 63400,
+				"to": 66920
+			},
+			"text": " La realidad es que los cines de felicidad y estos están terribles."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,480",
+				"to": "00:01:11,380"
+			},
+			"offsets": {
+				"from": 68480,
+				"to": 71380
+			},
+			"text": " Entonces, el gran problema es que por correr la productividad,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,380",
+				"to": "00:01:14,810"
+			},
+			"offsets": {
+				"from": 71380,
+				"to": 74810
+			},
+			"text": " la eficiencia, por no fallar, pues la realidad es que no"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,810",
+				"to": "00:01:15,260"
+			},
+			"offsets": {
+				"from": 74810,
+				"to": 75260
+			},
+			"text": " estás."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,900",
+				"to": "00:01:19,700"
+			},
+			"offsets": {
+				"from": 75900,
+				"to": 79700
+			},
+			"text": " Y todavía parte de lo que México rescata son sus conexiones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,700",
+				"to": "00:01:21,960"
+			},
+			"offsets": {
+				"from": 79700,
+				"to": 81960
+			},
+			"text": " la familia, todas estas cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,580",
+				"to": "00:01:26,410"
+			},
+			"offsets": {
+				"from": 82580,
+				"to": 86410
+			},
+			"text": " Y si esta la tenemos y logramos resolver la otra, pues es"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,410",
+				"to": "00:01:28,360"
+			},
+			"offsets": {
+				"from": 86410,
+				"to": 88360
+			},
+			"text": " un país maravilloso."
+		}
+	]
+}

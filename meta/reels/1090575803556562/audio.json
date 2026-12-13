@@ -1,0 +1,483 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,520"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3520
+			},
+			"text": " Yo entiendo que las mujeres tienen un rol bien importante"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,520",
+				"to": "00:00:04,280"
+			},
+			"offsets": {
+				"from": 3520,
+				"to": 4280
+			},
+			"text": " dentro de la familia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,440",
+				"to": "00:00:08,950"
+			},
+			"offsets": {
+				"from": 4440,
+				"to": 8950
+			},
+			"text": " no solamente como ahora sí que el pegamento que une la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,950",
+				"to": "00:00:09,960"
+			},
+			"offsets": {
+				"from": 8950,
+				"to": 9960
+			},
+			"text": " familia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,540",
+				"to": "00:00:14,370"
+			},
+			"offsets": {
+				"from": 10540,
+				"to": 14370
+			},
+			"text": " pero también sé que son las que nos pueden mantener en el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,370",
+				"to": "00:00:15,080"
+			},
+			"offsets": {
+				"from": 14370,
+				"to": 15080
+			},
+			"text": " sueño,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,840",
+				"to": "00:00:17,260"
+			},
+			"offsets": {
+				"from": 15840,
+				"to": 17260
+			},
+			"text": " con los pies y el suelo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,040",
+				"to": "00:00:22,540"
+			},
+			"offsets": {
+				"from": 18040,
+				"to": 22540
+			},
+			"text": " Y muchas veces ustedes como esposas no lo saben,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,540",
+				"to": "00:00:26,840"
+			},
+			"offsets": {
+				"from": 22540,
+				"to": 26840
+			},
+			"text": " pero tienen un rol muy importante en todo lo que hacemos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,340",
+				"to": "00:00:30,800"
+			},
+			"offsets": {
+				"from": 27340,
+				"to": 30800
+			},
+			"text": " Por ejemplo, yo empecé a hacer picks and flips y empecé a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,800",
+				"to": "00:00:33,920"
+			},
+			"offsets": {
+				"from": 30800,
+				"to": 33920
+			},
+			"text": " meter 10 propiedades al año"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,920",
+				"to": "00:00:38,020"
+			},
+			"offsets": {
+				"from": 33920,
+				"to": 38020
+			},
+			"text": " y cada propiedad yo le pagaba a alguien, a un agente de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,020",
+				"to": "00:00:39,440"
+			},
+			"offsets": {
+				"from": 38020,
+				"to": 39440
+			},
+			"text": " bienes raíces,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,800",
+				"to": "00:00:43,200"
+			},
+			"offsets": {
+				"from": 39800,
+				"to": 43200
+			},
+			"text": " le pagaba 5 mil dólares para meter."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,380",
+				"to": "00:00:45,920"
+			},
+			"offsets": {
+				"from": 43380,
+				"to": 45920
+			},
+			"text": " Son 50 mil dólares que estaba dejando yo en la mesa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,820",
+				"to": "00:00:50,920"
+			},
+			"offsets": {
+				"from": 46820,
+				"to": 50920
+			},
+			"text": " Y le digo a mi esposa, oye, ¿qué tal si sacas la licencia?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,920",
+				"to": "00:00:53,540"
+			},
+			"offsets": {
+				"from": 50920,
+				"to": 53540
+			},
+			"text": " Y mira, son 50 mil que se pueden quedar en casa, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,680",
+				"to": "00:00:57,600"
+			},
+			"offsets": {
+				"from": 54680,
+				"to": 57600
+			},
+			"text": " Y digo, ok, bueno, vamos a hacer."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,920",
+				"to": "00:00:59,940"
+			},
+			"offsets": {
+				"from": 57920,
+				"to": 59940
+			},
+			"text": " Y hemos trabajado junto por mucho tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,640",
+				"to": "00:01:05,360"
+			},
+			"offsets": {
+				"from": 60640,
+				"to": 65360
+			},
+			"text": " Y no solamente es mi esposa, mi amiga, mi confianza,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,460",
+				"to": "00:01:09,200"
+			},
+			"offsets": {
+				"from": 65460,
+				"to": 69200
+			},
+			"text": " sino que es a la que le pregunto cuando tengo dudas, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,220",
+				"to": "00:01:12,440"
+			},
+			"offsets": {
+				"from": 69220,
+				"to": 72440
+			},
+			"text": " O sea, es mi, ahora sí que la que me dice,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,560",
+				"to": "00:01:14,840"
+			},
+			"offsets": {
+				"from": 72560,
+				"to": 74840
+			},
+			"text": " ¿sabe qué? Creo que está bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,980",
+				"to": "00:01:17,340"
+			},
+			"offsets": {
+				"from": 74980,
+				"to": 77340
+			},
+			"text": " O ¿sabe qué? También me lo dice, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,340",
+				"to": "00:01:22,520"
+			},
+			"offsets": {
+				"from": 78340,
+				"to": 82520
+			},
+			"text": " Y creo que es bien importante la pareja más en este negocio."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,620",
+				"to": "00:01:24,700"
+			},
+			"offsets": {
+				"from": 82620,
+				"to": 84700
+			},
+			"text": " Nosotros trabajamos juntos y a veces la gente dice,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,120",
+				"to": "00:01:26,720"
+			},
+			"offsets": {
+				"from": 85120,
+				"to": 86720
+			},
+			"text": " oye, ¿no se cansa de estar juntos todo el día?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,680",
+				"to": "00:01:28,840"
+			},
+			"offsets": {
+				"from": 87680,
+				"to": 88840
+			},
+			"text": " No, pues no, es normal."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,460",
+				"to": "00:01:32,120"
+			},
+			"offsets": {
+				"from": 89460,
+				"to": 92120
+			},
+			"text": " Pero, como te digo, o sea, la pareja,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,660",
+				"to": "00:01:34,940"
+			},
+			"offsets": {
+				"from": 92660,
+				"to": 94940
+			},
+			"text": " y he visto muchos estudiantes venir de pareja,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,480",
+				"to": "00:01:36,900"
+			},
+			"offsets": {
+				"from": 95480,
+				"to": 96900
+			},
+			"text": " la mujer es mucho más inteligente."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,620",
+				"to": "00:01:40,240"
+			},
+			"offsets": {
+				"from": 97620,
+				"to": 100240
+			},
+			"text": " Tengo alumnos que la esposa es en la que vio el podcast,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,240",
+				"to": "00:01:44,390"
+			},
+			"offsets": {
+				"from": 100240,
+				"to": 104390
+			},
+			"text": " tengo alumnos que la esposa fue la que entendió el sistema"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,390",
+				"to": "00:01:45,360"
+			},
+			"offsets": {
+				"from": 104390,
+				"to": 105360
+			},
+			"text": " de renta"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,360",
+				"to": "00:01:46,060"
+			},
+			"offsets": {
+				"from": 105360,
+				"to": 106060
+			},
+			"text": " y ahora lo hace."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,280",
+				"to": "00:01:49,660"
+			},
+			"offsets": {
+				"from": 106280,
+				"to": 109660
+			},
+			"text": " Hablando, primera persona, no tendría el éxito que tengo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,660",
+				"to": "00:01:52,520"
+			},
+			"offsets": {
+				"from": 109660,
+				"to": 112520
+			},
+			"text": " si no tuviera ese balance, ese equilibrio"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,520",
+				"to": "00:01:57,200"
+			},
+			"offsets": {
+				"from": 112520,
+				"to": 117200
+			},
+			"text": " y ese atalizaje que mi esposa me ha puesto en mi vida, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,240",
+				"to": "00:02:00,460"
+			},
+			"offsets": {
+				"from": 117240,
+				"to": 120460
+			},
+			"text": " La verdad es que ese propio concepto de hacer sinergia"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,460",
+				"to": "00:02:01,380"
+			},
+			"offsets": {
+				"from": 120460,
+				"to": 121380
+			},
+			"text": " en Amazon igual a tres,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,060",
+				"to": "00:02:04,440"
+			},
+			"offsets": {
+				"from": 122060,
+				"to": 124440
+			},
+			"text": " esa sinergia que mejor puedes hacer es con tu pai."
+		}
+	]
+}

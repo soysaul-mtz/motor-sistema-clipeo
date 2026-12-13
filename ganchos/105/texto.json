@@ -1,0 +1,17 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 4.0,
+  "texto": "Si yo tengo un gen de diabetes, pero cuido mi dieta, pero como sano, pero ejercicio,"
+ },
+ {
+  "ini": 4.0,
+  "fin": 9.0,
+  "texto": "pero cuido mis niveles de glucosa, pero tengo buenas relaciones y bueno, bien, nunca voy a expresar diabetes."
+ },
+ {
+  "ini": 9.0,
+  "fin": 14.0,
+  "texto": "¿Por qué dos hermanos idénticos? Uno se desarrolla una enfermedad y el otro no."
+ }
+]

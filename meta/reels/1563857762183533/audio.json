@@ -1,0 +1,241 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,940"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1940
+			},
+			"text": " Alguien que te ofrece 8% al mes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,040",
+				"to": "00:00:02,780"
+			},
+			"offsets": {
+				"from": 2040,
+				"to": 2780
+			},
+			"text": " corre, no le entres."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,220",
+				"to": "00:00:03,480"
+			},
+			"offsets": {
+				"from": 3220,
+				"to": 3480
+			},
+			"text": " Huye."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,620",
+				"to": "00:00:05,020"
+			},
+			"offsets": {
+				"from": 3620,
+				"to": 5020
+			},
+			"text": " No hay inversiones buenas o malas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,520",
+				"to": "00:00:07,300"
+			},
+			"offsets": {
+				"from": 5520,
+				"to": 7300
+			},
+			"text": " Y hay que diversificar en varias."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,400",
+				"to": "00:00:07,740"
+			},
+			"offsets": {
+				"from": 7400,
+				"to": 7740
+			},
+			"text": " ¿Sí me explico?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,160",
+				"to": "00:00:10,480"
+			},
+			"offsets": {
+				"from": 8160,
+				"to": 10480
+			},
+			"text": " A mí también no me encanta que gente en redes"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,480",
+				"to": "00:00:12,820"
+			},
+			"offsets": {
+				"from": 10480,
+				"to": 12820
+			},
+			"text": " o en cosas satanice una u otra."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,080",
+				"to": "00:00:13,260"
+			},
+			"offsets": {
+				"from": 13080,
+				"to": 13260
+			},
+			"text": " No."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,640",
+				"to": "00:00:15,100"
+			},
+			"offsets": {
+				"from": 13640,
+				"to": 15100
+			},
+			"text": " Invertir en bienes raíces es lo peor."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,160",
+				"to": "00:00:15,960"
+			},
+			"offsets": {
+				"from": 15160,
+				"to": 15960
+			},
+			"text": " Y tú, espérame."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,360",
+				"to": "00:00:17,320"
+			},
+			"offsets": {
+				"from": 16360,
+				"to": 17320
+			},
+			"text": " Invertir en crédito es lo peor."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,680",
+				"to": "00:00:18,260"
+			},
+			"offsets": {
+				"from": 17680,
+				"to": 18260
+			},
+			"text": " No, no, no."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,300",
+				"to": "00:00:19,960"
+			},
+			"offsets": {
+				"from": 18300,
+				"to": 19960
+			},
+			"text": " Eso creo que está..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,960",
+				"to": "00:00:21,500"
+			},
+			"offsets": {
+				"from": 19960,
+				"to": 21500
+			},
+			"text": " No es el mejor asesor."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,780",
+				"to": "00:00:23,360"
+			},
+			"offsets": {
+				"from": 21780,
+				"to": 23360
+			},
+			"text": " Todas las inversiones tienen sus pros y contras"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,360",
+				"to": "00:00:24,940"
+			},
+			"offsets": {
+				"from": 23360,
+				"to": 24940
+			},
+			"text": " de acuerdo a tu perfil de inversionista."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,780",
+				"to": "00:00:27,260"
+			},
+			"offsets": {
+				"from": 25780,
+				"to": 27260
+			},
+			"text": " Entiéndelas y diversifica."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:31,000"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 31000
+			},
+			"text": " Gracias."
+		}
+	]
+}

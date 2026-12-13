@@ -1,0 +1,340 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,300"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4300
+			},
+			"text": " A ver, la mejor manera de obtener proteína, carbohidratos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,300",
+				"to": "00:00:08,780"
+			},
+			"offsets": {
+				"from": 4300,
+				"to": 8780
+			},
+			"text": " vitaminas, minerales, fibra, nutrición y salud, siempre,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,780",
+				"to": "00:00:10,440"
+			},
+			"offsets": {
+				"from": 8780,
+				"to": 10440
+			},
+			"text": " siempre van a ser los alimentos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,440",
+				"to": "00:00:14,180"
+			},
+			"offsets": {
+				"from": 10440,
+				"to": 14180
+			},
+			"text": " Hay una frase que utilizamos que se llama food first,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,180",
+				"to": "00:00:16,080"
+			},
+			"offsets": {
+				"from": 14180,
+				"to": 16080
+			},
+			"text": " primero los alimentos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,880",
+				"to": "00:00:21,360"
+			},
+			"offsets": {
+				"from": 17880,
+				"to": 21360
+			},
+			"text": " Es decir, tienes que buscar esta alimentación que tenga"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,360",
+				"to": "00:00:25,740"
+			},
+			"offsets": {
+				"from": 21360,
+				"to": 25740
+			},
+			"text": " todos los grupos de alimentos, que estos alimentos estén de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,740",
+				"to": "00:00:26,800"
+			},
+			"offsets": {
+				"from": 25740,
+				"to": 26800
+			},
+			"text": " forma muy variada,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,920",
+				"to": "00:00:29,670"
+			},
+			"offsets": {
+				"from": 26920,
+				"to": 29670
+			},
+			"text": " o sea, no te cases solamente con comer plátano, comer manzana"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,670",
+				"to": "00:00:30,480"
+			},
+			"offsets": {
+				"from": 29670,
+				"to": 30480
+			},
+			"text": " o comer papaya."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,620",
+				"to": "00:00:34,520"
+			},
+			"offsets": {
+				"from": 30620,
+				"to": 34520
+			},
+			"text": " O sea, ahorita que es mango, la temporada de mango, que me"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,520",
+				"to": "00:00:37,480"
+			},
+			"offsets": {
+				"from": 34520,
+				"to": 37480
+			},
+			"text": " da mucho coraje, como dices, hasta escuchar colegas que digan,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,480",
+				"to": "00:00:39,870"
+			},
+			"offsets": {
+				"from": 37480,
+				"to": 39870
+			},
+			"text": " no comas mango porque tiene mucho azúcar, por el amor de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,870",
+				"to": "00:00:40,320"
+			},
+			"offsets": {
+				"from": 39870,
+				"to": 40320
+			},
+			"text": " Dios."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,660",
+				"to": "00:00:43,510"
+			},
+			"offsets": {
+				"from": 40660,
+				"to": 43510
+			},
+			"text": " O sea, no todo es para todos, o sea, no sueltes esa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,510",
+				"to": "00:00:45,200"
+			},
+			"offsets": {
+				"from": 43510,
+				"to": 45200
+			},
+			"text": " información de forma general,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,320",
+				"to": "00:00:48,100"
+			},
+			"offsets": {
+				"from": 45320,
+				"to": 48100
+			},
+			"text": " porque tratas a todo el mundo como si todo el mundo tuviera"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,100",
+				"to": "00:00:50,020"
+			},
+			"offsets": {
+				"from": 48100,
+				"to": 50020
+			},
+			"text": " que suprimirse de los azúcares de la fruta,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,080",
+				"to": "00:00:51,780"
+			},
+			"offsets": {
+				"from": 50080,
+				"to": 51780
+			},
+			"text": " cuando es una fruta extraordinaria."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,860",
+				"to": "00:00:55,210"
+			},
+			"offsets": {
+				"from": 51860,
+				"to": 55210
+			},
+			"text": " Entonces, hay que buscar obtener estas vitaminas, minerales"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,210",
+				"to": "00:00:56,920"
+			},
+			"offsets": {
+				"from": 55210,
+				"to": 56920
+			},
+			"text": " a través de todos los alimentos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,080",
+				"to": "00:00:59,950"
+			},
+			"offsets": {
+				"from": 57080,
+				"to": 59950
+			},
+			"text": " Y la proteína a través del pollo, la carne, el pescado, el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,950",
+				"to": "00:01:00,540"
+			},
+			"offsets": {
+				"from": 59950,
+				"to": 60540
+			},
+			"text": " huevo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,640",
+				"to": "00:01:03,420"
+			},
+			"offsets": {
+				"from": 60640,
+				"to": 63420
+			},
+			"text": " Oye, es que soy vegetariano, a través de la combinación de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,420",
+				"to": "00:01:04,960"
+			},
+			"offsets": {
+				"from": 63420,
+				"to": 64960
+			},
+			"text": " leguminosas junto con cereales."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,420",
+				"to": "00:01:10,300"
+			},
+			"offsets": {
+				"from": 65420,
+				"to": 70300
+			},
+			"text": " Y obviamente, ahí no solamente es la forma en que las debes"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,300",
+				"to": "00:01:11,560"
+			},
+			"offsets": {
+				"from": 70300,
+				"to": 71560
+			},
+			"text": " de obtener,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,600",
+				"to": "00:01:14,980"
+			},
+			"offsets": {
+				"from": 71600,
+				"to": 74980
+			},
+			"text": " es la mejor forma de obtenerlas porque tienen la mejor biodisponibilidad."
+		}
+	]
+}

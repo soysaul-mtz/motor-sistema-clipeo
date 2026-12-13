@@ -1,0 +1,252 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,620"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3620
+			},
+			"text": " Los que más alto vuelan, de más alto caen, pero solo volando"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,620",
+				"to": "00:00:04,960"
+			},
+			"offsets": {
+				"from": 3620,
+				"to": 4960
+			},
+			"text": " alto se llega al cielo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,380",
+				"to": "00:00:07,670"
+			},
+			"offsets": {
+				"from": 5380,
+				"to": 7670
+			},
+			"text": " Mira, no te puedo dar ese consejo porque eres una persona"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,670",
+				"to": "00:00:08,600"
+			},
+			"offsets": {
+				"from": 7670,
+				"to": 8600
+			},
+			"text": " muy arriesgada."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,800",
+				"to": "00:00:12,120"
+			},
+			"offsets": {
+				"from": 8800,
+				"to": 12120
+			},
+			"text": " Yo no me levanté por milagro, me levanté por arriesgado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,320",
+				"to": "00:00:15,180"
+			},
+			"offsets": {
+				"from": 12320,
+				"to": 15180
+			},
+			"text": " Alguien que ha estado en la cárcel tiene todos los cuidados"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,180",
+				"to": "00:00:17,140"
+			},
+			"offsets": {
+				"from": 15180,
+				"to": 17140
+			},
+			"text": " del mundo y no quiere rifársela."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,220",
+				"to": "00:00:20,340"
+			},
+			"offsets": {
+				"from": 17220,
+				"to": 20340
+			},
+			"text": " Y es más, no quiere ni gastar dinero porque ya se quemó con"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,340",
+				"to": "00:00:22,340"
+			},
+			"offsets": {
+				"from": 20340,
+				"to": 22340
+			},
+			"text": " la leche y le sopló el focoque."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,680",
+				"to": "00:00:24,520"
+			},
+			"offsets": {
+				"from": 22680,
+				"to": 24520
+			},
+			"text": " Yo hice exactamente lo contrario."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,760",
+				"to": "00:00:27,250"
+			},
+			"offsets": {
+				"from": 24760,
+				"to": 27250
+			},
+			"text": " Empecé a tomar más riesgos porque si no, no hubiera salido"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,250",
+				"to": "00:00:29,020"
+			},
+			"offsets": {
+				"from": 27250,
+				"to": 29020
+			},
+			"text": " adelante del pozo del que estaba."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,020",
+				"to": "00:00:31,840"
+			},
+			"offsets": {
+				"from": 29020,
+				"to": 31840
+			},
+			"text": " Entonces, no sé si mi consejo sea válido, pero para un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,840",
+				"to": "00:00:35,280"
+			},
+			"offsets": {
+				"from": 31840,
+				"to": 35280
+			},
+			"text": " empresario, si quiere de verdad triunfar y salir adelante,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,280",
+				"to": "00:00:36,700"
+			},
+			"offsets": {
+				"from": 35280,
+				"to": 36700
+			},
+			"text": " tiene que tomar riesgos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,820",
+				"to": "00:00:39,700"
+			},
+			"offsets": {
+				"from": 36820,
+				"to": 39700
+			},
+			"text": " Y es más, no solamente los empresarios, también en la vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,900",
+				"to": "00:00:42,120"
+			},
+			"offsets": {
+				"from": 39900,
+				"to": 42120
+			},
+			"text": " Tener éxito no es muy fácil."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,220",
+				"to": "00:00:44,300"
+			},
+			"offsets": {
+				"from": 42220,
+				"to": 44300
+			},
+			"text": " Es algo que he comprobado toda mi vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,480",
+				"to": "00:00:46,100"
+			},
+			"offsets": {
+				"from": 44480,
+				"to": 46100
+			},
+			"text": " Por eso es por lo que tomo riesgos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,240",
+				"to": "00:00:49,220"
+			},
+			"offsets": {
+				"from": 46240,
+				"to": 49220
+			},
+			"text": " Y gracias a esos riesgos, estamos aquí platicando tú y yo."
+		}
+	]
+}

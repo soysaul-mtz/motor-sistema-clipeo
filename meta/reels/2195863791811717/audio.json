@@ -1,0 +1,219 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,880"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1880
+			},
+			"text": " Si yo quiero entrar a una cafetería, a un Starbucks,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,000",
+				"to": "00:00:04,060"
+			},
+			"offsets": {
+				"from": 2000,
+				"to": 4060
+			},
+			"text": " y tomarme un café, tengo que entrar, pedirlo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,140",
+				"to": "00:00:06,240"
+			},
+			"offsets": {
+				"from": 4140,
+				"to": 6240
+			},
+			"text": " pagarlo y recibirlo. Esa es la firme determinación."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,780",
+				"to": "00:00:07,980"
+			},
+			"offsets": {
+				"from": 6780,
+				"to": 7980
+			},
+			"text": " O sea, si yo estoy afuera, ojalá"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,980",
+				"to": "00:00:09,740"
+			},
+			"offsets": {
+				"from": 7980,
+				"to": 9740
+			},
+			"text": " y me traigan un Starbucks, no te va a llegar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,880",
+				"to": "00:00:12,180"
+			},
+			"offsets": {
+				"from": 10880,
+				"to": 12180
+			},
+			"text": " Ojalá y mi marca personal"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,180",
+				"to": "00:00:14,200"
+			},
+			"offsets": {
+				"from": 12180,
+				"to": 14200
+			},
+			"text": " vuele. Si tú no estás dispuesto"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,200",
+				"to": "00:00:16,000"
+			},
+			"offsets": {
+				"from": 14200,
+				"to": 16000
+			},
+			"text": " a la firme determinación,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,640",
+				"to": "00:00:18,100"
+			},
+			"offsets": {
+				"from": 16640,
+				"to": 18100
+			},
+			"text": " a romper todos tus patrones"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,100",
+				"to": "00:00:19,960"
+			},
+			"offsets": {
+				"from": 18100,
+				"to": 19960
+			},
+			"text": " de miedo, tus patrones de carencia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,340",
+				"to": "00:00:21,960"
+			},
+			"offsets": {
+				"from": 20340,
+				"to": 21960
+			},
+			"text": " que todo mundo te rechace, no,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,140",
+				"to": "00:00:23,980"
+			},
+			"offsets": {
+				"from": 22140,
+				"to": 23980
+			},
+			"text": " porque la vida te va a hacer una pregunta,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,080",
+				"to": "00:00:26,420"
+			},
+			"offsets": {
+				"from": 24080,
+				"to": 26420
+			},
+			"text": " Jorge, ¿tú quieres? ¿Realmente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,420",
+				"to": "00:00:27,920"
+			},
+			"offsets": {
+				"from": 26420,
+				"to": 27920
+			},
+			"text": " quieres? ¿Realmente lo quieres?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,920",
+				"to": "00:00:29,440"
+			},
+			"offsets": {
+				"from": 27920,
+				"to": 29440
+			},
+			"text": " Y tú se lo vas a decir con tu vida,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,620",
+				"to": "00:00:31,880"
+			},
+			"offsets": {
+				"from": 29620,
+				"to": 31880
+			},
+			"text": " no con tu pensamiento, no con tu vision board,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,280",
+				"to": "00:00:34,300"
+			},
+			"offsets": {
+				"from": 32280,
+				"to": 34300
+			},
+			"text": " no con el comando, sino con la acción."
+		}
+	]
+}

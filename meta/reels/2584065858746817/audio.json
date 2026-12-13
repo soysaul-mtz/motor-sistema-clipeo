@@ -1,0 +1,461 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,130"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3130
+			},
+			"text": " Puedes tener sociedades, puedes hacer un documento que te"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,130",
+				"to": "00:00:05,080"
+			},
+			"offsets": {
+				"from": 3130,
+				"to": 5080
+			},
+			"text": " avala que están haciendo una sociedad."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,900",
+				"to": "00:00:09,680"
+			},
+			"offsets": {
+				"from": 5900,
+				"to": 9680
+			},
+			"text": " Si es una propiedad, se registra para que los dos estén"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,680",
+				"to": "00:00:10,760"
+			},
+			"offsets": {
+				"from": 9680,
+				"to": 10760
+			},
+			"text": " protegidos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,200",
+				"to": "00:00:13,680"
+			},
+			"offsets": {
+				"from": 11200,
+				"to": 13680
+			},
+			"text": " Y usualmente se hace con un abogado, igual que en otros"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,680",
+				"to": "00:00:14,360"
+			},
+			"offsets": {
+				"from": 13680,
+				"to": 14360
+			},
+			"text": " lugares."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,840",
+				"to": "00:00:20,080"
+			},
+			"offsets": {
+				"from": 15840,
+				"to": 20080
+			},
+			"text": " Un socio trae el canche y el otro socio pone el crédito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,640",
+				"to": "00:00:23,930"
+			},
+			"offsets": {
+				"from": 20640,
+				"to": 23930
+			},
+			"text": " O vamos a comprar una propiedad del adjetivo, tú traes 50 y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,930",
+				"to": "00:00:25,300"
+			},
+			"offsets": {
+				"from": 23930,
+				"to": 25300
+			},
+			"text": " yo traigo 50."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,700",
+				"to": "00:00:28,960"
+			},
+			"offsets": {
+				"from": 25700,
+				"to": 28960
+			},
+			"text": " Entonces, cualquier tipo de sociedad, y claro, depende de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,960",
+				"to": "00:00:29,880"
+			},
+			"offsets": {
+				"from": 28960,
+				"to": 29880
+			},
+			"text": " lo que traes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:33,360"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 33360
+			},
+			"text": " Hay sociedades que son, eres sociedad por propiedad, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,880",
+				"to": "00:00:36,520"
+			},
+			"offsets": {
+				"from": 33880,
+				"to": 36520
+			},
+			"text": " Vamos a comprar esta propiedad, pones el crédito, yo pongo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,520",
+				"to": "00:00:38,800"
+			},
+			"offsets": {
+				"from": 36520,
+				"to": 38800
+			},
+			"text": " el dinero y vamos a ir 50, 50."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,320",
+				"to": "00:00:43,940"
+			},
+			"offsets": {
+				"from": 39320,
+				"to": 43940
+			},
+			"text": " Yo encontré una propiedad y la traigo y pongo el crédito,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,940",
+				"to": "00:00:46,540"
+			},
+			"offsets": {
+				"from": 43940,
+				"to": 46540
+			},
+			"text": " yo ganas 60 y tú ganas 40."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,540",
+				"to": "00:00:49,670"
+			},
+			"offsets": {
+				"from": 46540,
+				"to": 49670
+			},
+			"text": " O sea, hay diferentes tipos de sociedades en las que la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,670",
+				"to": "00:00:51,200"
+			},
+			"offsets": {
+				"from": 49670,
+				"to": 51200
+			},
+			"text": " gente puede invertir."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,300",
+				"to": "00:00:56,300"
+			},
+			"offsets": {
+				"from": 51300,
+				"to": 56300
+			},
+			"text": " Que hacen crédito en dinero o hay contratistas que dicen, ¿sabes"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,300",
+				"to": "00:00:56,500"
+			},
+			"offsets": {
+				"from": 56300,
+				"to": 56500
+			},
+			"text": " qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,520",
+				"to": "00:00:58,500"
+			},
+			"offsets": {
+				"from": 56520,
+				"to": 58500
+			},
+			"text": " Yo hago el trabajo y puedo ser un socio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,960",
+				"to": "00:01:01,240"
+			},
+			"offsets": {
+				"from": 58960,
+				"to": 61240
+			},
+			"text": " Entonces, bien, hay varias maneras de poderlo hacer."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,780",
+				"to": "00:01:04,660"
+			},
+			"offsets": {
+				"from": 61780,
+				"to": 64660
+			},
+			"text": " ¿Cuál es la mejor? ¿Cuál es la que recomiendas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,000",
+				"to": "00:01:10,180"
+			},
+			"offsets": {
+				"from": 66000,
+				"to": 70180
+			},
+			"text": " Mira, siempre el minero, o sea, que trae algo de capital es,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,180",
+				"to": "00:01:12,300"
+			},
+			"offsets": {
+				"from": 70180,
+				"to": 72300
+			},
+			"text": " o sea, va a ser importante"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,300",
+				"to": "00:01:14,380"
+			},
+			"offsets": {
+				"from": 72300,
+				"to": 74380
+			},
+			"text": " porque siempre hay que traer un enganche, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,860",
+				"to": "00:01:21,900"
+			},
+			"offsets": {
+				"from": 76860,
+				"to": 81900
+			},
+			"text": " Pero también el que encuentra una propiedad que tiene un"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,900",
+				"to": "00:01:24,900"
+			},
+			"offsets": {
+				"from": 81900,
+				"to": 84900
+			},
+			"text": " buen dinero, o sea, una buena ganancia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,460",
+				"to": "00:01:27,300"
+			},
+			"offsets": {
+				"from": 85460,
+				"to": 87300
+			},
+			"text": " pues también tiene potencial, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,300",
+				"to": "00:01:30,050"
+			},
+			"offsets": {
+				"from": 87300,
+				"to": 90050
+			},
+			"text": " Porque si tú no me traes una propiedad, pues no puedo hacer"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,050",
+				"to": "00:01:32,300"
+			},
+			"offsets": {
+				"from": 90050,
+				"to": 92300
+			},
+			"text": " dinero, aunque yo tenga el dinero para comprarlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,660",
+				"to": "00:01:36,050"
+			},
+			"offsets": {
+				"from": 92660,
+				"to": 96050
+			},
+			"text": " Entonces, o sea, hay diferentes formas de hacerlo y hay"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,050",
+				"to": "00:01:39,320"
+			},
+			"offsets": {
+				"from": 96050,
+				"to": 99320
+			},
+			"text": " diferentes maneras de, o traigo el dinero,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,560",
+				"to": "00:01:41,660"
+			},
+			"offsets": {
+				"from": 99560,
+				"to": 101660
+			},
+			"text": " o traigo la propiedad, o pongo el trabajo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,540",
+				"to": "00:01:47,720"
+			},
+			"offsets": {
+				"from": 102540,
+				"to": 107720
+			},
+			"text": " La idea es que lo puedan hacer en un ambiente seguro, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,720",
+				"to": "00:01:51,400"
+			},
+			"offsets": {
+				"from": 107720,
+				"to": 111400
+			},
+			"text": " En una comunidad donde todo esté avalado por audados y que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,400",
+				"to": "00:01:53,160"
+			},
+			"offsets": {
+				"from": 111400,
+				"to": 113160
+			},
+			"text": " todo esté por escrito."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,060",
+				"to": "00:01:54,640"
+			},
+			"offsets": {
+				"from": 114060,
+				"to": 114640
+			},
+			"text": " Papelito A."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,000",
+				"to": "00:01:55,560"
+			},
+			"offsets": {
+				"from": 115000,
+				"to": 115560
+			},
+			"text": " Ok, pa."
+		}
+	]
+}

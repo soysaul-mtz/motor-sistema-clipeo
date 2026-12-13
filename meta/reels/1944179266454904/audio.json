@@ -1,0 +1,1187 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,760",
+				"to": "00:00:03,470"
+			},
+			"offsets": {
+				"from": 760,
+				"to": 3470
+			},
+			"text": " Yo tenía una relación con Alejandro, que ahora es mi esposo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,470",
+				"to": "00:00:04,200"
+			},
+			"offsets": {
+				"from": 3470,
+				"to": 4200
+			},
+			"text": " de cuatro años."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,460",
+				"to": "00:00:07,380"
+			},
+			"offsets": {
+				"from": 4460,
+				"to": 7380
+			},
+			"text": " Yo les digo que yo a esa relación entré muy bien, ¿sí?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,440",
+				"to": "00:00:09,740"
+			},
+			"offsets": {
+				"from": 7440,
+				"to": 9740
+			},
+			"text": " Creo que estaba en la etapa más divertida de mi vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,900",
+				"to": "00:00:12,780"
+			},
+			"offsets": {
+				"from": 9900,
+				"to": 12780
+			},
+			"text": " Me la pasaba con los amigos de mi hermano."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,980",
+				"to": "00:00:15,720"
+			},
+			"offsets": {
+				"from": 12980,
+				"to": 15720
+			},
+			"text": " Los hombres son, sí, sí tengo que decirlo, más sencillos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,820",
+				"to": "00:00:18,040"
+			},
+			"offsets": {
+				"from": 15820,
+				"to": 18040
+			},
+			"text": " Todo era diversión, irnos de fiesta a pasarla bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,540",
+				"to": "00:00:21,060"
+			},
+			"offsets": {
+				"from": 18540,
+				"to": 21060
+			},
+			"text": " Ahí conozco a Alejandro, mi ahora esposo, que esto creo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,060",
+				"to": "00:00:22,360"
+			},
+			"offsets": {
+				"from": 21060,
+				"to": 22360
+			},
+			"text": " tampoco nunca lo he contado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,760",
+				"to": "00:00:25,920"
+			},
+			"offsets": {
+				"from": 22760,
+				"to": 25920
+			},
+			"text": " Él lo dice, ella era el amor de mi vida desde que estaba chiquito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,100",
+				"to": "00:00:29,100"
+			},
+			"offsets": {
+				"from": 26100,
+				"to": 29100
+			},
+			"text": " O sea, lo veía, me veía pasar y que yo le encantaba."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,480",
+				"to": "00:00:31,200"
+			},
+			"offsets": {
+				"from": 29480,
+				"to": 31200
+			},
+			"text": " Y él era amigo de mi hermana."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,780",
+				"to": "00:00:35,200"
+			},
+			"offsets": {
+				"from": 32780,
+				"to": 35200
+			},
+			"text": " Y siempre le decía, Isabel, preséntame a tu hermana, preséntame"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,200",
+				"to": "00:00:36,260"
+			},
+			"offsets": {
+				"from": 35200,
+				"to": 36260
+			},
+			"text": " a Mari Carmen."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,440",
+				"to": "00:00:39,160"
+			},
+			"offsets": {
+				"from": 36440,
+				"to": 39160
+			},
+			"text": " Pero yo soy más grande que Alejandro, tres años."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,360",
+				"to": "00:00:42,230"
+			},
+			"offsets": {
+				"from": 39360,
+				"to": 42230
+			},
+			"text": " Entonces, como que Isabel nunca lo peló, nunca le hizo caso"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,230",
+				"to": "00:00:42,780"
+			},
+			"offsets": {
+				"from": 42230,
+				"to": 42780
+			},
+			"text": " y ya no."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,360",
+				"to": "00:00:46,440"
+			},
+			"offsets": {
+				"from": 43360,
+				"to": 46440
+			},
+			"text": " Entonces, Alejandro, él solo un día llega y se presenta conmigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,860",
+				"to": "00:00:48,820"
+			},
+			"offsets": {
+				"from": 46860,
+				"to": 48820
+			},
+			"text": " Y ya, de ahí empezamos a salir."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,400",
+				"to": "00:00:51,080"
+			},
+			"offsets": {
+				"from": 49400,
+				"to": 51080
+			},
+			"text": " Les digo, yo entré bien en esa relación."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,340",
+				"to": "00:00:53,900"
+			},
+			"offsets": {
+				"from": 51340,
+				"to": 53900
+			},
+			"text": " O sea, una mujer segura, divertida, feliz."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,740",
+				"to": "00:00:57,680"
+			},
+			"offsets": {
+				"from": 54740,
+				"to": 57680
+			},
+			"text": " Pero, bueno, y luego llega un primero de diciembre y Alejandro"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,680",
+				"to": "00:00:58,600"
+			},
+			"offsets": {
+				"from": 57680,
+				"to": 58600
+			},
+			"text": " me termina."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,600",
+				"to": "00:01:01,480"
+			},
+			"offsets": {
+				"from": 58600,
+				"to": 61480
+			},
+			"text": " Sí, o sea, un primero de diciembre, después de cuatro años"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,480",
+				"to": "00:01:04,950"
+			},
+			"offsets": {
+				"from": 61480,
+				"to": 64950
+			},
+			"text": " de noviazgo, yo más de treinta años, viviendo en San Luis"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,950",
+				"to": "00:01:07,920"
+			},
+			"offsets": {
+				"from": 64950,
+				"to": 67920
+			},
+			"text": " Potosí, mis amigas ya casadas, teniendo hijos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,380",
+				"to": "00:01:11,710"
+			},
+			"offsets": {
+				"from": 68380,
+				"to": 71710
+			},
+			"text": " Y de repente, ¿sabes qué, Mari Carmen? Esto no está funcionando,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,710",
+				"to": "00:01:12,080"
+			},
+			"offsets": {
+				"from": 71710,
+				"to": 72080
+			},
+			"text": " bye."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,400",
+				"to": "00:01:13,480"
+			},
+			"offsets": {
+				"from": 72400,
+				"to": 73480
+			},
+			"text": " Sin explicación, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,520",
+				"to": "00:01:14,620"
+			},
+			"offsets": {
+				"from": 73520,
+				"to": 74620
+			},
+			"text": " No te dio más explicación."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,820",
+				"to": "00:01:15,800"
+			},
+			"offsets": {
+				"from": 74820,
+				"to": 75800
+			},
+			"text": " Nada, adiós, se acabó."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,200",
+				"to": "00:01:16,980"
+			},
+			"offsets": {
+				"from": 76200,
+				"to": 76980
+			},
+			"text": " Cuatro años de relación."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,060",
+				"to": "00:01:17,980"
+			},
+			"offsets": {
+				"from": 77060,
+				"to": 77980
+			},
+			"text": " Cuatro años de relación."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,260",
+				"to": "00:01:21,780"
+			},
+			"offsets": {
+				"from": 78260,
+				"to": 81780
+			},
+			"text": " O sea, y entonces, yo ahí dije, ay, me cortó como algunas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,780",
+				"to": "00:01:25,120"
+			},
+			"offsets": {
+				"from": 81780,
+				"to": 85120
+			},
+			"text": " otras veces que habíamos tronado, mañana me habla."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,520",
+				"to": "00:01:28,400"
+			},
+			"offsets": {
+				"from": 85520,
+				"to": 88400
+			},
+			"text": " Y así fue, mañana, pasado, el 4 de diciembre, yo agarro y"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,400",
+				"to": "00:01:31,040"
+			},
+			"offsets": {
+				"from": 88400,
+				"to": 91040
+			},
+			"text": " le hablo, pidiendo una explicación, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,280",
+				"to": "00:01:34,240"
+			},
+			"offsets": {
+				"from": 91280,
+				"to": 94240
+			},
+			"text": " Y ojo aquí, porque es la clave para superar una ruptura,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,240",
+				"to": "00:01:35,820"
+			},
+			"offsets": {
+				"from": 94240,
+				"to": 95820
+			},
+			"text": " pero ahorita se las digo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,320",
+				"to": "00:01:39,480"
+			},
+			"offsets": {
+				"from": 96320,
+				"to": 99480
+			},
+			"text": " Y entonces le hablé, oye, de mi teléfono no me contestó,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,480",
+				"to": "00:01:42,990"
+			},
+			"offsets": {
+				"from": 99480,
+				"to": 102990
+			},
+			"text": " estaba con mi mejor amiga, le hablé del de ella, cayó,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,990",
+				"to": "00:01:44,000"
+			},
+			"offsets": {
+				"from": 102990,
+				"to": 104000
+			},
+			"text": " contestó."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,140",
+				"to": "00:01:44,380"
+			},
+			"offsets": {
+				"from": 104140,
+				"to": 104380
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,540",
+				"to": "00:01:47,180"
+			},
+			"offsets": {
+				"from": 104540,
+				"to": 107180
+			},
+			"text": " Y entonces ya le digo, de que, oye, Ale, necesito una"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,180",
+				"to": "00:01:50,000"
+			},
+			"offsets": {
+				"from": 107180,
+				"to": 110000
+			},
+			"text": " explicación, o sea, cuatro años, merezco que me digas a la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,000",
+				"to": "00:01:51,100"
+			},
+			"offsets": {
+				"from": 110000,
+				"to": 111100
+			},
+			"text": " cara, ¿qué pasó?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,340",
+				"to": "00:01:53,260"
+			},
+			"offsets": {
+				"from": 111340,
+				"to": 113260
+			},
+			"text": " No, Mari Carmen, no, no, no, y se negó."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,580",
+				"to": "00:01:56,240"
+			},
+			"offsets": {
+				"from": 113580,
+				"to": 116240
+			},
+			"text": " Y me acabó con estas palabras que fue, eres el amor de mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,240",
+				"to": "00:01:59,300"
+			},
+			"offsets": {
+				"from": 116240,
+				"to": 119300
+			},
+			"text": " vida, pero tú y yo ahorita no podemos estar juntos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,700",
+				"to": "00:01:59,860"
+			},
+			"offsets": {
+				"from": 119700,
+				"to": 119860
+			},
+			"text": " Y ya."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,180",
+				"to": "00:02:02,080"
+			},
+			"offsets": {
+				"from": 120180,
+				"to": 122080
+			},
+			"text": " Ah, qué poderosa frase."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,080",
+				"to": "00:02:06,800"
+			},
+			"offsets": {
+				"from": 122080,
+				"to": 126800
+			},
+			"text": " Sí, y eso, la verdad, ahora que la uso, me gusta porque él"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,800",
+				"to": "00:02:11,880"
+			},
+			"offsets": {
+				"from": 126800,
+				"to": 131880
+			},
+			"text": " dejó todo, Jorge, para que yo me quedara colgada a la esperanza"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,880",
+				"to": "00:02:13,440"
+			},
+			"offsets": {
+				"from": 131880,
+				"to": 133440
+			},
+			"text": " y esperándolo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,560",
+				"to": "00:02:15,700"
+			},
+			"offsets": {
+				"from": 133560,
+				"to": 135700
+			},
+			"text": " Porque sí me amaba, pero ahí es donde yo les digo, ¿ven"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,700",
+				"to": "00:02:17,160"
+			},
+			"offsets": {
+				"from": 135700,
+				"to": 137160
+			},
+			"text": " cómo el amor no es suficiente?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,960",
+				"to": "00:02:22,380"
+			},
+			"offsets": {
+				"from": 137960,
+				"to": 142380
+			},
+			"text": " Y entonces volteó mi amiga y me dijo, así, ni madres, Carmela,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,380",
+				"to": "00:02:24,720"
+			},
+			"offsets": {
+				"from": 142380,
+				"to": 144720
+			},
+			"text": " quien te ama, está contigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,240",
+				"to": "00:02:27,600"
+			},
+			"offsets": {
+				"from": 145240,
+				"to": 147600
+			},
+			"text": " O sea, el amor de tu vida no se arriesga a perderte."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,900",
+				"to": "00:02:31,070"
+			},
+			"offsets": {
+				"from": 147900,
+				"to": 151070
+			},
+			"text": " Y esa está detrás de la frase que yo hoy les comparto y que"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,070",
+				"to": "00:02:34,620"
+			},
+			"offsets": {
+				"from": 151070,
+				"to": 154620
+			},
+			"text": " a lo mejor han visto en mis redes sociales, que es, ¿por"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,620",
+				"to": "00:02:36,460"
+			},
+			"offsets": {
+				"from": 154620,
+				"to": 156460
+			},
+			"text": " qué no está contigo alguien?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,580",
+				"to": "00:02:39,050"
+			},
+			"offsets": {
+				"from": 156580,
+				"to": 159050
+			},
+			"text": " Y hoy les pregunto a cualquiera que anda ahí con el corazón"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,050",
+				"to": "00:02:41,420"
+			},
+			"offsets": {
+				"from": 159050,
+				"to": 161420
+			},
+			"text": " roto, una ruptura, ¿por qué no está contigo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,140",
+				"to": "00:02:44,300"
+			},
+			"offsets": {
+				"from": 162140,
+				"to": 164300
+			},
+			"text": " Y puedes dar la explicación que quieras."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,300",
+				"to": "00:02:47,010"
+			},
+			"offsets": {
+				"from": 164300,
+				"to": 167010
+			},
+			"text": " Al final yo te voy a dar una respuesta que te va a doler en"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,010",
+				"to": "00:02:49,400"
+			},
+			"offsets": {
+				"from": 167010,
+				"to": 169400
+			},
+			"text": " el alma, pero es clave para tú que avances."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,880",
+				"to": "00:02:51,240"
+			},
+			"offsets": {
+				"from": 169880,
+				"to": 171240
+			},
+			"text": " Porque no quiere."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:51,500",
+				"to": "00:02:51,860"
+			},
+			"offsets": {
+				"from": 171500,
+				"to": 171860
+			},
+			"text": " Tómala."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,120",
+				"to": "00:02:53,220"
+			},
+			"offsets": {
+				"from": 172120,
+				"to": 173220
+			},
+			"text": " Y yo empecé a entender, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,300",
+				"to": "00:02:54,560"
+			},
+			"offsets": {
+				"from": 173300,
+				"to": 174560
+			},
+			"text": " Alejandro, ¿por qué no está conmigo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,660",
+				"to": "00:02:56,060"
+			},
+			"offsets": {
+				"from": 174660,
+				"to": 176060
+			},
+			"text": " Sí, soy el amor de su vida, pero da igual."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:56,180",
+				"to": "00:02:56,660"
+			},
+			"offsets": {
+				"from": 176180,
+				"to": 176660
+			},
+			"text": " No está aquí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,140",
+				"to": "00:02:58,400"
+			},
+			"offsets": {
+				"from": 177140,
+				"to": 178400
+			},
+			"text": " Y es porque no quiere estar."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,520",
+				"to": "00:03:00,940"
+			},
+			"offsets": {
+				"from": 178520,
+				"to": 180940
+			},
+			"text": " Porque si pudiendo estar conmigo no está, es porque no"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:00,940",
+				"to": "00:03:01,500"
+			},
+			"offsets": {
+				"from": 180940,
+				"to": 181500
+			},
+			"text": " quiere."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,020",
+				"to": "00:03:04,860"
+			},
+			"offsets": {
+				"from": 182020,
+				"to": 184860
+			},
+			"text": " Y entonces eso también yo lo he descubierto con mis pacientes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:04,860",
+				"to": "00:03:06,320"
+			},
+			"offsets": {
+				"from": 184860,
+				"to": 186320
+			},
+			"text": " con quien va a terapia, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,480",
+				"to": "00:03:10,200"
+			},
+			"offsets": {
+				"from": 187480,
+				"to": 190200
+			},
+			"text": " La explicación que den, al final es porque no quiere."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,380",
+				"to": "00:03:13,170"
+			},
+			"offsets": {
+				"from": 190380,
+				"to": 193170
+			},
+			"text": " Porque, no, Marica, es que de verdad sí me quiere a mí y sí"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,170",
+				"to": "00:03:15,260"
+			},
+			"offsets": {
+				"from": 193170,
+				"to": 195260
+			},
+			"text": " te puede querer con todo el corazón."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:15,500",
+				"to": "00:03:18,470"
+			},
+			"offsets": {
+				"from": 195500,
+				"to": 198470
+			},
+			"text": " Que esto también, fíjate, acabo de sacar mi libro y"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:18,470",
+				"to": "00:03:22,140"
+			},
+			"offsets": {
+				"from": 198470,
+				"to": 202140
+			},
+			"text": " entonces en la redacción me le habían corregido, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:22,140",
+				"to": "00:03:27,530"
+			},
+			"offsets": {
+				"from": 202140,
+				"to": 207530
+			},
+			"text": " De no está contigo porque te quiere, pero ahorita no puede"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:27,530",
+				"to": "00:03:29,220"
+			},
+			"offsets": {
+				"from": 207530,
+				"to": 209220
+			},
+			"text": " estar contigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:29,340",
+				"to": "00:03:30,060"
+			},
+			"offsets": {
+				"from": 209340,
+				"to": 210060
+			},
+			"text": " Pero no sé qué yo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:30,120",
+				"to": "00:03:33,300"
+			},
+			"offsets": {
+				"from": 210120,
+				"to": 213300
+			},
+			"text": " No, no está contigo porque no quiere, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:33,380",
+				"to": "00:03:35,700"
+			},
+			"offsets": {
+				"from": 213380,
+				"to": 215700
+			},
+			"text": " O sea, porque no está eligiendo estar contigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:36,560",
+				"to": "00:03:39,200"
+			},
+			"offsets": {
+				"from": 216560,
+				"to": 219200
+			},
+			"text": " Y puede ser que te quieran con todo su corazón, como en su"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:39,200",
+				"to": "00:03:40,820"
+			},
+			"offsets": {
+				"from": 219200,
+				"to": 220820
+			},
+			"text": " caso Alejandro me dijo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:40,960",
+				"to": "00:03:43,260"
+			},
+			"offsets": {
+				"from": 220960,
+				"to": 223260
+			},
+			"text": " pero ¿de qué te sirve que te quieran con todo su corazón si"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,260",
+				"to": "00:03:44,180"
+			},
+			"offsets": {
+				"from": 223260,
+				"to": 224180
+			},
+			"text": " no está contigo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:44,540",
+				"to": "00:03:48,960"
+			},
+			"offsets": {
+				"from": 224540,
+				"to": 228960
+			},
+			"text": " Entonces, el primer paso para superar una ruptura es matar"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:48,960",
+				"to": "00:03:50,560"
+			},
+			"offsets": {
+				"from": 228960,
+				"to": 230560
+			},
+			"text": " toda esperanza."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:50,880",
+				"to": "00:03:54,290"
+			},
+			"offsets": {
+				"from": 230880,
+				"to": 234290
+			},
+			"text": " Mientras tú sigas colgado una esperanza, y ojo, casi"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:54,290",
+				"to": "00:03:58,600"
+			},
+			"offsets": {
+				"from": 234290,
+				"to": 238600
+			},
+			"text": " siempre la esperanza la alimenta a uno mismo, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:58,720",
+				"to": "00:04:01,460"
+			},
+			"offsets": {
+				"from": 238720,
+				"to": 241460
+			},
+			"text": " O sea, él sí me dijo esa frase, pero esa es donde yo voy."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:01,540",
+				"to": "00:04:04,160"
+			},
+			"offsets": {
+				"from": 241540,
+				"to": 244160
+			},
+			"text": " Bueno, ¿y dónde está? ¿Te está hablando? ¿Dónde está?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:04,360",
+				"to": "00:04:05,320"
+			},
+			"offsets": {
+				"from": 244360,
+				"to": 245320
+			},
+			"text": " O sea, no está."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:06,000",
+				"to": "00:04:06,880"
+			},
+			"offsets": {
+				"from": 246000,
+				"to": 246880
+			},
+			"text": " ¿Y por qué no está?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:07,140",
+				"to": "00:04:10,180"
+			},
+			"offsets": {
+				"from": 247140,
+				"to": 250180
+			},
+			"text": " Porque en ese momento está eligiendo a sus hijos, está eligiendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:10,180",
+				"to": "00:04:12,020"
+			},
+			"offsets": {
+				"from": 250180,
+				"to": 252020
+			},
+			"text": " a su mamá, está eligiendo su trabajo."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:12,800",
+				"to": "00:04:15,520"
+			},
+			"offsets": {
+				"from": 252800,
+				"to": 255520
+			},
+			"text": " El punto es que no te está eligiendo a ti, aunque duele."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:15,540",
+				"to": "00:04:15,940"
+			},
+			"offsets": {
+				"from": 255540,
+				"to": 255940
+			},
+			"text": " Punto."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:16,520",
+				"to": "00:04:16,960"
+			},
+			"offsets": {
+				"from": 256520,
+				"to": 256960
+			},
+			"text": " Punto."
+		}
+	]
+}

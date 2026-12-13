@@ -1,0 +1,945 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,780"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3780
+			},
+			"text": " ¿Qué es lo más raro que has visto como director técnico"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,780",
+				"to": "00:00:07,340"
+			},
+			"offsets": {
+				"from": 3780,
+				"to": 7340
+			},
+			"text": " que los jugadores pidan a nivel cábala,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,400",
+				"to": "00:00:08,660"
+			},
+			"offsets": {
+				"from": 7400,
+				"to": 8660
+			},
+			"text": " a nivel antes de un partido?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,460",
+				"to": "00:00:10,380"
+			},
+			"offsets": {
+				"from": 9460,
+				"to": 10380
+			},
+			"text": " Pues no a los jugadores."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,920",
+				"to": "00:00:13,580"
+			},
+			"offsets": {
+				"from": 10920,
+				"to": 13580
+			},
+			"text": " La golpe era un cabalero, cabalero, enorme."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,260",
+				"to": "00:00:16,580"
+			},
+			"offsets": {
+				"from": 14260,
+				"to": 16580
+			},
+			"text": " Tengo muchos amigos argentinos que son cabaleros,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,700",
+				"to": "00:00:18,740"
+			},
+			"offsets": {
+				"from": 16700,
+				"to": 18740
+			},
+			"text": " pero el que más me sorprendió fue la golpe."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,420",
+				"to": "00:00:22,180"
+			},
+			"offsets": {
+				"from": 19420,
+				"to": 22180
+			},
+			"text": " Hoy veo, por ejemplo, a Almeida, que está en Monterrey,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,980",
+				"to": "00:00:25,400"
+			},
+			"offsets": {
+				"from": 22980,
+				"to": 25400
+			},
+			"text": " y tú velo, tiene la misma camisa en todos los partidos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,600",
+				"to": "00:00:26,620"
+			},
+			"offsets": {
+				"from": 25600,
+				"to": 26620
+			},
+			"text": " y no es que ha ganado todos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,320",
+				"to": "00:00:28,680"
+			},
+			"offsets": {
+				"from": 27320,
+				"to": 28680
+			},
+			"text": " pero sale con la misma camisa siempre."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,280",
+				"to": "00:00:30,500"
+			},
+			"offsets": {
+				"from": 29280,
+				"to": 30500
+			},
+			"text": " Hoy, bueno, ayer perdió la final,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,120",
+				"to": "00:00:33,680"
+			},
+			"offsets": {
+				"from": 31120,
+				"to": 33680
+			},
+			"text": " y trae la misma camisa, una vecesita con más rayas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,140",
+				"to": "00:00:35,920"
+			},
+			"offsets": {
+				"from": 34140,
+				"to": 35920
+			},
+			"text": " Yo digo, güey, si ponen la misma camisa siempre."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,500",
+				"to": "00:00:38,320"
+			},
+			"offsets": {
+				"from": 36500,
+				"to": 38320
+			},
+			"text": " Y un día me dice, mi mamá me regala una corbata,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,400",
+				"to": "00:00:40,280"
+			},
+			"offsets": {
+				"from": 38400,
+				"to": 40280
+			},
+			"text": " y me dice, y ganamos, me la puse y ganamos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,840",
+				"to": "00:00:42,680"
+			},
+			"offsets": {
+				"from": 40840,
+				"to": 42680
+			},
+			"text": " Y dice, no, ganaste con la corbata que te di,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,800",
+				"to": "00:00:43,900"
+			},
+			"offsets": {
+				"from": 42800,
+				"to": 43900
+			},
+			"text": " póntela, ah, sí, yo me la pongo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,960",
+				"to": "00:00:46,040"
+			},
+			"offsets": {
+				"from": 43960,
+				"to": 46040
+			},
+			"text": " Y les digo, quédense parados, ya traigo la corbata de ganador."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,720",
+				"to": "00:00:47,900"
+			},
+			"offsets": {
+				"from": 46720,
+				"to": 47900
+			},
+			"text": " No, no, hay que trabajar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,060",
+				"to": "00:00:49,720"
+			},
+			"offsets": {
+				"from": 48060,
+				"to": 49720
+			},
+			"text": " Y digo, seguramente ellos también trabajan,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,800",
+				"to": "00:00:50,920"
+			},
+			"offsets": {
+				"from": 49800,
+				"to": 50920
+			},
+			"text": " la golpe trabajaba muchísimo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,920",
+				"to": "00:00:56,700"
+			},
+			"offsets": {
+				"from": 50920,
+				"to": 56700
+			},
+			"text": " pero son cosas que si la cabeza no te da para pensar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,320",
+				"to": "00:00:58,820"
+			},
+			"offsets": {
+				"from": 57320,
+				"to": 58820
+			},
+			"text": " nosotros de repente nos íbamos a comer,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,040",
+				"to": "00:01:00,580"
+			},
+			"offsets": {
+				"from": 59040,
+				"to": 60580
+			},
+			"text": " el grupo del Atlante, que fue extraordinario,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,140",
+				"to": "00:01:03,400"
+			},
+			"offsets": {
+				"from": 61140,
+				"to": 63400
+			},
+			"text": " Andrade, Luis Miguel, Cantú,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,900",
+				"to": "00:01:06,780"
+			},
+			"offsets": {
+				"from": 63900,
+				"to": 66780
+			},
+			"text": " Pepe Cruz, Román o Wilson,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,520",
+				"to": "00:01:09,760"
+			},
+			"offsets": {
+				"from": 67520,
+				"to": 69760
+			},
+			"text": " o Raúl Gutiérrez y un servidor."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,920",
+				"to": "00:01:11,520"
+			},
+			"offsets": {
+				"from": 69920,
+				"to": 71520
+			},
+			"text": " Nos veníamos y nos juntábamos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,720",
+				"to": "00:01:14,260"
+			},
+			"offsets": {
+				"from": 71720,
+				"to": 74260
+			},
+			"text": " Íbamos de local y íbamos a comer a Darumo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,340",
+				"to": "00:01:15,340"
+			},
+			"offsets": {
+				"from": 74340,
+				"to": 75340
+			},
+			"text": " un restaurante japonés."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,020",
+				"to": "00:01:16,820"
+			},
+			"offsets": {
+				"from": 76020,
+				"to": 76820
+			},
+			"text": " Y un día la golpe nos dice,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,000",
+				"to": "00:01:17,800"
+			},
+			"offsets": {
+				"from": 77000,
+				"to": 77800
+			},
+			"text": " yo voy con ustedes."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,600",
+				"to": "00:01:19,400"
+			},
+			"offsets": {
+				"from": 78600,
+				"to": 79400
+			},
+			"text": " ¿Dónde van a comer?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,400",
+				"to": "00:01:19,420"
+			},
+			"offsets": {
+				"from": 79400,
+				"to": 79420
+			},
+			"text": " ¿Dónde van a comer?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,540",
+				"to": "00:01:20,200"
+			},
+			"offsets": {
+				"from": 79540,
+				"to": 80200
+			},
+			"text": " Ah, pues en el Darumo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,920",
+				"to": "00:01:21,560"
+			},
+			"offsets": {
+				"from": 80920,
+				"to": 81560
+			},
+			"text": " Y ganamos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,260",
+				"to": "00:01:23,100"
+			},
+			"offsets": {
+				"from": 82260,
+				"to": 83100
+			},
+			"text": " Y a la siguiente semana dicen,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,140",
+				"to": "00:01:23,820"
+			},
+			"offsets": {
+				"from": 83140,
+				"to": 83820
+			},
+			"text": " ¿dónde van a comer?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,240",
+				"to": "00:01:24,740"
+			},
+			"offsets": {
+				"from": 84240,
+				"to": 84740
+			},
+			"text": " No, pues en el Darumo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,820",
+				"to": "00:01:25,340"
+			},
+			"offsets": {
+				"from": 84820,
+				"to": 85340
+			},
+			"text": " No, no, no, no."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,520",
+				"to": "00:01:26,260"
+			},
+			"offsets": {
+				"from": 85520,
+				"to": 86260
+			},
+			"text": " Ese es el de local,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,340",
+				"to": "00:01:27,360"
+			},
+			"offsets": {
+				"from": 86340,
+				"to": 87360
+			},
+			"text": " hay que buscarme un visitante."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,300",
+				"to": "00:01:29,040"
+			},
+			"offsets": {
+				"from": 88300,
+				"to": 89040
+			},
+			"text": " Entonces, sí, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,440",
+				"to": "00:01:30,880"
+			},
+			"offsets": {
+				"from": 89440,
+				"to": 90880
+			},
+			"text": " Bueno, fuimos a comer a llevar aquí,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,100",
+				"to": "00:01:32,220"
+			},
+			"offsets": {
+				"from": 91100,
+				"to": 92220
+			},
+			"text": " otro restaurante japonés,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,560",
+				"to": "00:01:33,200"
+			},
+			"offsets": {
+				"from": 92560,
+				"to": 93200
+			},
+			"text": " y ganamos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,480",
+				"to": "00:01:35,380"
+			},
+			"offsets": {
+				"from": 93480,
+				"to": 95380
+			},
+			"text": " Ah, toda la semana será Darumo y llevar aquí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,500",
+				"to": "00:01:36,880"
+			},
+			"offsets": {
+				"from": 95500,
+				"to": 96880
+			},
+			"text": " Entonces, ya vamos, ya vamos, ya voy."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,340",
+				"to": "00:01:39,040"
+			},
+			"offsets": {
+				"from": 97340,
+				"to": 99040
+			},
+			"text": " Si vamos a hablar los japoneses, nosotros."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,560",
+				"to": "00:01:40,400"
+			},
+			"offsets": {
+				"from": 99560,
+				"to": 100400
+			},
+			"text": " Y así era Ricardo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,060",
+				"to": "00:01:41,800"
+			},
+			"offsets": {
+				"from": 101060,
+				"to": 101800
+			},
+			"text": " La cámara, la cámara."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,800",
+				"to": "00:01:43,980"
+			},
+			"offsets": {
+				"from": 101800,
+				"to": 103980
+			},
+			"text": " Tengo uno de mi mejor amigo de toda la vida,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,040",
+				"to": "00:01:44,560"
+			},
+			"offsets": {
+				"from": 104040,
+				"to": 104560
+			},
+			"text": " Enrique Mañón,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,660",
+				"to": "00:01:45,460"
+			},
+			"offsets": {
+				"from": 104660,
+				"to": 105460
+			},
+			"text": " y tengo dos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,420",
+				"to": "00:01:47,760"
+			},
+			"offsets": {
+				"from": 106420,
+				"to": 107760
+			},
+			"text": " Es mi socio, mi compadre,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,860",
+				"to": "00:01:49,120"
+			},
+			"offsets": {
+				"from": 107860,
+				"to": 109120
+			},
+			"text": " mi amigo de toda la vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,700",
+				"to": "00:01:50,240"
+			},
+			"offsets": {
+				"from": 109700,
+				"to": 110240
+			},
+			"text": " Es contador."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,120",
+				"to": "00:01:54,460"
+			},
+			"offsets": {
+				"from": 111120,
+				"to": 114460
+			},
+			"text": " Y le llevó un tiempo la contabilidad a Ricardo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,260",
+				"to": "00:01:58,200"
+			},
+			"offsets": {
+				"from": 115260,
+				"to": 118200
+			},
+			"text": " Y un día de repente fue a verlo a Atlas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,660",
+				"to": "00:01:59,660"
+			},
+			"offsets": {
+				"from": 118660,
+				"to": 119660
+			},
+			"text": " a darle los tablas de cuenta,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,820",
+				"to": "00:02:00,220"
+			},
+			"offsets": {
+				"from": 119820,
+				"to": 120220
+			},
+			"text": " todo el rollo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,740",
+				"to": "00:02:01,100"
+			},
+			"offsets": {
+				"from": 120740,
+				"to": 121100
+			},
+			"text": " Y ganó."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,400",
+				"to": "00:02:02,540"
+			},
+			"offsets": {
+				"from": 121400,
+				"to": 122540
+			},
+			"text": " Ah, no, lo hacía aquí, cansa."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,740",
+				"to": "00:02:04,560"
+			},
+			"offsets": {
+				"from": 122740,
+				"to": 124560
+			},
+			"text": " Tú vienes que venir cada 15 días."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,260",
+				"to": "00:02:06,100"
+			},
+			"offsets": {
+				"from": 125260,
+				"to": 126100
+			},
+			"text": " Y te sientas ahí,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,480",
+				"to": "00:02:06,960"
+			},
+			"offsets": {
+				"from": 126480,
+				"to": 126960
+			},
+			"text": " y tú ahí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,960",
+				"to": "00:02:10,440"
+			},
+			"offsets": {
+				"from": 127960,
+				"to": 130440
+			},
+			"text": " Todas las cosas que los argentinos hacen."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,460",
+				"to": "00:02:12,740"
+			},
+			"offsets": {
+				"from": 131460,
+				"to": 132740
+			},
+			"text": " Te lo juro, es muy chistoso."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,740",
+				"to": "00:02:13,300"
+			},
+			"offsets": {
+				"from": 132740,
+				"to": 133300
+			},
+			"text": " Sí, sí, sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,300",
+				"to": "00:02:15,280"
+			},
+			"offsets": {
+				"from": 133300,
+				"to": 135280
+			},
+			"text": " Bueno, la famosa corbata de los dragones."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,720",
+				"to": "00:02:16,640"
+			},
+			"offsets": {
+				"from": 135720,
+				"to": 136640
+			},
+			"text": " Cómo olvidarla, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,640",
+				"to": "00:02:17,160"
+			},
+			"offsets": {
+				"from": 136640,
+				"to": 137160
+			},
+			"text": " No olvidarla."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,660",
+				"to": "00:02:19,220"
+			},
+			"offsets": {
+				"from": 137660,
+				"to": 139220
+			},
+			"text": " Y la golpe no entra a la cancha,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,340",
+				"to": "00:02:20,640"
+			},
+			"offsets": {
+				"from": 139340,
+				"to": 140640
+			},
+			"text": " sino es con la pierna derecha, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,240",
+				"to": "00:02:22,420"
+			},
+			"offsets": {
+				"from": 141240,
+				"to": 142420
+			},
+			"text": " Aunque vaya a pesar con la izquierda,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,500",
+				"to": "00:02:23,540"
+			},
+			"offsets": {
+				"from": 142500,
+				"to": 143540
+			},
+			"text": " brinca y cambia de pie."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,020",
+				"to": "00:02:25,200"
+			},
+			"offsets": {
+				"from": 144020,
+				"to": 145200
+			},
+			"text": " Es muy chistoso ver eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,020",
+				"to": "00:02:27,360"
+			},
+			"offsets": {
+				"from": 146020,
+				"to": 147360
+			},
+			"text": " Yo decía, güey, ¿qué le pasa con él?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,920",
+				"to": "00:02:29,020"
+			},
+			"offsets": {
+				"from": 147920,
+				"to": 149020
+			},
+			"text": " Son cabaleros, son muy cabaleros."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,100",
+				"to": "00:02:30,300"
+			},
+			"offsets": {
+				"from": 149100,
+				"to": 150300
+			},
+			"text": " Yo no, yo siempre he dicho"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,300",
+				"to": "00:02:31,700"
+			},
+			"offsets": {
+				"from": 150300,
+				"to": 151700
+			},
+			"text": " que la mejor cabala para mí es el trabajo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,000",
+				"to": "00:02:34,500"
+			},
+			"offsets": {
+				"from": 152000,
+				"to": 154500
+			},
+			"text": " Hay que trabajar para conseguir los dos."
+		}
+	]
+}

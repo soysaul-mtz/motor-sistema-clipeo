@@ -1,0 +1,813 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,280"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2280
+			},
+			"text": " ¿Cómo te diste cuenta que te gustaban las niñas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,500",
+				"to": "00:00:05,160"
+			},
+			"offsets": {
+				"from": 2500,
+				"to": 5160
+			},
+			"text": " O sea, ¿cómo te das cuenta de tus perfecciones?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,080",
+				"to": "00:00:09,280"
+			},
+			"offsets": {
+				"from": 7080,
+				"to": 9280
+			},
+			"text": " Cada mundo, o sea, cada cabeza es un mundo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,400",
+				"to": "00:00:11,040"
+			},
+			"offsets": {
+				"from": 9400,
+				"to": 11040
+			},
+			"text": " Claro, y el mundo está lleno de cabezas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,100",
+				"to": "00:00:11,460"
+			},
+			"offsets": {
+				"from": 11100,
+				"to": 11460
+			},
+			"text": " Exacto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,940",
+				"to": "00:00:16,640"
+			},
+			"offsets": {
+				"from": 11940,
+				"to": 16640
+			},
+			"text": " En mi caso, desde muy pequeña, yo veía a algunas niñas y yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,640",
+				"to": "00:00:17,000"
+			},
+			"offsets": {
+				"from": 16640,
+				"to": 17000
+			},
+			"text": " decía,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,100",
+				"to": "00:00:21,420"
+			},
+			"offsets": {
+				"from": 18100,
+				"to": 21420
+			},
+			"text": " me llama la atención, pero no."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,880",
+				"to": "00:00:24,780"
+			},
+			"offsets": {
+				"from": 21880,
+				"to": 24780
+			},
+			"text": " Y yo me decía, no, esto es admiración, porque Dios no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,780",
+				"to": "00:00:26,160"
+			},
+			"offsets": {
+				"from": 24780,
+				"to": 26160
+			},
+			"text": " permite esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,040",
+				"to": "00:00:28,120"
+			},
+			"offsets": {
+				"from": 27040,
+				"to": 28120
+			},
+			"text": " Y en mi familia, menos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,120",
+				"to": "00:00:30,580"
+			},
+			"offsets": {
+				"from": 28120,
+				"to": 30580
+			},
+			"text": " O sea, en mi familia todo era correcto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,640",
+				"to": "00:00:32,000"
+			},
+			"offsets": {
+				"from": 30640,
+				"to": 32000
+			},
+			"text": " Yo le llamo la familia Cadillac."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,160",
+				"to": "00:00:35,430"
+			},
+			"offsets": {
+				"from": 32160,
+				"to": 35430
+			},
+			"text": " O sea, era que mamá, papá, el carro, la casa, el perro y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,430",
+				"to": "00:00:36,560"
+			},
+			"offsets": {
+				"from": 35430,
+				"to": 36560
+			},
+			"text": " todo perfecto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,640",
+				"to": "00:00:37,780"
+			},
+			"offsets": {
+				"from": 36640,
+				"to": 37780
+			},
+			"text": " Trabajo perfecto, mamá perfecta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,840",
+				"to": "00:00:43,020"
+			},
+			"offsets": {
+				"from": 37840,
+				"to": 43020
+			},
+			"text": " Y yo decía, con lo que yo me atreva a decir o insinuar esto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,960",
+				"to": "00:00:45,720"
+			},
+			"offsets": {
+				"from": 43960,
+				"to": 45720
+			},
+			"text": " esto va a ser motivo para, le voy a destruir la vida a mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,720",
+				"to": "00:00:46,140"
+			},
+			"offsets": {
+				"from": 45720,
+				"to": 46140
+			},
+			"text": " mamá,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,200",
+				"to": "00:00:47,340"
+			},
+			"offsets": {
+				"from": 46200,
+				"to": 47340
+			},
+			"text": " le voy a destruir la vida a mi papá."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,460",
+				"to": "00:00:48,300"
+			},
+			"offsets": {
+				"from": 47460,
+				"to": 48300
+			},
+			"text": " ¿Todo eso pensabas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,020",
+				"to": "00:00:50,100"
+			},
+			"offsets": {
+				"from": 49020,
+				"to": 50100
+			},
+			"text": " La carrera a mi papá."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,360",
+				"to": "00:00:53,120"
+			},
+			"offsets": {
+				"from": 50360,
+				"to": 53120
+			},
+			"text": " O sea, yo esto no se lo puedo contar a nadie, ni mi hermana"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,120",
+				"to": "00:00:53,740"
+			},
+			"offsets": {
+				"from": 53120,
+				"to": 53740
+			},
+			"text": " lo sabía."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,200",
+				"to": "00:00:55,120"
+			},
+			"offsets": {
+				"from": 54200,
+				"to": 55120
+			},
+			"text": " O sea, nadie lo sabía."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,120",
+				"to": "00:01:00,520"
+			},
+			"offsets": {
+				"from": 56120,
+				"to": 60520
+			},
+			"text": " Lo intuían porque yo sí era una niña que cuando veía un"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,520",
+				"to": "00:01:02,120"
+			},
+			"offsets": {
+				"from": 60520,
+				"to": 62120
+			},
+			"text": " espacio donde podía ser yo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,760",
+				"to": "00:01:05,900"
+			},
+			"offsets": {
+				"from": 62760,
+				"to": 65900
+			},
+			"text": " en vez de jugar Barbies, pues, jugaba baloncesto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,340",
+				"to": "00:01:06,660"
+			},
+			"offsets": {
+				"from": 66340,
+				"to": 66660
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,240",
+				"to": "00:01:09,080"
+			},
+			"offsets": {
+				"from": 67240,
+				"to": 69080
+			},
+			"text": " O me decían, vaya y juegue con las niñas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,320",
+				"to": "00:01:10,880"
+			},
+			"offsets": {
+				"from": 69320,
+				"to": 70880
+			},
+			"text": " Y yo decía, ay, no, hombre, qué aburrido."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,000",
+				"to": "00:01:12,100"
+			},
+			"offsets": {
+				"from": 71000,
+				"to": 72100
+			},
+			"text": " O sea, ella es puro maquillaje."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,740",
+				"to": "00:01:15,950"
+			},
+			"offsets": {
+				"from": 72740,
+				"to": 75950
+			},
+			"text": " Y a mí me gusta más ir a jugar con pistolita y lanzarnos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,950",
+				"to": "00:01:16,560"
+			},
+			"offsets": {
+				"from": 75950,
+				"to": 76560
+			},
+			"text": " agua."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,160",
+				"to": "00:01:18,820"
+			},
+			"offsets": {
+				"from": 77160,
+				"to": 78820
+			},
+			"text": " Y eso era lo que a mí me gustaba."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,720",
+				"to": "00:01:22,830"
+			},
+			"offsets": {
+				"from": 79720,
+				"to": 82830
+			},
+			"text": " Y claro, cuando esas cosas pasaban, que yo, obviamente soy"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,830",
+				"to": "00:01:23,320"
+			},
+			"offsets": {
+				"from": 82830,
+				"to": 83320
+			},
+			"text": " niña,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,080",
+				"to": "00:01:26,120"
+			},
+			"offsets": {
+				"from": 84080,
+				"to": 86120
+			},
+			"text": " perdí un poco el control."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,320",
+				"to": "00:01:28,420"
+			},
+			"offsets": {
+				"from": 86320,
+				"to": 88420
+			},
+			"text": " Ahí sí la gente le decía a mi mamá y a mi papá, era como,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,060",
+				"to": "00:01:31,600"
+			},
+			"offsets": {
+				"from": 89060,
+				"to": 91600
+			},
+			"text": " ojo, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,920",
+				"to": "00:01:33,020"
+			},
+			"offsets": {
+				"from": 91920,
+				"to": 93020
+			},
+			"text": " Con ella."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,580",
+				"to": "00:01:35,580"
+			},
+			"offsets": {
+				"from": 93580,
+				"to": 95580
+			},
+			"text": " Entonces sí sentía que cuando pasaban esas cosas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,680",
+				"to": "00:01:36,800"
+			},
+			"offsets": {
+				"from": 95680,
+				"to": 96800
+			},
+			"text": " mi mamá en especial,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,520",
+				"to": "00:01:39,060"
+			},
+			"offsets": {
+				"from": 97520,
+				"to": 99060
+			},
+			"text": " sí me agarraba y me decía, ponte el lacito,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,200",
+				"to": "00:01:40,520"
+			},
+			"offsets": {
+				"from": 99200,
+				"to": 100520
+			},
+			"text": " anda, anda, vístete de rosa."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,680",
+				"to": "00:01:40,940"
+			},
+			"offsets": {
+				"from": 100680,
+				"to": 100940
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,260",
+				"to": "00:01:45,020"
+			},
+			"offsets": {
+				"from": 101260,
+				"to": 105020
+			},
+			"text": " Pero siento que más allá de querer obligarme a,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,460",
+				"to": "00:01:47,500"
+			},
+			"offsets": {
+				"from": 105460,
+				"to": 107500
+			},
+			"text": " era su forma de protegerme."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,480",
+				"to": "00:01:52,820"
+			},
+			"offsets": {
+				"from": 109480,
+				"to": 112820
+			},
+			"text": " De decir, ¿cómo hago para que la gente no lo note"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,820",
+				"to": "00:01:54,300"
+			},
+			"offsets": {
+				"from": 112820,
+				"to": 114300
+			},
+			"text": " porque no quiero que ella sufra?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,620",
+				"to": "00:01:54,920"
+			},
+			"offsets": {
+				"from": 114620,
+				"to": 114920
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,500",
+				"to": "00:01:58,260"
+			},
+			"offsets": {
+				"from": 115500,
+				"to": 118260
+			},
+			"text": " Entonces, a veces pasan esas cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,280",
+				"to": "00:02:00,460"
+			},
+			"offsets": {
+				"from": 119280,
+				"to": 120460
+			},
+			"text": " A veces pensamos, no es que mi mamá,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,560",
+				"to": "00:02:01,960"
+			},
+			"offsets": {
+				"from": 120560,
+				"to": 121960
+			},
+			"text": " y yo por muchos años lo pensé."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,480",
+				"to": "00:02:04,380"
+			},
+			"offsets": {
+				"from": 122480,
+				"to": 124380
+			},
+			"text": " Hasta en un momento me molesté con mi mamá y yo dije,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,680",
+				"to": "00:02:06,960"
+			},
+			"offsets": {
+				"from": 124680,
+				"to": 126960
+			},
+			"text": " mi mamá, el día que pueda me voy de mi casa"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,960",
+				"to": "00:02:08,580"
+			},
+			"offsets": {
+				"from": 126960,
+				"to": 128580
+			},
+			"text": " y no voy a soportar más esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,680",
+				"to": "00:02:13,100"
+			},
+			"offsets": {
+				"from": 130680,
+				"to": 133100
+			},
+			"text": " Pero cuando pasan los años, te sientas con tu mamá,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,220",
+				"to": "00:02:14,800"
+			},
+			"offsets": {
+				"from": 133220,
+				"to": 134800
+			},
+			"text": " ya han pasado cosas, conversas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,140",
+				"to": "00:02:18,460"
+			},
+			"offsets": {
+				"from": 135140,
+				"to": 138460
+			},
+			"text": " entiendes que no era que ella te quería obligar"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,460",
+				"to": "00:02:20,820"
+			},
+			"offsets": {
+				"from": 138460,
+				"to": 140820
+			},
+			"text": " a ser como ella específicamente quería, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,520",
+				"to": "00:02:23,660"
+			},
+			"offsets": {
+				"from": 141520,
+				"to": 143660
+			},
+			"text": " Te das cuenta que en el entorno donde estás,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,840",
+				"to": "00:02:24,760"
+			},
+			"offsets": {
+				"from": 143840,
+				"to": 144760
+			},
+			"text": " te van a apuntar con un dedo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,760",
+				"to": "00:02:26,280"
+			},
+			"offsets": {
+				"from": 144760,
+				"to": 146280
+			},
+			"text": " y tú no quieres que hieran a tus hijos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,440",
+				"to": "00:02:26,640"
+			},
+			"offsets": {
+				"from": 146440,
+				"to": 146640
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,100",
+				"to": "00:02:29,220"
+			},
+			"offsets": {
+				"from": 148100,
+				"to": 149220
+			},
+			"text": " Y eso hoy lo entiendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,720",
+				"to": "00:02:31,940"
+			},
+			"offsets": {
+				"from": 149720,
+				"to": 151940
+			},
+			"text": " O sea, no soy madre, pero lo veo en mi mamá."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,000",
+				"to": "00:02:34,060"
+			},
+			"offsets": {
+				"from": 152000,
+				"to": 154060
+			},
+			"text": " Mi mamá hace lo que sea porque a nosotras"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,060",
+				"to": "00:02:35,580"
+			},
+			"offsets": {
+				"from": 154060,
+				"to": 155580
+			},
+			"text": " no nos pasa nada malo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,660",
+				"to": "00:02:37,140"
+			},
+			"offsets": {
+				"from": 155660,
+				"to": 157140
+			},
+			"text": " no nos hiera a las personas, ¿sabes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,680",
+				"to": "00:02:40,880"
+			},
+			"offsets": {
+				"from": 160680,
+				"to": 160880
+			},
+			"text": " Gracias por ver el video."
+		}
+	]
+}

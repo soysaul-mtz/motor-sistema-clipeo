@@ -1,0 +1,901 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,920"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 920
+			},
+			"text": " ¿Qué es el ayuno intermitente?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,020",
+				"to": "00:00:04,200"
+			},
+			"offsets": {
+				"from": 1020,
+				"to": 4200
+			},
+			"text": " El ayuno intermitente es un horario en el que puedes comer"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,200",
+				"to": "00:00:06,780"
+			},
+			"offsets": {
+				"from": 4200,
+				"to": 6780
+			},
+			"text": " y otro horario en el que no puedes comer."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,580",
+				"to": "00:00:09,120"
+			},
+			"offsets": {
+				"from": 7580,
+				"to": 9120
+			},
+			"text": " Entonces, ahí es donde la gente se confunde."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,400",
+				"to": "00:00:12,540"
+			},
+			"offsets": {
+				"from": 9400,
+				"to": 12540
+			},
+			"text": " Porque digo, oye, yo hago el horario y pues no estoy bajando."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,040",
+				"to": "00:00:14,920"
+			},
+			"offsets": {
+				"from": 13040,
+				"to": 14920
+			},
+			"text": " Pues es que el horario es el 10%."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,920",
+				"to": "00:00:16,640"
+			},
+			"offsets": {
+				"from": 14920,
+				"to": 16640
+			},
+			"text": " ¿Dónde está el otro 90%?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,260",
+				"to": "00:00:19,120"
+			},
+			"offsets": {
+				"from": 17260,
+				"to": 19120
+			},
+			"text": " En tus hábitos, en tu metabolismo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,480",
+				"to": "00:00:21,280"
+			},
+			"offsets": {
+				"from": 19480,
+				"to": 21280
+			},
+			"text": " Pero prácticamente es un horario."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,860",
+				"to": "00:00:24,080"
+			},
+			"offsets": {
+				"from": 21860,
+				"to": 24080
+			},
+			"text": " O sea, la gente está acostumbrada a comer todo el día"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,080",
+				"to": "00:00:26,170"
+			},
+			"offsets": {
+				"from": 24080,
+				"to": 26170
+			},
+			"text": " y lo que hace el ayuno intermitente es que vas a comer lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,170",
+				"to": "00:00:26,520"
+			},
+			"offsets": {
+				"from": 26170,
+				"to": 26520
+			},
+			"text": " mismo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,840",
+				"to": "00:00:30,360"
+			},
+			"offsets": {
+				"from": 26840,
+				"to": 30360
+			},
+			"text": " pero en un periodo más corto, para que tengas 16 horas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,620",
+				"to": "00:00:32,860"
+			},
+			"offsets": {
+				"from": 30620,
+				"to": 32860
+			},
+			"text": " Y ahí es algo increíble porque en la hora 12,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,180",
+				"to": "00:00:35,670"
+			},
+			"offsets": {
+				"from": 33180,
+				"to": 35670
+			},
+			"text": " tu cuerpo entra en un estado de cetosis y empieza a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,670",
+				"to": "00:00:37,060"
+			},
+			"offsets": {
+				"from": 35670,
+				"to": 37060
+			},
+			"text": " utilizar la grasa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,060",
+				"to": "00:00:40,040"
+			},
+			"offsets": {
+				"from": 37060,
+				"to": 40040
+			},
+			"text": " Como no le has dado de comer, él empieza a utilizar la grasa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,040",
+				"to": "00:00:42,940"
+			},
+			"offsets": {
+				"from": 40040,
+				"to": 42940
+			},
+			"text": " porque la grasa es energía y entonces ahí es donde empiezas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,940",
+				"to": "00:00:43,740"
+			},
+			"offsets": {
+				"from": 42940,
+				"to": 43740
+			},
+			"text": " a bajar de peso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,840",
+				"to": "00:00:48,240"
+			},
+			"offsets": {
+				"from": 44840,
+				"to": 48240
+			},
+			"text": " Y además es algo espectacular porque el ayuno intermitente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,240",
+				"to": "00:00:51,610"
+			},
+			"offsets": {
+				"from": 48240,
+				"to": 51610
+			},
+			"text": " va mucho más allá de realmente sus funciones para vivir más"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,610",
+				"to": "00:00:52,260"
+			},
+			"offsets": {
+				"from": 51610,
+				"to": 52260
+			},
+			"text": " tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,720",
+				"to": "00:00:54,740"
+			},
+			"offsets": {
+				"from": 52720,
+				"to": 54740
+			},
+			"text": " Yo mañana cumplo 56 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,320",
+				"to": "00:00:58,430"
+			},
+			"offsets": {
+				"from": 55320,
+				"to": 58430
+			},
+			"text": " Es algo espectacular el ayuno intermitente porque te mantiene"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,430",
+				"to": "00:00:58,800"
+			},
+			"offsets": {
+				"from": 58430,
+				"to": 58800
+			},
+			"text": " joven."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,900",
+				"to": "00:00:59,500"
+			},
+			"offsets": {
+				"from": 58900,
+				"to": 59500
+			},
+			"text": " Gracias, gracias."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,600",
+				"to": "00:01:00,520"
+			},
+			"offsets": {
+				"from": 59600,
+				"to": 60520
+			},
+			"text": " Felicidades anticipadas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,680",
+				"to": "00:01:01,580"
+			},
+			"offsets": {
+				"from": 60680,
+				"to": 61580
+			},
+			"text": " Muchas gracias, gracias."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,220",
+				"to": "00:01:03,780"
+			},
+			"offsets": {
+				"from": 63220,
+				"to": 63780
+			},
+			"text": " ¿Por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,840",
+				"to": "00:01:05,500"
+			},
+			"offsets": {
+				"from": 63840,
+				"to": 65500
+			},
+			"text": " Porque produces hormona de crecimiento."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,100",
+				"to": "00:01:08,640"
+			},
+			"offsets": {
+				"from": 66100,
+				"to": 68640
+			},
+			"text": " Tú la dejas de producir a los 21, produces menos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,780",
+				"to": "00:01:12,580"
+			},
+			"offsets": {
+				"from": 68780,
+				"to": 72580
+			},
+			"text": " pero cuando haces ayuno, el cuerpo lo forzas a sanarse."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,700",
+				"to": "00:01:15,160"
+			},
+			"offsets": {
+				"from": 72700,
+				"to": 75160
+			},
+			"text": " Las células se empiezan a reciclar y empieza a formar"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,160",
+				"to": "00:01:15,960"
+			},
+			"offsets": {
+				"from": 75160,
+				"to": 75960
+			},
+			"text": " nuevas células."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,960",
+				"to": "00:01:19,130"
+			},
+			"offsets": {
+				"from": 75960,
+				"to": 79130
+			},
+			"text": " Y esas células te empiezan a comer las toxinas y entonces"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,130",
+				"to": "00:01:20,720"
+			},
+			"offsets": {
+				"from": 79130,
+				"to": 80720
+			},
+			"text": " por eso te ves más joven,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,920",
+				"to": "00:01:22,600"
+			},
+			"offsets": {
+				"from": 80920,
+				"to": 82600
+			},
+			"text": " tienes más energía, más vitalidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,020",
+				"to": "00:01:26,000"
+			},
+			"offsets": {
+				"from": 83020,
+				"to": 86000
+			},
+			"text": " Y obviamente es muy importante la hormona de crecimiento"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,000",
+				"to": "00:01:27,960"
+			},
+			"offsets": {
+				"from": 86000,
+				"to": 87960
+			},
+			"text": " porque eso va a renovar tus órganos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,060",
+				"to": "00:01:31,300"
+			},
+			"offsets": {
+				"from": 88060,
+				"to": 91300
+			},
+			"text": " Los que renuevan tus órganos, esa es esa hormona y yo necesito."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,800",
+				"to": "00:01:34,780"
+			},
+			"offsets": {
+				"from": 91800,
+				"to": 94780
+			},
+			"text": " Entonces, cuando tú haces bien el ayuno, el hombre aumenta"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,780",
+				"to": "00:01:37,440"
+			},
+			"offsets": {
+				"from": 94780,
+				"to": 97440
+			},
+			"text": " 2000% y la mujer 1200%."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,440",
+				"to": "00:01:40,420"
+			},
+			"offsets": {
+				"from": 97440,
+				"to": 100420
+			},
+			"text": " Además, cuando haces ayunos más prolongados de 21 horas en"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,420",
+				"to": "00:01:41,000"
+			},
+			"offsets": {
+				"from": 100420,
+				"to": 101000
+			},
+			"text": " adelante,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,440",
+				"to": "00:01:44,680"
+			},
+			"offsets": {
+				"from": 101440,
+				"to": 104680
+			},
+			"text": " empiezas a producir células madre, que es algo fenomenal."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,760",
+				"to": "00:01:47,560"
+			},
+			"offsets": {
+				"from": 104760,
+				"to": 107560
+			},
+			"text": " Hay tratamientos de 5000 dólares y lo empiezas a hacer."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,580",
+				"to": "00:01:51,230"
+			},
+			"offsets": {
+				"from": 108580,
+				"to": 111230
+			},
+			"text": " Entonces, si tú entiendes cómo funciona el ayuno intermitente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,230",
+				"to": "00:01:52,200"
+			},
+			"offsets": {
+				"from": 111230,
+				"to": 112200
+			},
+			"text": " ha sido espectacular."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,640",
+				"to": "00:01:55,060"
+			},
+			"offsets": {
+				"from": 112640,
+				"to": 115060
+			},
+			"text": " Y para mí me ha cambiado la vida porque yo era una..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,060",
+				"to": "00:01:58,220"
+			},
+			"offsets": {
+				"from": 115060,
+				"to": 118220
+			},
+			"text": " Yo no fumo, no tomo alcohol, no me gusta."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,120",
+				"to": "00:02:03,920"
+			},
+			"offsets": {
+				"from": 119120,
+				"to": 123920
+			},
+			"text": " Pero sí era la comida, de comer hasta decir, me falta el"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,920",
+				"to": "00:02:04,420"
+			},
+			"offsets": {
+				"from": 123920,
+				"to": 124420
+			},
+			"text": " aire."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,600",
+				"to": "00:02:05,540"
+			},
+			"offsets": {
+				"from": 124600,
+				"to": 125540
+			},
+			"text": " Ahí es cuando paraba."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,660",
+				"to": "00:02:06,240"
+			},
+			"offsets": {
+				"from": 125660,
+				"to": 126240
+			},
+			"text": " ¿En serio, Rapita?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,440",
+				"to": "00:02:06,620"
+			},
+			"offsets": {
+				"from": 126440,
+				"to": 126620
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,940",
+				"to": "00:02:07,300"
+			},
+			"offsets": {
+				"from": 126940,
+				"to": 127300
+			},
+			"text": " Guau."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,420",
+				"to": "00:02:09,670"
+			},
+			"offsets": {
+				"from": 127420,
+				"to": 129670
+			},
+			"text": " Sí, mis hijos se burlaban porque es que cuando mi papá ya"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,670",
+				"to": "00:02:11,380"
+			},
+			"offsets": {
+				"from": 129670,
+				"to": 131380
+			},
+			"text": " está así, ya deja de comer."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,660",
+				"to": "00:02:14,740"
+			},
+			"offsets": {
+				"from": 131660,
+				"to": 134740
+			},
+			"text": " Yo no podía parar, arrasaba, sí arrasaba."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,840",
+				"to": "00:02:17,020"
+			},
+			"offsets": {
+				"from": 134840,
+				"to": 137020
+			},
+			"text": " Yo le decía, puta, ya me han de ver en los bufets y dice,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,020",
+				"to": "00:02:18,880"
+			},
+			"offsets": {
+				"from": 137020,
+				"to": 138880
+			},
+			"text": " ya viene este coate, este no, no sale."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,280",
+				"to": "00:02:21,080"
+			},
+			"offsets": {
+				"from": 139280,
+				"to": 141080
+			},
+			"text": " Define qué es arrasar, qué es comer mucho."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,200",
+				"to": "00:02:25,700"
+			},
+			"offsets": {
+				"from": 141200,
+				"to": 145700
+			},
+			"text": " O sea, por ejemplo, en la noche hacerme cuatro conchas, conchas"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,700",
+				"to": "00:02:29,100"
+			},
+			"offsets": {
+				"from": 145700,
+				"to": 149100
+			},
+			"text": " de pan dulce y luego unos huevos rancheros y cuatro quesadillas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,360",
+				"to": "00:02:33,150"
+			},
+			"offsets": {
+				"from": 149360,
+				"to": 153150
+			},
+			"text": " Y en el bufet cinco cortes de carne, más ensaladas y un"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,150",
+				"to": "00:02:34,800"
+			},
+			"offsets": {
+				"from": 153150,
+				"to": 154800
+			},
+			"text": " chorro de comida."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,000",
+				"to": "00:02:38,780"
+			},
+			"offsets": {
+				"from": 155000,
+				"to": 158780
+			},
+			"text": " O sea, comer como por cuatro personas sin control."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,340",
+				"to": "00:02:42,530"
+			},
+			"offsets": {
+				"from": 159340,
+				"to": 162530
+			},
+			"text": " O sea, a mí no me puedes llevar a comer en ese entonces a"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,530",
+				"to": "00:02:43,960"
+			},
+			"offsets": {
+				"from": 162530,
+				"to": 163960
+			},
+			"text": " una ensaladita."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,160",
+				"to": "00:02:46,340"
+			},
+			"offsets": {
+				"from": 164160,
+				"to": 166340
+			},
+			"text": " Mejor no como porque yo no, no, no es que eso me va a abrir"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,340",
+				"to": "00:02:47,840"
+			},
+			"offsets": {
+				"from": 166340,
+				"to": 167840
+			},
+			"text": " el hambre y no me voy a..."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,840",
+				"to": "00:02:50,820"
+			},
+			"offsets": {
+				"from": 167840,
+				"to": 170820
+			},
+			"text": " O sea, yo llegué a ir a unas comidas y me daba muy poquito"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,820",
+				"to": "00:02:51,500"
+			},
+			"offsets": {
+				"from": 170820,
+				"to": 171500
+			},
+			"text": " de comer."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:51,620",
+				"to": "00:02:55,320"
+			},
+			"offsets": {
+				"from": 171620,
+				"to": 175320
+			},
+			"text": " Me tenía que salir, llegar a mi casa a comer como loco y ya"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,320",
+				"to": "00:02:56,320"
+			},
+			"offsets": {
+				"from": 175320,
+				"to": 176320
+			},
+			"text": " llenarme."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:56,480",
+				"to": "00:03:00,870"
+			},
+			"offsets": {
+				"from": 176480,
+				"to": 180870
+			},
+			"text": " O sea, como el que toma tantito alcohol, le das tantito a"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:00,870",
+				"to": "00:03:01,800"
+			},
+			"offsets": {
+				"from": 180870,
+				"to": 181800
+			},
+			"text": " la..."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,800",
+				"to": "00:03:04,020"
+			},
+			"offsets": {
+				"from": 181800,
+				"to": 184020
+			},
+			"text": " Y empieza a seguir y le detona."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:04,260",
+				"to": "00:03:05,860"
+			},
+			"offsets": {
+				"from": 184260,
+				"to": 185860
+			},
+			"text": " Y entonces yo era esa persona."
+		}
+	]
+}

@@ -1,0 +1,813 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,860"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 860
+			},
+			"text": " El bebé es feo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,980",
+				"to": "00:00:03,220"
+			},
+			"offsets": {
+				"from": 980,
+				"to": 3220
+			},
+			"text": " El bebé es feo y hay que cambiarlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,580",
+				"to": "00:00:07,680"
+			},
+			"offsets": {
+				"from": 3580,
+				"to": 7680
+			},
+			"text": " A ver, hay uno que es muy actual y es que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,680",
+				"to": "00:00:13,020"
+			},
+			"offsets": {
+				"from": 7680,
+				"to": 13020
+			},
+			"text": " cuando un CEO o un fundador delega,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,860",
+				"to": "00:00:17,430"
+			},
+			"offsets": {
+				"from": 13860,
+				"to": 17430
+			},
+			"text": " ¿en qué momento deja de ser tu bebé y confías en la gente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,430",
+				"to": "00:00:20,100"
+			},
+			"offsets": {
+				"from": 17430,
+				"to": 20100
+			},
+			"text": " que contratas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,100",
+				"to": "00:00:24,050"
+			},
+			"offsets": {
+				"from": 20100,
+				"to": 24050
+			},
+			"text": " para que hagan el trabajo y cómo ese traspaso de poderes se"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,050",
+				"to": "00:00:24,600"
+			},
+			"offsets": {
+				"from": 24050,
+				"to": 24600
+			},
+			"text": " hace?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,100",
+				"to": "00:00:26,880"
+			},
+			"offsets": {
+				"from": 25100,
+				"to": 26880
+			},
+			"text": " Soltar el bebé."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,880",
+				"to": "00:00:29,120"
+			},
+			"offsets": {
+				"from": 26880,
+				"to": 29120
+			},
+			"text": " Claro, ahora hay una cosa muy interesante que está pasando"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,120",
+				"to": "00:00:30,080"
+			},
+			"offsets": {
+				"from": 29120,
+				"to": 30080
+			},
+			"text": " con la inteligencia artificial."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,700",
+				"to": "00:00:32,300"
+			},
+			"offsets": {
+				"from": 30700,
+				"to": 32300
+			},
+			"text": " Pero claro, todo el mundo sabe de todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,480",
+				"to": "00:00:38,220"
+			},
+			"offsets": {
+				"from": 33480,
+				"to": 38220
+			},
+			"text": " Entonces, ese momento de cuando sueltas es muy crítico"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,220",
+				"to": "00:00:41,920"
+			},
+			"offsets": {
+				"from": 38220,
+				"to": 41920
+			},
+			"text": " y muchos fundadores esperan demasiado tarde para soltarlo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,920",
+				"to": "00:00:47,460"
+			},
+			"offsets": {
+				"from": 41920,
+				"to": 47460
+			},
+			"text": " y no escalan tan rápido como deberían porque no saben delegar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,460",
+				"to": "00:00:48,380"
+			},
+			"offsets": {
+				"from": 47460,
+				"to": 48380
+			},
+			"text": " tanto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,180",
+				"to": "00:00:53,130"
+			},
+			"offsets": {
+				"from": 49180,
+				"to": 53130
+			},
+			"text": " Otro que me gusta mucho es cuando un emprendedor se enamora"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,130",
+				"to": "00:00:54,020"
+			},
+			"offsets": {
+				"from": 53130,
+				"to": 54020
+			},
+			"text": " de su idea"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,020",
+				"to": "00:00:58,520"
+			},
+			"offsets": {
+				"from": 55020,
+				"to": 58520
+			},
+			"text": " y no se da cuenta que el bebé es feo y no lo dice."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,580",
+				"to": "00:01:03,400"
+			},
+			"offsets": {
+				"from": 61580,
+				"to": 63400
+			},
+			"text": " Yo lo digo mucho en mis conferencias."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,040",
+				"to": "00:01:06,360"
+			},
+			"offsets": {
+				"from": 64040,
+				"to": 66360
+			},
+			"text": " No te enamores de tu producto o servicio."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,580",
+				"to": "00:01:07,580"
+			},
+			"offsets": {
+				"from": 66580,
+				"to": 67580
+			},
+			"text": " Enamórate del mercado."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,740",
+				"to": "00:01:09,080"
+			},
+			"offsets": {
+				"from": 67740,
+				"to": 69080
+			},
+			"text": " Pero me gusta más cómo lo dices tú."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,100",
+				"to": "00:01:09,380"
+			},
+			"offsets": {
+				"from": 69100,
+				"to": 69380
+			},
+			"text": " Claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,700",
+				"to": "00:01:11,300"
+			},
+			"offsets": {
+				"from": 69700,
+				"to": 71300
+			},
+			"text": " Te enamoras del bebé y el bebé está feo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,360",
+				"to": "00:01:11,980"
+			},
+			"offsets": {
+				"from": 71360,
+				"to": 71980
+			},
+			"text": " ¿El bebé es feo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,080",
+				"to": "00:01:13,260"
+			},
+			"offsets": {
+				"from": 72080,
+				"to": 73260
+			},
+			"text": " Ay, es buenísimo esa."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,280",
+				"to": "00:01:15,520"
+			},
+			"offsets": {
+				"from": 73280,
+				"to": 75520
+			},
+			"text": " Claro, y las abuelas dicen, el bebé es feo, hay que quererlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,600",
+				"to": "00:01:17,620"
+			},
+			"offsets": {
+				"from": 75600,
+				"to": 77620
+			},
+			"text": " Pero bueno, en el mundo de los niños no hay que quererlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,760",
+				"to": "00:01:19,300"
+			},
+			"offsets": {
+				"from": 77760,
+				"to": 79300
+			},
+			"text": " No te obliga a nadie a quererlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,520",
+				"to": "00:01:20,340"
+			},
+			"offsets": {
+				"from": 79520,
+				"to": 80340
+			},
+			"text": " ¿Puedes cambiar de bebé?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,480",
+				"to": "00:01:21,500"
+			},
+			"offsets": {
+				"from": 80480,
+				"to": 81500
+			},
+			"text": " Qué hermoso concepto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,560",
+				"to": "00:01:22,520"
+			},
+			"offsets": {
+				"from": 81560,
+				"to": 82520
+			},
+			"text": " No lo había escuchado así."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,740",
+				"to": "00:01:23,000"
+			},
+			"offsets": {
+				"from": 82740,
+				"to": 83000
+			},
+			"text": " Bueno."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,300",
+				"to": "00:01:23,960"
+			},
+			"offsets": {
+				"from": 83300,
+				"to": 83960
+			},
+			"text": " El bebé es feo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,100",
+				"to": "00:01:26,380"
+			},
+			"offsets": {
+				"from": 84100,
+				"to": 86380
+			},
+			"text": " El bebé es feo y hay que cambiarlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,700",
+				"to": "00:01:29,440"
+			},
+			"offsets": {
+				"from": 86700,
+				"to": 89440
+			},
+			"text": " Y luego también es muy interesante cuando cambias."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,540",
+				"to": "00:01:30,580"
+			},
+			"offsets": {
+				"from": 89540,
+				"to": 90580
+			},
+			"text": " Este también es otro de los errores."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,700",
+				"to": "00:01:32,980"
+			},
+			"offsets": {
+				"from": 90700,
+				"to": 92980
+			},
+			"text": " Cuando cambias, cuando te das cuenta que el bebé es feo hay"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,980",
+				"to": "00:01:33,800"
+			},
+			"offsets": {
+				"from": 92980,
+				"to": 93800
+			},
+			"text": " que cambiarlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,420",
+				"to": "00:01:36,740"
+			},
+			"offsets": {
+				"from": 94420,
+				"to": 96740
+			},
+			"text": " Ese pivot que se llama en Estados Unidos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,880",
+				"to": "00:01:39,220"
+			},
+			"offsets": {
+				"from": 96880,
+				"to": 99220
+			},
+			"text": " Mucha gente lo hace a medias."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,720",
+				"to": "00:01:42,380"
+			},
+			"offsets": {
+				"from": 99720,
+				"to": 102380
+			},
+			"text": " No hace un commit completo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,820",
+				"to": "00:01:47,540"
+			},
+			"offsets": {
+				"from": 102820,
+				"to": 107540
+			},
+			"text": " No se echa al 100% en ese cambio."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,240",
+				"to": "00:01:51,900"
+			},
+			"offsets": {
+				"from": 108240,
+				"to": 111900
+			},
+			"text": " Y confundes a los empleados, confundes a los clientes, confundes"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,900",
+				"to": "00:01:53,000"
+			},
+			"offsets": {
+				"from": 111900,
+				"to": 113000
+			},
+			"text": " al mercado."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,660",
+				"to": "00:01:55,920"
+			},
+			"offsets": {
+				"from": 113660,
+				"to": 115920
+			},
+			"text": " Y muchas veces acabas perdiendo a mucho talento, acabas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,920",
+				"to": "00:01:58,360"
+			},
+			"offsets": {
+				"from": 115920,
+				"to": 118360
+			},
+			"text": " perdiendo a clientes porque no has sido capaz de tener esa"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,360",
+				"to": "00:01:58,860"
+			},
+			"offsets": {
+				"from": 118360,
+				"to": 118860
+			},
+			"text": " historia."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,380",
+				"to": "00:02:02,580"
+			},
+			"offsets": {
+				"from": 119380,
+				"to": 122580
+			},
+			"text": " Que es una cosa muy difícil de hacer porque tú eres un"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,580",
+				"to": "00:02:05,340"
+			},
+			"offsets": {
+				"from": 122580,
+				"to": 125340
+			},
+			"text": " empresario y eres un emprendedor."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,500",
+				"to": "00:02:08,380"
+			},
+			"offsets": {
+				"from": 125500,
+				"to": 128380
+			},
+			"text": " Y yo he creado productos dentro de mis empresas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,940",
+				"to": "00:02:12,970"
+			},
+			"offsets": {
+				"from": 129940,
+				"to": 132970
+			},
+			"text": " Es un equilibrio muy difícil entre convencer a todo el"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,970",
+				"to": "00:02:16,080"
+			},
+			"offsets": {
+				"from": 132970,
+				"to": 136080
+			},
+			"text": " mundo de que tu idea es la mejor del mundo y al mismo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,080",
+				"to": "00:02:18,940"
+			},
+			"offsets": {
+				"from": 136080,
+				"to": 138940
+			},
+			"text": " tiempo darte cuenta que tu bebé es feo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,960",
+				"to": "00:02:24,090"
+			},
+			"offsets": {
+				"from": 139960,
+				"to": 144090
+			},
+			"text": " Llevas tantos meses creando ese hype, motivando a todo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,090",
+				"to": "00:02:26,040"
+			},
+			"offsets": {
+				"from": 144090,
+				"to": 146040
+			},
+			"text": " porque la gente no lo ve."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,600",
+				"to": "00:02:29,140"
+			},
+			"offsets": {
+				"from": 146600,
+				"to": 149140
+			},
+			"text": " Eso que tú ves, el futuro y la oportunidad que tú ves en tu"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,140",
+				"to": "00:02:30,820"
+			},
+			"offsets": {
+				"from": 149140,
+				"to": 150820
+			},
+			"text": " negocio, otros no lo ven."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,020",
+				"to": "00:02:31,880"
+			},
+			"offsets": {
+				"from": 151020,
+				"to": 151880
+			},
+			"text": " No lo han visto aún."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,720",
+				"to": "00:02:35,170"
+			},
+			"offsets": {
+				"from": 152720,
+				"to": 155170
+			},
+			"text": " Entonces tú haces, eres ese agente de cambio, eres ese agente"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,170",
+				"to": "00:02:38,320"
+			},
+			"offsets": {
+				"from": 155170,
+				"to": 158320
+			},
+			"text": " motivador en el que tienes que convencerles a todos, poner"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,320",
+				"to": "00:02:39,220"
+			},
+			"offsets": {
+				"from": 158320,
+				"to": 159220
+			},
+			"text": " la energía."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,040",
+				"to": "00:02:42,820"
+			},
+			"offsets": {
+				"from": 160040,
+				"to": 162820
+			},
+			"text": " Pero claro, también detrás en tu cabeza tienes que estar"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,820",
+				"to": "00:02:47,140"
+			},
+			"offsets": {
+				"from": 162820,
+				"to": 167140
+			},
+			"text": " examinando si la idea es buena, si el mercado está funcionando."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,140",
+				"to": "00:02:50,800"
+			},
+			"offsets": {
+				"from": 167140,
+				"to": 170800
+			},
+			"text": " Entonces llega un momento en el que te convences de decir,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,800",
+				"to": "00:02:52,000"
+			},
+			"offsets": {
+				"from": 170800,
+				"to": 172000
+			},
+			"text": " no, esto no es."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,500",
+				"to": "00:02:53,000"
+			},
+			"offsets": {
+				"from": 172500,
+				"to": 173000
+			},
+			"text": " Tienes que cambiar."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,600",
+				"to": "00:02:56,250"
+			},
+			"offsets": {
+				"from": 173600,
+				"to": 176250
+			},
+			"text": " Tienes que volver a convencer a todo el mundo otra vez de"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:56,250",
+				"to": "00:02:59,220"
+			},
+			"offsets": {
+				"from": 176250,
+				"to": 179220
+			},
+			"text": " que esto ya no lo hacemos, hacemos otra cosa."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,400",
+				"to": "00:03:02,100"
+			},
+			"offsets": {
+				"from": 179400,
+				"to": 182100
+			},
+			"text": " Esa transición es muy difícil."
+		}
+	]
+}

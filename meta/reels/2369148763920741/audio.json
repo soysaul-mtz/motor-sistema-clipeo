@@ -1,0 +1,670 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,480"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2480
+			},
+			"text": " Para no hacerte el cuento largo, yo soy metabolizadora lenta"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,480",
+				"to": "00:00:03,240"
+			},
+			"offsets": {
+				"from": 2480,
+				"to": 3240
+			},
+			"text": " de la cafeína."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,320",
+				"to": "00:00:03,900"
+			},
+			"offsets": {
+				"from": 3320,
+				"to": 3900
+			},
+			"text": " ¿Qué quiere decir?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,900",
+				"to": "00:00:07,470"
+			},
+			"offsets": {
+				"from": 3900,
+				"to": 7470
+			},
+			"text": " Que me tomo el café y se tarda muchas horas mi hígado y mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,470",
+				"to": "00:00:10,160"
+			},
+			"offsets": {
+				"from": 7470,
+				"to": 10160
+			},
+			"text": " cuerpo en detoxificarlo y en eliminarlo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,160",
+				"to": "00:00:12,700"
+			},
+			"offsets": {
+				"from": 10160,
+				"to": 12700
+			},
+			"text": " y que los efectos secundarios se me acumulan."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,240",
+				"to": "00:00:16,050"
+			},
+			"offsets": {
+				"from": 13240,
+				"to": 16050
+			},
+			"text": " Hay personas que son metabolizadoras rápidas, como tu amigo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,050",
+				"to": "00:00:16,700"
+			},
+			"offsets": {
+				"from": 16050,
+				"to": 16700
+			},
+			"text": " Néstor."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,420",
+				"to": "00:00:18,840"
+			},
+			"offsets": {
+				"from": 17420,
+				"to": 18840
+			},
+			"text": " Néstor, Néstor Contreras."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,000",
+				"to": "00:00:20,800"
+			},
+			"offsets": {
+				"from": 19000,
+				"to": 20800
+			},
+			"text": " Néstor es un metabolizador rápido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,960",
+				"to": "00:00:23,840"
+			},
+			"offsets": {
+				"from": 20960,
+				"to": 23840
+			},
+			"text": " Eso quiere decir que lo toma y lo elimina muy rápido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,380",
+				"to": "00:00:25,840"
+			},
+			"offsets": {
+				"from": 24380,
+				"to": 25840
+			},
+			"text": " Y pasan dos cosas interesantes aquí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,980",
+				"to": "00:00:28,390"
+			},
+			"offsets": {
+				"from": 25980,
+				"to": 28390
+			},
+			"text": " Para los que somos metabolizadores lentos, el café no tiene"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,390",
+				"to": "00:00:29,440"
+			},
+			"offsets": {
+				"from": 28390,
+				"to": 29440
+			},
+			"text": " muchos beneficios."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,440",
+				"to": "00:00:31,300"
+			},
+			"offsets": {
+				"from": 29440,
+				"to": 31300
+			},
+			"text": " Al revés, puede hacernos más daño que bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,380",
+				"to": "00:00:33,850"
+			},
+			"offsets": {
+				"from": 31380,
+				"to": 33850
+			},
+			"text": " Para los que son metabolizadores rápidos, se lo toman, les"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,850",
+				"to": "00:00:36,100"
+			},
+			"offsets": {
+				"from": 33850,
+				"to": 36100
+			},
+			"text": " cae bien, no tiene problema, no les afecta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,700",
+				"to": "00:00:39,910"
+			},
+			"offsets": {
+				"from": 36700,
+				"to": 39910
+			},
+			"text": " Probablemente tiene beneficios cognitivos, menos riesgo de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,910",
+				"to": "00:00:42,100"
+			},
+			"offsets": {
+				"from": 39910,
+				"to": 42100
+			},
+			"text": " Parkinson, entre otras cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,640",
+				"to": "00:00:45,100"
+			},
+			"offsets": {
+				"from": 42640,
+				"to": 45100
+			},
+			"text": " Pero tampoco es práctica."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,480",
+				"to": "00:00:47,870"
+			},
+			"offsets": {
+				"from": 45480,
+				"to": 47870
+			},
+			"text": " Lo que acaba sucediendo es que muchas personas no quieren"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,870",
+				"to": "00:00:49,620"
+			},
+			"offsets": {
+				"from": 47870,
+				"to": 49620
+			},
+			"text": " ver que son sensibles a la cafeína"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,620",
+				"to": "00:00:52,690"
+			},
+			"offsets": {
+				"from": 49620,
+				"to": 52690
+			},
+			"text": " y nada más se lo toman y todos los días van tomando y subiendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,690",
+				"to": "00:00:53,360"
+			},
+			"offsets": {
+				"from": 52690,
+				"to": 53360
+			},
+			"text": " la cantidad"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,360",
+				"to": "00:00:55,300"
+			},
+			"offsets": {
+				"from": 53360,
+				"to": 55300
+			},
+			"text": " y van generando cierta tolerancia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,180",
+				"to": "00:00:59,250"
+			},
+			"offsets": {
+				"from": 56180,
+				"to": 59250
+			},
+			"text": " Lo que tenía de efecto positivo un café hoy, para muchas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,250",
+				"to": "00:01:02,760"
+			},
+			"offsets": {
+				"from": 59250,
+				"to": 62760
+			},
+			"text": " personas, en algunas semanas, meses, a lo mejor, ya no"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,760",
+				"to": "00:01:03,840"
+			},
+			"offsets": {
+				"from": 62760,
+				"to": 63840
+			},
+			"text": " tiene el mismo efecto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,980",
+				"to": "00:01:06,750"
+			},
+			"offsets": {
+				"from": 63980,
+				"to": 66750
+			},
+			"text": " No sé si te ha pasado, yo no tomo café, pero quien toma"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,750",
+				"to": "00:01:08,900"
+			},
+			"offsets": {
+				"from": 66750,
+				"to": 68900
+			},
+			"text": " café para sentirse alerta, activo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,160",
+				"to": "00:01:11,520"
+			},
+			"offsets": {
+				"from": 69160,
+				"to": 71520
+			},
+			"text": " llega un punto en donde necesita café y medio o dos cafés"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,520",
+				"to": "00:01:14,760"
+			},
+			"offsets": {
+				"from": 71520,
+				"to": 74760
+			},
+			"text": " para lograr el mismo efecto porque van generando tolerancia."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,760",
+				"to": "00:01:17,280"
+			},
+			"offsets": {
+				"from": 74760,
+				"to": 77280
+			},
+			"text": " Entonces, si eres tolerante, pues ya no aplica esto del"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,280",
+				"to": "00:01:18,140"
+			},
+			"offsets": {
+				"from": 77280,
+				"to": 78140
+			},
+			"text": " metabolismo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,380",
+				"to": "00:01:21,940"
+			},
+			"offsets": {
+				"from": 78380,
+				"to": 81940
+			},
+			"text": " Tenemos que usar el café como una sustancia porque te gusta"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,940",
+				"to": "00:01:24,860"
+			},
+			"offsets": {
+				"from": 81940,
+				"to": 84860
+			},
+			"text": " y porque te ayuda, no porque dependes de ella."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,020",
+				"to": "00:01:27,220"
+			},
+			"offsets": {
+				"from": 85020,
+				"to": 87220
+			},
+			"text": " Y eso es muy importante porque sí puede afectar, de alguna"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,220",
+				"to": "00:01:29,000"
+			},
+			"offsets": {
+				"from": 87220,
+				"to": 89000
+			},
+			"text": " manera, la arquitectura de tu sueño."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,100",
+				"to": "00:01:31,820"
+			},
+			"offsets": {
+				"from": 89100,
+				"to": 91820
+			},
+			"text": " La forma en la que va ocurriendo el sueño es todo un arte."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,400",
+				"to": "00:01:34,820"
+			},
+			"offsets": {
+				"from": 92400,
+				"to": 94820
+			},
+			"text": " El sueño ocurre por etapas, en ciclos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,060",
+				"to": "00:01:36,540"
+			},
+			"offsets": {
+				"from": 95060,
+				"to": 96540
+			},
+			"text": " No es que apagas el switch y te duermes."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,640",
+				"to": "00:01:39,720"
+			},
+			"offsets": {
+				"from": 96640,
+				"to": 99720
+			},
+			"text": " A veces el cerebro está incluso más activo que estando despiertos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,300",
+				"to": "00:01:43,240"
+			},
+			"offsets": {
+				"from": 100300,
+				"to": 103240
+			},
+			"text": " Entonces, para poder conservar esas etapas de sueño que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,240",
+				"to": "00:01:44,940"
+			},
+			"offsets": {
+				"from": 103240,
+				"to": 104940
+			},
+			"text": " para muchos que ya medimos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,760",
+				"to": "00:01:48,460"
+			},
+			"offsets": {
+				"from": 105760,
+				"to": 108460
+			},
+			"text": " y medimos indirectamente, lo digo, porque no estás midiendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,460",
+				"to": "00:01:49,880"
+			},
+			"offsets": {
+				"from": 108460,
+				"to": 109880
+			},
+			"text": " con el WUV ni con el ORA,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,940",
+				"to": "00:01:51,040"
+			},
+			"offsets": {
+				"from": 109940,
+				"to": 111040
+			},
+			"text": " no estás midiendo el sueño, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,040",
+				"to": "00:01:53,660"
+			},
+			"offsets": {
+				"from": 111040,
+				"to": 113660
+			},
+			"text": " Estás midiendo la frecuencia cardíaca, estás metiendo otras"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,660",
+				"to": "00:01:56,820"
+			},
+			"offsets": {
+				"from": 113660,
+				"to": 116820
+			},
+			"text": " cosas que te hacen saber cómo podría estar ese sueño."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,460",
+				"to": "00:02:00,560"
+			},
+			"offsets": {
+				"from": 117460,
+				"to": 120560
+			},
+			"text": " Entonces, esas fases se alteran mucho con la cafeína cuando"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,560",
+				"to": "00:02:02,700"
+			},
+			"offsets": {
+				"from": 120560,
+				"to": 122700
+			},
+			"text": " está muy pegadita a la hora de dormir."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,880",
+				"to": "00:02:05,340"
+			},
+			"offsets": {
+				"from": 122880,
+				"to": 125340
+			},
+			"text": " Aunque seas un metabolizador rápido, Néstor, por favor,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,340",
+				"to": "00:02:09,420"
+			},
+			"offsets": {
+				"from": 125340,
+				"to": 129420
+			},
+			"text": " deja tu café por lo menos 6 a 8 horas antes de dormir"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,420",
+				"to": "00:02:12,040"
+			},
+			"offsets": {
+				"from": 129420,
+				"to": 132040
+			},
+			"text": " para que no acabe afectando y alterando tu sueño."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,160",
+				"to": "00:02:14,300"
+			},
+			"offsets": {
+				"from": 132160,
+				"to": 134300
+			},
+			"text": " Porque aunque no lo sientas y te quedes dormido súper"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,300",
+				"to": "00:02:14,780"
+			},
+			"offsets": {
+				"from": 134300,
+				"to": 134780
+			},
+			"text": " rápido,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,460",
+				"to": "00:02:18,100"
+			},
+			"offsets": {
+				"from": 135460,
+				"to": 138100
+			},
+			"text": " en cuestiones más sutiles, en esas fases de sueño, no vas a"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,100",
+				"to": "00:02:19,920"
+			},
+			"offsets": {
+				"from": 138100,
+				"to": 139920
+			},
+			"text": " tener la misma proporción."
+		}
+	]
+}

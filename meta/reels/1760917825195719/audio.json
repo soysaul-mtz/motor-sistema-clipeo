@@ -1,0 +1,274 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,190"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2190
+			},
+			"text": " Empecé a comparar con todos mis chavos a mi alrededor y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,190",
+				"to": "00:00:03,540"
+			},
+			"offsets": {
+				"from": 2190,
+				"to": 3540
+			},
+			"text": " pensé en su futuro."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,760",
+				"to": "00:00:06,130"
+			},
+			"offsets": {
+				"from": 3760,
+				"to": 6130
+			},
+			"text": " ¿Qué les depara a estos cabrones que yo voy en mi salón en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,130",
+				"to": "00:00:06,800"
+			},
+			"offsets": {
+				"from": 6130,
+				"to": 6800
+			},
+			"text": " la prepa?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,140",
+				"to": "00:00:07,720"
+			},
+			"offsets": {
+				"from": 7140,
+				"to": 7720
+			},
+			"text": " ¿Qué les depara?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,660",
+				"to": "00:00:11,400"
+			},
+			"offsets": {
+				"from": 8660,
+				"to": 11400
+			},
+			"text": " Seguramente la gran mayoría van a estudiar, a lo mejor"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,400",
+				"to": "00:00:13,620"
+			},
+			"offsets": {
+				"from": 11400,
+				"to": 13620
+			},
+			"text": " algunos se encuentran en un trabajito,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,040",
+				"to": "00:00:16,640"
+			},
+			"offsets": {
+				"from": 14040,
+				"to": 16640
+			},
+			"text": " la gran mayoría de ellos van a trabajar con sus papás y sus"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,640",
+				"to": "00:00:18,400"
+			},
+			"offsets": {
+				"from": 16640,
+				"to": 18400
+			},
+			"text": " papás no les van a exigir nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,360",
+				"to": "00:00:21,800"
+			},
+			"offsets": {
+				"from": 19360,
+				"to": 21800
+			},
+			"text": " Y yo decía, es que no quiero ser como ellos, yo no quiero"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,800",
+				"to": "00:00:23,540"
+			},
+			"offsets": {
+				"from": 21800,
+				"to": 23540
+			},
+			"text": " ser como estos cabrones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,580",
+				"to": "00:00:28,000"
+			},
+			"offsets": {
+				"from": 24580,
+				"to": 28000
+			},
+			"text": " no quiero ser ni parecerme a ellos en absolutamente nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,440",
+				"to": "00:00:34,920"
+			},
+			"offsets": {
+				"from": 29440,
+				"to": 34920
+			},
+			"text": " Y para mí la única manera de salir de ese sistema fue el emprendimiento."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,000",
+				"to": "00:00:40,040"
+			},
+			"offsets": {
+				"from": 37000,
+				"to": 40040
+			},
+			"text": " Porque el emprendimiento es tomar riesgos, es empujarte a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,040",
+				"to": "00:00:41,900"
+			},
+			"offsets": {
+				"from": 40040,
+				"to": 41900
+			},
+			"text": " seguir adelante."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,300",
+				"to": "00:00:44,610"
+			},
+			"offsets": {
+				"from": 42300,
+				"to": 44610
+			},
+			"text": " Porque un cliente no te va a tratar bonito, un proveedor no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,610",
+				"to": "00:00:45,740"
+			},
+			"offsets": {
+				"from": 44610,
+				"to": 45740
+			},
+			"text": " te va a tratar bonito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,320",
+				"to": "00:00:49,980"
+			},
+			"offsets": {
+				"from": 47320,
+				"to": 49980
+			},
+			"text": " Es ponerte en situaciones incómodas todo el tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,340",
+				"to": "00:00:52,680"
+			},
+			"offsets": {
+				"from": 50340,
+				"to": 52680
+			},
+			"text": " Cuando estás empezando en el emprendimiento no sabes nada,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,680",
+				"to": "00:00:55,360"
+			},
+			"offsets": {
+				"from": 52680,
+				"to": 55360
+			},
+			"text": " no tienes habilidades, eres nadie."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,360",
+				"to": "00:00:59,000"
+			},
+			"offsets": {
+				"from": 55360,
+				"to": 59000
+			},
+			"text": " Y tienes que saber pasar esa barrera."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,500",
+				"to": "00:01:02,500"
+			},
+			"offsets": {
+				"from": 59500,
+				"to": 62500
+			},
+			"text": " Esa fue mi manera de desarrollarme como persona, el emprendimiento."
+		}
+	]
+}

@@ -1,0 +1,824 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,140"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3140
+			},
+			"text": " Porque ¿tú sabes cuál es la mejor respuesta a un te quiero"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,140",
+				"to": "00:00:04,780"
+			},
+			"offsets": {
+				"from": 3140,
+				"to": 4780
+			},
+			"text": " mucho o un te amo mucho?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,280",
+				"to": "00:00:09,080"
+			},
+			"offsets": {
+				"from": 6280,
+				"to": 9080
+			},
+			"text": " ¿Yo más? ¿Yo te amo también? ¿Yo también? ¿Cuál sería?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,500",
+				"to": "00:00:12,460"
+			},
+			"offsets": {
+				"from": 9500,
+				"to": 12460
+			},
+			"text": " Eso es lo que socialmente decimos, que para mí es equivocado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,860",
+				"to": "00:00:14,240"
+			},
+			"offsets": {
+				"from": 12860,
+				"to": 14240
+			},
+			"text": " ¿La mejor respuesta a un te amo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,260",
+				"to": "00:00:15,860"
+			},
+			"offsets": {
+				"from": 14260,
+				"to": 15860
+			},
+			"text": " Sí, me equivoco porque yo cuando me dicen te amo, yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,860",
+				"to": "00:00:17,060"
+			},
+			"offsets": {
+				"from": 15860,
+				"to": 17060
+			},
+			"text": " también te amo, yo te amo más."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,460",
+				"to": "00:00:19,560"
+			},
+			"offsets": {
+				"from": 17460,
+				"to": 19560
+			},
+			"text": " O te amo, mi amor. ¿Cuál es la mejor respuesta?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,240",
+				"to": "00:00:21,600"
+			},
+			"offsets": {
+				"from": 20240,
+				"to": 21600
+			},
+			"text": " Y yo me siento muy amado por ti."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,000",
+				"to": "00:00:24,240"
+			},
+			"offsets": {
+				"from": 23000,
+				"to": 24240
+			},
+			"text": " Fíjate la magnitud de esa frase."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,660",
+				"to": "00:00:24,980"
+			},
+			"offsets": {
+				"from": 24660,
+				"to": 24980
+			},
+			"text": " Tómala."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,700",
+				"to": "00:00:26,280"
+			},
+			"offsets": {
+				"from": 25700,
+				"to": 26280
+			},
+			"text": " Porque en realidad..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,280",
+				"to": "00:00:27,740"
+			},
+			"offsets": {
+				"from": 26280,
+				"to": 27740
+			},
+			"text": " Estoy tomando nota, ¿eh? Estoy tomando nota."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,740",
+				"to": "00:00:29,560"
+			},
+			"offsets": {
+				"from": 27740,
+				"to": 29560
+			},
+			"text": " Mi amor, ya sabes cómo te voy a contestar ahora."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,500",
+				"to": "00:00:33,030"
+			},
+			"offsets": {
+				"from": 30500,
+				"to": 33030
+			},
+			"text": " Porque eso determina qué tanto amor existe realmente en la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,030",
+				"to": "00:00:35,280"
+			},
+			"offsets": {
+				"from": 33030,
+				"to": 35280
+			},
+			"text": " relación, si realmente se está sintiendo amado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,660",
+				"to": "00:00:37,780"
+			},
+			"offsets": {
+				"from": 35660,
+				"to": 37780
+			},
+			"text": " Entonces, hay cinco lenguajes del amor en función de la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,780",
+				"to": "00:00:40,360"
+			},
+			"offsets": {
+				"from": 37780,
+				"to": 40360
+			},
+			"text": " susceptibilidad que hayas tenido en tu medio ambiente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,500",
+				"to": "00:00:41,120"
+			},
+			"offsets": {
+				"from": 40500,
+				"to": 41120
+			},
+			"text": " Cinco lenguajes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,620",
+				"to": "00:00:42,520"
+			},
+			"offsets": {
+				"from": 41620,
+				"to": 42520
+			},
+			"text": " Empezamos por el primero."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,940",
+				"to": "00:00:43,840"
+			},
+			"offsets": {
+				"from": 42940,
+				"to": 43840
+			},
+			"text": " Afirmaciones positivas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,120",
+				"to": "00:00:44,340"
+			},
+			"offsets": {
+				"from": 44120,
+				"to": 44340
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,080",
+				"to": "00:00:47,250"
+			},
+			"offsets": {
+				"from": 45080,
+				"to": 47250
+			},
+			"text": " Es decir, por ejemplo, yo sé que a ti te gusta que te digan"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,250",
+				"to": "00:00:50,220"
+			},
+			"offsets": {
+				"from": 47250,
+				"to": 50220
+			},
+			"text": " lo chingón que tú eres, que te digan lo buen proveedor,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,640",
+				"to": "00:00:52,630"
+			},
+			"offsets": {
+				"from": 50640,
+				"to": 52630
+			},
+			"text": " que te digan lo bien que lo haces con tu familia, porque"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,630",
+				"to": "00:00:55,080"
+			},
+			"offsets": {
+				"from": 52630,
+				"to": 55080
+			},
+			"text": " para ti es importante y eso lo he podido detectar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,260",
+				"to": "00:00:55,460"
+			},
+			"offsets": {
+				"from": 55260,
+				"to": 55460
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,580",
+				"to": "00:00:58,900"
+			},
+			"offsets": {
+				"from": 56580,
+				"to": 58900
+			},
+			"text": " Otra que también, por ejemplo, porque tú eres bilingüe en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,900",
+				"to": "00:00:59,920"
+			},
+			"offsets": {
+				"from": 58900,
+				"to": 59920
+			},
+			"text": " lenguajes del amor."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,140",
+				"to": "00:01:02,540"
+			},
+			"offsets": {
+				"from": 60140,
+				"to": 62540
+			},
+			"text": " Otro, por ejemplo, que maduras tú mucho es el tiempo de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,540",
+				"to": "00:01:03,160"
+			},
+			"offsets": {
+				"from": 62540,
+				"to": 63160
+			},
+			"text": " calidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,940",
+				"to": "00:01:05,420"
+			},
+			"offsets": {
+				"from": 63940,
+				"to": 65420
+			},
+			"text": " Para ti el tiempo de calidad es muy importante."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,640",
+				"to": "00:01:06,240"
+			},
+			"offsets": {
+				"from": 65640,
+				"to": 66240
+			},
+			"text": " Muy importante."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,120",
+				"to": "00:01:08,660"
+			},
+			"offsets": {
+				"from": 67120,
+				"to": 68660
+			},
+			"text": " ¿Has visto? Ya te he psicoanalizado antes."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,840",
+				"to": "00:01:08,940"
+			},
+			"offsets": {
+				"from": 68840,
+				"to": 68940
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,680",
+				"to": "00:01:10,680"
+			},
+			"offsets": {
+				"from": 69680,
+				"to": 70680
+			},
+			"text": " Entonces, ese es el primero."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,240",
+				"to": "00:01:13,980"
+			},
+			"offsets": {
+				"from": 71240,
+				"to": 73980
+			},
+			"text": " Afirmaciones positivas, luego tiempo de calidad, luego actos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,980",
+				"to": "00:01:14,880"
+			},
+			"offsets": {
+				"from": 73980,
+				"to": 74880
+			},
+			"text": " de servicios."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,280",
+				"to": "00:01:17,830"
+			},
+			"offsets": {
+				"from": 75280,
+				"to": 77830
+			},
+			"text": " Por ejemplo, hay personas que su madre les demostraba amor"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,830",
+				"to": "00:01:20,570"
+			},
+			"offsets": {
+				"from": 77830,
+				"to": 80570
+			},
+			"text": " haciéndole la lavadora, preparándole la mejor comida, estando"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,570",
+				"to": "00:01:21,780"
+			},
+			"offsets": {
+				"from": 80570,
+				"to": 81780
+			},
+			"text": " su atención y su servicio."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,420",
+				"to": "00:01:25,140"
+			},
+			"offsets": {
+				"from": 82420,
+				"to": 85140
+			},
+			"text": " Entonces, cuando están en la relación esperan inconscientemente"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,140",
+				"to": "00:01:26,860"
+			},
+			"offsets": {
+				"from": 85140,
+				"to": 86860
+			},
+			"text": " lo mismo y no lo saben cómo verbalizar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,680",
+				"to": "00:01:29,900"
+			},
+			"offsets": {
+				"from": 87680,
+				"to": 89900
+			},
+			"text": " Actos de servicio. Y antes mencionaste tiempo de calidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,240",
+				"to": "00:01:31,000"
+			},
+			"offsets": {
+				"from": 90240,
+				"to": 91000
+			},
+			"text": " Que es diferente."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,500",
+				"to": "00:01:32,460"
+			},
+			"offsets": {
+				"from": 91500,
+				"to": 92460
+			},
+			"text": " Sí, que es un lenguaje."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,600",
+				"to": "00:01:32,920"
+			},
+			"offsets": {
+				"from": 92600,
+				"to": 92920
+			},
+			"text": " También."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,300",
+				"to": "00:01:35,420"
+			},
+			"offsets": {
+				"from": 93300,
+				"to": 95420
+			},
+			"text": " Cuando decís, ese es un gran tema, ¿eh? Tiempo de calidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,420",
+				"to": "00:01:38,220"
+			},
+			"offsets": {
+				"from": 95420,
+				"to": 98220
+			},
+			"text": " ¿Cuánto es el tiempo de calidad correcto?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,040",
+				"to": "00:01:43,310"
+			},
+			"offsets": {
+				"from": 99040,
+				"to": 103310
+			},
+			"text": " Es que no se trata de cuánto tiempo. Se trata de cuánta"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,310",
+				"to": "00:01:45,500"
+			},
+			"offsets": {
+				"from": 103310,
+				"to": 105500
+			},
+			"text": " calidad hay en ese tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,320",
+				"to": "00:01:48,000"
+			},
+			"offsets": {
+				"from": 106320,
+				"to": 108000
+			},
+			"text": " Mira, yo, por ejemplo, he recibido grandes empresarios."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,300",
+				"to": "00:01:50,780"
+			},
+			"offsets": {
+				"from": 108300,
+				"to": 110780
+			},
+			"text": " No puedo decir los nombres, pero, por ejemplo, yo tuve la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,780",
+				"to": "00:01:53,740"
+			},
+			"offsets": {
+				"from": 110780,
+				"to": 113740
+			},
+			"text": " fortuna de recibir en sesión a una persona multimillonaria"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,740",
+				"to": "00:01:55,820"
+			},
+			"offsets": {
+				"from": 113740,
+				"to": 115820
+			},
+			"text": " que había vendido por más de 100 millones una empresa."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,820",
+				"to": "00:01:59,080"
+			},
+			"offsets": {
+				"from": 116820,
+				"to": 119080
+			},
+			"text": " Y una de las cosas que sucedía y pasaba era que constantemente"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,080",
+				"to": "00:02:00,380"
+			},
+			"offsets": {
+				"from": 119080,
+				"to": 120380
+			},
+			"text": " estaba trabajando."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,260",
+				"to": "00:02:04,280"
+			},
+			"offsets": {
+				"from": 121260,
+				"to": 124280
+			},
+			"text": " Entonces, había muchas discusiones relativas al tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,500",
+				"to": "00:02:06,620"
+			},
+			"offsets": {
+				"from": 124500,
+				"to": 126620
+			},
+			"text": " Y lo primero que hicimos fue generar honestidad y"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,620",
+				"to": "00:02:07,640"
+			},
+			"offsets": {
+				"from": 126620,
+				"to": 127640
+			},
+			"text": " transparencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,640",
+				"to": "00:02:10,780"
+			},
+			"offsets": {
+				"from": 127640,
+				"to": 130780
+			},
+			"text": " Es decir, se dijo abiertamente, este es el tiempo que puedo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,780",
+				"to": "00:02:11,500"
+			},
+			"offsets": {
+				"from": 130780,
+				"to": 131500
+			},
+			"text": " dedicarte."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,880",
+				"to": "00:02:14,390"
+			},
+			"offsets": {
+				"from": 131880,
+				"to": 134390
+			},
+			"text": " Ahora, eso sí, en ese tiempo lo que hicimos fue poner ciertas"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,390",
+				"to": "00:02:14,980"
+			},
+			"offsets": {
+				"from": 134390,
+				"to": 134980
+			},
+			"text": " reglas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,480",
+				"to": "00:02:16,420"
+			},
+			"offsets": {
+				"from": 135480,
+				"to": 136420
+			},
+			"text": " No existe teléfono móvil."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,360",
+				"to": "00:02:20,310"
+			},
+			"offsets": {
+				"from": 137360,
+				"to": 140310
+			},
+			"text": " Cualquier llamada, cualquier cosa que pase, lo va a atender"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,310",
+				"to": "00:02:21,160"
+			},
+			"offsets": {
+				"from": 140310,
+				"to": 141160
+			},
+			"text": " un tercero."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,920",
+				"to": "00:02:23,900"
+			},
+			"offsets": {
+				"from": 141920,
+				"to": 143900
+			},
+			"text": " El tiempo que estéis no vais a estar mirando la televisión."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,260",
+				"to": "00:02:25,960"
+			},
+			"offsets": {
+				"from": 144260,
+				"to": 145960
+			},
+			"text": " Vais a estar teniendo una experiencia o conviviendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,820",
+				"to": "00:02:27,560"
+			},
+			"offsets": {
+				"from": 146820,
+				"to": 147560
+			},
+			"text": " Eso es lo importante."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,720",
+				"to": "00:02:29,650"
+			},
+			"offsets": {
+				"from": 147720,
+				"to": 149650
+			},
+			"text": " Si tú estás todo el día con una persona, pero en realidad"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,650",
+				"to": "00:02:32,140"
+			},
+			"offsets": {
+				"from": 149650,
+				"to": 152140
+			},
+			"text": " nos estáis conociendo, ahí no hay tiempo de calidad que valga."
+		}
+	]
+}

@@ -1,0 +1,27 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 2.8,
+  "texto": "Los ojos empiezan a fallar a los 40 años."
+ },
+ {
+  "ini": 2.8,
+  "fin": 6.0,
+  "texto": "Y lo que falla en los ojos es un zoom."
+ },
+ {
+  "ini": 6.0,
+  "fin": 9.3,
+  "texto": "Es un zoom, es un músculo que actúa como un zoom,"
+ },
+ {
+  "ini": 9.3,
+  "fin": 12.6,
+  "texto": "que ves de lejos o de cerca, lo haces automático cuando eres un"
+ },
+ {
+  "ini": 12.6,
+  "fin": 15.4,
+  "texto": "niño, cuando eres un joven, si no tienes un mal en los ojos."
+ }
+]

@@ -1,0 +1,384 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,120"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3120
+			},
+			"text": " Hay gente que paga porque juegues, en el de llano."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,600",
+				"to": "00:00:05,580"
+			},
+			"offsets": {
+				"from": 3600,
+				"to": 5580
+			},
+			"text": " Yo empecé de repente, fui a un torneo y me dijeron,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,660",
+				"to": "00:00:08,160"
+			},
+			"offsets": {
+				"from": 5660,
+				"to": 8160
+			},
+			"text": " yo estaba bien chavillo, tenía 16 años,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,500",
+				"to": "00:00:10,260"
+			},
+			"offsets": {
+				"from": 8500,
+				"to": 10260
+			},
+			"text": " me invitaron a un torneo nacional libre"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,260",
+				"to": "00:00:13,720"
+			},
+			"offsets": {
+				"from": 10260,
+				"to": 13720
+			},
+			"text": " y de repente me dice el dueño del equipo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,860",
+				"to": "00:00:16,620"
+			},
+			"offsets": {
+				"from": 13860,
+				"to": 16620
+			},
+			"text": " oye, pues muy bien, perdimos la final en un nacional."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,400",
+				"to": "00:00:18,600"
+			},
+			"offsets": {
+				"from": 17400,
+				"to": 18600
+			},
+			"text": " El equipo se llamaba América JB,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,720",
+				"to": "00:00:21,180"
+			},
+			"offsets": {
+				"from": 18720,
+				"to": 21180
+			},
+			"text": " pero representaba al Distrito Federal en el fútbol llanero,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,360",
+				"to": "00:00:22,940"
+			},
+			"offsets": {
+				"from": 21360,
+				"to": 22940
+			},
+			"text": " que le llaman en el llano."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,420",
+				"to": "00:00:25,340"
+			},
+			"offsets": {
+				"from": 23420,
+				"to": 25340
+			},
+			"text": " Y me dijo, ¿sabes qué? Pues yo les pago a los jugadores"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,340",
+				"to": "00:00:27,780"
+			},
+			"offsets": {
+				"from": 25340,
+				"to": 27780
+			},
+			"text": " y de repente me dio una lana y yo llego con 5 mil pesos a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,780",
+				"to": "00:00:28,200"
+			},
+			"offsets": {
+				"from": 27780,
+				"to": 28200
+			},
+			"text": " mi casa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,200",
+				"to": "00:00:28,900"
+			},
+			"offsets": {
+				"from": 28200,
+				"to": 28900
+			},
+			"text": " que era un dineral."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,580",
+				"to": "00:00:32,100"
+			},
+			"offsets": {
+				"from": 29580,
+				"to": 32100
+			},
+			"text": " Y mi mamá me agarra, ¿de dónde te agarras la lana?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,180",
+				"to": "00:00:34,360"
+			},
+			"offsets": {
+				"from": 32180,
+				"to": 34360
+			},
+			"text": " Y empezó a investigar y yo, no, me lo dio el señor,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,420",
+				"to": "00:00:35,620"
+			},
+			"offsets": {
+				"from": 34420,
+				"to": 35620
+			},
+			"text": " el del equipo, háblale por tanto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,020",
+				"to": "00:00:37,860"
+			},
+			"offsets": {
+				"from": 36020,
+				"to": 37860
+			},
+			"text": " O sea, una locura porque el señor pagaba"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,860",
+				"to": "00:00:39,940"
+			},
+			"offsets": {
+				"from": 37860,
+				"to": 39940
+			},
+			"text": " porque jugaron en su equipo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,940",
+				"to": "00:00:43,780"
+			},
+			"offsets": {
+				"from": 39940,
+				"to": 43780
+			},
+			"text": " y mi mamá ya pensó que yo me había robado dinero,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,340",
+				"to": "00:00:45,800"
+			},
+			"offsets": {
+				"from": 44340,
+				"to": 45800
+			},
+			"text": " pero no, afortunadamente así."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,000",
+				"to": "00:00:47,860"
+			},
+			"offsets": {
+				"from": 46000,
+				"to": 47860
+			},
+			"text": " Y después, bueno, yo empecé a ver que había un poco"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,860",
+				"to": "00:00:50,540"
+			},
+			"offsets": {
+				"from": 47860,
+				"to": 50540
+			},
+			"text": " de cualidades para destacar en el fútbol"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,540",
+				"to": "00:00:53,360"
+			},
+			"offsets": {
+				"from": 50540,
+				"to": 53360
+			},
+			"text": " y ahí empiezo y me veo un equipo de segunda división,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,960",
+				"to": "00:00:54,920"
+			},
+			"offsets": {
+				"from": 53960,
+				"to": 54920
+			},
+			"text": " que era el Cachorros de Nesa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,340",
+				"to": "00:00:56,420"
+			},
+			"offsets": {
+				"from": 55340,
+				"to": 56420
+			},
+			"text": " y me invitan a jugar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,600",
+				"to": "00:00:58,480"
+			},
+			"offsets": {
+				"from": 56600,
+				"to": 58480
+			},
+			"text": " que era filial del Coyotes de Nesa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,600",
+				"to": "00:00:59,760"
+			},
+			"offsets": {
+				"from": 58600,
+				"to": 59760
+			},
+			"text": " nada que ver con los Toros de Nesa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,840",
+				"to": "00:01:00,380"
+			},
+			"offsets": {
+				"from": 59840,
+				"to": 60380
+			},
+			"text": " era otro equipo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,280",
+				"to": "00:01:02,160"
+			},
+			"offsets": {
+				"from": 61280,
+				"to": 62160
+			},
+			"text": " Y de ahí me voy a Tecos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,280",
+				"to": "00:01:03,980"
+			},
+			"offsets": {
+				"from": 62280,
+				"to": 63980
+			},
+			"text": " que es la filial de Tecomán,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,020",
+				"to": "00:01:04,860"
+			},
+			"offsets": {
+				"from": 64020,
+				"to": 64860
+			},
+			"text": " que es la filial de Tecos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,940",
+				"to": "00:01:06,060"
+			},
+			"offsets": {
+				"from": 64940,
+				"to": 66060
+			},
+			"text": " y ahí debuto en primera división."
+		}
+	]
+}

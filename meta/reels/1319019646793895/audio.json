@@ -1,0 +1,186 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,440"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2440
+			},
+			"text": " ¿Podcasts energéticos? ¿Alguien escucha el podcast? ¿Lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,440",
+				"to": "00:00:04,540"
+			},
+			"offsets": {
+				"from": 2440,
+				"to": 4540
+			},
+			"text": " escucha actualmente o ha escuchado mi podcast?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,640",
+				"to": "00:00:07,700"
+			},
+			"offsets": {
+				"from": 4640,
+				"to": 7700
+			},
+			"text": " Póngamelo aquí si lo has escuchado. Spotify nos nominó en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,700",
+				"to": "00:00:11,240"
+			},
+			"offsets": {
+				"from": 7700,
+				"to": 11240
+			},
+			"text": " los Spotify Awards como mejor podcast de negocio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,420",
+				"to": "00:00:14,560"
+			},
+			"offsets": {
+				"from": 11420,
+				"to": 14560
+			},
+			"text": " Estamos participando con otros cinco podcasts. La nominación"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,560",
+				"to": "00:00:17,940"
+			},
+			"offsets": {
+				"from": 14560,
+				"to": 17940
+			},
+			"text": " se puede votar del 20 de abril al 4 de mayo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,180",
+				"to": "00:00:21,370"
+			},
+			"offsets": {
+				"from": 18180,
+				"to": 21370
+			},
+			"text": " Así que lo que les quiero pedir, familia, es que me ayuden"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,370",
+				"to": "00:00:23,640"
+			},
+			"offsets": {
+				"from": 21370,
+				"to": 23640
+			},
+			"text": " a votar. Es libre, es gratuita."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,720",
+				"to": "00:00:26,960"
+			},
+			"offsets": {
+				"from": 23720,
+				"to": 26960
+			},
+			"text": " Lo puedes hacer desde Spotify. Lo puedes hacer todos los"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,960",
+				"to": "00:00:29,340"
+			},
+			"offsets": {
+				"from": 26960,
+				"to": 29340
+			},
+			"text": " días del 20 de abril al 4 de mayo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,340",
+				"to": "00:00:32,060"
+			},
+			"offsets": {
+				"from": 29340,
+				"to": 32060
+			},
+			"text": " Y les toma como cinco segundos. Le pones energético. Si"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,060",
+				"to": "00:00:34,820"
+			},
+			"offsets": {
+				"from": 32060,
+				"to": 34820
+			},
+			"text": " tienes un usuario premium, puedes votar tres votos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,060",
+				"to": "00:00:37,370"
+			},
+			"offsets": {
+				"from": 35060,
+				"to": 37370
+			},
+			"text": " Tres votos. Si tienes un usuario normal, un voto. Así de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,370",
+				"to": "00:00:38,020"
+			},
+			"offsets": {
+				"from": 37370,
+				"to": 38020
+			},
+			"text": " sencillo."
+		}
+	]
+}

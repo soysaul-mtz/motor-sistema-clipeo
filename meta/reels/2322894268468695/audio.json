@@ -1,0 +1,780 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,860"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2860
+			},
+			"text": " Tú tienes que entender que la pobreza no es algo externo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,800",
+				"to": "00:00:07,040"
+			},
+			"offsets": {
+				"from": 3800,
+				"to": 7040
+			},
+			"text": " El juego es abundancia, tienes oportunidades para todos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,280",
+				"to": "00:00:10,240"
+			},
+			"offsets": {
+				"from": 7280,
+				"to": 10240
+			},
+			"text": " pero mi ruta neuronal lo que va a suceder es que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,240",
+				"to": "00:00:15,000"
+			},
+			"offsets": {
+				"from": 10240,
+				"to": 15000
+			},
+			"text": " llegó a lograr conclusiones, que es lo que hace un programa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,800",
+				"to": "00:00:17,600"
+			},
+			"offsets": {
+				"from": 15800,
+				"to": 17600
+			},
+			"text": " que a mí me conviene ser pobre."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,920",
+				"to": "00:00:20,800"
+			},
+			"offsets": {
+				"from": 18920,
+				"to": 20800
+			},
+			"text": " Eso lo hace tu programa mental."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,680",
+				"to": "00:00:25,490"
+			},
+			"offsets": {
+				"from": 21680,
+				"to": 25490
+			},
+			"text": " Pero el programa, o sea, la conciencia o el presente de la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,490",
+				"to": "00:00:26,180"
+			},
+			"offsets": {
+				"from": 25490,
+				"to": 26180
+			},
+			"text": " persona"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,180",
+				"to": "00:00:28,700"
+			},
+			"offsets": {
+				"from": 26180,
+				"to": 28700
+			},
+			"text": " va a decir, no, no, yo quiero mucho dinero."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,700",
+				"to": "00:00:32,060"
+			},
+			"offsets": {
+				"from": 28700,
+				"to": 32060
+			},
+			"text": " Pero cada que va a tomar una decisión, la toma incorrecta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,540",
+				"to": "00:00:34,620"
+			},
+			"offsets": {
+				"from": 32540,
+				"to": 34620
+			},
+			"text": " Cada que tiene que aprender a invertir el dinero,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,800",
+				"to": "00:00:35,980"
+			},
+			"offsets": {
+				"from": 34800,
+				"to": 35980
+			},
+			"text": " se lo va a gastar en tonterías."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,120",
+				"to": "00:00:38,840"
+			},
+			"offsets": {
+				"from": 36120,
+				"to": 38840
+			},
+			"text": " Cada vez que tendría que tomar una decisión de aprender"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,840",
+				"to": "00:00:39,520"
+			},
+			"offsets": {
+				"from": 38840,
+				"to": 39520
+			},
+			"text": " algo nuevo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,920",
+				"to": "00:00:42,800"
+			},
+			"offsets": {
+				"from": 39920,
+				"to": 42800
+			},
+			"text": " se va a sabotear porque su mente inconsciente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,880",
+				"to": "00:00:45,680"
+			},
+			"offsets": {
+				"from": 42880,
+				"to": 45680
+			},
+			"text": " es decir, su programa mental, le va a acabar diciendo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,960",
+				"to": "00:00:46,920"
+			},
+			"offsets": {
+				"from": 45960,
+				"to": 46920
+			},
+			"text": " no te conviene."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,620",
+				"to": "00:00:50,980"
+			},
+			"offsets": {
+				"from": 47620,
+				"to": 50980
+			},
+			"text": " Y entonces, millones y millones, te puedo decir, de Latinoamérica"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,980",
+				"to": "00:00:53,600"
+			},
+			"offsets": {
+				"from": 50980,
+				"to": 53600
+			},
+			"text": " están sentados diciendo, sí quiero cambiar mi realidad,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,880",
+				"to": "00:00:56,600"
+			},
+			"offsets": {
+				"from": 53880,
+				"to": 56600
+			},
+			"text": " pero no tengo ni idea cómo, a pesar de que ya tomé todos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,600",
+				"to": "00:00:57,280"
+			},
+			"offsets": {
+				"from": 56600,
+				"to": 57280
+			},
+			"text": " los cursos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,400",
+				"to": "00:00:58,800"
+			},
+			"offsets": {
+				"from": 57400,
+				"to": 58800
+			},
+			"text": " La gente quiere cambiar su realidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,000",
+				"to": "00:01:01,680"
+			},
+			"offsets": {
+				"from": 59000,
+				"to": 61680
+			},
+			"text": " Eso sí, que tanto lo quiera, tengo mis dudas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,760",
+				"to": "00:01:02,960"
+			},
+			"offsets": {
+				"from": 61760,
+				"to": 62960
+			},
+			"text": " pero la gente quiere cambiar su realidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,180",
+				"to": "00:01:05,160"
+			},
+			"offsets": {
+				"from": 63180,
+				"to": 65160
+			},
+			"text": " En su consciente, todos lo quieren cambiar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,240",
+				"to": "00:01:07,460"
+			},
+			"offsets": {
+				"from": 65240,
+				"to": 67460
+			},
+			"text": " Quieren mejorar su vida, quieren tener más paz, más alegría,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,540",
+				"to": "00:01:08,500"
+			},
+			"offsets": {
+				"from": 67540,
+				"to": 68500
+			},
+			"text": " más abundancia, más dinero."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,680",
+				"to": "00:01:12,060"
+			},
+			"offsets": {
+				"from": 68680,
+				"to": 72060
+			},
+			"text": " Pero en su mente programada, yo no le llamo inconsciente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,160",
+				"to": "00:01:15,180"
+			},
+			"offsets": {
+				"from": 72160,
+				"to": 75180
+			},
+			"text": " en su mente programada, nadie les ha enseñado a entrar al"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,180",
+				"to": "00:01:15,660"
+			},
+			"offsets": {
+				"from": 75180,
+				"to": 75660
+			},
+			"text": " programa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,620",
+				"to": "00:01:18,320"
+			},
+			"offsets": {
+				"from": 76620,
+				"to": 78320
+			},
+			"text": " meterse al código de la conciencia y transformarlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,080",
+				"to": "00:01:19,780"
+			},
+			"offsets": {
+				"from": 79080,
+				"to": 79780
+			},
+			"text": " ¿Quieres que te dé un ejemplo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,980",
+				"to": "00:01:20,320"
+			},
+			"offsets": {
+				"from": 79980,
+				"to": 80320
+			},
+			"text": " Sí, claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,580",
+				"to": "00:01:23,790"
+			},
+			"offsets": {
+				"from": 80580,
+				"to": 83790
+			},
+			"text": " Por ejemplo, una persona que quiere cambiar sus relaciones"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,790",
+				"to": "00:01:24,280"
+			},
+			"offsets": {
+				"from": 83790,
+				"to": 84280
+			},
+			"text": " de pareja,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,000",
+				"to": "00:01:27,960"
+			},
+			"offsets": {
+				"from": 85000,
+				"to": 87960
+			},
+			"text": " tiene que entender que no se está relacionando con su pareja,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,180",
+				"to": "00:01:29,700"
+			},
+			"offsets": {
+				"from": 88180,
+				"to": 89700
+			},
+			"text": " se está relacionando con su espejo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,340",
+				"to": "00:01:30,500"
+			},
+			"offsets": {
+				"from": 90340,
+				"to": 90500
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,560",
+				"to": "00:01:33,060"
+			},
+			"offsets": {
+				"from": 90560,
+				"to": 93060
+			},
+			"text": " O sea, todas sus molestias, todos sus enojos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,340",
+				"to": "00:01:34,620"
+			},
+			"offsets": {
+				"from": 93340,
+				"to": 94620
+			},
+			"text": " todo no tiene que ver con esa persona,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,760",
+				"to": "00:01:36,820"
+			},
+			"offsets": {
+				"from": 94760,
+				"to": 96820
+			},
+			"text": " tiene que ver con el programa que no ha visto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,180",
+				"to": "00:01:39,020"
+			},
+			"offsets": {
+				"from": 97180,
+				"to": 99020
+			},
+			"text": " Entonces, la pareja funciona como un espejo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,180",
+				"to": "00:01:39,500"
+			},
+			"offsets": {
+				"from": 99180,
+				"to": 99500
+			},
+			"text": " Cierto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,980",
+				"to": "00:01:40,180"
+			},
+			"offsets": {
+				"from": 99980,
+				"to": 100180
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,820",
+				"to": "00:01:43,650"
+			},
+			"offsets": {
+				"from": 100820,
+				"to": 103650
+			},
+			"text": " Entonces, cuando tú te das cuenta que la pareja te está"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,650",
+				"to": "00:01:44,260"
+			},
+			"offsets": {
+				"from": 103650,
+				"to": 104260
+			},
+			"text": " reflejando"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,260",
+				"to": "00:01:46,720"
+			},
+			"offsets": {
+				"from": 104260,
+				"to": 106720
+			},
+			"text": " tus heridas de la infancia, tus dolores, tu cansancio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,860",
+				"to": "00:01:48,900"
+			},
+			"offsets": {
+				"from": 106860,
+				"to": 108900
+			},
+			"text": " tu falta de amor,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,520",
+				"to": "00:01:51,880"
+			},
+			"offsets": {
+				"from": 109520,
+				"to": 111880
+			},
+			"text": " entonces, tú empiezas a entrar en el código y decir,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,960",
+				"to": "00:01:53,660"
+			},
+			"offsets": {
+				"from": 111960,
+				"to": 113660
+			},
+			"text": " claro, si es que si lo cambio yo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,720",
+				"to": "00:01:56,560"
+			},
+			"offsets": {
+				"from": 114720,
+				"to": 116560
+			},
+			"text": " lo que es impresionante es que tu pareja cambie,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,620",
+				"to": "00:01:59,370"
+			},
+			"offsets": {
+				"from": 116620,
+				"to": 119370
+			},
+			"text": " ya sea porque se mejore o porque se vaya y tengas alguien"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,370",
+				"to": "00:01:59,880"
+			},
+			"offsets": {
+				"from": 119370,
+				"to": 119880
+			},
+			"text": " mejor."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,260",
+				"to": "00:02:03,650"
+			},
+			"offsets": {
+				"from": 120260,
+				"to": 123650
+			},
+			"text": " Porque tu programa ya no va a querer una persona, por"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,650",
+				"to": "00:02:03,940"
+			},
+			"offsets": {
+				"from": 123650,
+				"to": 123940
+			},
+			"text": " ejemplo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,420",
+				"to": "00:02:06,920"
+			},
+			"offsets": {
+				"from": 124420,
+				"to": 126920
+			},
+			"text": " que no se comunique, que no ame, que no se alegre,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,980",
+				"to": "00:02:09,080"
+			},
+			"offsets": {
+				"from": 126980,
+				"to": 129080
+			},
+			"text": " que no se cuide, que no sea espiritual,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,380",
+				"to": "00:02:11,960"
+			},
+			"offsets": {
+				"from": 129380,
+				"to": 131960
+			},
+			"text": " que no quiera salir a caminar, a correr, a hacer ejercicio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,260",
+				"to": "00:02:15,720"
+			},
+			"offsets": {
+				"from": 132260,
+				"to": 135720
+			},
+			"text": " porque antes tu programa estaba hecho para estar en un sillón,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,320",
+				"to": "00:02:19,980"
+			},
+			"offsets": {
+				"from": 136320,
+				"to": 139980
+			},
+			"text": " con obesidad, cansado, comiendo mal, cigarro."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,980",
+				"to": "00:02:22,700"
+			},
+			"offsets": {
+				"from": 139980,
+				"to": 142700
+			},
+			"text": " Entonces, el programa detrás de la persona"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,700",
+				"to": "00:02:24,400"
+			},
+			"offsets": {
+				"from": 142700,
+				"to": 144400
+			},
+			"text": " es el que acaba por decidir tu vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,640",
+				"to": "00:02:28,840"
+			},
+			"offsets": {
+				"from": 145640,
+				"to": 148840
+			},
+			"text": " Lo que yo descubrí es que cuando despierta la conciencia y"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,840",
+				"to": "00:02:29,020"
+			},
+			"offsets": {
+				"from": 148840,
+				"to": 149020
+			},
+			"text": " dice,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,080",
+				"to": "00:02:30,480"
+			},
+			"offsets": {
+				"from": 149080,
+				"to": 150480
+			},
+			"text": " oye, yo quiero cambiar mi programa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,620",
+				"to": "00:02:32,860"
+			},
+			"offsets": {
+				"from": 150620,
+				"to": 152860
+			},
+			"text": " entonces tengo que ir con mi pareja,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,940",
+				"to": "00:02:34,820"
+			},
+			"offsets": {
+				"from": 152940,
+				"to": 154820
+			},
+			"text": " ni ponerle límites, ni andar diciéndole nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,940",
+				"to": "00:02:38,700"
+			},
+			"offsets": {
+				"from": 154940,
+				"to": 158700
+			},
+			"text": " Tengo que empezar a despertar yo y construir una nueva codificación."
+		}
+	]
+}

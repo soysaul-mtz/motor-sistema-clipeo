@@ -1,0 +1,560 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,480"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2480
+			},
+			"text": " ¿Sabes cuál es el problema del 99% de la gente?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,800",
+				"to": "00:00:08,230"
+			},
+			"offsets": {
+				"from": 2800,
+				"to": 8230
+			},
+			"text": " Que ha comprado la idea de que los hispanos debemos de ser"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,230",
+				"to": "00:00:10,980"
+			},
+			"offsets": {
+				"from": 8230,
+				"to": 10980
+			},
+			"text": " o estar por debajo de las demás culturas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,340",
+				"to": "00:00:13,310"
+			},
+			"offsets": {
+				"from": 11340,
+				"to": 13310
+			},
+			"text": " Como alguna vez tuvimos una conversación en un yate con"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,310",
+				"to": "00:00:14,160"
+			},
+			"offsets": {
+				"from": 13310,
+				"to": 14160
+			},
+			"text": " otras personas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,400",
+				"to": "00:00:17,550"
+			},
+			"offsets": {
+				"from": 14400,
+				"to": 17550
+			},
+			"text": " ¿sabes qué decían todos? Estaban pensando en retirarse,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,550",
+				"to": "00:00:18,260"
+			},
+			"offsets": {
+				"from": 17550,
+				"to": 18260
+			},
+			"text": " retirarse."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,340",
+				"to": "00:00:20,220"
+			},
+			"offsets": {
+				"from": 18340,
+				"to": 20220
+			},
+			"text": " Yo les dije, yo me disgusté ahí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,700",
+				"to": "00:00:23,780"
+			},
+			"offsets": {
+				"from": 21700,
+				"to": 23780
+			},
+			"text": " Yo les dije, ¿y quién dijo que esto es sobre ustedes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,300",
+				"to": "00:00:28,860"
+			},
+			"offsets": {
+				"from": 26300,
+				"to": 28860
+			},
+			"text": " Yo me podría retirar ya, ¿cierto?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,860",
+				"to": "00:00:31,740"
+			},
+			"offsets": {
+				"from": 28860,
+				"to": 31740
+			},
+			"text": " Y vivir todos los días en Disneylandia, lo que me gusta,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,740",
+				"to": "00:00:33,560"
+			},
+			"offsets": {
+				"from": 31740,
+				"to": 33560
+			},
+			"text": " los cruceros, todas esas cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,540",
+				"to": "00:00:36,620"
+			},
+			"offsets": {
+				"from": 34540,
+				"to": 36620
+			},
+			"text": " Pero, ¿quién dijo que esto es sobre ustedes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,080",
+				"to": "00:00:41,930"
+			},
+			"offsets": {
+				"from": 37080,
+				"to": 41930
+			},
+			"text": " Esto es sobre que una persona que está en depresión, que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,930",
+				"to": "00:00:42,620"
+			},
+			"offsets": {
+				"from": 41930,
+				"to": 42620
+			},
+			"text": " está mal,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,800",
+				"to": "00:00:45,380"
+			},
+			"offsets": {
+				"from": 42800,
+				"to": 45380
+			},
+			"text": " que de pronto no tenía ni idea de que uno podía invertir y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,380",
+				"to": "00:00:46,460"
+			},
+			"offsets": {
+				"from": 45380,
+				"to": 46460
+			},
+			"text": " ser dueño de Apple,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,600",
+				"to": "00:00:49,320"
+			},
+			"offsets": {
+				"from": 46600,
+				"to": 49320
+			},
+			"text": " ser socio de Elon Musk, tener acciones de SpaceX,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,120",
+				"to": "00:00:53,820"
+			},
+			"offsets": {
+				"from": 50120,
+				"to": 53820
+			},
+			"text": " tener oro, tener plata, tener propiedades, hacer proyectos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,320",
+				"to": "00:00:56,680"
+			},
+			"offsets": {
+				"from": 54320,
+				"to": 56680
+			},
+			"text": " cosas que nos mantienen vivos, pero no para nuestro ego,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,680",
+				"to": "00:00:59,000"
+			},
+			"offsets": {
+				"from": 56680,
+				"to": 59000
+			},
+			"text": " sino para mostrarle a nuestra comunidad hispana"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,000",
+				"to": "00:01:03,240"
+			},
+			"offsets": {
+				"from": 59000,
+				"to": 63240
+			},
+			"text": " de que nosotros podemos y de que no..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,240",
+				"to": "00:01:05,380"
+			},
+			"offsets": {
+				"from": 63240,
+				"to": 65380
+			},
+			"text": " ¿Sabes cuál es el problema del 99% de la gente?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,800",
+				"to": "00:01:11,240"
+			},
+			"offsets": {
+				"from": 65800,
+				"to": 71240
+			},
+			"text": " Que ha comprado la idea de que los hispanos debemos de ser"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,240",
+				"to": "00:01:13,920"
+			},
+			"offsets": {
+				"from": 71240,
+				"to": 73920
+			},
+			"text": " o estar por debajo de las demás culturas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,360",
+				"to": "00:01:17,160"
+			},
+			"offsets": {
+				"from": 75360,
+				"to": 77160
+			},
+			"text": " Están totalmente convencidos de eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,300",
+				"to": "00:01:19,170"
+			},
+			"offsets": {
+				"from": 77300,
+				"to": 79170
+			},
+			"text": " Y dicen, no, claro, pues que el señor es americano, ¿cómo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,170",
+				"to": "00:01:20,120"
+			},
+			"offsets": {
+				"from": 79170,
+				"to": 80120
+			},
+			"text": " no va a tener ese carro?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,260",
+				"to": "00:01:23,380"
+			},
+			"offsets": {
+				"from": 80260,
+				"to": 83380
+			},
+			"text": " Pues, o sea, y tú vas a los parques del 99% de un gringo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,380",
+				"to": "00:01:23,800"
+			},
+			"offsets": {
+				"from": 83380,
+				"to": 83800
+			},
+			"text": " Jorge."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,600",
+				"to": "00:01:28,010"
+			},
+			"offsets": {
+				"from": 84600,
+				"to": 88010
+			},
+			"text": " Y yo los quiero mucho y casi que todos mis amigos no hablan"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,010",
+				"to": "00:01:28,800"
+			},
+			"offsets": {
+				"from": 88010,
+				"to": 88800
+			},
+			"text": " español."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,640",
+				"to": "00:01:34,090"
+			},
+			"offsets": {
+				"from": 89640,
+				"to": 94090
+			},
+			"text": " Son admirables, sí, pero el hispano tiene que quitarse esa"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,090",
+				"to": "00:01:36,040"
+			},
+			"offsets": {
+				"from": 94090,
+				"to": 96040
+			},
+			"text": " idea de pobreza,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,160",
+				"to": "00:01:38,760"
+			},
+			"offsets": {
+				"from": 96160,
+				"to": 98760
+			},
+			"text": " de limitación, para empezar a visualizar correctamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,840",
+				"to": "00:01:40,550"
+			},
+			"offsets": {
+				"from": 98840,
+				"to": 100550
+			},
+			"text": " Porque si tú estás visualizando, pero en el fondo estás"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,550",
+				"to": "00:01:40,960"
+			},
+			"offsets": {
+				"from": 100550,
+				"to": 100960
+			},
+			"text": " convencido"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,960",
+				"to": "00:01:43,620"
+			},
+			"offsets": {
+				"from": 100960,
+				"to": 103620
+			},
+			"text": " de que estás por debajo de todas las demás culturas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,700",
+				"to": "00:01:46,820"
+			},
+			"offsets": {
+				"from": 103700,
+				"to": 106820
+			},
+			"text": " de los indios, de los chinos, de los afroamericanos, de los"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,820",
+				"to": "00:01:47,240"
+			},
+			"offsets": {
+				"from": 106820,
+				"to": 107240
+			},
+			"text": " americanos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,260",
+				"to": "00:01:49,180"
+			},
+			"offsets": {
+				"from": 107260,
+				"to": 109180
+			},
+			"text": " de todo el mundo, tú eres el que está por debajo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,080",
+				"to": "00:01:54,560"
+			},
+			"offsets": {
+				"from": 110080,
+				"to": 114560
+			},
+			"text": " Entonces, a ese punto de energía es lo que tú manifiestas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,980",
+				"to": "00:01:56,800"
+			},
+			"offsets": {
+				"from": 115980,
+				"to": 116800
+			},
+			"text": " ¿Sí me sigues?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,960",
+				"to": "00:01:57,200"
+			},
+			"offsets": {
+				"from": 116960,
+				"to": 117200
+			},
+			"text": " Claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,200",
+				"to": "00:01:58,680"
+			},
+			"offsets": {
+				"from": 117200,
+				"to": 118680
+			},
+			"text": " Yo veo que te están quitando un montón de bloqueos en ese"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,680",
+				"to": "00:01:59,100"
+			},
+			"offsets": {
+				"from": 118680,
+				"to": 119100
+			},
+			"text": " momento."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,740",
+				"to": "00:02:02,440"
+			},
+			"offsets": {
+				"from": 119740,
+				"to": 122440
+			},
+			"text": " Entonces, no, que es que estar por debajo, no."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,840",
+				"to": "00:02:08,460"
+			},
+			"offsets": {
+				"from": 122840,
+				"to": 128460
+			},
+			"text": " Yo hablo de tú a tú con el que esté ahí, si me entiendes."
+		}
+	]
+}

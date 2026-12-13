@@ -1,0 +1,340 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,040"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3040
+			},
+			"text": " Y lo peor que podemos hacer es pensar o preocuparnos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,300",
+				"to": "00:00:05,220"
+			},
+			"offsets": {
+				"from": 3300,
+				"to": 5220
+			},
+			"text": " Eso nos saca totalmente del presente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,080",
+				"to": "00:00:08,970"
+			},
+			"offsets": {
+				"from": 6080,
+				"to": 8970
+			},
+			"text": " Nos saca totalmente de esa conexión con esa otra parte que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,970",
+				"to": "00:00:09,920"
+			},
+			"offsets": {
+				"from": 8970,
+				"to": 9920
+			},
+			"text": " tiene las soluciones."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,820",
+				"to": "00:00:12,980"
+			},
+			"offsets": {
+				"from": 10820,
+				"to": 12980
+			},
+			"text": " O sea, yo le digo a la gente, ¿qué tienes para perder?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,620",
+				"to": "00:00:16,000"
+			},
+			"offsets": {
+				"from": 13620,
+				"to": 16000
+			},
+			"text": " O por ejemplo, la gente me dice, ¿ya está cuándo tengo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,000",
+				"to": "00:00:16,980"
+			},
+			"offsets": {
+				"from": 16000,
+				"to": 16980
+			},
+			"text": " repetir gracias?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,440",
+				"to": "00:00:19,200"
+			},
+			"offsets": {
+				"from": 17440,
+				"to": 19200
+			},
+			"text": " Le digo, no, no, mejor sigan sufriendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,340",
+				"to": "00:00:21,200"
+			},
+			"offsets": {
+				"from": 19340,
+				"to": 21200
+			},
+			"text": " Más fácil, ¿no? Que repetir gracias."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,560",
+				"to": "00:00:24,820"
+			},
+			"offsets": {
+				"from": 21560,
+				"to": 24820
+			},
+			"text": " Somos graciosos porque hemos aprendido mal, porque son malos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,820",
+				"to": "00:00:26,060"
+			},
+			"offsets": {
+				"from": 24820,
+				"to": 26060
+			},
+			"text": " hábitos que tenemos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,560",
+				"to": "00:00:28,040"
+			},
+			"offsets": {
+				"from": 26560,
+				"to": 28040
+			},
+			"text": " El pensar es una adicción."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,040",
+				"to": "00:00:30,650"
+			},
+			"offsets": {
+				"from": 28040,
+				"to": 30650
+			},
+			"text": " Bueno, entonces tampoco te puedo decir que lo vas a dejar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,650",
+				"to": "00:00:31,900"
+			},
+			"offsets": {
+				"from": 30650,
+				"to": 31900
+			},
+			"text": " de la noche a la mañana."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,440",
+				"to": "00:00:35,360"
+			},
+			"offsets": {
+				"from": 32440,
+				"to": 35360
+			},
+			"text": " Pero cuanto más practiques, hace poco vengo contando una"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,360",
+				"to": "00:00:37,540"
+			},
+			"offsets": {
+				"from": 35360,
+				"to": 37540
+			},
+			"text": " historia porque a mí también me sorprendió."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,160",
+				"to": "00:00:41,260"
+			},
+			"offsets": {
+				"from": 38160,
+				"to": 41260
+			},
+			"text": " Yo soy de esas personas que trabajo, trabajo y trabajo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,380",
+				"to": "00:00:41,520"
+			},
+			"offsets": {
+				"from": 41380,
+				"to": 41520
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,120",
+				"to": "00:00:46,020"
+			},
+			"offsets": {
+				"from": 42120,
+				"to": 46020
+			},
+			"text": " Y me quedo en la laptop hasta que me estoy quedando dormida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,120",
+				"to": "00:00:47,780"
+			},
+			"offsets": {
+				"from": 46120,
+				"to": 47780
+			},
+			"text": " Entonces digo, bueno, ya me voy a acostar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,460",
+				"to": "00:00:51,230"
+			},
+			"offsets": {
+				"from": 48460,
+				"to": 51230
+			},
+			"text": " Y tenía una voz muy crítica que me hacía la lista de todo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,230",
+				"to": "00:00:53,340"
+			},
+			"offsets": {
+				"from": 51230,
+				"to": 53340
+			},
+			"text": " lo que no había hecho ese día."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,340",
+				"to": "00:00:56,100"
+			},
+			"offsets": {
+				"from": 54340,
+				"to": 56100
+			},
+			"text": " Pero bueno, yo no me enganchaba, la escuchaba."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,100",
+				"to": "00:00:59,480"
+			},
+			"offsets": {
+				"from": 56100,
+				"to": 59480
+			},
+			"text": " No, pero un día, espontáneamente, no es que lo programé ni"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,480",
+				"to": "00:01:01,640"
+			},
+			"offsets": {
+				"from": 59480,
+				"to": 61640
+			},
+			"text": " nada, le empecé a contestar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,000",
+				"to": "00:01:04,380"
+			},
+			"offsets": {
+				"from": 62000,
+				"to": 64380
+			},
+			"text": " Y le dije, pero no, mira, hice esto, hice lo otro, terminé"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,380",
+				"to": "00:01:04,960"
+			},
+			"offsets": {
+				"from": 64380,
+				"to": 64960
+			},
+			"text": " lo otro."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,460",
+				"to": "00:01:06,640"
+			},
+			"offsets": {
+				"from": 65460,
+				"to": 66640
+			},
+			"text": " Y no me hace más la lista."
+		}
+	]
+}

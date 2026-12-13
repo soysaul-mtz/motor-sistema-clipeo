@@ -1,0 +1,285 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,230"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4230
+			},
+			"text": " En Estados Unidos hay lo que se llama el MLS, que es donde"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,230",
+				"to": "00:00:08,750"
+			},
+			"offsets": {
+				"from": 4230,
+				"to": 8750
+			},
+			"text": " todos buscan comparar propiedades que ya están arregladas y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,750",
+				"to": "00:00:09,700"
+			},
+			"offsets": {
+				"from": 8750,
+				"to": 9700
+			},
+			"text": " cuántos están vendiendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,140",
+				"to": "00:00:12,580"
+			},
+			"offsets": {
+				"from": 10140,
+				"to": 12580
+			},
+			"text": " Yo creo que en México no hay una base de datos como tal"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,580",
+				"to": "00:00:16,120"
+			},
+			"offsets": {
+				"from": 12580,
+				"to": 16120
+			},
+			"text": " donde puedas predecir cuánto va a vender una propiedad."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,440",
+				"to": "00:00:19,500"
+			},
+			"offsets": {
+				"from": 16440,
+				"to": 19500
+			},
+			"text": " Aquí en Estados Unidos la hay y eso es lo que hace que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,500",
+				"to": "00:00:23,430"
+			},
+			"offsets": {
+				"from": 19500,
+				"to": 23430
+			},
+			"text": " alguien diga, bueno, si esta propiedad va a valer 300 mil"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,430",
+				"to": "00:00:26,390"
+			},
+			"offsets": {
+				"from": 23430,
+				"to": 26390
+			},
+			"text": " dólares y la estoy comprando en 100 mil y le voy a poner"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,390",
+				"to": "00:00:29,080"
+			},
+			"offsets": {
+				"from": 26390,
+				"to": 29080
+			},
+			"text": " otro 100 mil, por ejemplo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:33,280"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 33280
+			},
+			"text": " Pues estoy seguro casi un 95 por ciento que estamos apoyando"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,280",
+				"to": "00:00:34,640"
+			},
+			"offsets": {
+				"from": 33280,
+				"to": 34640
+			},
+			"text": " a valer 300 mil."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,640",
+				"to": "00:00:39,450"
+			},
+			"offsets": {
+				"from": 34640,
+				"to": 39450
+			},
+			"text": " Entonces hay una data y creo que es lo que mucha gente no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,450",
+				"to": "00:00:40,360"
+			},
+			"offsets": {
+				"from": 39450,
+				"to": 40360
+			},
+			"text": " entiende."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,700",
+				"to": "00:00:43,120"
+			},
+			"offsets": {
+				"from": 40700,
+				"to": 43120
+			},
+			"text": " Muchos los que cuando yo empezaba a comprar y muchos los"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,120",
+				"to": "00:00:46,070"
+			},
+			"offsets": {
+				"from": 43120,
+				"to": 46070
+			},
+			"text": " que compran solamente compran porque hay que la casa se la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,070",
+				"to": "00:00:48,400"
+			},
+			"offsets": {
+				"from": 46070,
+				"to": 48400
+			},
+			"text": " bonita, pero no hace que el estudio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,820",
+				"to": "00:00:51,260"
+			},
+			"offsets": {
+				"from": 48820,
+				"to": 51260
+			},
+			"text": " Hay que hacer un estudio cuánto se, cuánto está comprando,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,260",
+				"to": "00:00:53,630"
+			},
+			"offsets": {
+				"from": 51260,
+				"to": 53630
+			},
+			"text": " cuánto se va a poner de arreglo y cuánto va a valer a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,630",
+				"to": "00:00:54,260"
+			},
+			"offsets": {
+				"from": 53630,
+				"to": 54260
+			},
+			"text": " futuro."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,980",
+				"to": "00:00:59,790"
+			},
+			"offsets": {
+				"from": 54980,
+				"to": 59790
+			},
+			"text": " Que muchos de los bancos, o sea, eso ya lo tienen bien"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,790",
+				"to": "00:01:05,100"
+			},
+			"offsets": {
+				"from": 59790,
+				"to": 65100
+			},
+			"text": " dirigido de que no solamente el agente viene a raíces, sino"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,100",
+				"to": "00:01:08,320"
+			},
+			"offsets": {
+				"from": 65100,
+				"to": 68320
+			},
+			"text": " que el evaluador del banco también va a ir a esa base de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,320",
+				"to": "00:01:09,000"
+			},
+			"offsets": {
+				"from": 68320,
+				"to": 69000
+			},
+			"text": " datos."
+		}
+	]
+}

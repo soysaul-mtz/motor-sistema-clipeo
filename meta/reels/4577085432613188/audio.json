@@ -1,0 +1,494 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,840"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3840
+			},
+			"text": " Había tenido un accidente en moto que me había dejado sin"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,840",
+				"to": "00:00:06,260"
+			},
+			"offsets": {
+				"from": 3840,
+				"to": 6260
+			},
+			"text": " movilidad del brazo izquierdo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,160",
+				"to": "00:00:13,020"
+			},
+			"offsets": {
+				"from": 7160,
+				"to": 13020
+			},
+			"text": " Pero ya me había dicho el doctor que era una lesión en el plexo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,020",
+				"to": "00:00:14,040"
+			},
+			"offsets": {
+				"from": 13020,
+				"to": 14040
+			},
+			"text": " brachial,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,720",
+				"to": "00:00:19,200"
+			},
+			"offsets": {
+				"from": 14720,
+				"to": 19200
+			},
+			"text": " que es el nervio más largo del brazo y que con fisioterapia"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,200",
+				"to": "00:00:21,700"
+			},
+			"offsets": {
+				"from": 19200,
+				"to": 21700
+			},
+			"text": " y tiempo iba a sanar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,920",
+				"to": "00:00:26,940"
+			},
+			"offsets": {
+				"from": 22920,
+				"to": 26940
+			},
+			"text": " Me dijo dos o tres años, tu brazo va a estar bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,320",
+				"to": "00:00:35,100"
+			},
+			"offsets": {
+				"from": 28320,
+				"to": 35100
+			},
+			"text": " Pero de pronto empecé a sentir muchos calambres en los antebrazos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,760",
+				"to": "00:00:38,400"
+			},
+			"offsets": {
+				"from": 35760,
+				"to": 38400
+			},
+			"text": " Muchos, te estoy hablando de 100 al día."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,700",
+				"to": "00:00:39,720"
+			},
+			"offsets": {
+				"from": 38700,
+				"to": 39720
+			},
+			"text": " ¿100 calambres al día?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,860",
+				"to": "00:00:41,760"
+			},
+			"offsets": {
+				"from": 39860,
+				"to": 41760
+			},
+			"text": " Sí, era brutal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,200",
+				"to": "00:00:47,650"
+			},
+			"offsets": {
+				"from": 43200,
+				"to": 47650
+			},
+			"text": " Y dije, esto debe ser algo neurológico, porque no es"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,650",
+				"to": "00:00:50,720"
+			},
+			"offsets": {
+				"from": 47650,
+				"to": 50720
+			},
+			"text": " muscular, no es de ejercicio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,900",
+				"to": "00:00:57,660"
+			},
+			"offsets": {
+				"from": 51900,
+				"to": 57660
+			},
+			"text": " No sé, como intuición, esto tiene que ser neurológico."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,840",
+				"to": "00:01:02,660"
+			},
+			"offsets": {
+				"from": 57840,
+				"to": 62660
+			},
+			"text": " Entonces fui a ver a mi tío, que es un gran neurólogo, y"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,660",
+				"to": "00:01:08,220"
+			},
+			"offsets": {
+				"from": 62660,
+				"to": 68220
+			},
+			"text": " ella me hizo estudios y me diagnosticó."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,060",
+				"to": "00:01:14,170"
+			},
+			"offsets": {
+				"from": 71060,
+				"to": 74170
+			},
+			"text": " Cuando te hacen el diagnóstico y te dicen que tienes, ¿entendiste"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,170",
+				"to": "00:01:15,840"
+			},
+			"offsets": {
+				"from": 74170,
+				"to": 75840
+			},
+			"text": " la enfermedad?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,140",
+				"to": "00:01:16,900"
+			},
+			"offsets": {
+				"from": 76140,
+				"to": 76900
+			},
+			"text": " ¿Cómo lo tomaste?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,620",
+				"to": "00:01:25,840"
+			},
+			"offsets": {
+				"from": 78620,
+				"to": 85840
+			},
+			"text": " De primer momento fue, dame números, probabilidades y estadísticas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,640",
+				"to": "00:01:31,620"
+			},
+			"offsets": {
+				"from": 87640,
+				"to": 91620
+			},
+			"text": " Porque, como bien sabes, soy financiero."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,760",
+				"to": "00:01:33,540"
+			},
+			"offsets": {
+				"from": 91760,
+				"to": 93540
+			},
+			"text": " Soy un hombre de números."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,400",
+				"to": "00:01:39,080"
+			},
+			"offsets": {
+				"from": 95400,
+				"to": 99080
+			},
+			"text": " Y quería saber en qué campo estaba jugando."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,780",
+				"to": "00:01:47,720"
+			},
+			"offsets": {
+				"from": 101780,
+				"to": 107720
+			},
+			"text": " Y pues, creo que la primera semana, sin mayor, cambia la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,720",
+				"to": "00:01:49,040"
+			},
+			"offsets": {
+				"from": 107720,
+				"to": 109040
+			},
+			"text": " vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,620",
+				"to": "00:01:56,330"
+			},
+			"offsets": {
+				"from": 110620,
+				"to": 116330
+			},
+			"text": " Pasaron como, tal vez, 8 o 10 días, y de pronto, como que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,330",
+				"to": "00:01:58,640"
+			},
+			"offsets": {
+				"from": 116330,
+				"to": 118640
+			},
+			"text": " todo se volvió gris."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,840",
+				"to": "00:02:02,500"
+			},
+			"offsets": {
+				"from": 119840,
+				"to": 122500
+			},
+			"text": " Empecé a dejarlo todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,340",
+				"to": "00:02:16,080"
+			},
+			"offsets": {
+				"from": 124340,
+				"to": 136080
+			},
+			"text": " Sobre todo, un día, que creo que fue cuando, más, la vida,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,080",
+				"to": "00:02:20,120"
+			},
+			"offsets": {
+				"from": 136080,
+				"to": 140120
+			},
+			"text": " digamos, me puso a prueba hasta el momento."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,720",
+				"to": "00:02:27,000"
+			},
+			"offsets": {
+				"from": 141720,
+				"to": 147000
+			},
+			"text": " Me quedé encerrado como, cuatro horas en mi habitación."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,820",
+				"to": "00:02:30,500"
+			},
+			"offsets": {
+				"from": 147820,
+				"to": 150500
+			},
+			"text": " Porque no podía abrir la puerta."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,500",
+				"to": "00:02:37,040"
+			},
+			"offsets": {
+				"from": 152500,
+				"to": 157040
+			},
+			"text": " O sea, no tenía la fuerza física para abrir una puerta."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,720",
+				"to": "00:02:39,120"
+			},
+			"offsets": {
+				"from": 157720,
+				"to": 159120
+			},
+			"text": " ¿De pronto, así, de un día para otro?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,240",
+				"to": "00:02:40,140"
+			},
+			"offsets": {
+				"from": 159240,
+				"to": 160140
+			},
+			"text": " De un día para otro."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,680",
+				"to": "00:02:43,540"
+			},
+			"offsets": {
+				"from": 162680,
+				"to": 163540
+			},
+			"text": " Y fue así."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,060",
+				"to": "00:02:44,540"
+			},
+			"offsets": {
+				"from": 164060,
+				"to": 164540
+			},
+			"text": " ¡Guau!"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,960",
+				"to": "00:02:48,620"
+			},
+			"offsets": {
+				"from": 165960,
+				"to": 168620
+			},
+			"text": " No supe qué hacer, no supe cómo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,380",
+				"to": "00:02:55,820"
+			},
+			"offsets": {
+				"from": 169380,
+				"to": 175820
+			},
+			"text": " Porque, aparte, por consejos del podcast y del club,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:56,520",
+				"to": "00:02:59,940"
+			},
+			"offsets": {
+				"from": 176520,
+				"to": 179940
+			},
+			"text": " no duermo con el teléfono en la habitación."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,120",
+				"to": "00:03:04,680"
+			},
+			"offsets": {
+				"from": 181120,
+				"to": 184680
+			},
+			"text": " O sea, no tenía ni cómo pedir ayuda."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,720",
+				"to": "00:03:10,500"
+			},
+			"offsets": {
+				"from": 187720,
+				"to": 190500
+			},
+			"text": " Ahí fue cuando dije, sí, está pasando algo."
+		}
+	]
+}

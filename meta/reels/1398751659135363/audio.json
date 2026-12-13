@@ -1,0 +1,175 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,770"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2770
+			},
+			"text": " ¿Cuál es el principal miedo que te has dado cuenta que pasan"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,770",
+				"to": "00:00:03,660"
+			},
+			"offsets": {
+				"from": 2770,
+				"to": 3660
+			},
+			"text": " las personas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,880",
+				"to": "00:00:07,580"
+			},
+			"offsets": {
+				"from": 3880,
+				"to": 7580
+			},
+			"text": " Creo que el más grande es poner todo mi corazón en algo y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,580",
+				"to": "00:00:09,100"
+			},
+			"offsets": {
+				"from": 7580,
+				"to": 9100
+			},
+			"text": " que nadie lo vea."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,220",
+				"to": "00:00:12,060"
+			},
+			"offsets": {
+				"from": 10220,
+				"to": 12060
+			},
+			"text": " Creo que eso lo tenemos todos los seres humanos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,860",
+				"to": "00:00:15,890"
+			},
+			"offsets": {
+				"from": 12860,
+				"to": 15890
+			},
+			"text": " Y entonces, pues claramente hay un miedo de que yo ponga"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,890",
+				"to": "00:00:17,120"
+			},
+			"offsets": {
+				"from": 15890,
+				"to": 17120
+			},
+			"text": " todo mi esfuerzo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,120",
+				"to": "00:00:19,720"
+			},
+			"offsets": {
+				"from": 17120,
+				"to": 19720
+			},
+			"text": " y nadie lo vaya a ver. Y eso es durísimo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,880",
+				"to": "00:00:23,630"
+			},
+			"offsets": {
+				"from": 20880,
+				"to": 23630
+			},
+			"text": " Y pues lo entiendo perfectamente. Es como cuando hago el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,630",
+				"to": "00:00:25,000"
+			},
+			"offsets": {
+				"from": 23630,
+				"to": 25000
+			},
+			"text": " mejor pastel del mundo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,000",
+				"to": "00:00:28,940"
+			},
+			"offsets": {
+				"from": 25000,
+				"to": 28940
+			},
+			"text": " y nadie lo vio y nadie lo pela y nadie siente que es"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,940",
+				"to": "00:00:29,880"
+			},
+			"offsets": {
+				"from": 28940,
+				"to": 29880
+			},
+			"text": " importante."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:31,520"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 31520
+			},
+			"text": " es algo muy humano."
+		}
+	]
+}

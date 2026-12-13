@@ -1,0 +1,208 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,420"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3420
+			},
+			"text": " No construyamos negocios sobre tienda rentada."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,800",
+				"to": "00:00:06,120"
+			},
+			"offsets": {
+				"from": 3800,
+				"to": 6120
+			},
+			"text": " Una red social es una tierra rentada."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,420",
+				"to": "00:00:06,560"
+			},
+			"offsets": {
+				"from": 6420,
+				"to": 6560
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,000",
+				"to": "00:00:11,120"
+			},
+			"offsets": {
+				"from": 8000,
+				"to": 11120
+			},
+			"text": " Y una dependencia de estas redes no es lo más sano."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,200",
+				"to": "00:00:13,820"
+			},
+			"offsets": {
+				"from": 11200,
+				"to": 13820
+			},
+			"text": " El algoritmo cambia, las modas cambian y todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,280",
+				"to": "00:00:17,340"
+			},
+			"offsets": {
+				"from": 14280,
+				"to": 17340
+			},
+			"text": " Y yo me tengo que llevar todo a mi lista, a la marca"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,340",
+				"to": "00:00:18,940"
+			},
+			"offsets": {
+				"from": 17340,
+				"to": 18940
+			},
+			"text": " personal y todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,220",
+				"to": "00:00:20,600"
+			},
+			"offsets": {
+				"from": 19220,
+				"to": 20600
+			},
+			"text": " Me decías de las formas de monetizar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,020",
+				"to": "00:00:23,530"
+			},
+			"offsets": {
+				"from": 21020,
+				"to": 23530
+			},
+			"text": " Yo creo que la más poderosa de YouTube es generar una marca"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,530",
+				"to": "00:00:24,980"
+			},
+			"offsets": {
+				"from": 23530,
+				"to": 24980
+			},
+			"text": " personal de confianza."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,700",
+				"to": "00:00:29,720"
+			},
+			"offsets": {
+				"from": 25700,
+				"to": 29720
+			},
+			"text": " Creo que eso, todo puede, puede una marca no mancar que un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,720",
+				"to": "00:00:30,700"
+			},
+			"offsets": {
+				"from": 29720,
+				"to": 30700
+			},
+			"text": " producto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,880",
+				"to": "00:00:34,670"
+			},
+			"offsets": {
+				"from": 30880,
+				"to": 34670
+			},
+			"text": " Pero una persona que tiene una marca personal y una reputación"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,670",
+				"to": "00:00:37,380"
+			},
+			"offsets": {
+				"from": 34670,
+				"to": 37380
+			},
+			"text": " impecable puede lograr lo que quiere en este mundo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,480",
+				"to": "00:00:37,620"
+			},
+			"offsets": {
+				"from": 37480,
+				"to": 37620
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,460",
+				"to": "00:00:39,940"
+			},
+			"offsets": {
+				"from": 38460,
+				"to": 39940
+			},
+			"text": " Creo que eso es lo más valioso."
+		}
+	]
+}

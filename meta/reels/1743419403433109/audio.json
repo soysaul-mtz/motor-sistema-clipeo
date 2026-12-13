@@ -1,0 +1,549 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,530"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3530
+			},
+			"text": " Pero el sueño no solamente afecta la parte física, afecta"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,530",
+				"to": "00:00:07,130"
+			},
+			"offsets": {
+				"from": 3530,
+				"to": 7130
+			},
+			"text": " un montón la parte emocional, tu toma de decisiones, la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,130",
+				"to": "00:00:10,180"
+			},
+			"offsets": {
+				"from": 7130,
+				"to": 10180
+			},
+			"text": " capacidad de hacer equipo, la velocidad de reacción."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,120",
+				"to": "00:00:15,390"
+			},
+			"offsets": {
+				"from": 11120,
+				"to": 15390
+			},
+			"text": " Hay por ahí un estudio que me encanta de personas que manejan"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,390",
+				"to": "00:00:19,900"
+			},
+			"offsets": {
+				"from": 15390,
+				"to": 19900
+			},
+			"text": " cansadas y se dice que personas que manejan con menos de 5"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,900",
+				"to": "00:00:23,690"
+			},
+			"offsets": {
+				"from": 19900,
+				"to": 23690
+			},
+			"text": " horas de sueño tienen entre 4 y 11 veces más la tasa de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,690",
+				"to": "00:00:24,680"
+			},
+			"offsets": {
+				"from": 23690,
+				"to": 24680
+			},
+			"text": " accidentes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,960",
+				"to": "00:00:28,230"
+			},
+			"offsets": {
+				"from": 24960,
+				"to": 28230
+			},
+			"text": " Ahora, ¿cuántas personas no le aplauden al hijo porque es"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,230",
+				"to": "00:00:30,540"
+			},
+			"offsets": {
+				"from": 28230,
+				"to": 30540
+			},
+			"text": " conductor designado y no va a tomar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,860",
+				"to": "00:00:33,150"
+			},
+			"offsets": {
+				"from": 30860,
+				"to": 33150
+			},
+			"text": " Pero nadie le pregunta cuántas horas lleva despierto ese"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,150",
+				"to": "00:00:33,700"
+			},
+			"offsets": {
+				"from": 33150,
+				"to": 33700
+			},
+			"text": " chamaco."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,360",
+				"to": "00:00:38,290"
+			},
+			"offsets": {
+				"from": 34360,
+				"to": 38290
+			},
+			"text": " Entonces su capacidad de reacción está totalmente afectada"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,290",
+				"to": "00:00:41,660"
+			},
+			"offsets": {
+				"from": 38290,
+				"to": 41660
+			},
+			"text": " y el riesgo de accidente es súper elevado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,760",
+				"to": "00:00:45,360"
+			},
+			"offsets": {
+				"from": 41760,
+				"to": 45360
+			},
+			"text": " ¿Por qué? Porque el sueño nos permite poder tomar decisiones"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,360",
+				"to": "00:00:49,240"
+			},
+			"offsets": {
+				"from": 45360,
+				"to": 49240
+			},
+			"text": " acertadas, poder estar en equilibrio, poder convivir con"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,240",
+				"to": "00:00:50,640"
+			},
+			"offsets": {
+				"from": 49240,
+				"to": 50640
+			},
+			"text": " otras personas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,060",
+				"to": "00:00:53,150"
+			},
+			"offsets": {
+				"from": 51060,
+				"to": 53150
+			},
+			"text": " ¿La muerte te ayuda a dormir mejor o solamente hace que te"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,150",
+				"to": "00:00:54,100"
+			},
+			"offsets": {
+				"from": 53150,
+				"to": 54100
+			},
+			"text": " quedes dormido?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,100",
+				"to": "00:00:56,790"
+			},
+			"offsets": {
+				"from": 54100,
+				"to": 56790
+			},
+			"text": " A ver, la realidad es que puede relajarte para inducir el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,790",
+				"to": "00:00:59,340"
+			},
+			"offsets": {
+				"from": 56790,
+				"to": 59340
+			},
+			"text": " sueño un poco más rápido, pero te va a cobrar factura en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,340",
+				"to": "00:01:01,860"
+			},
+			"offsets": {
+				"from": 59340,
+				"to": 61860
+			},
+			"text": " una de las etapas de sueño que se llama sueño REM."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,520",
+				"to": "00:01:05,340"
+			},
+			"offsets": {
+				"from": 62520,
+				"to": 65340
+			},
+			"text": " Entonces la va a afectar y vas a acabar teniendo un sueño"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,340",
+				"to": "00:01:09,050"
+			},
+			"offsets": {
+				"from": 65340,
+				"to": 69050
+			},
+			"text": " fragmentado, cortado, superficial y no va a ser la misma"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,050",
+				"to": "00:01:09,940"
+			},
+			"offsets": {
+				"from": 69050,
+				"to": 69940
+			},
+			"text": " calidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,120",
+				"to": "00:01:12,980"
+			},
+			"offsets": {
+				"from": 70120,
+				"to": 72980
+			},
+			"text": " Además de que en el momento tengo pacientes que la tienen"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,980",
+				"to": "00:01:15,740"
+			},
+			"offsets": {
+				"from": 72980,
+				"to": 75740
+			},
+			"text": " que usar para dormirse y se han hecho de alguna forma"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,740",
+				"to": "00:01:17,060"
+			},
+			"offsets": {
+				"from": 75740,
+				"to": 77060
+			},
+			"text": " dependientes de ella."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,460",
+				"to": "00:01:20,320"
+			},
+			"offsets": {
+				"from": 77460,
+				"to": 80320
+			},
+			"text": " Y cuando la dejan se les dispara muchísimo la ansiedad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,460",
+				"to": "00:01:23,360"
+			},
+			"offsets": {
+				"from": 80460,
+				"to": 83360
+			},
+			"text": " Entonces definitivamente no es una buena idea."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,360",
+				"to": "00:01:27,220"
+			},
+			"offsets": {
+				"from": 83360,
+				"to": 87220
+			},
+			"text": " Tengo un buen amigo que antes de irse a acostar, yo viajo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,220",
+				"to": "00:01:31,390"
+			},
+			"offsets": {
+				"from": 87220,
+				"to": 91390
+			},
+			"text": " con él, esquivo con él, me consta, toma el café, yo tomo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,390",
+				"to": "00:01:33,060"
+			},
+			"offsets": {
+				"from": 91390,
+				"to": 93060
+			},
+			"text": " descafeinado."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,120",
+				"to": "00:01:36,720"
+			},
+			"offsets": {
+				"from": 93120,
+				"to": 96720
+			},
+			"text": " Yo si me tomo un café con cafeína, le tomo un trago por"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,720",
+				"to": "00:01:41,140"
+			},
+			"offsets": {
+				"from": 96720,
+				"to": 101140
+			},
+			"text": " error en el día, no duermo la noche, le pongo en mi sistema."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,920",
+				"to": "00:01:46,660"
+			},
+			"offsets": {
+				"from": 101920,
+				"to": 106660
+			},
+			"text": " Él, antes de irse a dormir, se prepara un café bien cargado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,660",
+				"to": "00:01:48,040"
+			},
+			"offsets": {
+				"from": 106660,
+				"to": 108040
+			},
+			"text": " te lo prometo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,340",
+				"to": "00:01:48,900"
+			},
+			"offsets": {
+				"from": 108340,
+				"to": 108900
+			},
+			"text": " Lo creo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,200",
+				"to": "00:01:50,200"
+			},
+			"offsets": {
+				"from": 109200,
+				"to": 110200
+			},
+			"text": " Y duerme como bebé."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,460",
+				"to": "00:01:51,200"
+			},
+			"offsets": {
+				"from": 110460,
+				"to": 111200
+			},
+			"text": " Venga, lo veo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,620",
+				"to": "00:01:53,420"
+			},
+			"offsets": {
+				"from": 111620,
+				"to": 113420
+			},
+			"text": " He hecho envidia de la..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,420",
+				"to": "00:01:55,780"
+			},
+			"offsets": {
+				"from": 113420,
+				"to": 115780
+			},
+			"text": " Saludos a mi carnalito Néstor Contreras que hace eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,300",
+				"to": "00:01:58,420"
+			},
+			"offsets": {
+				"from": 116300,
+				"to": 118420
+			},
+			"text": " Yo le tengo una envidia, le digo, ¿cómo haces eso?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,540",
+				"to": "00:02:01,520"
+			},
+			"offsets": {
+				"from": 118540,
+				"to": 121520
+			},
+			"text": " Y dice, venga, se ha tomado hasta dos cafés en mi presencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,580",
+				"to": "00:02:01,960"
+			},
+			"offsets": {
+				"from": 121580,
+				"to": 121960
+			},
+			"text": " Sí, sí, te lo creo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,960",
+				"to": "00:02:03,820"
+			},
+			"offsets": {
+				"from": 121960,
+				"to": 123820
+			},
+			"text": " Ya me voy a dormir y hasta bosteza."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,820",
+				"to": "00:02:07,680"
+			},
+			"offsets": {
+				"from": 123820,
+				"to": 127680
+			},
+			"text": " A ver, pasa lo mismo que con el cronotipo, esto que me"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,680",
+				"to": "00:02:11,600"
+			},
+			"offsets": {
+				"from": 127680,
+				"to": 131600
+			},
+			"text": " estás diciendo está determinado genéticamente."
+		}
+	]
+}

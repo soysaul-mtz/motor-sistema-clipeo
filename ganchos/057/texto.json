@@ -1,0 +1,37 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 2.6,
+  "texto": "Se puede dejar de ser diabético al 100%."
+ },
+ {
+  "ini": 2.6,
+  "fin": 4.9,
+  "texto": "Si yo estoy enfermo y quiero sanarme,"
+ },
+ {
+  "ini": 4.9,
+  "fin": 6.2,
+  "texto": "solo tengo que hacer una cosa,"
+ },
+ {
+  "ini": 6.2,
+  "fin": 8.2,
+  "texto": "estar dispuesto a dejar lo que me enfermó."
+ },
+ {
+  "ini": 8.2,
+  "fin": 11.0,
+  "texto": "Fácil, si tú dejas el carbohidrato,"
+ },
+ {
+  "ini": 11.0,
+  "fin": 12.7,
+  "texto": "y esto incluye el maíz,"
+ },
+ {
+  "ini": 12.7,
+  "fin": 14.9,
+  "texto": "que tiene 70 gramos de carbohidrato."
+ }
+]

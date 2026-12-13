@@ -1,0 +1,362 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,260",
+				"to": "00:00:02,520"
+			},
+			"offsets": {
+				"from": 260,
+				"to": 2520
+			},
+			"text": " Nunca mires algo que no quieres que te pase."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,620",
+				"to": "00:00:06,860"
+			},
+			"offsets": {
+				"from": 2620,
+				"to": 6860
+			},
+			"text": " Yo estuve detrás, colocando en mis clases, el fondo de la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,860",
+				"to": "00:00:08,340"
+			},
+			"offsets": {
+				"from": 6860,
+				"to": 8340
+			},
+			"text": " Bolsa de Nueva York."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,680",
+				"to": "00:00:10,660"
+			},
+			"offsets": {
+				"from": 8680,
+				"to": 10660
+			},
+			"text": " Por muchos años, años de los años de los años."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,960",
+				"to": "00:00:12,800"
+			},
+			"offsets": {
+				"from": 10960,
+				"to": 12800
+			},
+			"text": " Y un día recibí una llamada de la Bolsa de Nueva York."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,020",
+				"to": "00:00:13,840"
+			},
+			"offsets": {
+				"from": 13020,
+				"to": 13840
+			},
+			"text": " Queremos entrevistarte."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,220",
+				"to": "00:00:15,840"
+			},
+			"offsets": {
+				"from": 15220,
+				"to": 15840
+			},
+			"text": " Entonces yo fui."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,400",
+				"to": "00:00:19,780"
+			},
+			"offsets": {
+				"from": 16400,
+				"to": 19780
+			},
+			"text": " Y cuando yo dije, claro, me di cuenta, ¿cierto?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,840",
+				"to": "00:00:22,090"
+			},
+			"offsets": {
+				"from": 19840,
+				"to": 22090
+			},
+			"text": " Que yo hoy en día visité la Bolsa de Nueva York, la Bolsa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,090",
+				"to": "00:00:23,640"
+			},
+			"offsets": {
+				"from": 22090,
+				"to": 23640
+			},
+			"text": " de Chicago, la Bolsa de Miami."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,660",
+				"to": "00:00:27,200"
+			},
+			"offsets": {
+				"from": 24660,
+				"to": 27200
+			},
+			"text": " Era que tenía un fondo de pantalla."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,200",
+				"to": "00:00:30,340"
+			},
+			"offsets": {
+				"from": 27200,
+				"to": 30340
+			},
+			"text": " Entonces mi cerebro no pudo diferenciar si eso era una"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,340",
+				"to": "00:00:32,100"
+			},
+			"offsets": {
+				"from": 30340,
+				"to": 32100
+			},
+			"text": " pantalla o es la cosa real."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,580",
+				"to": "00:00:36,200"
+			},
+			"offsets": {
+				"from": 32580,
+				"to": 36200
+			},
+			"text": " Lo mismo lo que tenemos en el screen del teléfono."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,160",
+				"to": "00:00:37,800"
+			},
+			"offsets": {
+				"from": 37160,
+				"to": 37800
+			},
+			"text": " ¿Qué tienes ahí?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,180",
+				"to": "00:00:38,820"
+			},
+			"offsets": {
+				"from": 38180,
+				"to": 38820
+			},
+			"text": " ¿Qué es lo que quieres?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,860",
+				"to": "00:00:41,470"
+			},
+			"offsets": {
+				"from": 38860,
+				"to": 41470
+			},
+			"text": " Yo todos los carros que he tenido los he tenido en un fondo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,470",
+				"to": "00:00:42,160"
+			},
+			"offsets": {
+				"from": 41470,
+				"to": 42160
+			},
+			"text": " de pantalla."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,340",
+				"to": "00:00:44,420"
+			},
+			"offsets": {
+				"from": 42340,
+				"to": 44420
+			},
+			"text": " Algún momento que desees cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,560",
+				"to": "00:00:46,700"
+			},
+			"offsets": {
+				"from": 44560,
+				"to": 46700
+			},
+			"text": " Todo eso se vuelve una orden inconsciente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,980",
+				"to": "00:00:47,920"
+			},
+			"offsets": {
+				"from": 46980,
+				"to": 47920
+			},
+			"text": " Mira que estoy diciendo inconsciente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,160",
+				"to": "00:00:50,300"
+			},
+			"offsets": {
+				"from": 48160,
+				"to": 50300
+			},
+			"text": " Porque a veces queremos forzar todo consciente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,400",
+				"to": "00:00:53,680"
+			},
+			"offsets": {
+				"from": 50400,
+				"to": 53680
+			},
+			"text": " Yo quiero y quiero el éxito y quiero que mi red es tal cosa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,680",
+				"to": "00:00:56,460"
+			},
+			"offsets": {
+				"from": 53680,
+				"to": 56460
+			},
+			"text": " Y quiero hacer tal, pero como forzando."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,780",
+				"to": "00:00:59,110"
+			},
+			"offsets": {
+				"from": 56780,
+				"to": 59110
+			},
+			"text": " No, aquí es un modo de que tú dices, eso ya está hecho y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,110",
+				"to": "00:00:59,660"
+			},
+			"offsets": {
+				"from": 59110,
+				"to": 59660
+			},
+			"text": " punto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,080",
+				"to": "00:01:03,140"
+			},
+			"offsets": {
+				"from": 60080,
+				"to": 63140
+			},
+			"text": " Y sigues tus actividades, pero inconscientemente estás"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,140",
+				"to": "00:01:04,500"
+			},
+			"offsets": {
+				"from": 63140,
+				"to": 64500
+			},
+			"text": " observando cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,060",
+				"to": "00:01:05,860"
+			},
+			"offsets": {
+				"from": 65060,
+				"to": 65860
+			},
+			"text": " Mira lo que te voy a decir."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,080",
+				"to": "00:01:10,440"
+			},
+			"offsets": {
+				"from": 66080,
+				"to": 70440
+			},
+			"text": " Nunca mires algo que no quieres que te pase."
+		}
+	]
+}

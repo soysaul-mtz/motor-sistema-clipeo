@@ -1,0 +1,186 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,910"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3910
+			},
+			"text": " Tengo 45 años que no me tomo una gota de alcohol y esa es"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,910",
+				"to": "00:00:07,710"
+			},
+			"offsets": {
+				"from": 3910,
+				"to": 7710
+			},
+			"text": " otra de las decisiones importantes que tomé también en mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,710",
+				"to": "00:00:08,220"
+			},
+			"offsets": {
+				"from": 7710,
+				"to": 8220
+			},
+			"text": " vida, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,740",
+				"to": "00:00:14,920"
+			},
+			"offsets": {
+				"from": 8740,
+				"to": 14920
+			},
+			"text": " Y lo tuve que hacer antes de tocar escenarios fatales, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,180",
+				"to": "00:00:18,080"
+			},
+			"offsets": {
+				"from": 15180,
+				"to": 18080
+			},
+			"text": " Lo hice porque entendí claramente que el alcohol no se llevaba"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,080",
+				"to": "00:00:18,780"
+			},
+			"offsets": {
+				"from": 18080,
+				"to": 18780
+			},
+			"text": " conmigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,600",
+				"to": "00:00:22,630"
+			},
+			"offsets": {
+				"from": 19600,
+				"to": 22630
+			},
+			"text": " En mi tierra la cultura del alcohol es nefasta, tomas hasta"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,630",
+				"to": "00:00:26,160"
+			},
+			"offsets": {
+				"from": 22630,
+				"to": 26160
+			},
+			"text": " que te quedas tirado, hasta que se acaba el vino, hasta que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,160",
+				"to": "00:00:27,700"
+			},
+			"offsets": {
+				"from": 26160,
+				"to": 27700
+			},
+			"text": " se acaba el dinero."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,960",
+				"to": "00:00:32,380"
+			},
+			"offsets": {
+				"from": 28960,
+				"to": 32380
+			},
+			"text": " Y además tomas como una herramienta de aceptación con los"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,380",
+				"to": "00:00:34,140"
+			},
+			"offsets": {
+				"from": 32380,
+				"to": 34140
+			},
+			"text": " demás jóvenes que tomas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,340",
+				"to": "00:00:37,660"
+			},
+			"offsets": {
+				"from": 34340,
+				"to": 37660
+			},
+			"text": " Entonces, a mí no me gustó mi comportamiento y dejé de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,660",
+				"to": "00:00:38,900"
+			},
+			"offsets": {
+				"from": 37660,
+				"to": 38900
+			},
+			"text": " tomar y nunca más."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,340",
+				"to": "00:00:42,460"
+			},
+			"offsets": {
+				"from": 39340,
+				"to": 42460
+			},
+			"text": " Y he compartido mi experiencia en muchísimos escenarios."
+		}
+	]
+}

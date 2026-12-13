@@ -1,0 +1,406 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,500"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2500
+			},
+			"text": " Mi papá embarazó a mi mamá, se fue por los cigarros."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,760",
+				"to": "00:00:03,940"
+			},
+			"offsets": {
+				"from": 2760,
+				"to": 3940
+			},
+			"text": " Igual nos pasó lo mismo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,420",
+				"to": "00:00:04,740"
+			},
+			"offsets": {
+				"from": 4420,
+				"to": 4740
+			},
+			"text": " Regresó."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,320",
+				"to": "00:00:05,880"
+			},
+			"offsets": {
+				"from": 5320,
+				"to": 5880
+			},
+			"text": " Ah, pasó lo mismo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,980",
+				"to": "00:00:06,680"
+			},
+			"offsets": {
+				"from": 5980,
+				"to": 6680
+			},
+			"text": " Pasó exactamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,820",
+				"to": "00:00:07,380"
+			},
+			"offsets": {
+				"from": 6820,
+				"to": 7380
+			},
+			"text": " ¿Cómo te pasó a ti?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,520",
+				"to": "00:00:09,980"
+			},
+			"offsets": {
+				"from": 7520,
+				"to": 9980
+			},
+			"text": " A mí también, de repente se fueron y nos dejaron ahí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,660",
+				"to": "00:00:14,460"
+			},
+			"offsets": {
+				"from": 10660,
+				"to": 14460
+			},
+			"text": " Y yo he vivido, yo realmente el que quise mucho como por mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,460",
+				"to": "00:00:14,760"
+			},
+			"offsets": {
+				"from": 14460,
+				"to": 14760
+			},
+			"text": " papá"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,760",
+				"to": "00:00:16,220"
+			},
+			"offsets": {
+				"from": 14760,
+				"to": 16220
+			},
+			"text": " fue el segundo matrimonio de mi mamá."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,720",
+				"to": "00:00:18,600"
+			},
+			"offsets": {
+				"from": 16720,
+				"to": 18600
+			},
+			"text": " Ya en paz descanse ha fallecido Eduardo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,360",
+				"to": "00:00:20,800"
+			},
+			"offsets": {
+				"from": 19360,
+				"to": 20800
+			},
+			"text": " Pero no, mi papá biológico también."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,740",
+				"to": "00:00:22,300"
+			},
+			"offsets": {
+				"from": 21740,
+				"to": 22300
+			},
+			"text": " ¿Y lo conociste?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,680",
+				"to": "00:00:23,360"
+			},
+			"offsets": {
+				"from": 22680,
+				"to": 23360
+			},
+			"text": " Sí, sí, sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,540",
+				"to": "00:00:24,160"
+			},
+			"offsets": {
+				"from": 23540,
+				"to": 24160
+			},
+			"text": " Sí, sí, sí, sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,220",
+				"to": "00:00:27,460"
+			},
+			"offsets": {
+				"from": 24220,
+				"to": 27460
+			},
+			"text": " Todavía hasta, bueno, cuando yo tenía unos 14, 15 años,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,020",
+				"to": "00:00:29,780"
+			},
+			"offsets": {
+				"from": 28020,
+				"to": 29780
+			},
+			"text": " mi hermana la más grande es la que más lo veía"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,780",
+				"to": "00:00:31,100"
+			},
+			"offsets": {
+				"from": 29780,
+				"to": 31100
+			},
+			"text": " y lo veíamos, pero muy, muy poco."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,260",
+				"to": "00:00:32,100"
+			},
+			"offsets": {
+				"from": 31260,
+				"to": 32100
+			},
+			"text": " La verdad es, pues, ya no."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,160",
+				"to": "00:00:33,480"
+			},
+			"offsets": {
+				"from": 33160,
+				"to": 33480
+			},
+			"text": " Ya no."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,560",
+				"to": "00:00:35,680"
+			},
+			"offsets": {
+				"from": 33560,
+				"to": 35680
+			},
+			"text": " Después de muchísimo tiempo me dijo mi hermano,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,740",
+				"to": "00:00:36,100"
+			},
+			"offsets": {
+				"from": 35740,
+				"to": 36100
+			},
+			"text": " oye, ¿sabes qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,180",
+				"to": "00:00:36,800"
+			},
+			"offsets": {
+				"from": 36180,
+				"to": 36800
+			},
+			"text": " Falleció mi papá."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,220",
+				"to": "00:00:39,560"
+			},
+			"offsets": {
+				"from": 37220,
+				"to": 39560
+			},
+			"text": " Y dije, pues, sí, Eduardo, falleció hace un año."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,660",
+				"to": "00:00:40,840"
+			},
+			"offsets": {
+				"from": 39660,
+				"to": 40840
+			},
+			"text": " Me dice, no, no, no, nuestro papá."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,940",
+				"to": "00:00:42,700"
+			},
+			"offsets": {
+				"from": 40940,
+				"to": 42700
+			},
+			"text": " Y ya, bueno, pues, lástima."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,080",
+				"to": "00:00:43,860"
+			},
+			"offsets": {
+				"from": 43080,
+				"to": 43860
+			},
+			"text": " Porque no lo sientes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,320",
+				"to": "00:00:46,240"
+			},
+			"offsets": {
+				"from": 44320,
+				"to": 46240
+			},
+			"text": " Desafortunadamente cuando hay alguien inocente no lo sientes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,460",
+				"to": "00:00:49,020"
+			},
+			"offsets": {
+				"from": 46460,
+				"to": 49020
+			},
+			"text": " Y, bueno, pues, es parte de la vida, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,380",
+				"to": "00:00:51,320"
+			},
+			"offsets": {
+				"from": 49380,
+				"to": 51320
+			},
+			"text": " Tú quieres a los presentes, a los que no,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,880",
+				"to": "00:00:54,660"
+			},
+			"offsets": {
+				"from": 51880,
+				"to": 54660
+			},
+			"text": " pues, realmente no le tengo odio, no me molesta,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,760",
+				"to": "00:00:57,380"
+			},
+			"offsets": {
+				"from": 54760,
+				"to": 57380
+			},
+			"text": " no es una persona que al que yo no hubiera querido ver."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,220",
+				"to": "00:00:59,000"
+			},
+			"offsets": {
+				"from": 58220,
+				"to": 59000
+			},
+			"text": " Simplemente, pues, no."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,000",
+				"to": "00:01:02,040"
+			},
+			"offsets": {
+				"from": 59000,
+				"to": 62040
+			},
+			"text": " No le tuve el afecto porque nunca estuvo, ¿no?"
+		}
+	]
+}

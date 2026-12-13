@@ -1,0 +1,384 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,500"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2500
+			},
+			"text": " Hay un tipo de luz que te ayuda a dormir bien y hay un tipo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,500",
+				"to": "00:00:03,480"
+			},
+			"offsets": {
+				"from": 2500,
+				"to": 3480
+			},
+			"text": " de luz que te despierta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,600",
+				"to": "00:00:06,880"
+			},
+			"offsets": {
+				"from": 3600,
+				"to": 6880
+			},
+			"text": " Como te puedes imaginar, el objetivo del sol en la mañana"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,880",
+				"to": "00:00:08,620"
+			},
+			"offsets": {
+				"from": 6880,
+				"to": 8620
+			},
+			"text": " es alertarte y despertarte."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,840",
+				"to": "00:00:13,020"
+			},
+			"offsets": {
+				"from": 8840,
+				"to": 13020
+			},
+			"text": " Y el espectro del tipo de luz del sol es una luz azul, de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,020",
+				"to": "00:00:15,060"
+			},
+			"offsets": {
+				"from": 13020,
+				"to": 15060
+			},
+			"text": " ondas cortitas, llega a tus ojos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,180",
+				"to": "00:00:18,380"
+			},
+			"offsets": {
+				"from": 15180,
+				"to": 18380
+			},
+			"text": " el ojo le da el chisme al cerebro y entonces está estimulando"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,380",
+				"to": "00:00:20,100"
+			},
+			"offsets": {
+				"from": 18380,
+				"to": 20100
+			},
+			"text": " para que liberes cortisol,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,360",
+				"to": "00:00:22,820"
+			},
+			"offsets": {
+				"from": 20360,
+				"to": 22820
+			},
+			"text": " serotonina, todo lo que te hace estar bien y tener energía."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,260",
+				"to": "00:00:25,420"
+			},
+			"offsets": {
+				"from": 23260,
+				"to": 25420
+			},
+			"text": " ¿Y qué pasa en la noche? Todo lo contrario."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,140",
+				"to": "00:00:28,850"
+			},
+			"offsets": {
+				"from": 26140,
+				"to": 28850
+			},
+			"text": " Necesitas tener un tipo de luz de una longitud de onda larga"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,850",
+				"to": "00:00:29,680"
+			},
+			"offsets": {
+				"from": 28850,
+				"to": 29680
+			},
+			"text": " que te relaje,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:32,360"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 32360
+			},
+			"text": " ¿Cómo es el sol en el atardecer?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,460",
+				"to": "00:00:35,890"
+			},
+			"offsets": {
+				"from": 32460,
+				"to": 35890
+			},
+			"text": " Cuando se va bajando el sol, empiezas a tener, ¿qué tipo de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,890",
+				"to": "00:00:37,600"
+			},
+			"offsets": {
+				"from": 35890,
+				"to": 37600
+			},
+			"text": " colores es el atardecer?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,660",
+				"to": "00:00:40,360"
+			},
+			"offsets": {
+				"from": 37660,
+				"to": 40360
+			},
+			"text": " Pues más naranja, más rojo, ese es el tipo de luz que el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,360",
+				"to": "00:00:42,800"
+			},
+			"offsets": {
+				"from": 40360,
+				"to": 42800
+			},
+			"text": " cerebro tendría que tener antes de dormir."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,160",
+				"to": "00:00:46,950"
+			},
+			"offsets": {
+				"from": 43160,
+				"to": 46950
+			},
+			"text": " La tele, las pantallas, el celular, tienen la longitud de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,950",
+				"to": "00:00:49,740"
+			},
+			"offsets": {
+				"from": 46950,
+				"to": 49740
+			},
+			"text": " onda corta como si fuera el amanecer."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,080",
+				"to": "00:00:53,250"
+			},
+			"offsets": {
+				"from": 50080,
+				"to": 53250
+			},
+			"text": " Entonces, aunque tú estás agotado, tu luz o tus ojos están"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,250",
+				"to": "00:00:56,160"
+			},
+			"offsets": {
+				"from": 53250,
+				"to": 56160
+			},
+			"text": " recibiendo la luz como si fuera del amanecer."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,160",
+				"to": "00:00:58,020"
+			},
+			"offsets": {
+				"from": 56160,
+				"to": 58020
+			},
+			"text": " Entonces, es un mensaje contradictorio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,060",
+				"to": "00:01:01,760"
+			},
+			"offsets": {
+				"from": 58060,
+				"to": 61760
+			},
+			"text": " Me quiero relajar, pero algo externo me está estimulando."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,260",
+				"to": "00:01:04,020"
+			},
+			"offsets": {
+				"from": 62260,
+				"to": 64020
+			},
+			"text": " Y esto pasa aunque no lo percibas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,420",
+				"to": "00:01:06,520"
+			},
+			"offsets": {
+				"from": 64420,
+				"to": 66520
+			},
+			"text": " La realidad es que esa es la razón por la que muchas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,520",
+				"to": "00:01:08,480"
+			},
+			"offsets": {
+				"from": 66520,
+				"to": 68480
+			},
+			"text": " personas pueden agarrar su celular"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,480",
+				"to": "00:01:11,740"
+			},
+			"offsets": {
+				"from": 68480,
+				"to": 71740
+			},
+			"text": " y estar 40 minutos en la cama después de estar agotados y"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,740",
+				"to": "00:01:13,640"
+			},
+			"offsets": {
+				"from": 71740,
+				"to": 73640
+			},
+			"text": " jurar que se van a quedar dormidos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,760",
+				"to": "00:01:16,600"
+			},
+			"offsets": {
+				"from": 73760,
+				"to": 76600
+			},
+			"text": " Y aguantan más y más y más porque se está bloqueando esa"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,600",
+				"to": "00:01:18,120"
+			},
+			"offsets": {
+				"from": 76600,
+				"to": 78120
+			},
+			"text": " señal que te ayuda a dormir,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,300",
+				"to": "00:01:20,800"
+			},
+			"offsets": {
+				"from": 78300,
+				"to": 80800
+			},
+			"text": " que es la liberación de una hormona muy importante que se"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,800",
+				"to": "00:01:21,800"
+			},
+			"offsets": {
+				"from": 80800,
+				"to": 81800
+			},
+			"text": " llama melatonina."
+		}
+	]
+}

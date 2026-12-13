@@ -1,0 +1,164 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,880"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2880
+			},
+			"text": " Familia, ¿cómo están? Gracias, gracias a todas las personas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,880",
+				"to": "00:00:06,680"
+			},
+			"offsets": {
+				"from": 2880,
+				"to": 6680
+			},
+			"text": " que nos escuchan, que nos comparten en el auto, cuando van"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,680",
+				"to": "00:00:07,740"
+			},
+			"offsets": {
+				"from": 6680,
+				"to": 7740
+			},
+			"text": " en carretera."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,100",
+				"to": "00:00:10,440"
+			},
+			"offsets": {
+				"from": 8100,
+				"to": 10440
+			},
+			"text": " Y bueno, como bien lo saben, estamos nominados dentro de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,440",
+				"to": "00:00:13,250"
+			},
+			"offsets": {
+				"from": 10440,
+				"to": 13250
+			},
+			"text": " Spotify, en los Spotify Awards, en la categoría de mejor"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,250",
+				"to": "00:00:14,360"
+			},
+			"offsets": {
+				"from": 13250,
+				"to": 14360
+			},
+			"text": " podcast de negocio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,440",
+				"to": "00:00:18,540"
+			},
+			"offsets": {
+				"from": 14440,
+				"to": 18540
+			},
+			"text": " Si escuchas el podcast, vayas y votes por nosotros. Podcast"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,540",
+				"to": "00:00:20,400"
+			},
+			"offsets": {
+				"from": 18540,
+				"to": 20400
+			},
+			"text": " de todos, sinergéticos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,820",
+				"to": "00:00:22,820"
+			},
+			"offsets": {
+				"from": 20820,
+				"to": 22820
+			},
+			"text": " Y recuerda que compartir es bueno, mándale este video a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,820",
+				"to": "00:00:26,560"
+			},
+			"offsets": {
+				"from": 22820,
+				"to": 26560
+			},
+			"text": " alguien más. No te cuesta nada y podemos ayudar bastante."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,560",
+				"to": "00:00:29,570"
+			},
+			"offsets": {
+				"from": 26560,
+				"to": 29570
+			},
+			"text": " Muchas gracias, que Dios los bendiga hoy, mañana y siempre."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,570",
+				"to": "00:00:29,980"
+			},
+			"offsets": {
+				"from": 29570,
+				"to": 29980
+			},
+			"text": " Saludos."
+		}
+	]
+}

@@ -1,0 +1,791 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,400"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1400
+			},
+			"text": " ¿Tu hijo actualmente es adicto?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,820",
+				"to": "00:00:03,280"
+			},
+			"offsets": {
+				"from": 1820,
+				"to": 3280
+			},
+			"text": " Sí, es que es adicto toda la vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,380",
+				"to": "00:00:06,130"
+			},
+			"offsets": {
+				"from": 3380,
+				"to": 6130
+			},
+			"text": " ¿Qué es la parte más complicada de vivir con alguien que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,130",
+				"to": "00:00:06,960"
+			},
+			"offsets": {
+				"from": 6130,
+				"to": 6960
+			},
+			"text": " tiene adicción?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,080",
+				"to": "00:00:10,650"
+			},
+			"offsets": {
+				"from": 7080,
+				"to": 10650
+			},
+			"text": " Mi mujer, mi esposa, su mamá, porque es la que más sufre y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,650",
+				"to": "00:00:12,360"
+			},
+			"offsets": {
+				"from": 10650,
+				"to": 12360
+			},
+			"text": " se siente culpable de repente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,320",
+				"to": "00:00:17,580"
+			},
+			"offsets": {
+				"from": 14320,
+				"to": 17580
+			},
+			"text": " Y recientemente nos metimos, la familia, mi esposo y yo, a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,580",
+				"to": "00:00:19,240"
+			},
+			"offsets": {
+				"from": 17580,
+				"to": 19240
+			},
+			"text": " un proyecto muy ambicioso,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,540",
+				"to": "00:00:22,760"
+			},
+			"offsets": {
+				"from": 19540,
+				"to": 22760
+			},
+			"text": " muy, muy ambicioso, que es que pusimos una clínica de adicciones"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,760",
+				"to": "00:00:25,660"
+			},
+			"offsets": {
+				"from": 22760,
+				"to": 25660
+			},
+			"text": " para atender a personas con problemas de adicciones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,660",
+				"to": "00:00:29,680"
+			},
+			"offsets": {
+				"from": 25660,
+				"to": 29680
+			},
+			"text": " sobre todo alcohólicos y personas con temas de drogadicción,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:32,300"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 32300
+			},
+			"text": " pero como nosotros tenemos un hijo que tiene problemas de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,300",
+				"to": "00:00:33,280"
+			},
+			"offsets": {
+				"from": 32300,
+				"to": 33280
+			},
+			"text": " alcoholismo y serios"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,280",
+				"to": "00:00:36,270"
+			},
+			"offsets": {
+				"from": 33280,
+				"to": 36270
+			},
+			"text": " porque no lo conseguimos sacar, a pesar de que es un tipo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,270",
+				"to": "00:00:37,040"
+			},
+			"offsets": {
+				"from": 36270,
+				"to": 37040
+			},
+			"text": " brillante,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,320",
+				"to": "00:00:40,590"
+			},
+			"offsets": {
+				"from": 37320,
+				"to": 40590
+			},
+			"text": " entonces lo que nosotros estamos apostando es a la empatía"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,590",
+				"to": "00:00:42,380"
+			},
+			"offsets": {
+				"from": 40590,
+				"to": 42380
+			},
+			"text": " con las familias que viven eso,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,440",
+				"to": "00:00:44,960"
+			},
+			"offsets": {
+				"from": 42440,
+				"to": 44960
+			},
+			"text": " porque es una verdadera pesadilla, no sabes por dónde"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,960",
+				"to": "00:00:45,680"
+			},
+			"offsets": {
+				"from": 44960,
+				"to": 45680
+			},
+			"text": " terminar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,080",
+				"to": "00:00:47,700"
+			},
+			"offsets": {
+				"from": 46080,
+				"to": 47700
+			},
+			"text": " Entonces mi esposa y yo estamos dedicados a eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,800",
+				"to": "00:00:51,220"
+			},
+			"offsets": {
+				"from": 47800,
+				"to": 51220
+			},
+			"text": " Lo estamos viendo un poco como negocio, pero para que subsista,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,360",
+				"to": "00:00:53,450"
+			},
+			"offsets": {
+				"from": 51360,
+				"to": 53450
+			},
+			"text": " para que tenga su punto de equilibrio, pero la idea de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,450",
+				"to": "00:00:54,840"
+			},
+			"offsets": {
+				"from": 53450,
+				"to": 54840
+			},
+			"text": " nosotros es acompañar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,840",
+				"to": "00:00:57,600"
+			},
+			"offsets": {
+				"from": 54840,
+				"to": 57600
+			},
+			"text": " De hecho, la clínica se llama Ultrella, que Ultrella es el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,600",
+				"to": "00:00:59,540"
+			},
+			"offsets": {
+				"from": 57600,
+				"to": 59540
+			},
+			"text": " grito que usaban los activos peregrinos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,540",
+				"to": "00:01:02,900"
+			},
+			"offsets": {
+				"from": 59540,
+				"to": 62900
+			},
+			"text": " para animarse en el Camino a Santiago, aquella vieja peregrinación."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,000",
+				"to": "00:01:05,120"
+			},
+			"offsets": {
+				"from": 63000,
+				"to": 65120
+			},
+			"text": " Y quiere decir ánimo peregrino, porque en el Camino a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,120",
+				"to": "00:01:06,580"
+			},
+			"offsets": {
+				"from": 65120,
+				"to": 66580
+			},
+			"text": " Santiago son peregrinos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,580",
+				"to": "00:01:07,700"
+			},
+			"offsets": {
+				"from": 66580,
+				"to": 67700
+			},
+			"text": " ayudando a peregrinos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,000",
+				"to": "00:01:10,860"
+			},
+			"offsets": {
+				"from": 68000,
+				"to": 70860
+			},
+			"text": " Entonces aquí son adictos ayudando a adictos a recuperarse"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,860",
+				"to": "00:01:14,160"
+			},
+			"offsets": {
+				"from": 70860,
+				"to": 74160
+			},
+			"text": " y familias de adictos ayudando a familias de adictos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,280",
+				"to": "00:01:18,020"
+			},
+			"offsets": {
+				"from": 74280,
+				"to": 78020
+			},
+			"text": " Y ese proyecto, pues estamos muy, muy enfocados y muy dedicados."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,220",
+				"to": "00:01:19,540"
+			},
+			"offsets": {
+				"from": 78220,
+				"to": 79540
+			},
+			"text": " ¿Tu hijo actualmente es adicto?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,960",
+				"to": "00:01:21,420"
+			},
+			"offsets": {
+				"from": 79960,
+				"to": 81420
+			},
+			"text": " Sí, es que es adicto toda la vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,540",
+				"to": "00:01:23,180"
+			},
+			"offsets": {
+				"from": 81540,
+				"to": 83180
+			},
+			"text": " Una vez que eres adicto, es una enfermedad, Jorge."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,180",
+				"to": "00:01:24,540"
+			},
+			"offsets": {
+				"from": 83180,
+				"to": 84540
+			},
+			"text": " Eso ya lo aprendes."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,700",
+				"to": "00:01:26,820"
+			},
+			"offsets": {
+				"from": 84700,
+				"to": 86820
+			},
+			"text": " Y no es entonces que te enojas, no, deja eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,940",
+				"to": "00:01:29,060"
+			},
+			"offsets": {
+				"from": 86940,
+				"to": 89060
+			},
+			"text": " No, es un tema de, es una enfermedad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,120",
+				"to": "00:01:30,180"
+			},
+			"offsets": {
+				"from": 89120,
+				"to": 90180
+			},
+			"text": " Es más fuerte que ellos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,340",
+				"to": "00:01:31,980"
+			},
+			"offsets": {
+				"from": 90340,
+				"to": 91980
+			},
+			"text": " Les gana, les gana."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,380",
+				"to": "00:01:34,100"
+			},
+			"offsets": {
+				"from": 92380,
+				"to": 94100
+			},
+			"text": " Entonces sí, no se ha recuperado."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,180",
+				"to": "00:01:36,140"
+			},
+			"offsets": {
+				"from": 94180,
+				"to": 96140
+			},
+			"text": " Y ahorita ya tiene crisis recurrentes."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,500",
+				"to": "00:01:40,360"
+			},
+			"offsets": {
+				"from": 96500,
+				"to": 100360
+			},
+			"text": " Mucho del proyecto era ver si se involucraba y volvió a caer."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,560",
+				"to": "00:01:41,960"
+			},
+			"offsets": {
+				"from": 100560,
+				"to": 101960
+			},
+			"text": " Entonces estamos en el proceso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,100",
+				"to": "00:01:46,470"
+			},
+			"offsets": {
+				"from": 102100,
+				"to": 106470
+			},
+			"text": " Una crisis recurrente es, puede dejarlo dos, tres años, dos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,470",
+				"to": "00:01:47,020"
+			},
+			"offsets": {
+				"from": 106470,
+				"to": 107020
+			},
+			"text": " tres meses"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,020",
+				"to": "00:01:48,340"
+			},
+			"offsets": {
+				"from": 107020,
+				"to": 108340
+			},
+			"text": " y luego empezar a..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,340",
+				"to": "00:01:50,800"
+			},
+			"offsets": {
+				"from": 108340,
+				"to": 110800
+			},
+			"text": " Otra vez o con una cerveza, con una cerveza que se tome"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,800",
+				"to": "00:01:54,720"
+			},
+			"offsets": {
+				"from": 110800,
+				"to": 114720
+			},
+			"text": " porque ya se, ya el organismo ya está programado"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,720",
+				"to": "00:01:57,010"
+			},
+			"offsets": {
+				"from": 114720,
+				"to": 117010
+			},
+			"text": " porque en cuanto tomes una cerveza ya te empieza a pedir"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,010",
+				"to": "00:01:57,440"
+			},
+			"offsets": {
+				"from": 117010,
+				"to": 117440
+			},
+			"text": " más y más"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,440",
+				"to": "00:01:58,340"
+			},
+			"offsets": {
+				"from": 117440,
+				"to": 118340
+			},
+			"text": " sin que te des cuenta."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,460",
+				"to": "00:02:00,880"
+			},
+			"offsets": {
+				"from": 118460,
+				"to": 120880
+			},
+			"text": " Cuando te das cuenta ya estás otra vez perdido."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,540",
+				"to": "00:02:04,740"
+			},
+			"offsets": {
+				"from": 121540,
+				"to": 124740
+			},
+			"text": " ¿Y qué es lo más complicado que te ha tocado vivir, Pablo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,000",
+				"to": "00:02:07,500"
+			},
+			"offsets": {
+				"from": 125000,
+				"to": 127500
+			},
+			"text": " Dices que es una verdadera pesadilla, un verdadero terror."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,900",
+				"to": "00:02:10,650"
+			},
+			"offsets": {
+				"from": 127900,
+				"to": 130650
+			},
+			"text": " ¿Qué es la parte más complicada de vivir con alguien que"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,650",
+				"to": "00:02:11,500"
+			},
+			"offsets": {
+				"from": 130650,
+				"to": 131500
+			},
+			"text": " tiene adicción?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,620",
+				"to": "00:02:13,960"
+			},
+			"offsets": {
+				"from": 131620,
+				"to": 133960
+			},
+			"text": " Mi mujer, mi esposa, su mamá."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,080",
+				"to": "00:02:17,420"
+			},
+			"offsets": {
+				"from": 134080,
+				"to": 137420
+			},
+			"text": " Porque es la que más sufre y se siente culpable de repente."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,660",
+				"to": "00:02:18,380"
+			},
+			"offsets": {
+				"from": 137660,
+				"to": 138380
+			},
+			"text": " Porque es su hijo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,840",
+				"to": "00:02:20,940"
+			},
+			"offsets": {
+				"from": 138840,
+				"to": 140940
+			},
+			"text": " Y no es culpable, es una enfermedad, Jorge."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,620",
+				"to": "00:02:22,980"
+			},
+			"offsets": {
+				"from": 141620,
+				"to": 142980
+			},
+			"text": " Es muy fuerte, o sea, es muy fuerte."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,100",
+				"to": "00:02:23,760"
+			},
+			"offsets": {
+				"from": 143100,
+				"to": 143760
+			},
+			"text": " Por eso nos metimos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,860",
+				"to": "00:02:26,380"
+			},
+			"offsets": {
+				"from": 143860,
+				"to": 146380
+			},
+			"text": " Y además me lo decía un hijo que tengo que es brillante,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,380",
+				"to": "00:02:26,860"
+			},
+			"offsets": {
+				"from": 146380,
+				"to": 146860
+			},
+			"text": " cineasta."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,520",
+				"to": "00:02:29,480"
+			},
+			"offsets": {
+				"from": 147520,
+				"to": 149480
+			},
+			"text": " Ya te iba a decir una mala palabra, pero así me lo dijo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,480",
+				"to": "00:02:33,000"
+			},
+			"offsets": {
+				"from": 149480,
+				"to": 153000
+			},
+			"text": " Te estás metiendo a la parte más oscura del ser humano."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,640",
+				"to": "00:02:35,540"
+			},
+			"offsets": {
+				"from": 153640,
+				"to": 155540
+			},
+			"text": " Y lo hacemos con, pues no con gusto, pero sí con"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,540",
+				"to": "00:02:36,700"
+			},
+			"offsets": {
+				"from": 155540,
+				"to": 156700
+			},
+			"text": " responsabilidad."
+		}
+	]
+}

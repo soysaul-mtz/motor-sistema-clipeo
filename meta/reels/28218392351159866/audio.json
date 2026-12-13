@@ -1,0 +1,263 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,620"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2620
+			},
+			"text": " Me acuerdo que en un corto de Maurice, fue su podcast y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,620",
+				"to": "00:00:05,750"
+			},
+			"offsets": {
+				"from": 2620,
+				"to": 5750
+			},
+			"text": " cortó ahí, y un güey puso abajo, así, lo voy a decir tal"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,750",
+				"to": "00:00:10,150"
+			},
+			"offsets": {
+				"from": 5750,
+				"to": 10150
+			},
+			"text": " cual, ese güey creció muy rápido, está lavando lana, así,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,150",
+				"to": "00:00:14,750"
+			},
+			"offsets": {
+				"from": 10150,
+				"to": 14750
+			},
+			"text": " así lo puso, yo lo leí, no manches, o sea, está cañón, pero"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,750",
+				"to": "00:00:17,840"
+			},
+			"offsets": {
+				"from": 14750,
+				"to": 17840
+			},
+			"text": " yo ya lo, tristemente a veces, yo ya lo esperaba que iba a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,840",
+				"to": "00:00:21,240"
+			},
+			"offsets": {
+				"from": 17840,
+				"to": 21240
+			},
+			"text": " pasar en algún momento, porque mucha gente, tristemente, no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,240",
+				"to": "00:00:23,920"
+			},
+			"offsets": {
+				"from": 21240,
+				"to": 23920
+			},
+			"text": " cree que es posible que te vaya bien si no haces algo mal,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,920",
+				"to": "00:00:27,620"
+			},
+			"offsets": {
+				"from": 23920,
+				"to": 27620
+			},
+			"text": " está de la fregada, es una mentalidad muy, muy limitada."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,300",
+				"to": "00:00:31,790"
+			},
+			"offsets": {
+				"from": 29300,
+				"to": 31790
+			},
+			"text": " Porque esta persona, pues igual me sigue en redes y vio mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,790",
+				"to": "00:00:34,540"
+			},
+			"offsets": {
+				"from": 31790,
+				"to": 34540
+			},
+			"text": " último año, o mis últimos tres años, y dice, pues, ¿cómo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,540",
+				"to": "00:00:36,340"
+			},
+			"offsets": {
+				"from": 34540,
+				"to": 36340
+			},
+			"text": " hace Placita si va a hacer edificios?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,560",
+				"to": "00:00:38,850"
+			},
+			"offsets": {
+				"from": 36560,
+				"to": 38850
+			},
+			"text": " Ay, pero no, ¿por qué no te pudiste investigar un poquito"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,850",
+				"to": "00:00:41,060"
+			},
+			"offsets": {
+				"from": 38850,
+				"to": 41060
+			},
+			"text": " más y viste que tengo 15 años en esto, no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,100",
+				"to": "00:00:41,400"
+			},
+			"offsets": {
+				"from": 41100,
+				"to": 41400
+			},
+			"text": " Claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,500",
+				"to": "00:00:44,570"
+			},
+			"offsets": {
+				"from": 41500,
+				"to": 44570
+			},
+			"text": " Y que fui asesor, y que un depita, y luego cinco, y luego"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,570",
+				"to": "00:00:48,600"
+			},
+			"offsets": {
+				"from": 44570,
+				"to": 48600
+			},
+			"text": " Placitas, o sea, son 15 años, güey, y en 15 años no he tocado"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,600",
+				"to": "00:00:51,670"
+			},
+			"offsets": {
+				"from": 48600,
+				"to": 51670
+			},
+			"text": " ni un peso del capital y por eso son edificios, porque"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,670",
+				"to": "00:00:54,750"
+			},
+			"offsets": {
+				"from": 51670,
+				"to": 54750
+			},
+			"text": " obviamente es más fácil que dos edificios se multipliquen"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,750",
+				"to": "00:00:57,140"
+			},
+			"offsets": {
+				"from": 54750,
+				"to": 57140
+			},
+			"text": " en más, porque es mucho más lana y se multiplica más fácil."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,600",
+				"to": "00:01:01,350"
+			},
+			"offsets": {
+				"from": 58600,
+				"to": 61350
+			},
+			"text": " Esa puntita del iceberg y ya se crea toda su historia, pero"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,350",
+				"to": "00:01:04,200"
+			},
+			"offsets": {
+				"from": 61350,
+				"to": 64200
+			},
+			"text": " tendrá que lidiar con esa gente y con todo eso, ¿sí sabes?"
+		}
+	]
+}

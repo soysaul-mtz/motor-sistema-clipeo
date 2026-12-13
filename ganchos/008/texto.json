@@ -1,0 +1,32 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 2.9,
+  "texto": "Digamos que yo me endeudo para hacer estas latitas de agua."
+ },
+ {
+  "ini": 2.9,
+  "fin": 5.1,
+  "texto": "Me endeudo. Y entonces me endeudo con un millón de dólares."
+ },
+ {
+  "ini": 5.1,
+  "fin": 7.2,
+  "texto": "Ahora estas latas, le debo un millón al banco."
+ },
+ {
+  "ini": 7.2,
+  "fin": 10.4,
+  "texto": "El banco me va a cobrar un 20% anual."
+ },
+ {
+  "ini": 10.4,
+  "fin": 12.5,
+  "texto": "Ahora le debo un millón 200 mil al banco."
+ },
+ {
+  "ini": 12.5,
+  "fin": 15.0,
+  "texto": "Un millón para hacer estas latas, pero las latas las venden tres millones."
+ }
+]

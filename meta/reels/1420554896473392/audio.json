@@ -1,0 +1,956 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,410"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2410
+			},
+			"text": " ¿Cómo es ir a una escuela privilegiada de ricos siendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,410",
+				"to": "00:00:04,580"
+			},
+			"offsets": {
+				"from": 2410,
+				"to": 4580
+			},
+			"text": " pobre o siendo el de la cadena alimenticia estar hasta"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,580",
+				"to": "00:00:05,000"
+			},
+			"offsets": {
+				"from": 4580,
+				"to": 5000
+			},
+			"text": " abajo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,460",
+				"to": "00:00:09,300"
+			},
+			"offsets": {
+				"from": 5460,
+				"to": 9300
+			},
+			"text": " Al principio es duro, es triste, da agüite, te comparas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,300",
+				"to": "00:00:12,300"
+			},
+			"offsets": {
+				"from": 9300,
+				"to": 12300
+			},
+			"text": " empiezas a preguntar por qué ellos tienen una vida que tú"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,300",
+				"to": "00:00:12,620"
+			},
+			"offsets": {
+				"from": 12300,
+				"to": 12620
+			},
+			"text": " no."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,620",
+				"to": "00:00:15,510"
+			},
+			"offsets": {
+				"from": 13620,
+				"to": 15510
+			},
+			"text": " A mí me voló la cabeza, alguna vez lo he dicho en las"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,510",
+				"to": "00:00:18,470"
+			},
+			"offsets": {
+				"from": 15510,
+				"to": 18470
+			},
+			"text": " conferencias, el saber que un compañero traía una pluma de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,470",
+				"to": "00:00:20,060"
+			},
+			"offsets": {
+				"from": 18470,
+				"to": 20060
+			},
+			"text": " cuatro mil pesos, una Mont Blanc."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,640",
+				"to": "00:00:22,320"
+			},
+			"offsets": {
+				"from": 20640,
+				"to": 22320
+			},
+			"text": " Y ella ganaba noventa pesos al día."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,580",
+				"to": "00:00:24,360"
+			},
+			"offsets": {
+				"from": 22580,
+				"to": 24360
+			},
+			"text": " Entonces cuando yo veía y me decían lo que costaba la pluma,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,360",
+				"to": "00:00:25,440"
+			},
+			"offsets": {
+				"from": 24360,
+				"to": 25440
+			},
+			"text": " decía, ¿qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,440",
+				"to": "00:00:28,300"
+			},
+			"offsets": {
+				"from": 25440,
+				"to": 28300
+			},
+			"text": " O sea, lo que ellos se gastaban en una peda era con lo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,300",
+				"to": "00:00:30,000"
+			},
+			"offsets": {
+				"from": 28300,
+				"to": 30000
+			},
+			"text": " comíamos en mi casa en un mes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,620",
+				"to": "00:00:34,060"
+			},
+			"offsets": {
+				"from": 30620,
+				"to": 34060
+			},
+			"text": " Entonces cuando empiezas a aceptar la situación de cómo se"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,060",
+				"to": "00:00:36,720"
+			},
+			"offsets": {
+				"from": 34060,
+				"to": 36720
+			},
+			"text": " está dando, se vuelve divertido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,120",
+				"to": "00:00:40,040"
+			},
+			"offsets": {
+				"from": 37120,
+				"to": 40040
+			},
+			"text": " Se vuelve como una especie de, como lo explico yo, como un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,040",
+				"to": "00:00:43,840"
+			},
+			"offsets": {
+				"from": 40040,
+				"to": 43840
+			},
+			"text": " videojuego, donde lo que tienes que hacer es pasar niveles."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,260",
+				"to": "00:00:46,240"
+			},
+			"offsets": {
+				"from": 44260,
+				"to": 46240
+			},
+			"text": " ¿Y sabes que hay algo que nunca había dicho Manu?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,340",
+				"to": "00:00:49,120"
+			},
+			"offsets": {
+				"from": 46340,
+				"to": 49120
+			},
+			"text": " Cuando estás hasta abajo, amigo, creo que Alex Day me lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,120",
+				"to": "00:00:50,980"
+			},
+			"offsets": {
+				"from": 49120,
+				"to": 50980
+			},
+			"text": " dijo en un podcast en la alberca."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,980",
+				"to": "00:00:53,380"
+			},
+			"offsets": {
+				"from": 50980,
+				"to": 53380
+			},
+			"text": " Cuando él tocó fondo y llegas, lo más bonito de bajar a una"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,380",
+				"to": "00:00:55,260"
+			},
+			"offsets": {
+				"from": 53380,
+				"to": 55260
+			},
+			"text": " alberca es tocar piso y pum, para arriba."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,180",
+				"to": "00:00:57,780"
+			},
+			"offsets": {
+				"from": 56180,
+				"to": 57780
+			},
+			"text": " Por eso a lo mejor ahorita estoy estudiando esta reflexión."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,400",
+				"to": "00:00:59,180"
+			},
+			"offsets": {
+				"from": 58400,
+				"to": 59180
+			},
+			"text": " ¿Sabes qué es lo más bonito?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,840",
+				"to": "00:01:01,700"
+			},
+			"offsets": {
+				"from": 59840,
+				"to": 61700
+			},
+			"text": " Es que cuando estás hasta abajo no te queda otra más que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,700",
+				"to": "00:01:02,640"
+			},
+			"offsets": {
+				"from": 61700,
+				"to": 62640
+			},
+			"text": " empezar a subir."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,120",
+				"to": "00:01:06,240"
+			},
+			"offsets": {
+				"from": 63120,
+				"to": 66240
+			},
+			"text": " Ya no hay, pues es divertido, entonces es subir niveles."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,460",
+				"to": "00:01:08,780"
+			},
+			"offsets": {
+				"from": 66460,
+				"to": 68780
+			},
+			"text": " O sea, pues cómo le tiro la onda a ella, que ella tiene"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,780",
+				"to": "00:01:09,900"
+			},
+			"offsets": {
+				"from": 68780,
+				"to": 69900
+			},
+			"text": " carro y yo no tengo carro."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,940",
+				"to": "00:01:10,360"
+			},
+			"offsets": {
+				"from": 69940,
+				"to": 70360
+			},
+			"text": " Es un reto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,840",
+				"to": "00:01:12,870"
+			},
+			"offsets": {
+				"from": 70840,
+				"to": 72870
+			},
+			"text": " Entonces el primer reto es cómo hacerle para que una fresa"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,870",
+				"to": "00:01:13,400"
+			},
+			"offsets": {
+				"from": 72870,
+				"to": 73400
+			},
+			"text": " te peleen."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,380",
+				"to": "00:01:16,240"
+			},
+			"offsets": {
+				"from": 74380,
+				"to": 76240
+			},
+			"text": " Cuando tú no traes carro, eres un naquito, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,980",
+				"to": "00:01:19,960"
+			},
+			"offsets": {
+				"from": 76980,
+				"to": 79960
+			},
+			"text": " Y dices, dijiste, comiste, hasta la fecha no se me quita,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,960",
+				"to": "00:01:20,440"
+			},
+			"offsets": {
+				"from": 79960,
+				"to": 80440
+			},
+			"text": " eh."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,720",
+				"to": "00:01:22,660"
+			},
+			"offsets": {
+				"from": 80720,
+				"to": 82660
+			},
+			"text": " Estoy siendo muy naquito para muchas cosas, eh."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,020",
+				"to": "00:01:24,620"
+			},
+			"offsets": {
+				"from": 83020,
+				"to": 84620
+			},
+			"text": " En lo que la gente dice que es cernaco."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,280",
+				"to": "00:01:27,740"
+			},
+			"offsets": {
+				"from": 85280,
+				"to": 87740
+			},
+			"text": " Pero no me preocupa, no me, te fijas que yo solo me tiro."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,120",
+				"to": "00:01:31,260"
+			},
+			"offsets": {
+				"from": 88120,
+				"to": 91260
+			},
+			"text": " A mí no me preocupa que la gente me tire porque yo sé mis"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,260",
+				"to": "00:01:32,620"
+			},
+			"offsets": {
+				"from": 91260,
+				"to": 92620
+			},
+			"text": " defectos, ¿sí?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,920",
+				"to": "00:01:35,020"
+			},
+			"offsets": {
+				"from": 92920,
+				"to": 95020
+			},
+			"text": " Sé mis deficiencias que tengo desde morro."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,340",
+				"to": "00:01:36,040"
+			},
+			"offsets": {
+				"from": 95340,
+				"to": 96040
+			},
+			"text": " No hay ningún tema."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,340",
+				"to": "00:01:38,360"
+			},
+			"offsets": {
+				"from": 96340,
+				"to": 98360
+			},
+			"text": " Tan es así que siempre vengo contigo y te las digo, oye, ¿cómo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,360",
+				"to": "00:01:38,900"
+			},
+			"offsets": {
+				"from": 98360,
+				"to": 98900
+			},
+			"text": " se le hace aquí?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,200",
+				"to": "00:01:40,260"
+			},
+			"offsets": {
+				"from": 99200,
+				"to": 100260
+			},
+			"text": " Oye, de la cultura, ¿qué se hace?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,500",
+				"to": "00:01:42,560"
+			},
+			"offsets": {
+				"from": 100500,
+				"to": 102560
+			},
+			"text": " Me acerco con Enrique y le pregunto, amigo, ¿cómo está aquí?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,840",
+				"to": "00:01:44,500"
+			},
+			"offsets": {
+				"from": 102840,
+				"to": 104500
+			},
+			"text": " Oye, güey, no tengo ningún tema."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,660",
+				"to": "00:01:47,200"
+			},
+			"offsets": {
+				"from": 104660,
+				"to": 107200
+			},
+			"text": " Entonces, vélo como un videojuego."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,800",
+				"to": "00:01:48,860"
+			},
+			"offsets": {
+				"from": 107800,
+				"to": 108860
+			},
+			"text": " Es como divertido."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,960",
+				"to": "00:01:50,340"
+			},
+			"offsets": {
+				"from": 108960,
+				"to": 110340
+			},
+			"text": " ¿Cómo le hice para adaptarme?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,180",
+				"to": "00:01:53,680"
+			},
+			"offsets": {
+				"from": 112180,
+				"to": 113680
+			},
+			"text": " Sabes que tengo una ventaja injusta."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,880",
+				"to": "00:01:56,760"
+			},
+			"offsets": {
+				"from": 113880,
+				"to": 116760
+			},
+			"text": " Y eso es lo he aprendido conforme ha pasado el tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,420",
+				"to": "00:02:01,270"
+			},
+			"offsets": {
+				"from": 117420,
+				"to": 121270
+			},
+			"text": " A mí mi ventaja injusta es que yo me codifiqué o yo crecí"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,270",
+				"to": "00:02:05,560"
+			},
+			"offsets": {
+				"from": 121270,
+				"to": 125560
+			},
+			"text": " en un ambiente muy duro de niño en el internado."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,040",
+				"to": "00:02:06,740"
+			},
+			"offsets": {
+				"from": 126040,
+				"to": 126740
+			},
+			"text": " Eso a mí me ayudó."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,840",
+				"to": "00:02:08,660"
+			},
+			"offsets": {
+				"from": 126840,
+				"to": 128660
+			},
+			"text": " O sea, es levantarte 5, 15 de la mañana."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,140",
+				"to": "00:02:12,230"
+			},
+			"offsets": {
+				"from": 129140,
+				"to": 132230
+			},
+			"text": " Viva el Sagrado Corazón de Jesús, la disciplina, lava tus sámanes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,230",
+				"to": "00:02:13,420"
+			},
+			"offsets": {
+				"from": 132230,
+				"to": 133420
+			},
+			"text": " haz un quehaceras."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,880",
+				"to": "00:02:15,140"
+			},
+			"offsets": {
+				"from": 133880,
+				"to": 135140
+			},
+			"text": " Hay que hacer lo que se tiene que hacer."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,300",
+				"to": "00:02:17,140"
+			},
+			"offsets": {
+				"from": 135300,
+				"to": 137140
+			},
+			"text": " O sea, no negocio con..."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,140",
+				"to": "00:02:18,670"
+			},
+			"offsets": {
+				"from": 137140,
+				"to": 138670
+			},
+			"text": " Si hay que estudiar para pasar el examen, pues lo tenía que"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,670",
+				"to": "00:02:19,020"
+			},
+			"offsets": {
+				"from": 138670,
+				"to": 139020
+			},
+			"text": " pasar."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,560",
+				"to": "00:02:21,580"
+			},
+			"offsets": {
+				"from": 139560,
+				"to": 141580
+			},
+			"text": " Si tenía que levantarme temprano, pues me levantaba temprano."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,240",
+				"to": "00:02:25,630"
+			},
+			"offsets": {
+				"from": 142240,
+				"to": 145630
+			},
+			"text": " Entonces, lo primero que identifiqué, yo venía con una beca"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,630",
+				"to": "00:02:26,840"
+			},
+			"offsets": {
+				"from": 145630,
+				"to": 146840
+			},
+			"text": " para hacer una maestría."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,500",
+				"to": "00:02:32,210"
+			},
+			"offsets": {
+				"from": 147500,
+				"to": 152210
+			},
+			"text": " Lo que me ayudó a aminorar un poco el tema de extraño a mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,210",
+				"to": "00:02:36,550"
+			},
+			"offsets": {
+				"from": 152210,
+				"to": 156550
+			},
+			"text": " novia, extraño a mi mamá, extraño a mis hermanos, extraño a"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,550",
+				"to": "00:02:41,500"
+			},
+			"offsets": {
+				"from": 156550,
+				"to": 161500
+			},
+			"text": " mis amigos, extraño mi confort o mi sentido de pertenencia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,180",
+				"to": "00:02:45,030"
+			},
+			"offsets": {
+				"from": 162180,
+				"to": 165030
+			},
+			"text": " es no pensar en eso, porque creo que eso me hacía como de"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,030",
+				"to": "00:02:46,520"
+			},
+			"offsets": {
+				"from": 165030,
+				"to": 166520
+			},
+			"text": " algún modo débil."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,900",
+				"to": "00:02:50,200"
+			},
+			"offsets": {
+				"from": 166900,
+				"to": 170200
+			},
+			"text": " Entonces, lo que hacía yo era que me enfocaba en cómo le"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,200",
+				"to": "00:02:53,800"
+			},
+			"offsets": {
+				"from": 170200,
+				"to": 173800
+			},
+			"text": " hago para sobrevivir en una ciudad que no es la mía."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,800",
+				"to": "00:02:56,340"
+			},
+			"offsets": {
+				"from": 173800,
+				"to": 176340
+			},
+			"text": " Yo venía de ser según el mejor del salón y acá era el peor"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:56,340",
+				"to": "00:02:57,140"
+			},
+			"offsets": {
+				"from": 176340,
+				"to": 177140
+			},
+			"text": " del salón."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,760",
+				"to": "00:02:58,880"
+			},
+			"offsets": {
+				"from": 177760,
+				"to": 178880
+			},
+			"text": " Tenían experiencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,160",
+				"to": "00:03:01,710"
+			},
+			"offsets": {
+				"from": 179160,
+				"to": 181710
+			},
+			"text": " Oye, había un abogado que trabajaba en Baker McKenzie, en"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,710",
+				"to": "00:03:04,000"
+			},
+			"offsets": {
+				"from": 181710,
+				"to": 184000
+			},
+			"text": " Deloitte, directores de corporativos."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:04,140",
+				"to": "00:03:06,700"
+			},
+			"offsets": {
+				"from": 184140,
+				"to": 186700
+			},
+			"text": " Y yo, a mis 23 años, haciendo una maestría porque tenía una"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,700",
+				"to": "00:03:09,200"
+			},
+			"offsets": {
+				"from": 186700,
+				"to": 189200
+			},
+			"text": " beca, porque un día quería ser doctor en Derecho para ganar"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:09,200",
+				"to": "00:03:10,160"
+			},
+			"offsets": {
+				"from": 189200,
+				"to": 190160
+			},
+			"text": " X cantidad de lana."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,740",
+				"to": "00:03:14,300"
+			},
+			"offsets": {
+				"from": 190740,
+				"to": 194300
+			},
+			"text": " Entonces, pues dejé de pensar en lo que me iba a generar"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:14,300",
+				"to": "00:03:18,080"
+			},
+			"offsets": {
+				"from": 194300,
+				"to": 198080
+			},
+			"text": " una debilidad y me enfoqué en lo que me iba a ayudar a"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:18,080",
+				"to": "00:03:19,320"
+			},
+			"offsets": {
+				"from": 198080,
+				"to": 199320
+			},
+			"text": " mantenerme."
+		}
+	]
+}

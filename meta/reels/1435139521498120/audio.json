@@ -1,0 +1,1044 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,930"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2930
+			},
+			"text": " Iba a Estados Unidos. Recuerdo el primer viaje, la primera"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,930",
+				"to": "00:00:06,420"
+			},
+			"offsets": {
+				"from": 2930,
+				"to": 6420
+			},
+			"text": " experiencia, ¿no? Fui con mi suegra, mi esposa y Rafita."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,420",
+				"to": "00:00:09,260"
+			},
+			"offsets": {
+				"from": 6420,
+				"to": 9260
+			},
+			"text": " Tomamos la camioneta y nos fuimos a San Antonio. Yo ya ganaba"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,260",
+				"to": "00:00:12,840"
+			},
+			"offsets": {
+				"from": 9260,
+				"to": 12840
+			},
+			"text": " lana. Entonces andábamos en San Antonio, en los outlets y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,840",
+				"to": "00:00:18,060"
+			},
+			"offsets": {
+				"from": 12840,
+				"to": 18060
+			},
+			"text": " comprando. Y yo compraba cosas que no ocupaba. Y que me topo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,060",
+				"to": "00:00:19,360"
+			},
+			"offsets": {
+				"from": 18060,
+				"to": 19360
+			},
+			"text": " con el Walmart."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,360",
+				"to": "00:00:23,510"
+			},
+			"offsets": {
+				"from": 19360,
+				"to": 23510
+			},
+			"text": " Y en el Walmart había unas rackets de videojuegos y de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,510",
+				"to": "00:00:27,650"
+			},
+			"offsets": {
+				"from": 23510,
+				"to": 27650
+			},
+			"text": " películas en aquel entonces Blu-ray. ¿No sabes cómo me"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,650",
+				"to": "00:00:31,090"
+			},
+			"offsets": {
+				"from": 27650,
+				"to": 31090
+			},
+			"text": " entretenía yo? Mientras mi esposa andaba chachareando en el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,090",
+				"to": "00:00:33,880"
+			},
+			"offsets": {
+				"from": 31090,
+				"to": 33880
+			},
+			"text": " Walmart o si iba a la Rose o otras tiendas, el yo meterme"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,880",
+				"to": "00:00:37,510"
+			},
+			"offsets": {
+				"from": 33880,
+				"to": 37510
+			},
+			"text": " un Walmart y agarrar una película en Blu-ray, sentir que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,510",
+				"to": "00:00:39,860"
+			},
+			"offsets": {
+				"from": 37510,
+				"to": 39860
+			},
+			"text": " estaba comprando en promoción."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,000",
+				"to": "00:00:42,990"
+			},
+			"offsets": {
+				"from": 40000,
+				"to": 42990
+			},
+			"text": " La bronca es que si las vacaciones duraban 10 días, yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,990",
+				"to": "00:00:45,980"
+			},
+			"offsets": {
+				"from": 42990,
+				"to": 45980
+			},
+			"text": " compraba de 2 a 3 películas por día. Y no pasa nada que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,980",
+				"to": "00:00:50,260"
+			},
+			"offsets": {
+				"from": 45980,
+				"to": 50260
+			},
+			"text": " compras una película barata en Blu-ray. El tema es que el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,260",
+				"to": "00:00:54,600"
+			},
+			"offsets": {
+				"from": 50260,
+				"to": 54600
+			},
+			"text": " 90% de esas películas nunca las vi. Y ahí no para la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,600",
+				"to": "00:00:55,300"
+			},
+			"offsets": {
+				"from": 54600,
+				"to": 55300
+			},
+			"text": " historia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,160",
+				"to": "00:01:00,200"
+			},
+			"offsets": {
+				"from": 57160,
+				"to": 60200
+			},
+			"text": " Empiezo con los videojuegos. Yo nunca tuve una consola. Yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,200",
+				"to": "00:01:02,900"
+			},
+			"offsets": {
+				"from": 60200,
+				"to": 62900
+			},
+			"text": " siempre quise jugar un videojuego, pero como crecí en el"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,900",
+				"to": "00:01:05,830"
+			},
+			"offsets": {
+				"from": 62900,
+				"to": 65830
+			},
+			"text": " internado, ya conoces mis historias de pobreza, pues nunca"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,830",
+				"to": "00:01:07,100"
+			},
+			"offsets": {
+				"from": 65830,
+				"to": 67100
+			},
+			"text": " tuve un videojuego."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,520",
+				"to": "00:01:12,420"
+			},
+			"offsets": {
+				"from": 67520,
+				"to": 72420
+			},
+			"text": " Y entonces, cuando descubrí el PlayStation, el Xbox, el Wii,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,420",
+				"to": "00:01:17,270"
+			},
+			"offsets": {
+				"from": 72420,
+				"to": 77270
+			},
+			"text": " todas las consolas, me las empecé a comprar. Y me empezaba"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,270",
+				"to": "00:01:18,880"
+			},
+			"offsets": {
+				"from": 77270,
+				"to": 78880
+			},
+			"text": " a comprar videojuegos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,880",
+				"to": "00:01:21,230"
+			},
+			"offsets": {
+				"from": 78880,
+				"to": 81230
+			},
+			"text": " Entonces, ya iba al Walmart, no solamente comprar las"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,230",
+				"to": "00:01:23,770"
+			},
+			"offsets": {
+				"from": 81230,
+				"to": 83770
+			},
+			"text": " películas de Blu-ray. Recuerdo muy bien. Es más, tengo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,770",
+				"to": "00:01:26,340"
+			},
+			"offsets": {
+				"from": 83770,
+				"to": 86340
+			},
+			"text": " videojuegos hoy de Transformers. Me acuerdo que compré"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,340",
+				"to": "00:01:27,160"
+			},
+			"offsets": {
+				"from": 86340,
+				"to": 87160
+			},
+			"text": " Transformers."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,520",
+				"to": "00:01:30,790"
+			},
+			"offsets": {
+				"from": 87520,
+				"to": 90790
+			},
+			"text": " Nunca lo jugué. Compré porque estaban de moda los videojuegos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,790",
+				"to": "00:01:34,390"
+			},
+			"offsets": {
+				"from": 90790,
+				"to": 94390
+			},
+			"text": " de Call of Duty, Gears of the World. Nunca lo supe jugar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,390",
+				"to": "00:01:37,420"
+			},
+			"offsets": {
+				"from": 94390,
+				"to": 97420
+			},
+			"text": " Solo jugaba el FIFA. Solo jugaba el FIFA."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,900",
+				"to": "00:01:42,170"
+			},
+			"offsets": {
+				"from": 98900,
+				"to": 102170
+			},
+			"text": " Y descubrí esto. Y me cuentes esta historia. No, te quiero"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,170",
+				"to": "00:01:45,900"
+			},
+			"offsets": {
+				"from": 102170,
+				"to": 105900
+			},
+			"text": " aburrir. Mira, yo compré todos los videojuegos y compré"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,900",
+				"to": "00:01:47,520"
+			},
+			"offsets": {
+				"from": 105900,
+				"to": 107520
+			},
+			"text": " todas las consolas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,340",
+				"to": "00:01:50,660"
+			},
+			"offsets": {
+				"from": 108340,
+				"to": 110660
+			},
+			"text": " Nunca las aprendí a jugar. Solo aprendí a jugar el FIFA. Y"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,660",
+				"to": "00:01:52,080"
+			},
+			"offsets": {
+				"from": 110660,
+				"to": 112080
+			},
+			"text": " soy malo, por cierto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,660",
+				"to": "00:01:56,530"
+			},
+			"offsets": {
+				"from": 112660,
+				"to": 116530
+			},
+			"text": " Pero hoy no compro videojuegos. Hoy no compro consolas. Hoy"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,530",
+				"to": "00:01:59,240"
+			},
+			"offsets": {
+				"from": 116530,
+				"to": 119240
+			},
+			"text": " no compro cosas que yo no necesito."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,000",
+				"to": "00:02:03,150"
+			},
+			"offsets": {
+				"from": 120000,
+				"to": 123150
+			},
+			"text": " Hoy no le doy valor a las cosas materiales. Hace algunos"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,150",
+				"to": "00:02:06,240"
+			},
+			"offsets": {
+				"from": 123150,
+				"to": 126240
+			},
+			"text": " años pensaba como abogado corporativo, como doctor en Derecho"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,240",
+				"to": "00:02:06,980"
+			},
+			"offsets": {
+				"from": 126240,
+				"to": 126980
+			},
+			"text": " de la Educación."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,980",
+				"to": "00:02:10,120"
+			},
+			"offsets": {
+				"from": 126980,
+				"to": 130120
+			},
+			"text": " Hay que traer un buen carro. Hay que traer un buen traje."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,120",
+				"to": "00:02:12,000"
+			},
+			"offsets": {
+				"from": 130120,
+				"to": 132000
+			},
+			"text": " Hay que traer un buen reloj."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,440",
+				"to": "00:02:16,610"
+			},
+			"offsets": {
+				"from": 132440,
+				"to": 136610
+			},
+			"text": " No. Entendí esto de las compras compulsivas. Y espero que"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,610",
+				"to": "00:02:17,640"
+			},
+			"offsets": {
+				"from": 136610,
+				"to": 137640
+			},
+			"text": " te sirva este consejo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,360",
+				"to": "00:02:22,920"
+			},
+			"offsets": {
+				"from": 138360,
+				"to": 142920
+			},
+			"text": " Las compras compulsivas, sea cual sea, tienen un efecto y"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,920",
+				"to": "00:02:28,080"
+			},
+			"offsets": {
+				"from": 142920,
+				"to": 148080
+			},
+			"text": " tienen un arraigo o tienen un cimiento en una carencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,840",
+				"to": "00:02:32,560"
+			},
+			"offsets": {
+				"from": 149840,
+				"to": 152560
+			},
+			"text": " A mí nunca me dejaron ver películas. Yo siempre me hago."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,560",
+				"to": "00:02:35,830"
+			},
+			"offsets": {
+				"from": 152560,
+				"to": 155830
+			},
+			"text": " Yo de las cosas que más disfruto en mi casa, que es tu casa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,830",
+				"to": "00:02:37,100"
+			},
+			"offsets": {
+				"from": 155830,
+				"to": 157100
+			},
+			"text": " yo seno en mi cuarto."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,340",
+				"to": "00:02:39,920"
+			},
+			"offsets": {
+				"from": 157340,
+				"to": 159920
+			},
+			"text": " A mí no me gusta cenar en mi comedor. Y tengo una charola."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,400",
+				"to": "00:02:42,620"
+			},
+			"offsets": {
+				"from": 160400,
+				"to": 162620
+			},
+			"text": " Y no más por estar viendo YouTube o alguna película, el"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,620",
+				"to": "00:02:44,660"
+			},
+			"offsets": {
+				"from": 162620,
+				"to": 164660
+			},
+			"text": " sentir de estar viendo una película."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,040",
+				"to": "00:02:47,060"
+			},
+			"offsets": {
+				"from": 165040,
+				"to": 167060
+			},
+			"text": " Me gusta. Pongo el Netflix. Pongo algo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:48,220",
+				"to": "00:02:49,540"
+			},
+			"offsets": {
+				"from": 168220,
+				"to": 169540
+			},
+			"text": " Hoy no tengo esta carencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,260",
+				"to": "00:02:53,730"
+			},
+			"offsets": {
+				"from": 170260,
+				"to": 173730
+			},
+			"text": " Y lo que te quiero transmitir es, ponte a pensar hoy qué te"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,730",
+				"to": "00:02:57,260"
+			},
+			"offsets": {
+				"from": 173730,
+				"to": 177260
+			},
+			"text": " hace comprar algo compulsivo y detecta la carencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,340",
+				"to": "00:02:59,410"
+			},
+			"offsets": {
+				"from": 177340,
+				"to": 179410
+			},
+			"text": " Mi carencia es que a mí nunca me dejaron ver películas en"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,410",
+				"to": "00:03:00,240"
+			},
+			"offsets": {
+				"from": 179410,
+				"to": 180240
+			},
+			"text": " el internado."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:00,700",
+				"to": "00:03:03,440"
+			},
+			"offsets": {
+				"from": 180700,
+				"to": 183440
+			},
+			"text": " Y la carencia es que yo siempre quise jugar un videojuego."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:03,940",
+				"to": "00:03:07,140"
+			},
+			"offsets": {
+				"from": 183940,
+				"to": 187140
+			},
+			"text": " Y todavía recuerdo a Toño en paz descanse, hinche viejo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:08,540",
+				"to": "00:03:12,700"
+			},
+			"offsets": {
+				"from": 188540,
+				"to": 192700
+			},
+			"text": " Imagínense. Me acuerdo muy bien. Toño, Pablo y Ramsés."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,200",
+				"to": "00:03:15,500"
+			},
+			"offsets": {
+				"from": 193200,
+				"to": 195500
+			},
+			"text": " Cada tres meses yo podía salir del internado."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:15,760",
+				"to": "00:03:17,300"
+			},
+			"offsets": {
+				"from": 195760,
+				"to": 197300
+			},
+			"text": " Iba un fin de semana con mi mamá."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:17,720",
+				"to": "00:03:20,260"
+			},
+			"offsets": {
+				"from": 197720,
+				"to": 200260
+			},
+			"text": " Eran nuestros vecinos y ellos tenían un Nintendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:20,740",
+				"to": "00:03:21,600"
+			},
+			"offsets": {
+				"from": 200740,
+				"to": 201600
+			},
+			"text": " Tenían dos juegos."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:22,020",
+				"to": "00:03:23,120"
+			},
+			"offsets": {
+				"from": 202020,
+				"to": 203120
+			},
+			"text": " El Super Contra."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:24,720",
+				"to": "00:03:26,040"
+			},
+			"offsets": {
+				"from": 204720,
+				"to": 206040
+			},
+			"text": " Y el Mario."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:26,940",
+				"to": "00:03:28,440"
+			},
+			"offsets": {
+				"from": 206940,
+				"to": 208440
+			},
+			"text": " Y tenían una pistola de patos."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:29,120",
+				"to": "00:03:30,340"
+			},
+			"offsets": {
+				"from": 209120,
+				"to": 210340
+			},
+			"text": " Le tiraba hasta los patos."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:31,000",
+				"to": "00:03:31,800"
+			},
+			"offsets": {
+				"from": 211000,
+				"to": 211800
+			},
+			"text": " El señor, el viejo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:32,180",
+				"to": "00:03:33,020"
+			},
+			"offsets": {
+				"from": 212180,
+				"to": 213020
+			},
+			"text": " Fíjense lo que hacía."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:33,420",
+				"to": "00:03:35,960"
+			},
+			"offsets": {
+				"from": 213420,
+				"to": 215960
+			},
+			"text": " Ponía a sus hijos, al Pablo, al Toño y al Ramsés a jugar."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:36,040",
+				"to": "00:03:38,340"
+			},
+			"offsets": {
+				"from": 216040,
+				"to": 218340
+			},
+			"text": " Y yo estaba ahí como perro en carnicería y con el control."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:38,520",
+				"to": "00:03:40,540"
+			},
+			"offsets": {
+				"from": 218520,
+				"to": 220540
+			},
+			"text": " Ni sabía jugar, pero se veían bien divertidos."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:40,880",
+				"to": "00:03:42,040"
+			},
+			"offsets": {
+				"from": 220880,
+				"to": 222040
+			},
+			"text": " Los dejaba jugar dos horas."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:42,600",
+				"to": "00:03:43,680"
+			},
+			"offsets": {
+				"from": 222600,
+				"to": 223680
+			},
+			"text": " Y yo les decía, ya es mi turno."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,700",
+				"to": "00:03:44,140"
+			},
+			"offsets": {
+				"from": 223700,
+				"to": 224140
+			},
+			"text": " No, reta."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:44,180",
+				"to": "00:03:45,180"
+			},
+			"offsets": {
+				"from": 224180,
+				"to": 225180
+			},
+			"text": " Y nunca respetaban la reta."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:45,280",
+				"to": "00:03:46,280"
+			},
+			"offsets": {
+				"from": 225280,
+				"to": 226280
+			},
+			"text": " Pues eran los dueños del control."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:46,360",
+				"to": "00:03:48,020"
+			},
+			"offsets": {
+				"from": 226360,
+				"to": 228020
+			},
+			"text": " Como el gordito con la pelota de fútbol."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:48,380",
+				"to": "00:03:49,200"
+			},
+			"offsets": {
+				"from": 228380,
+				"to": 229200
+			},
+			"text": " Y no me lo pasaban."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:49,660",
+				"to": "00:03:52,060"
+			},
+			"offsets": {
+				"from": 229660,
+				"to": 232060
+			},
+			"text": " Y cuando yo les decía, ya me toca, ya me toca."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:52,060",
+				"to": "00:03:54,180"
+			},
+			"offsets": {
+				"from": 232060,
+				"to": 234180
+			},
+			"text": " Después de dos horas, me pasaban el control."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:54,320",
+				"to": "00:03:55,540"
+			},
+			"offsets": {
+				"from": 234320,
+				"to": 235540
+			},
+			"text": " Y entraba Don Toño, el señor."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:55,600",
+				"to": "00:03:56,480"
+			},
+			"offsets": {
+				"from": 235600,
+				"to": 236480
+			},
+			"text": " Y le decía, bueno, ¿saben qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:57,180",
+				"to": "00:03:57,960"
+			},
+			"offsets": {
+				"from": 237180,
+				"to": 237960
+			},
+			"text": " Ya se acabó el juego."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:58,080",
+				"to": "00:03:58,620"
+			},
+			"offsets": {
+				"from": 238080,
+				"to": 238620
+			},
+			"text": " Váyanse a la calle."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:58,920",
+				"to": "00:04:00,220"
+			},
+			"offsets": {
+				"from": 238920,
+				"to": 240220
+			},
+			"text": " Y yo me quedaba con el control así."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:00,340",
+				"to": "00:04:02,420"
+			},
+			"offsets": {
+				"from": 240340,
+				"to": 242420
+			},
+			"text": " Y miraba para Don Toño y decía, hinche viejo."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:03,360",
+				"to": "00:04:05,140"
+			},
+			"offsets": {
+				"from": 243360,
+				"to": 245140
+			},
+			"text": " Por eso me compré todas las consolas."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:05,740",
+				"to": "00:04:07,440"
+			},
+			"offsets": {
+				"from": 245740,
+				"to": 247440
+			},
+			"text": " Pero con el tiempo detecté la carencia."
+		}
+	]
+}

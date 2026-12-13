@@ -1,0 +1,318 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,940"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4940
+			},
+			"text": " Tanto así que dañó mi mente, que después de yo haber vivido"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,940",
+				"to": "00:00:07,340"
+			},
+			"offsets": {
+				"from": 4940,
+				"to": 7340
+			},
+			"text": " de las apuestas durante 17 años,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,340",
+				"to": "00:00:11,520"
+			},
+			"offsets": {
+				"from": 7340,
+				"to": 11520
+			},
+			"text": " yo ya no tuve la capacidad para abandonar las cosas que más"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,520",
+				"to": "00:00:13,960"
+			},
+			"offsets": {
+				"from": 11520,
+				"to": 13960
+			},
+			"text": " me gustaba hacer, que era el póker."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,720",
+				"to": "00:00:17,980"
+			},
+			"offsets": {
+				"from": 15720,
+				"to": 17980
+			},
+			"text": " Lo tuve que dejar porque lo perdí todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,360",
+				"to": "00:00:21,660"
+			},
+			"offsets": {
+				"from": 18360,
+				"to": 21660
+			},
+			"text": " El poco dinero que tenía lo perdí, donde mi mente ya no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,660",
+				"to": "00:00:23,820"
+			},
+			"offsets": {
+				"from": 21660,
+				"to": 23820
+			},
+			"text": " estaba capacitada para jugar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,080",
+				"to": "00:00:26,980"
+			},
+			"offsets": {
+				"from": 24080,
+				"to": 26980
+			},
+			"text": " Yo jugaba 15, 16, 18 horas diarias."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,700",
+				"to": "00:00:30,400"
+			},
+			"offsets": {
+				"from": 27700,
+				"to": 30400
+			},
+			"text": " O sea, mi vida era desayunar, comer y cenar con póker."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,380",
+				"to": "00:00:35,430"
+			},
+			"offsets": {
+				"from": 31380,
+				"to": 35430
+			},
+			"text": " Y ahorita comprendo que todo eso es para la gloria y honra"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,430",
+				"to": "00:00:36,540"
+			},
+			"offsets": {
+				"from": 35430,
+				"to": 36540
+			},
+			"text": " de Dios."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,640",
+				"to": "00:00:39,260"
+			},
+			"offsets": {
+				"from": 36640,
+				"to": 39260
+			},
+			"text": " Dios me sacó de ese mundo, me sacó del mundo de la droga."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,220",
+				"to": "00:00:43,680"
+			},
+			"offsets": {
+				"from": 40220,
+				"to": 43680
+			},
+			"text": " Duré 17 años con el pendiente de la mar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,740",
+				"to": "00:00:46,400"
+			},
+			"offsets": {
+				"from": 44740,
+				"to": 46400
+			},
+			"text": " Ahorita tengo casi tres años limpio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,420",
+				"to": "00:00:50,850"
+			},
+			"offsets": {
+				"from": 47420,
+				"to": 50850
+			},
+			"text": " Y todo esto lo digo como testimonio para que vean que Dios"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,850",
+				"to": "00:00:56,260"
+			},
+			"offsets": {
+				"from": 50850,
+				"to": 56260
+			},
+			"text": " es misericordioso y que somos sanos y salvos por gracia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,260",
+				"to": "00:00:58,580"
+			},
+			"offsets": {
+				"from": 56260,
+				"to": 58580
+			},
+			"text": " Porque nosotros no lo merecemos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,180",
+				"to": "00:01:02,190"
+			},
+			"offsets": {
+				"from": 59180,
+				"to": 62190
+			},
+			"text": " Sin embargo, es tanto el amor de Dios que tiene hacia"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,190",
+				"to": "00:01:06,540"
+			},
+			"offsets": {
+				"from": 62190,
+				"to": 66540
+			},
+			"text": " nosotros, porque somos sus hijos o fuimos criados por él."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,300",
+				"to": "00:01:09,880"
+			},
+			"offsets": {
+				"from": 67300,
+				"to": 69880
+			},
+			"text": " Que él nos ama y nos transforma."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,340",
+				"to": "00:01:13,160"
+			},
+			"offsets": {
+				"from": 70340,
+				"to": 73160
+			},
+			"text": " Hay mucha gente que me dice, yo no creo que tú seas cristiano."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,460",
+				"to": "00:01:16,840"
+			},
+			"offsets": {
+				"from": 74460,
+				"to": 76840
+			},
+			"text": " Porque me conocían el Gustavo del pasado."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,220",
+				"to": "00:01:19,980"
+			},
+			"offsets": {
+				"from": 77220,
+				"to": 79980
+			},
+			"text": " Ese Gustavo que apostaba, ese Gustavo que se..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,980",
+				"to": "00:01:24,350"
+			},
+			"offsets": {
+				"from": 79980,
+				"to": 84350
+			},
+			"text": " Y yo les digo con todo respeto, yo no necesito que la gente"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,350",
+				"to": "00:01:25,200"
+			},
+			"offsets": {
+				"from": 84350,
+				"to": 85200
+			},
+			"text": " me crea."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,660",
+				"to": "00:01:28,640"
+			},
+			"offsets": {
+				"from": 85660,
+				"to": 88640
+			},
+			"text": " Al único que necesito que conozca mi corazón es Dios."
+		}
+	]
+}

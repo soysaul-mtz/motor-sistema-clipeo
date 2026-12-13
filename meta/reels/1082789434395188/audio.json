@@ -1,0 +1,175 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,720"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3720
+			},
+			"text": " A veces decimos, no, es que el jefe me vuelve de renuncia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,400",
+				"to": "00:00:07,140"
+			},
+			"offsets": {
+				"from": 5400,
+				"to": 7140
+			},
+			"text": " No, es que mi pareja, déjale."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,280",
+				"to": "00:00:08,540"
+			},
+			"offsets": {
+				"from": 8280,
+				"to": 8540
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,360",
+				"to": "00:00:11,540"
+			},
+			"offsets": {
+				"from": 9360,
+				"to": 11540
+			},
+			"text": " No, es que mi hijo habla con él."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,920",
+				"to": "00:00:15,760"
+			},
+			"offsets": {
+				"from": 12920,
+				"to": 15760
+			},
+			"text": " Yo hoy entendí que a veces, no a veces, ¿sabes una cosa?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,820",
+				"to": "00:00:15,960"
+			},
+			"offsets": {
+				"from": 15820,
+				"to": 15960
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,280",
+				"to": "00:00:20,600"
+			},
+			"offsets": {
+				"from": 17280,
+				"to": 20600
+			},
+			"text": " La vida, Jorge, es más simple de lo que nosotros creemos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,260",
+				"to": "00:00:22,720"
+			},
+			"offsets": {
+				"from": 21260,
+				"to": 22720
+			},
+			"text": " Porque es una decisión."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,560",
+				"to": "00:00:25,020"
+			},
+			"offsets": {
+				"from": 23560,
+				"to": 25020
+			},
+			"text": " Y hoy lo tengo más claro que nunca."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,980",
+				"to": "00:00:27,930"
+			},
+			"offsets": {
+				"from": 25980,
+				"to": 27930
+			},
+			"text": " Hace poco perdí a una persona bastante importante en mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,930",
+				"to": "00:00:28,440"
+			},
+			"offsets": {
+				"from": 27930,
+				"to": 28440
+			},
+			"text": " vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,280",
+				"to": "00:00:33,680"
+			},
+			"offsets": {
+				"from": 29280,
+				"to": 33680
+			},
+			"text": " Y estoy segura que a lo mejor una decisión pudo haber salvado"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,680",
+				"to": "00:00:34,680"
+			},
+			"offsets": {
+				"from": 33680,
+				"to": 34680
+			},
+			"text": " su vida."
+		}
+	]
+}

@@ -1,0 +1,593 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,960"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1960
+			},
+			"text": " ¿Cuánto tiempo tienes dedicado a los bienes raíces?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,620",
+				"to": "00:00:05,460"
+			},
+			"offsets": {
+				"from": 2620,
+				"to": 5460
+			},
+			"text": " 45 años nada más. No habías nacido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,720",
+				"to": "00:00:06,660"
+			},
+			"offsets": {
+				"from": 5720,
+				"to": 6660
+			},
+			"text": " No, no habías nacido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,320",
+				"to": "00:00:10,460"
+			},
+			"offsets": {
+				"from": 7320,
+				"to": 10460
+			},
+			"text": " ¿Cuál dirías que es la mentira más grande que se nos dice"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,460",
+				"to": "00:00:12,680"
+			},
+			"offsets": {
+				"from": 10460,
+				"to": 12680
+			},
+			"text": " sobre bienes raíces?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,060",
+				"to": "00:00:16,770"
+			},
+			"offsets": {
+				"from": 13060,
+				"to": 16770
+			},
+			"text": " Voy a empezar por decirte la verdad más grande que nos han"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,770",
+				"to": "00:00:18,780"
+			},
+			"offsets": {
+				"from": 16770,
+				"to": 18780
+			},
+			"text": " dicho de los bienes raíces"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,780",
+				"to": "00:00:21,540"
+			},
+			"offsets": {
+				"from": 18780,
+				"to": 21540
+			},
+			"text": " para que entonces la puedas comparar con la mayor mentira."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,180",
+				"to": "00:00:26,070"
+			},
+			"offsets": {
+				"from": 22180,
+				"to": 26070
+			},
+			"text": " La mayor verdad es que es la mejor inversión que puede"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,070",
+				"to": "00:00:28,020"
+			},
+			"offsets": {
+				"from": 26070,
+				"to": 28020
+			},
+			"text": " hacerse en el país."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,440",
+				"to": "00:00:33,150"
+			},
+			"offsets": {
+				"from": 28440,
+				"to": 33150
+			},
+			"text": " Las bienes raíces, inclusive si te equivocas, el tiempo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,150",
+				"to": "00:00:34,220"
+			},
+			"offsets": {
+				"from": 33150,
+				"to": 34220
+			},
+			"text": " corrige tu error"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,220",
+				"to": "00:00:38,150"
+			},
+			"offsets": {
+				"from": 34220,
+				"to": 38150
+			},
+			"text": " porque siempre la plusvalía va a ser más alta que cualquier"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,150",
+				"to": "00:00:39,780"
+			},
+			"offsets": {
+				"from": 38150,
+				"to": 39780
+			},
+			"text": " otro tipo de inversión,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,000",
+				"to": "00:00:43,270"
+			},
+			"offsets": {
+				"from": 40000,
+				"to": 43270
+			},
+			"text": " inclusive en las crisis económicas, porque la gente piensa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,270",
+				"to": "00:00:44,420"
+			},
+			"offsets": {
+				"from": 43270,
+				"to": 44420
+			},
+			"text": " que en una crisis"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,420",
+				"to": "00:00:47,640"
+			},
+			"offsets": {
+				"from": 44420,
+				"to": 47640
+			},
+			"text": " las propiedades no suben y no es cierto, sí están subiendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,100",
+				"to": "00:00:50,570"
+			},
+			"offsets": {
+				"from": 48100,
+				"to": 50570
+			},
+			"text": " No se ven reflejadas porque nadie le interesa invertir en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,570",
+				"to": "00:00:51,360"
+			},
+			"offsets": {
+				"from": 50570,
+				"to": 51360
+			},
+			"text": " una propiedad"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,360",
+				"to": "00:00:54,980"
+			},
+			"offsets": {
+				"from": 51360,
+				"to": 54980
+			},
+			"text": " cuando hay una crisis económica, pero sí está teniendo plusvalía."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,180",
+				"to": "00:00:58,440"
+			},
+			"offsets": {
+				"from": 55180,
+				"to": 58440
+			},
+			"text": " La prueba está en que pasa la crisis económica y se dispara"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,440",
+				"to": "00:01:00,260"
+			},
+			"offsets": {
+				"from": 58440,
+				"to": 60260
+			},
+			"text": " el precio de esas propiedades"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,260",
+				"to": "00:01:02,720"
+			},
+			"offsets": {
+				"from": 60260,
+				"to": 62720
+			},
+			"text": " porque sí estaban teniendo esa plusvalía."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,420",
+				"to": "00:01:04,180"
+			},
+			"offsets": {
+				"from": 63420,
+				"to": 64180
+			},
+			"text": " Esa es la gran verdad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,440",
+				"to": "00:01:08,700"
+			},
+			"offsets": {
+				"from": 65440,
+				"to": 68700
+			},
+			"text": " La gran mentira en las bienes raíces es que algunos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,700",
+				"to": "00:01:12,040"
+			},
+			"offsets": {
+				"from": 68700,
+				"to": 72040
+			},
+			"text": " desarrolladores prometen cosas que no cumplen,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,780",
+				"to": "00:01:16,610"
+			},
+			"offsets": {
+				"from": 72780,
+				"to": 76610
+			},
+			"text": " entonces hacen que nos afecten a los desarrolladores que sí"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,610",
+				"to": "00:01:17,780"
+			},
+			"offsets": {
+				"from": 76610,
+				"to": 77780
+			},
+			"text": " cumplimos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,120",
+				"to": "00:01:22,190"
+			},
+			"offsets": {
+				"from": 78120,
+				"to": 82190
+			},
+			"text": " Entonces, contestando tu pregunta, la mayor mentira que nos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,190",
+				"to": "00:01:23,960"
+			},
+			"offsets": {
+				"from": 82190,
+				"to": 83960
+			},
+			"text": " dicen en bienes raíces"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,960",
+				"to": "00:01:31,220"
+			},
+			"offsets": {
+				"from": 83960,
+				"to": 91220
+			},
+			"text": " es únicamente cuando hay preventas donde no están fundamentadas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,840",
+				"to": "00:01:35,460"
+			},
+			"offsets": {
+				"from": 91840,
+				"to": 95460
+			},
+			"text": " donde no tienen un permiso de construcción actualizado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,140",
+				"to": "00:01:39,280"
+			},
+			"offsets": {
+				"from": 96140,
+				"to": 99280
+			},
+			"text": " donde no tienen factibilidad de agua, que a veces es muy"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,280",
+				"to": "00:01:41,100"
+			},
+			"offsets": {
+				"from": 99280,
+				"to": 101100
+			},
+			"text": " escasa en muchos estados,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,760",
+				"to": "00:01:43,740"
+			},
+			"offsets": {
+				"from": 101760,
+				"to": 103740
+			},
+			"text": " donde no tienen una factibilidad de luz,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,300",
+				"to": "00:01:46,900"
+			},
+			"offsets": {
+				"from": 104300,
+				"to": 106900
+			},
+			"text": " que en nuestro país hay una escasez tremenda,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,380",
+				"to": "00:01:49,900"
+			},
+			"offsets": {
+				"from": 107380,
+				"to": 109900
+			},
+			"text": " viene una crisis todavía mayor de la que estamos viviendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,900",
+				"to": "00:01:50,460"
+			},
+			"offsets": {
+				"from": 109900,
+				"to": 110460
+			},
+			"text": " de luz."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,960",
+				"to": "00:01:53,460"
+			},
+			"offsets": {
+				"from": 110960,
+				"to": 113460
+			},
+			"text": " Entonces, si la gente quiere comprar en preventa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,540",
+				"to": "00:01:57,240"
+			},
+			"offsets": {
+				"from": 113540,
+				"to": 117240
+			},
+			"text": " tiene que checar que haya todos los permisos y factibilidades"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,240",
+				"to": "00:01:57,820"
+			},
+			"offsets": {
+				"from": 117240,
+				"to": 117820
+			},
+			"text": " en orden,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,400",
+				"to": "00:02:01,240"
+			},
+			"offsets": {
+				"from": 118400,
+				"to": 121240
+			},
+			"text": " porque hay desarrolladores que se le avientan, como dicen"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,240",
+				"to": "00:02:02,260"
+			},
+			"offsets": {
+				"from": 121240,
+				"to": 122260
+			},
+			"text": " vulgarmente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,640",
+				"to": "00:02:06,600"
+			},
+			"offsets": {
+				"from": 122640,
+				"to": 126600
+			},
+			"text": " a la fuerza las cosas y a la mera hora se atoran."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,260",
+				"to": "00:02:08,200"
+			},
+			"offsets": {
+				"from": 127260,
+				"to": 128200
+			},
+			"text": " ¿Y qué pasa?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,280",
+				"to": "00:02:11,100"
+			},
+			"offsets": {
+				"from": 128280,
+				"to": 131100
+			},
+			"text": " Es un efecto dominó que nos afecta a los desarrolladores"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,100",
+				"to": "00:02:12,720"
+			},
+			"offsets": {
+				"from": 131100,
+				"to": 132720
+			},
+			"text": " como tú y como yo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,080",
+				"to": "00:02:14,360"
+			},
+			"offsets": {
+				"from": 133080,
+				"to": 134360
+			},
+			"text": " que hacemos bien las cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,060",
+				"to": "00:02:18,780"
+			},
+			"offsets": {
+				"from": 135060,
+				"to": 138780
+			},
+			"text": " Entonces, ese efecto dominó, crea una desconfianza entre la"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,780",
+				"to": "00:02:19,560"
+			},
+			"offsets": {
+				"from": 138780,
+				"to": 139560
+			},
+			"text": " gente."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,080",
+				"to": "00:02:21,920"
+			},
+			"offsets": {
+				"from": 140080,
+				"to": 141920
+			},
+			"text": " Entonces, esa es la mayor mentira."
+		}
+	]
+}

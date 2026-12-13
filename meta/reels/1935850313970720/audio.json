@@ -1,0 +1,219 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,160"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1160
+			},
+			"text": " ¿Por qué la gente no hace dinero?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,960",
+				"to": "00:00:06,000"
+			},
+			"offsets": {
+				"from": 1960,
+				"to": 6000
+			},
+			"text": " Porque son inútiles, porque no valen nada, porque no son"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,000",
+				"to": "00:00:08,700"
+			},
+			"offsets": {
+				"from": 6000,
+				"to": 8700
+			},
+			"text": " capaces de solucionar ni siquiera sus fucking problemas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,540",
+				"to": "00:00:11,940"
+			},
+			"offsets": {
+				"from": 9540,
+				"to": 11940
+			},
+			"text": " ¿Qué problema va a solucionar una persona que no sabe solucionar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,940",
+				"to": "00:00:12,900"
+			},
+			"offsets": {
+				"from": 11940,
+				"to": 12900
+			},
+			"text": " sus problemas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,560",
+				"to": "00:00:16,420"
+			},
+			"offsets": {
+				"from": 13560,
+				"to": 16420
+			},
+			"text": " ¿Sabes qué problema va a solucionar una persona que tiene"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,420",
+				"to": "00:00:20,950"
+			},
+			"offsets": {
+				"from": 16420,
+				"to": 20950
+			},
+			"text": " vicios, se droga, bebe alcohol, sale de fiesta, se levanta"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,950",
+				"to": "00:00:24,620"
+			},
+			"offsets": {
+				"from": 20950,
+				"to": 24620
+			},
+			"text": " tarde, no se cuida su físico?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,920",
+				"to": "00:00:29,830"
+			},
+			"offsets": {
+				"from": 25920,
+				"to": 29830
+			},
+			"text": " Él es el problema del mundo, porque está dándose imagen al"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,830",
+				"to": "00:00:30,520"
+			},
+			"offsets": {
+				"from": 29830,
+				"to": 30520
+			},
+			"text": " mundo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,480",
+				"to": "00:00:34,510"
+			},
+			"offsets": {
+				"from": 31480,
+				"to": 34510
+			},
+			"text": " Esa es la razón por la cual es tan simple, si todo el mundo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,510",
+				"to": "00:00:39,000"
+			},
+			"offsets": {
+				"from": 34510,
+				"to": 39000
+			},
+			"text": " se convirtiera en su mejor versión, atraerían el dinero."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,340",
+				"to": "00:00:42,580"
+			},
+			"offsets": {
+				"from": 40340,
+				"to": 42580
+			},
+			"text": " Es así de simple, todo el mundo quiere ser una persona que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,580",
+				"to": "00:00:45,590"
+			},
+			"offsets": {
+				"from": 42580,
+				"to": 45590
+			},
+			"text": " es su mejor versión, entonces cuando tú seas eso, la gente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,590",
+				"to": "00:00:46,160"
+			},
+			"offsets": {
+				"from": 45590,
+				"to": 46160
+			},
+			"text": " va a venir a ti."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,020",
+				"to": "00:00:48,940"
+			},
+			"offsets": {
+				"from": 47020,
+				"to": 48940
+			},
+			"text": " Y tú le vas a poder ayudar a enseñar los problemas que tú"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,940",
+				"to": "00:00:49,960"
+			},
+			"offsets": {
+				"from": 48940,
+				"to": 49960
+			},
+			"text": " has solucionado."
+		}
+	]
+}

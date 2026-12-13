@@ -1,0 +1,27 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 6.7,
+  "texto": "Y la mayoría de los divorcios lo lidera la mujer, de los 38-40 hasta los 50, la mujer"
+ },
+ {
+  "ini": 6.7,
+  "fin": 9.3,
+  "texto": "la que se quiere divorciar."
+ },
+ {
+  "ini": 9.3,
+  "fin": 10.9,
+  "texto": "Pobres hombres, eh."
+ },
+ {
+  "ini": 10.9,
+  "fin": 13.1,
+  "texto": "Me vienen todos llorando, Jorge."
+ },
+ {
+  "ini": 13.1,
+  "fin": 15.0,
+  "texto": "Yo todo el día veo a hombres llorando."
+ }
+]

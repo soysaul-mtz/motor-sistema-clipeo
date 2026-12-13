@@ -1,0 +1,175 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,640"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4640
+			},
+			"text": " Hace unos meses me dieron un diagnóstico de esclerosis"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,640",
+				"to": "00:00:06,900"
+			},
+			"offsets": {
+				"from": 4640,
+				"to": 6900
+			},
+			"text": " lateral amiotrófica."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,100",
+				"to": "00:00:10,100"
+			},
+			"offsets": {
+				"from": 7100,
+				"to": 10100
+			},
+			"text": " ¿Ubicas al físico más famoso de la historia, Stephen"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,100",
+				"to": "00:00:10,800"
+			},
+			"offsets": {
+				"from": 10100,
+				"to": 10800
+			},
+			"text": " Hopkins?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,960",
+				"to": "00:00:11,820"
+			},
+			"offsets": {
+				"from": 10960,
+				"to": 11820
+			},
+			"text": " Lo ubico muy bien, claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,240",
+				"to": "00:00:14,820"
+			},
+			"offsets": {
+				"from": 12240,
+				"to": 14820
+			},
+			"text": " Bueno, es la misma enfermedad que tiene él."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,060",
+				"to": "00:00:18,360"
+			},
+			"offsets": {
+				"from": 15060,
+				"to": 18360
+			},
+			"text": " Es increíblemente improbable que pasen jóvenes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,780",
+				"to": "00:00:22,410"
+			},
+			"offsets": {
+				"from": 18780,
+				"to": 22410
+			},
+			"text": " O sea, del 100% de personas que la tienen, como 2% son"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,410",
+				"to": "00:00:23,200"
+			},
+			"offsets": {
+				"from": 22410,
+				"to": 23200
+			},
+			"text": " jóvenes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,200",
+				"to": "00:00:28,760"
+			},
+			"offsets": {
+				"from": 23200,
+				"to": 28760
+			},
+			"text": " Y aparte de los jóvenes, normalmente es mortal muy rápido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,260",
+				"to": "00:00:32,580"
+			},
+			"offsets": {
+				"from": 29260,
+				"to": 32580
+			},
+			"text": " Aparentemente conmigo va bastante más lento."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,340",
+				"to": "00:00:37,710"
+			},
+			"offsets": {
+				"from": 33340,
+				"to": 37710
+			},
+			"text": " Stephen Hopkins es el único paciente que yo he encontrado"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,710",
+				"to": "00:00:40,040"
+			},
+			"offsets": {
+				"from": 37710,
+				"to": 40040
+			},
+			"text": " registros que ha vivido más de 10 años."
+		}
+	]
+}

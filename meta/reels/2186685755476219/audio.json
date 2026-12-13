@@ -1,0 +1,637 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,220",
+				"to": "00:00:03,440"
+			},
+			"offsets": {
+				"from": 220,
+				"to": 3440
+			},
+			"text": " ¿Cómo fue ese ataque? No la persona, no decir quién fue,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,440",
+				"to": "00:00:07,210"
+			},
+			"offsets": {
+				"from": 3440,
+				"to": 7210
+			},
+			"text": " sino tú vas caminando, cómo te pegan, no puedes correr, ¿cómo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,210",
+				"to": "00:00:08,100"
+			},
+			"offsets": {
+				"from": 7210,
+				"to": 8100
+			},
+			"text": " es esa situación?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,520",
+				"to": "00:00:11,420"
+			},
+			"offsets": {
+				"from": 8520,
+				"to": 11420
+			},
+			"text": " Pues prácticamente todo estaba planeado, o sea, todo estaba"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,420",
+				"to": "00:00:14,960"
+			},
+			"offsets": {
+				"from": 11420,
+				"to": 14960
+			},
+			"text": " planeado, me invitan a tomar un café, esta persona me invita"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,960",
+				"to": "00:00:18,860"
+			},
+			"offsets": {
+				"from": 14960,
+				"to": 18860
+			},
+			"text": " a tomar un café, salgo a tomar un café, es una persona muy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,860",
+				"to": "00:00:21,880"
+			},
+			"offsets": {
+				"from": 18860,
+				"to": 21880
+			},
+			"text": " cercana a mí, o sea, mi familia, literal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,720",
+				"to": "00:00:24,860"
+			},
+			"offsets": {
+				"from": 22720,
+				"to": 24860
+			},
+			"text": " Las personas más cercanas son las que más daño hacen a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,860",
+				"to": "00:00:25,460"
+			},
+			"offsets": {
+				"from": 24860,
+				"to": 25460
+			},
+			"text": " veces."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,000",
+				"to": "00:00:28,620"
+			},
+			"offsets": {
+				"from": 26000,
+				"to": 28620
+			},
+			"text": " Pues pensaría que no, te lo juro que yo decía, es que no lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,620",
+				"to": "00:00:31,800"
+			},
+			"offsets": {
+				"from": 28620,
+				"to": 31800
+			},
+			"text": " puedo creer, o sea, no cabe en mi mente que esto esté sucediendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,800",
+				"to": "00:00:35,060"
+			},
+			"offsets": {
+				"from": 31800,
+				"to": 35060
+			},
+			"text": " De hecho, yo como que, pues de mi mente lo evitaba, o sea,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,060",
+				"to": "00:00:38,220"
+			},
+			"offsets": {
+				"from": 35060,
+				"to": 38220
+			},
+			"text": " cuando me decían, es que fue tal persona y yo, no, es que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,220",
+				"to": "00:00:41,240"
+			},
+			"offsets": {
+				"from": 38220,
+				"to": 41240
+			},
+			"text": " no puede ser, no es posible que esto pase, pero pues sí"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,240",
+				"to": "00:00:41,860"
+			},
+			"offsets": {
+				"from": 41240,
+				"to": 41860
+			},
+			"text": " pasa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,380",
+				"to": "00:00:45,600"
+			},
+			"offsets": {
+				"from": 42380,
+				"to": 45600
+			},
+			"text": " Entonces, estaba todo planeado, yo me invita al café, voy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,600",
+				"to": "00:00:49,070"
+			},
+			"offsets": {
+				"from": 45600,
+				"to": 49070
+			},
+			"text": " al café, y cuando salgo del café, pues ya ahí ya le estaban"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,070",
+				"to": "00:00:52,330"
+			},
+			"offsets": {
+				"from": 49070,
+				"to": 52330
+			},
+			"text": " llamando como, yo creo que como que ya estaban las personas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,330",
+				"to": "00:00:52,860"
+			},
+			"offsets": {
+				"from": 52330,
+				"to": 52860
+			},
+			"text": " ahí, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,860",
+				"to": "00:00:55,310"
+			},
+			"offsets": {
+				"from": 52860,
+				"to": 55310
+			},
+			"text": " Porque justo ese día había fallecido la mamá de una amiga,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,310",
+				"to": "00:00:57,640"
+			},
+			"offsets": {
+				"from": 55310,
+				"to": 57640
+			},
+			"text": " entonces yo ya iba a cancelar ese plan, ya no iba a ir."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,200",
+				"to": "00:01:00,540"
+			},
+			"offsets": {
+				"from": 58200,
+				"to": 60540
+			},
+			"text": " Pero, pues recibo la llamada de esta persona y me dice como,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,540",
+				"to": "00:01:03,640"
+			},
+			"offsets": {
+				"from": 60540,
+				"to": 63640
+			},
+			"text": " oye, sí nos vamos a ver, sí nos vamos a ver, fue muy insistente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,640",
+				"to": "00:01:05,920"
+			},
+			"offsets": {
+				"from": 63640,
+				"to": 65920
+			},
+			"text": " y dije, bueno, pues sí nos vamos a ver."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,620",
+				"to": "00:01:08,600"
+			},
+			"offsets": {
+				"from": 66620,
+				"to": 68600
+			},
+			"text": " No traíamos carro en ese entonces, tampoco teníamos carro,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,600",
+				"to": "00:01:12,590"
+			},
+			"offsets": {
+				"from": 68600,
+				"to": 72590
+			},
+			"text": " entonces íbamos caminando, y de regreso, pues ella empieza"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,590",
+				"to": "00:01:14,920"
+			},
+			"offsets": {
+				"from": 72590,
+				"to": 74920
+			},
+			"text": " a describirse cómo iba vestida,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,920",
+				"to": "00:01:17,710"
+			},
+			"offsets": {
+				"from": 74920,
+				"to": 77710
+			},
+			"text": " Con las personas que venía hablando por teléfono, empieza a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,710",
+				"to": "00:01:20,760"
+			},
+			"offsets": {
+				"from": 77710,
+				"to": 80760
+			},
+			"text": " describir cómo iba vestida, y yo creo que como para que lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,760",
+				"to": "00:01:23,600"
+			},
+			"offsets": {
+				"from": 80760,
+				"to": 83600
+			},
+			"text": " ubicaran y no golpearan a esta persona, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,880",
+				"to": "00:01:28,340"
+			},
+			"offsets": {
+				"from": 83880,
+				"to": 88340
+			},
+			"text": " Entonces, cuando vengo caminando, veníamos las dos juntas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,340",
+				"to": "00:01:31,900"
+			},
+			"offsets": {
+				"from": 88340,
+				"to": 91900
+			},
+			"text": " y de repente veo que se pasa a mi lado izquierdo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,440",
+				"to": "00:01:35,230"
+			},
+			"offsets": {
+				"from": 92440,
+				"to": 95230
+			},
+			"text": " Veo dos personas que están sentadas como en un árbol, o sea,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,230",
+				"to": "00:01:38,420"
+			},
+			"offsets": {
+				"from": 95230,
+				"to": 98420
+			},
+			"text": " como, pues sí, se veían rudas las personas, ¿no? Dos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,420",
+				"to": "00:01:38,900"
+			},
+			"offsets": {
+				"from": 98420,
+				"to": 98900
+			},
+			"text": " personas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,360",
+				"to": "00:01:41,720"
+			},
+			"offsets": {
+				"from": 99360,
+				"to": 101720
+			},
+			"text": " Y de repente veo que se levantan, pero pues X, yo venía platicando"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,720",
+				"to": "00:01:44,190"
+			},
+			"offsets": {
+				"from": 101720,
+				"to": 104190
+			},
+			"text": " con la persona, volteo hacia la izquierda, y no estaba"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,190",
+				"to": "00:01:45,780"
+			},
+			"offsets": {
+				"from": 104190,
+				"to": 105780
+			},
+			"text": " viendo ya hacia dónde estaban las personas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,780",
+				"to": "00:01:50,200"
+			},
+			"offsets": {
+				"from": 105780,
+				"to": 110200
+			},
+			"text": " Y cuando vamos caminando, de repente por atrás, yo llevaba"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,200",
+				"to": "00:01:54,640"
+			},
+			"offsets": {
+				"from": 110200,
+				"to": 114640
+			},
+			"text": " como un chonguito así agarrado, siento que me jalan del cabello"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,640",
+				"to": "00:01:57,460"
+			},
+			"offsets": {
+				"from": 114640,
+				"to": 117460
+			},
+			"text": " hacia atrás, y me caigo con la cabeza en el piso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,500",
+				"to": "00:02:01,590"
+			},
+			"offsets": {
+				"from": 118500,
+				"to": 121590
+			},
+			"text": " Yo creo que todo lo que hicieron como, como hacer que era,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,590",
+				"to": "00:02:05,380"
+			},
+			"offsets": {
+				"from": 121590,
+				"to": 125380
+			},
+			"text": " como si fuera una exnovia, de un novio que tenía en ese"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,380",
+				"to": "00:02:07,760"
+			},
+			"offsets": {
+				"from": 125380,
+				"to": 127760
+			},
+			"text": " momento, porque me decían el nombre de la persona,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,760",
+				"to": "00:02:11,190"
+			},
+			"offsets": {
+				"from": 127760,
+				"to": 131190
+			},
+			"text": " de deja fulanito, y no sé qué, ¿no? Entonces, obviamente yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,190",
+				"to": "00:02:14,000"
+			},
+			"offsets": {
+				"from": 131190,
+				"to": 134000
+			},
+			"text": " nunca me imaginé que la que habías hecho todo era la"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,000",
+				"to": "00:02:15,840"
+			},
+			"offsets": {
+				"from": 134000,
+				"to": 135840
+			},
+			"text": " persona con la que iba, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,840",
+				"to": "00:02:18,350"
+			},
+			"offsets": {
+				"from": 135840,
+				"to": 138350
+			},
+			"text": " Porque lo hicieron ver como que era una novia celosa, una"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,350",
+				"to": "00:02:21,260"
+			},
+			"offsets": {
+				"from": 138350,
+				"to": 141260
+			},
+			"text": " cosa así. Entonces, empiezan a patearme, me decían como"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,260",
+				"to": "00:02:22,620"
+			},
+			"offsets": {
+				"from": 141260,
+				"to": 142620
+			},
+			"text": " muchas malas palabras,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,100",
+				"to": "00:02:25,990"
+			},
+			"offsets": {
+				"from": 143100,
+				"to": 145990
+			},
+			"text": " yo me acuerdo que solamente me tapo la cara, y en eso, una"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,990",
+				"to": "00:02:29,140"
+			},
+			"offsets": {
+				"from": 145990,
+				"to": 149140
+			},
+			"text": " de ellas se sube a mi estómago, y me pone unas tijeras como"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,140",
+				"to": "00:02:32,180"
+			},
+			"offsets": {
+				"from": 149140,
+				"to": 152180
+			},
+			"text": " para cortar pollo, literal, así en el estómago."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,180",
+				"to": "00:02:35,640"
+			},
+			"offsets": {
+				"from": 152180,
+				"to": 155640
+			},
+			"text": " Y luego otra me agarra por atrás, me agarra del cuello."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,740",
+				"to": "00:02:36,260"
+			},
+			"offsets": {
+				"from": 155740,
+				"to": 156260
+			},
+			"text": " Eran mujeres."
+		}
+	]
+}

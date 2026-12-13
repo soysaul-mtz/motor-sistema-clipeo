@@ -1,0 +1,703 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,580"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3580
+			},
+			"text": " Entonces, la gran pregunta que yo le hago a la gente, ¿estás"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,580",
+				"to": "00:00:05,920"
+			},
+			"offsets": {
+				"from": 3580,
+				"to": 5920
+			},
+			"text": " viviendo tu vida o la que se espera de ti?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,400",
+				"to": "00:00:08,550"
+			},
+			"offsets": {
+				"from": 6400,
+				"to": 8550
+			},
+			"text": " ¿Por qué la gente está más enfocada en hacer dinero que en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,550",
+				"to": "00:00:09,680"
+			},
+			"offsets": {
+				"from": 8550,
+				"to": 9680
+			},
+			"text": " ser feliz al hombre?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,360",
+				"to": "00:00:13,950"
+			},
+			"offsets": {
+				"from": 10360,
+				"to": 13950
+			},
+			"text": " A ver, tampoco nos confundamos. Nosotros nacimos en esta"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,950",
+				"to": "00:00:19,030"
+			},
+			"offsets": {
+				"from": 13950,
+				"to": 19030
+			},
+			"text": " época y esta época tiene un modelo que ha sido exitoso para"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,030",
+				"to": "00:00:19,460"
+			},
+			"offsets": {
+				"from": 19030,
+				"to": 19460
+			},
+			"text": " el mundo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,660",
+				"to": "00:00:23,240"
+			},
+			"offsets": {
+				"from": 19660,
+				"to": 23240
+			},
+			"text": " que es el capitalismo, pero es un invento de 200 años y el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,240",
+				"to": "00:00:25,640"
+			},
+			"offsets": {
+				"from": 23240,
+				"to": 25640
+			},
+			"text": " humano lleva casi un millón de años."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,160",
+				"to": "00:00:29,470"
+			},
+			"offsets": {
+				"from": 26160,
+				"to": 29470
+			},
+			"text": " Y nos programaron y nos programaron. Antes había varios"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,470",
+				"to": "00:00:33,830"
+			},
+			"offsets": {
+				"from": 29470,
+				"to": 33830
+			},
+			"text": " sistemas, pudimos el sistema comunista, había varias formas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,830",
+				"to": "00:00:34,980"
+			},
+			"offsets": {
+				"from": 33830,
+				"to": 34980
+			},
+			"text": " de..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,980",
+				"to": "00:00:38,140"
+			},
+			"offsets": {
+				"from": 34980,
+				"to": 38140
+			},
+			"text": " Y hoy vimos que el capitalismo jalaba que está fundamentado"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,140",
+				"to": "00:00:40,990"
+			},
+			"offsets": {
+				"from": 38140,
+				"to": 40990
+			},
+			"text": " en la libertad del ser humano y la creatividad y todo lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,990",
+				"to": "00:00:41,760"
+			},
+			"offsets": {
+				"from": 40990,
+				"to": 41760
+			},
+			"text": " positivo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,620",
+				"to": "00:00:45,490"
+			},
+			"offsets": {
+				"from": 42620,
+				"to": 45490
+			},
+			"text": " Pero la realidad es que lo que nos ofreció fundamentalmente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,490",
+				"to": "00:00:49,980"
+			},
+			"offsets": {
+				"from": 45490,
+				"to": 49980
+			},
+			"text": " es consumo y para que haya consumo tiene que haber insatisfacción."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,120",
+				"to": "00:00:53,660"
+			},
+			"offsets": {
+				"from": 51120,
+				"to": 53660
+			},
+			"text": " Y para que haya insatisfacción tiene que haber un deseo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,660",
+				"to": "00:00:54,720"
+			},
+			"offsets": {
+				"from": 53660,
+				"to": 54720
+			},
+			"text": " permanente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,720",
+				"to": "00:00:57,970"
+			},
+			"offsets": {
+				"from": 54720,
+				"to": 57970
+			},
+			"text": " Entonces, ¿qué pasa? Yo quiero algo y yo quiero lo otro. Ya"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,970",
+				"to": "00:01:00,850"
+			},
+			"offsets": {
+				"from": 57970,
+				"to": 60850
+			},
+			"text": " que lo tengo, como dice Abraham Maslow, voy por la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,850",
+				"to": "00:01:02,740"
+			},
+			"offsets": {
+				"from": 60850,
+				"to": 62740
+			},
+			"text": " siguiente porque todo se ve."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,200",
+				"to": "00:01:05,740"
+			},
+			"offsets": {
+				"from": 63200,
+				"to": 65740
+			},
+			"text": " Entonces, estamos hablando de un mundo visible, un mundo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,740",
+				"to": "00:01:07,640"
+			},
+			"offsets": {
+				"from": 65740,
+				"to": 67640
+			},
+			"text": " del tener, que están muy claros."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,340",
+				"to": "00:01:11,200"
+			},
+			"offsets": {
+				"from": 68340,
+				"to": 71200
+			},
+			"text": " El éxito está determinado por temas visibles."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,740",
+				"to": "00:01:15,760"
+			},
+			"offsets": {
+				"from": 71740,
+				"to": 75760
+			},
+			"text": " Oye, ¿cuánto valgo? ¿Qué tengo? ¿Más es mejor? ¿Tengo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,760",
+				"to": "00:01:16,760"
+			},
+			"offsets": {
+				"from": 75760,
+				"to": 76760
+			},
+			"text": " ser aceptado?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,860",
+				"to": "00:01:20,060"
+			},
+			"offsets": {
+				"from": 76860,
+				"to": 80060
+			},
+			"text": " Todo esto que estamos teniendo para poder funcionar en el"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,060",
+				"to": "00:01:23,370"
+			},
+			"offsets": {
+				"from": 80060,
+				"to": 83370
+			},
+			"text": " modelo que apetece, te desgasta emocionalmente porque no"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,370",
+				"to": "00:01:25,000"
+			},
+			"offsets": {
+				"from": 83370,
+				"to": 85000
+			},
+			"text": " estás viviendo tu vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,740",
+				"to": "00:01:28,750"
+			},
+			"offsets": {
+				"from": 85740,
+				"to": 88750
+			},
+			"text": " Y la realidad es que una vida plena, el éxito sí se mide"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,750",
+				"to": "00:01:29,920"
+			},
+			"offsets": {
+				"from": 88750,
+				"to": 89920
+			},
+			"text": " claramente."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,280",
+				"to": "00:01:33,520"
+			},
+			"offsets": {
+				"from": 90280,
+				"to": 93520
+			},
+			"text": " Una vida plena no, porque es muy diferente la tuya que la mía."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,880",
+				"to": "00:01:37,640"
+			},
+			"offsets": {
+				"from": 93880,
+				"to": 97640
+			},
+			"text": " Y eso a nadie le importa. El éxito sí le importa a todos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,840",
+				"to": "00:01:41,070"
+			},
+			"offsets": {
+				"from": 97840,
+				"to": 101070
+			},
+			"text": " Entonces, la gran pregunta que yo le hago a la gente, ¿estás"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,070",
+				"to": "00:01:43,640"
+			},
+			"offsets": {
+				"from": 101070,
+				"to": 103640
+			},
+			"text": " viviendo tu vida o la que se espera de ti?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,080",
+				"to": "00:01:47,580"
+			},
+			"offsets": {
+				"from": 105080,
+				"to": 107580
+			},
+			"text": " Y ¿cuántos tienen propósito de vida?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,340",
+				"to": "00:01:50,750"
+			},
+			"offsets": {
+				"from": 108340,
+				"to": 110750
+			},
+			"text": " Lo dice Abraham Maslow, no más del 1 o 2% de los seres"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,750",
+				"to": "00:01:51,560"
+			},
+			"offsets": {
+				"from": 110750,
+				"to": 111560
+			},
+			"text": " humanos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,300",
+				"to": "00:01:56,040"
+			},
+			"offsets": {
+				"from": 112300,
+				"to": 116040
+			},
+			"text": " La mayoría nace, vive y vive sin saber para qué existió."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,940",
+				"to": "00:02:00,220"
+			},
+			"offsets": {
+				"from": 117940,
+				"to": 120220
+			},
+			"text": " Entonces, ahora, hay una gran noticia."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,280",
+				"to": "00:02:04,480"
+			},
+			"offsets": {
+				"from": 121280,
+				"to": 124480
+			},
+			"text": " Todo lo que es programable se puede reprogramar."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,260",
+				"to": "00:02:09,230"
+			},
+			"offsets": {
+				"from": 126260,
+				"to": 129230
+			},
+			"text": " Pero la realidad es que los seres humanos somos unos"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,230",
+				"to": "00:02:11,960"
+			},
+			"offsets": {
+				"from": 129230,
+				"to": 131960
+			},
+			"text": " animales que vivimos en la inconsciencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,960",
+				"to": "00:02:14,480"
+			},
+			"offsets": {
+				"from": 131960,
+				"to": 134480
+			},
+			"text": " Un hábito, y lo repetimos, y lo repetimos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,500",
+				"to": "00:02:18,530"
+			},
+			"offsets": {
+				"from": 135500,
+				"to": 138530
+			},
+			"text": " Pero hoy lo que estamos generando en este momento es un"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,530",
+				"to": "00:02:20,380"
+			},
+			"offsets": {
+				"from": 138530,
+				"to": 140380
+			},
+			"text": " elemento de conciencia"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,380",
+				"to": "00:02:23,840"
+			},
+			"offsets": {
+				"from": 140380,
+				"to": 143840
+			},
+			"text": " para que esa conciencia te cambie el inconsciente."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,440",
+				"to": "00:02:27,440"
+			},
+			"offsets": {
+				"from": 144440,
+				"to": 147440
+			},
+			"text": " Y de otra forma, la mayoría de gentes viven en la inconsciencia"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,440",
+				"to": "00:02:28,500"
+			},
+			"offsets": {
+				"from": 147440,
+				"to": 148500
+			},
+			"text": " y le llamas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,600",
+				"to": "00:02:30,700"
+			},
+			"offsets": {
+				"from": 148600,
+				"to": 150700
+			},
+			"text": " Es el destino, es lo que me tocó vivir, ¿verdad?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,360",
+				"to": "00:02:35,440"
+			},
+			"offsets": {
+				"from": 151360,
+				"to": 155440
+			},
+			"text": " Y no es malo, yo creo que en los siguientes 50, 100 años,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,060",
+				"to": "00:02:38,900"
+			},
+			"offsets": {
+				"from": 156060,
+				"to": 158900
+			},
+			"text": " la gente le va a dar mucho más peso a lo que siempre ha"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,900",
+				"to": "00:02:41,220"
+			},
+			"offsets": {
+				"from": 158900,
+				"to": 161220
+			},
+			"text": " estado en la persona, que es el ser."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,960",
+				"to": "00:02:45,830"
+			},
+			"offsets": {
+				"from": 161960,
+				"to": 165830
+			},
+			"text": " Y hoy, desgraciadamente, todo el capitalismo trabaja para"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,830",
+				"to": "00:02:47,120"
+			},
+			"offsets": {
+				"from": 165830,
+				"to": 167120
+			},
+			"text": " el tener, para el tener,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,240",
+				"to": "00:02:48,600"
+			},
+			"offsets": {
+				"from": 167240,
+				"to": 168600
+			},
+			"text": " para el acumular, para la apariencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,260",
+				"to": "00:02:52,480"
+			},
+			"offsets": {
+				"from": 169260,
+				"to": 172480
+			},
+			"text": " Y está fundamentalmente en el futuro, en crear, en metas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,060",
+				"to": "00:02:55,820"
+			},
+			"offsets": {
+				"from": 173060,
+				"to": 175820
+			},
+			"text": " Y la realidad es que el otro, la felicidad está en el hoy."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,900",
+				"to": "00:02:56,860"
+			},
+			"offsets": {
+				"from": 175900,
+				"to": 176860
+			},
+			"text": " No existe más que hoy."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:56,860",
+				"to": "00:03:00,800"
+			},
+			"offsets": {
+				"from": 176860,
+				"to": 180800
+			},
+			"text": " Y es gratitud, es aceptación, es energía positiva."
+		}
+	]
+}

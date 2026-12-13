@@ -1,0 +1,395 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,580"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3580
+			},
+			"text": " Yo estuve en una relación cuando tenía 18 años de edad, mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,580",
+				"to": "00:00:04,300"
+			},
+			"offsets": {
+				"from": 3580,
+				"to": 4300
+			},
+			"text": " primera pareja."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,560",
+				"to": "00:00:07,140"
+			},
+			"offsets": {
+				"from": 4560,
+				"to": 7140
+			},
+			"text": " Me fui a vivir con él y había violencia doméstica."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,920",
+				"to": "00:00:09,400"
+			},
+			"offsets": {
+				"from": 7920,
+				"to": 9400
+			},
+			"text": " Recuerdo muy bien la última vez que me pegó, que fue"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,400",
+				"to": "00:00:10,060"
+			},
+			"offsets": {
+				"from": 9400,
+				"to": 10060
+			},
+			"text": " horrible."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,460",
+				"to": "00:00:12,810"
+			},
+			"offsets": {
+				"from": 10460,
+				"to": 12810
+			},
+			"text": " Me levantaba orando diciendo, ¿cómo puedo hacerlo feliz,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,810",
+				"to": "00:00:13,320"
+			},
+			"offsets": {
+				"from": 12810,
+				"to": 13320
+			},
+			"text": " Señor?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,460",
+				"to": "00:00:16,780"
+			},
+			"offsets": {
+				"from": 13460,
+				"to": 16780
+			},
+			"text": " Muéstrame cómo puedo demostrarle a él que realmente lo amo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,780",
+				"to": "00:00:18,340"
+			},
+			"offsets": {
+				"from": 16780,
+				"to": 18340
+			},
+			"text": " y que yo siempre estaré para él."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,500",
+				"to": "00:00:20,380"
+			},
+			"offsets": {
+				"from": 18500,
+				"to": 20380
+			},
+			"text": " Esa será parte de mis oraciones todos los días."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,520",
+				"to": "00:00:22,350"
+			},
+			"offsets": {
+				"from": 20520,
+				"to": 22350
+			},
+			"text": " Y recuerdo que al día siguiente que él me pegó de esa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,350",
+				"to": "00:00:22,640"
+			},
+			"offsets": {
+				"from": 22350,
+				"to": 22640
+			},
+			"text": " manera,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,240",
+				"to": "00:00:26,650"
+			},
+			"offsets": {
+				"from": 23240,
+				"to": 26650
+			},
+			"text": " me empecé a levantar a orar y a decirle, Dios, ayúdame y muéstrame"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,650",
+				"to": "00:00:28,140"
+			},
+			"offsets": {
+				"from": 26650,
+				"to": 28140
+			},
+			"text": " cómo puedo escaparme."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,320",
+				"to": "00:00:30,640"
+			},
+			"offsets": {
+				"from": 28320,
+				"to": 30640
+			},
+			"text": " Él, por ejemplo, con su familia tenían mucho dinero."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,160",
+				"to": "00:00:34,680"
+			},
+			"offsets": {
+				"from": 31160,
+				"to": 34680
+			},
+			"text": " Yo no tenía nada, ni un dólar tenían para escaparme."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,900",
+				"to": "00:00:35,680"
+			},
+			"offsets": {
+				"from": 34900,
+				"to": 35680
+			},
+			"text": " Ese fue mi problema."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,060",
+				"to": "00:00:38,980"
+			},
+			"offsets": {
+				"from": 36060,
+				"to": 38980
+			},
+			"text": " Cuando una mujer tiene dinero, puede tomar mejores decisiones."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,340",
+				"to": "00:00:40,000"
+			},
+			"offsets": {
+				"from": 39340,
+				"to": 40000
+			},
+			"text": " Cualquier persona."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,120",
+				"to": "00:00:42,360"
+			},
+			"offsets": {
+				"from": 40120,
+				"to": 42360
+			},
+			"text": " Cuando tú tomas una decisión en base a lo que necesitas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,360",
+				"to": "00:00:43,280"
+			},
+			"offsets": {
+				"from": 42360,
+				"to": 43280
+			},
+			"text": " tomas malas decisiones."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,360",
+				"to": "00:00:44,220"
+			},
+			"offsets": {
+				"from": 43360,
+				"to": 44220
+			},
+			"text": " Por eso la gente roba."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,580",
+				"to": "00:00:47,340"
+			},
+			"offsets": {
+				"from": 44580,
+				"to": 47340
+			},
+			"text": " Por eso las personas hacen cosas malas que no quieren hacer."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,400",
+				"to": "00:00:49,240"
+			},
+			"offsets": {
+				"from": 47400,
+				"to": 49240
+			},
+			"text": " O estás en un empleo en el que no quieres estar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,540",
+				"to": "00:00:51,380"
+			},
+			"offsets": {
+				"from": 49540,
+				"to": 51380
+			},
+			"text": " O estás con una persona con la que no quieres estar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,480",
+				"to": "00:00:54,810"
+			},
+			"offsets": {
+				"from": 51480,
+				"to": 54810
+			},
+			"text": " Cuando tú tienes dinero, tú logras dentro de una libertad"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,810",
+				"to": "00:00:55,940"
+			},
+			"offsets": {
+				"from": 54810,
+				"to": 55940
+			},
+			"text": " tomar decisiones"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,940",
+				"to": "00:00:59,400"
+			},
+			"offsets": {
+				"from": 55940,
+				"to": 59400
+			},
+			"text": " en base a lo que tú realmente quieres para ti, para tu vida,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,400",
+				"to": "00:01:00,200"
+			},
+			"offsets": {
+				"from": 59400,
+				"to": 60200
+			},
+			"text": " para tu futuro,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,480",
+				"to": "00:01:03,660"
+			},
+			"offsets": {
+				"from": 60480,
+				"to": 63660
+			},
+			"text": " para tu empresa, para tu trabajo, con tus compañeros de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,660",
+				"to": "00:01:05,140"
+			},
+			"offsets": {
+				"from": 63660,
+				"to": 65140
+			},
+			"text": " trabajo, con tus jefes."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,400",
+				"to": "00:01:08,700"
+			},
+			"offsets": {
+				"from": 65400,
+				"to": 68700
+			},
+			"text": " O sea, en todas las áreas de tu vida te da una libertad de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,700",
+				"to": "00:01:10,000"
+			},
+			"offsets": {
+				"from": 68700,
+				"to": 70000
+			},
+			"text": " poder decidir."
+		}
+	]
+}

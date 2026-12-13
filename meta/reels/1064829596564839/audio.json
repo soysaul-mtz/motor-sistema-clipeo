@@ -1,0 +1,1407 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,800"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2800
+			},
+			"text": " ¿Cuáles son los principales problemas que se detonan que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,800",
+				"to": "00:00:04,680"
+			},
+			"offsets": {
+				"from": 2800,
+				"to": 4680
+			},
+			"text": " hoy no sabemos por no dormir bien?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,160",
+				"to": "00:00:07,080"
+			},
+			"offsets": {
+				"from": 5160,
+				"to": 7080
+			},
+			"text": " A mí me gusta siempre decir que hay ocho factores que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,080",
+				"to": "00:00:09,160"
+			},
+			"offsets": {
+				"from": 7080,
+				"to": 9160
+			},
+			"text": " pueden determinar tu calidad de sueño."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,540",
+				"to": "00:00:12,600"
+			},
+			"offsets": {
+				"from": 9540,
+				"to": 12600
+			},
+			"text": " La primera es cómo están tus hábitos durante el día."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,220",
+				"to": "00:00:17,000"
+			},
+			"offsets": {
+				"from": 13220,
+				"to": 17000
+			},
+			"text": " Cómo está tu consumo de tabaco, de..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,680",
+				"to": "00:00:20,400"
+			},
+			"offsets": {
+				"from": 17680,
+				"to": 20400
+			},
+			"text": " ¿Qué tanta luz te estás exponiendo en el día?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,500",
+				"to": "00:00:23,060"
+			},
+			"offsets": {
+				"from": 20500,
+				"to": 23060
+			},
+			"text": " No sé si en algún momento cuando nos conocimos, parte de mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,060",
+				"to": "00:00:25,540"
+			},
+			"offsets": {
+				"from": 23060,
+				"to": 25540
+			},
+			"text": " plática hablaba del problema que está teniendo el ser"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,540",
+				"to": "00:00:25,840"
+			},
+			"offsets": {
+				"from": 25540,
+				"to": 25840
+			},
+			"text": " humano"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,840",
+				"to": "00:00:28,680"
+			},
+			"offsets": {
+				"from": 25840,
+				"to": 28680
+			},
+			"text": " con la poca exposición a luz natural en el día."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,920",
+				"to": "00:00:32,700"
+			},
+			"offsets": {
+				"from": 28920,
+				"to": 32700
+			},
+			"text": " Toda la historia de la humanidad hasta hace 200 años, el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,700",
+				"to": "00:00:34,860"
+			},
+			"offsets": {
+				"from": 32700,
+				"to": 34860
+			},
+			"text": " hombre se despertaba y se exponía a la luz natural"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,860",
+				"to": "00:00:37,660"
+			},
+			"offsets": {
+				"from": 34860,
+				"to": 37660
+			},
+			"text": " y se iba a dormir y se exponía a la luz del fuego."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,900",
+				"to": "00:00:39,560"
+			},
+			"offsets": {
+				"from": 37900,
+				"to": 39560
+			},
+			"text": " Esos eran nuestros parámetros de luz."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,760",
+				"to": "00:00:43,930"
+			},
+			"offsets": {
+				"from": 39760,
+				"to": 43930
+			},
+			"text": " Hoy podemos estar aquí 95% del tiempo y nunca viste la luz"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,930",
+				"to": "00:00:44,600"
+			},
+			"offsets": {
+				"from": 43930,
+				"to": 44600
+			},
+			"text": " natural"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,600",
+				"to": "00:00:47,840"
+			},
+			"offsets": {
+				"from": 44600,
+				"to": 47840
+			},
+			"text": " y eso no estimula adecuadamente al cerebro para poder producir"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,840",
+				"to": "00:00:51,120"
+			},
+			"offsets": {
+				"from": 47840,
+				"to": 51120
+			},
+			"text": " ese cortisol, esa melatonina, entre otras cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,420",
+				"to": "00:00:54,460"
+			},
+			"offsets": {
+				"from": 51420,
+				"to": 54460
+			},
+			"text": " Entonces, la exposición a los hábitos en el día es muy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,460",
+				"to": "00:00:55,480"
+			},
+			"offsets": {
+				"from": 54460,
+				"to": 55480
+			},
+			"text": " importante."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,480",
+				"to": "00:00:58,220"
+			},
+			"offsets": {
+				"from": 55480,
+				"to": 58220
+			},
+			"text": " El factor número dos te diría que es la parte emocional."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,840",
+				"to": "00:01:01,640"
+			},
+			"offsets": {
+				"from": 58840,
+				"to": 61640
+			},
+			"text": " Es súper importante aquí, tanto que tú ya lo estás viviendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,640",
+				"to": "00:01:02,960"
+			},
+			"offsets": {
+				"from": 61640,
+				"to": 62960
+			},
+			"text": " de alguna manera, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,340",
+				"to": "00:01:06,130"
+			},
+			"offsets": {
+				"from": 63340,
+				"to": 66130
+			},
+			"text": " El que se active tu sistema simpático, el que hayas vivido"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,130",
+				"to": "00:01:09,360"
+			},
+			"offsets": {
+				"from": 66130,
+				"to": 69360
+			},
+			"text": " algún trauma, alguna situación específica muy estresante,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,440",
+				"to": "00:01:12,310"
+			},
+			"offsets": {
+				"from": 69440,
+				"to": 72310
+			},
+			"text": " que haya desbalanceado este sistema y al final podemos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,310",
+				"to": "00:01:15,420"
+			},
+			"offsets": {
+				"from": 72310,
+				"to": 75420
+			},
+			"text": " hablar un poco de cómo podemos hacer para volver a balancearlo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,780",
+				"to": "00:01:16,680"
+			},
+			"offsets": {
+				"from": 75780,
+				"to": 76680
+			},
+			"text": " porque hay que echarle un montón."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,780",
+				"to": "00:01:20,900"
+			},
+			"offsets": {
+				"from": 76780,
+				"to": 80900
+			},
+			"text": " No es una estrategia, no es un suplemento, no es melatonina,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,900",
+				"to": "00:01:24,530"
+			},
+			"offsets": {
+				"from": 80900,
+				"to": 84530
+			},
+			"text": " es una suma de muchos factores lo que pueden hacer que cambie"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,530",
+				"to": "00:01:25,800"
+			},
+			"offsets": {
+				"from": 84530,
+				"to": 85800
+			},
+			"text": " la aguja hacia otro lado."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,340",
+				"to": "00:01:28,640"
+			},
+			"offsets": {
+				"from": 86340,
+				"to": 88640
+			},
+			"text": " El siguiente te diría que es la salud hormonal."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,240",
+				"to": "00:01:32,120"
+			},
+			"offsets": {
+				"from": 89240,
+				"to": 92120
+			},
+			"text": " Muchas personas que no están considerando que el sueño es"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,120",
+				"to": "00:01:33,740"
+			},
+			"offsets": {
+				"from": 92120,
+				"to": 93740
+			},
+			"text": " la consecuencia de algo más."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,840",
+				"to": "00:01:35,900"
+			},
+			"offsets": {
+				"from": 93840,
+				"to": 95900
+			},
+			"text": " Por ejemplo, su tiroides está disregulada."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,500",
+				"to": "00:01:39,400"
+			},
+			"offsets": {
+				"from": 96500,
+				"to": 99400
+			},
+			"text": " Una mujer que anda entre los 35 y los 55 años que está"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,400",
+				"to": "00:01:43,040"
+			},
+			"offsets": {
+				"from": 99400,
+				"to": 103040
+			},
+			"text": " empezando a tener transiciones hormonales, cambios hormonales,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,360",
+				"to": "00:01:46,410"
+			},
+			"offsets": {
+				"from": 103360,
+				"to": 106410
+			},
+			"text": " se está acercando a la menopausia, está en perimenopausia y"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,410",
+				"to": "00:01:49,800"
+			},
+			"offsets": {
+				"from": 106410,
+				"to": 109800
+			},
+			"text": " entonces empieza a bajar sus niveles de progesterona,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,020",
+				"to": "00:01:52,120"
+			},
+			"offsets": {
+				"from": 110020,
+				"to": 112120
+			},
+			"text": " sus niveles de estradiol y no notan."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,520",
+				"to": "00:01:55,120"
+			},
+			"offsets": {
+				"from": 112520,
+				"to": 115120
+			},
+			"text": " Y aquí es muy claro, estas mujeres que nos están escuchando,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,120",
+				"to": "00:01:58,070"
+			},
+			"offsets": {
+				"from": 115120,
+				"to": 118070
+			},
+			"text": " si una semana antes de su menstruación están empezando a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,070",
+				"to": "00:01:59,160"
+			},
+			"offsets": {
+				"from": 118070,
+				"to": 119160
+			},
+			"text": " tener problemas de sueño,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,220",
+				"to": "00:02:02,260"
+			},
+			"offsets": {
+				"from": 119220,
+				"to": 122260
+			},
+			"text": " el sueño es muy ligero, fragmentado, ahí es donde tenemos"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,260",
+				"to": "00:02:05,900"
+			},
+			"offsets": {
+				"from": 122260,
+				"to": 125900
+			},
+			"text": " que empezar a notar que estoy en perimenopausia probablemente"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,900",
+				"to": "00:02:08,060"
+			},
+			"offsets": {
+				"from": 125900,
+				"to": 128060
+			},
+			"text": " y que hay muchas cosas que hacer al respecto."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,580",
+				"to": "00:02:10,380"
+			},
+			"offsets": {
+				"from": 128580,
+				"to": 130380
+			},
+			"text": " Entonces ese es el factor hormonal."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,060",
+				"to": "00:02:13,480"
+			},
+			"offsets": {
+				"from": 131060,
+				"to": 133480
+			},
+			"text": " El siguiente te diría que es el cronotipo y me encanta"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,480",
+				"to": "00:02:14,840"
+			},
+			"offsets": {
+				"from": 133480,
+				"to": 134840
+			},
+			"text": " hablar de este tema,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,280",
+				"to": "00:02:18,470"
+			},
+			"offsets": {
+				"from": 135280,
+				"to": 138470
+			},
+			"text": " ñoño, pero me encanta porque el cronotipo es la predisposición"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,470",
+				"to": "00:02:22,420"
+			},
+			"offsets": {
+				"from": 138470,
+				"to": 142420
+			},
+			"text": " que cada persona tiene a tener más energía en ciertos horarios."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,520",
+				"to": "00:02:22,800"
+			},
+			"offsets": {
+				"from": 142520,
+				"to": 142800
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,020",
+				"to": "00:02:24,940"
+			},
+			"offsets": {
+				"from": 143020,
+				"to": 144940
+			},
+			"text": " Y tener más sueño en ciertos horarios."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,060",
+				"to": "00:02:28,240"
+			},
+			"offsets": {
+				"from": 145060,
+				"to": 148240
+			},
+			"text": " Por ejemplo, y ahí te va, pregunta para ti, si te vas de"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,240",
+				"to": "00:02:29,280"
+			},
+			"offsets": {
+				"from": 148240,
+				"to": 149280
+			},
+			"text": " vacaciones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,660",
+				"to": "00:02:33,440"
+			},
+			"offsets": {
+				"from": 149660,
+				"to": 153440
+			},
+			"text": " imagínate que te fuiste un mes de vacaciones y no hay redes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,440",
+				"to": "00:02:36,180"
+			},
+			"offsets": {
+				"from": 153440,
+				"to": 156180
+			},
+			"text": " no hay input, no hay nada de información para ti"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,180",
+				"to": "00:02:39,390"
+			},
+			"offsets": {
+				"from": 156180,
+				"to": 159390
+			},
+			"text": " y tú tienes solamente una lámpara y no hay luz, no hay"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,390",
+				"to": "00:02:40,900"
+			},
+			"offsets": {
+				"from": 159390,
+				"to": 160900
+			},
+			"text": " tampoco pantallas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,060",
+				"to": "00:02:41,220"
+			},
+			"offsets": {
+				"from": 161060,
+				"to": 161220
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,780",
+				"to": "00:02:45,140"
+			},
+			"offsets": {
+				"from": 161780,
+				"to": 165140
+			},
+			"text": " ¿Cuál sería tu horario natural de irte a dormir y de despertar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,860",
+				"to": "00:02:47,320"
+			},
+			"offsets": {
+				"from": 165860,
+				"to": 167320
+			},
+			"text": " Si no hay nada, nada, nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,320",
+				"to": "00:02:47,600"
+			},
+			"offsets": {
+				"from": 167320,
+				"to": 167600
+			},
+			"text": " Nada que hacer."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,600",
+				"to": "00:02:51,890"
+			},
+			"offsets": {
+				"from": 167600,
+				"to": 171890
+			},
+			"text": " Mi naturaleza de Jorge Cerratos es dormirse tarde y levantarse"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:51,890",
+				"to": "00:02:54,200"
+			},
+			"offsets": {
+				"from": 171890,
+				"to": 174200
+			},
+			"text": " tarde, esa es mi naturaleza."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,420",
+				"to": "00:02:54,860"
+			},
+			"offsets": {
+				"from": 174420,
+				"to": 174860
+			},
+			"text": " Perfecto."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,960",
+				"to": "00:02:57,400"
+			},
+			"offsets": {
+				"from": 174960,
+				"to": 177400
+			},
+			"text": " Entonces, si no está Jorge estimulado, porque eso es"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,400",
+				"to": "00:03:00,500"
+			},
+			"offsets": {
+				"from": 177400,
+				"to": 180500
+			},
+			"text": " importante, si todo el tiempo estás con la tele o con la"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:00,500",
+				"to": "00:03:00,680"
+			},
+			"offsets": {
+				"from": 180500,
+				"to": 180680
+			},
+			"text": " pantalla,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:00,880",
+				"to": "00:03:02,680"
+			},
+			"offsets": {
+				"from": 180880,
+				"to": 182680
+			},
+			"text": " eso es más bien no estar escuchando su biología."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,820",
+				"to": "00:03:05,710"
+			},
+			"offsets": {
+				"from": 182820,
+				"to": 185710
+			},
+			"text": " Pero si esa es tu naturaleza, debo decir que uno probablemente"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:05,710",
+				"to": "00:03:06,560"
+			},
+			"offsets": {
+				"from": 185710,
+				"to": 186560
+			},
+			"text": " es genética,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,020",
+				"to": "00:03:09,580"
+			},
+			"offsets": {
+				"from": 187020,
+				"to": 189580
+			},
+			"text": " los papás determinan, bueno, la genética de los padres,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:09,960",
+				"to": "00:03:13,070"
+			},
+			"offsets": {
+				"from": 189960,
+				"to": 193070
+			},
+			"text": " determina cuál es tu predisposición a dormir, si más temprano"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,070",
+				"to": "00:03:13,960"
+			},
+			"offsets": {
+				"from": 193070,
+				"to": 193960
+			},
+			"text": " o más tarde."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:14,040",
+				"to": "00:03:14,200"
+			},
+			"offsets": {
+				"from": 194040,
+				"to": 194200
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:14,440",
+				"to": "00:03:16,900"
+			},
+			"offsets": {
+				"from": 194440,
+				"to": 196900
+			},
+			"text": " Y el que te alinees con ese cronotipo, algunos tenemos el"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,900",
+				"to": "00:03:19,980"
+			},
+			"offsets": {
+				"from": 196900,
+				"to": 199980
+			},
+			"text": " privilegio, no todos lo tienen y vale la pena reconocer,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:20,080",
+				"to": "00:03:23,050"
+			},
+			"offsets": {
+				"from": 200080,
+				"to": 203050
+			},
+			"text": " de poder alinear tu trabajo a tus horarios biológicamente"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:23,050",
+				"to": "00:03:24,240"
+			},
+			"offsets": {
+				"from": 203050,
+				"to": 204240
+			},
+			"text": " naturales, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:24,720",
+				"to": "00:03:27,640"
+			},
+			"offsets": {
+				"from": 204720,
+				"to": 207640
+			},
+			"text": " Si eso pasa, entonces, pues todo se favorece."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:27,740",
+				"to": "00:03:27,940"
+			},
+			"offsets": {
+				"from": 207740,
+				"to": 207940
+			},
+			"text": " ¿Por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:28,000",
+				"to": "00:03:31,140"
+			},
+			"offsets": {
+				"from": 208000,
+				"to": 211140
+			},
+			"text": " Porque te puedes despertar a una hora en la que naturalmente"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:31,140",
+				"to": "00:03:34,760"
+			},
+			"offsets": {
+				"from": 211140,
+				"to": 214760
+			},
+			"text": " tienes más energía, tienes más creatividad y, en fin."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:34,860",
+				"to": "00:03:36,140"
+			},
+			"offsets": {
+				"from": 214860,
+				"to": 216140
+			},
+			"text": " Entonces, el cronotipo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:36,140",
+				"to": "00:03:38,640"
+			},
+			"offsets": {
+				"from": 216140,
+				"to": 218640
+			},
+			"text": " Yo conozco gente que se despierta sin despertador a las"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:38,640",
+				"to": "00:03:39,680"
+			},
+			"offsets": {
+				"from": 218640,
+				"to": 219680
+			},
+			"text": " seis de la mañana."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:39,940",
+				"to": "00:03:40,200"
+			},
+			"offsets": {
+				"from": 219940,
+				"to": 220200
+			},
+			"text": " Claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:40,300",
+				"to": "00:03:40,800"
+			},
+			"offsets": {
+				"from": 220300,
+				"to": 220800
+			},
+			"text": " Como si nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:41,060",
+				"to": "00:03:42,960"
+			},
+			"offsets": {
+				"from": 221060,
+				"to": 222960
+			},
+			"text": " Idealmente tendríamos que despertarnos sin despertador."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:42,980",
+				"to": "00:03:44,100"
+			},
+			"offsets": {
+				"from": 222980,
+				"to": 224100
+			},
+			"text": " Yo no podría hacer eso jamás."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:44,240",
+				"to": "00:03:47,190"
+			},
+			"offsets": {
+				"from": 224240,
+				"to": 227190
+			},
+			"text": " Si estuvieras alineado totalmente tu trabajo y dijeras, yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:47,190",
+				"to": "00:03:49,680"
+			},
+			"offsets": {
+				"from": 227190,
+				"to": 229680
+			},
+			"text": " voy a alinear todo lo que yo hago a,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:50,140",
+				"to": "00:03:52,950"
+			},
+			"offsets": {
+				"from": 230140,
+				"to": 232950
+			},
+			"text": " primero, a lo que necesito, probablemente tu cronotipo"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:52,950",
+				"to": "00:03:56,300"
+			},
+			"offsets": {
+				"from": 232950,
+				"to": 236300
+			},
+			"text": " estaría más alineado y favorecería más el sueño."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:56,420",
+				"to": "00:03:58,790"
+			},
+			"offsets": {
+				"from": 236420,
+				"to": 238790
+			},
+			"text": " Estas personas que quieren ser del club de las cinco de la"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:58,790",
+				"to": "00:04:01,110"
+			},
+			"offsets": {
+				"from": 238790,
+				"to": 241110
+			},
+			"text": " mañana y que a fuerza se quieren dormir a las nueve de la"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:01,110",
+				"to": "00:04:01,560"
+			},
+			"offsets": {
+				"from": 241110,
+				"to": 241560
+			},
+			"text": " noche,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:01,560",
+				"to": "00:04:04,620"
+			},
+			"offsets": {
+				"from": 241560,
+				"to": 244620
+			},
+			"text": " pero en su naturaleza está y en sus genes está dormirse a"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:04,620",
+				"to": "00:04:06,720"
+			},
+			"offsets": {
+				"from": 244620,
+				"to": 246720
+			},
+			"text": " las once, les cuesta mucho trabajo."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:06,880",
+				"to": "00:04:10,120"
+			},
+			"offsets": {
+				"from": 246880,
+				"to": 250120
+			},
+			"text": " Y entonces a las nueve están ahí sufriendo y dándole al teléfono"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:10,120",
+				"to": "00:04:13,160"
+			},
+			"offsets": {
+				"from": 250120,
+				"to": 253160
+			},
+			"text": " o viendo de qué manera dormirse y empiezan a asociar la"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:13,160",
+				"to": "00:04:16,160"
+			},
+			"offsets": {
+				"from": 253160,
+				"to": 256160
+			},
+			"text": " cama con algo incómodo y no les gusta porque al final pues"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:16,160",
+				"to": "00:04:17,700"
+			},
+			"offsets": {
+				"from": 256160,
+				"to": 257700
+			},
+			"text": " no se pueden dormir."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:17,700",
+				"to": "00:04:20,480"
+			},
+			"offsets": {
+				"from": 257700,
+				"to": 260480
+			},
+			"text": " Entonces lo ideal es irte a dormir cuando tienes sueño y"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:20,480",
+				"to": "00:04:23,100"
+			},
+			"offsets": {
+				"from": 260480,
+				"to": 263100
+			},
+			"text": " escuchar cuándo es cuando tu cuerpo lo necesita."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:23,320",
+				"to": "00:04:27,160"
+			},
+			"offsets": {
+				"from": 263320,
+				"to": 267160
+			},
+			"text": " El siguiente punto es el ambiente."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:28,100",
+				"to": "00:04:31,020"
+			},
+			"offsets": {
+				"from": 268100,
+				"to": 271020
+			},
+			"text": " Es un acrónimo, de hecho, mis ocho factores que es descanso,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:31,020",
+				"to": "00:04:32,920"
+			},
+			"offsets": {
+				"from": 271020,
+				"to": 272920
+			},
+			"text": " pero A es de ambiente."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:33,880",
+				"to": "00:04:36,280"
+			},
+			"offsets": {
+				"from": 273880,
+				"to": 276280
+			},
+			"text": " Cómo está el espacio en donde duermes, si el espacio está"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:36,280",
+				"to": "00:04:39,580"
+			},
+			"offsets": {
+				"from": 276280,
+				"to": 279580
+			},
+			"text": " suficientemente oscuro, estamos hechos para dormir en cavernas"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:39,580",
+				"to": "00:04:43,150"
+			},
+			"offsets": {
+				"from": 279580,
+				"to": 283150
+			},
+			"text": " y la genética que tenemos hoy es 99% igual a la genética"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:43,150",
+				"to": "00:04:45,600"
+			},
+			"offsets": {
+				"from": 283150,
+				"to": 285600
+			},
+			"text": " que tenía el hombre en las cavernas."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:45,780",
+				"to": "00:04:48,230"
+			},
+			"offsets": {
+				"from": 285780,
+				"to": 288230
+			},
+			"text": " Entonces, si eso no ha evolucionado, quiere decir que"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:48,230",
+				"to": "00:04:50,700"
+			},
+			"offsets": {
+				"from": 288230,
+				"to": 290700
+			},
+			"text": " nuestros genes necesitan completa oscuridad."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:51,360",
+				"to": "00:04:55,540"
+			},
+			"offsets": {
+				"from": 291360,
+				"to": 295540
+			},
+			"text": " Hoy yo diría que la oscuridad es un recurso perdido o infravalorado"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:55,540",
+				"to": "00:04:57,200"
+			},
+			"offsets": {
+				"from": 295540,
+				"to": 297200
+			},
+			"text": " de alguna manera."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:58,200",
+				"to": "00:05:01,660"
+			},
+			"offsets": {
+				"from": 298200,
+				"to": 301660
+			},
+			"text": " Les pido que hagan el ejercicio de en su cuarto apagar las"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:01,660",
+				"to": "00:05:04,760"
+			},
+			"offsets": {
+				"from": 301660,
+				"to": 304760
+			},
+			"text": " luces, dejar que pasen unos cinco minutos y ver si"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:04,760",
+				"to": "00:05:07,140"
+			},
+			"offsets": {
+				"from": 304760,
+				"to": 307140
+			},
+			"text": " realmente no hay nada que brille."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:07,660",
+				"to": "00:05:10,770"
+			},
+			"offsets": {
+				"from": 307660,
+				"to": 310770
+			},
+			"text": " Es muy difícil, a menos que vivas en un espacio, en el"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:10,770",
+				"to": "00:05:16,280"
+			},
+			"offsets": {
+				"from": 310770,
+				"to": 316280
+			},
+			"text": " campo, en algún lugar natural, que tengamos hoy 100% de oscuridad."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:17,020",
+				"to": "00:05:19,050"
+			},
+			"offsets": {
+				"from": 317020,
+				"to": 319050
+			},
+			"text": " Entonces, eso es lo que realmente le va a dar calidad a"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:19,050",
+				"to": "00:05:20,080"
+			},
+			"offsets": {
+				"from": 319050,
+				"to": 320080
+			},
+			"text": " nuestros sueños."
+		}
+	]
+}

@@ -1,0 +1,296 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,790"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1790
+			},
+			"text": " Pero si usted tiene 9 mil millones de dólares, ¿por qué"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,790",
+				"to": "00:00:02,920"
+			},
+			"offsets": {
+				"from": 1790,
+				"to": 2920
+			},
+			"text": " maneja un Toyota Corolla?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,060",
+				"to": "00:00:07,200"
+			},
+			"offsets": {
+				"from": 3060,
+				"to": 7200
+			},
+			"text": " Hay un video de Jeff Bezos, de Bezos, que en Amazon, cuando"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,200",
+				"to": "00:00:08,180"
+			},
+			"offsets": {
+				"from": 7200,
+				"to": 8180
+			},
+			"text": " estaba empezando,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,300",
+				"to": "00:00:10,250"
+			},
+			"offsets": {
+				"from": 8300,
+				"to": 10250
+			},
+			"text": " y ya tenía 9 mil millones de dólares, estaba empezando, o"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,250",
+				"to": "00:00:12,280"
+			},
+			"offsets": {
+				"from": 10250,
+				"to": 12280
+			},
+			"text": " sea, ya sabía en la bolsa de valores todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,720",
+				"to": "00:00:16,180"
+			},
+			"offsets": {
+				"from": 12720,
+				"to": 16180
+			},
+			"text": " Y tú ves ese video, todo el tiempo estás riendo, pero a carcajadas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,180",
+				"to": "00:00:18,380"
+			},
+			"offsets": {
+				"from": 16180,
+				"to": 18380
+			},
+			"text": " a carcajadas, manejando un Toyota Corolla."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,620",
+				"to": "00:00:20,940"
+			},
+			"offsets": {
+				"from": 18620,
+				"to": 20940
+			},
+			"text": " Es una mentalidad, es una mentalidad que pensamos que el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,940",
+				"to": "00:00:23,770"
+			},
+			"offsets": {
+				"from": 20940,
+				"to": 23770
+			},
+			"text": " que anda por allá alardeando es el que tiene el dinero que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,770",
+				"to": "00:00:24,780"
+			},
+			"offsets": {
+				"from": 23770,
+				"to": 24780
+			},
+			"text": " hay acá en esta economía,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,780",
+				"to": "00:00:28,290"
+			},
+			"offsets": {
+				"from": 24780,
+				"to": 28290
+			},
+			"text": " porque tú no te puedes imaginar, o sea, mi cerebro está"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,290",
+				"to": "00:00:32,320"
+			},
+			"offsets": {
+				"from": 28290,
+				"to": 32320
+			},
+			"text": " cada vez entendiendo más la cantidad de abundancia que hay."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,620",
+				"to": "00:00:34,500"
+			},
+			"offsets": {
+				"from": 32620,
+				"to": 34500
+			},
+			"text": " Pero si yo siempre estoy pensando, es que aquí el vecino"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,500",
+				"to": "00:00:37,080"
+			},
+			"offsets": {
+				"from": 34500,
+				"to": 37080
+			},
+			"text": " anda, yo no sé qué, es que tal persona que puso tal negocio"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,080",
+				"to": "00:00:37,900"
+			},
+			"offsets": {
+				"from": 37080,
+				"to": 37900
+			},
+			"text": " y no le fue bien,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,060",
+				"to": "00:00:40,000"
+			},
+			"offsets": {
+				"from": 38060,
+				"to": 40000
+			},
+			"text": " es que la otra vez, que es que la economía, que es que la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,000",
+				"to": "00:00:42,560"
+			},
+			"offsets": {
+				"from": 40000,
+				"to": 42560
+			},
+			"text": " inflación, que es que la gasolina, que es que tea, que tea..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,560",
+				"to": "00:00:46,260"
+			},
+			"offsets": {
+				"from": 42560,
+				"to": 46260
+			},
+			"text": " Entonces tu mente, como que dice, se convence de que no hay."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,260",
+				"to": "00:00:49,040"
+			},
+			"offsets": {
+				"from": 46260,
+				"to": 49040
+			},
+			"text": " Y cuando tú vas, por ejemplo, a un evento, o vas a un sitio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,040",
+				"to": "00:00:51,180"
+			},
+			"offsets": {
+				"from": 49040,
+				"to": 51180
+			},
+			"text": " y eso, mejor dicho, no se puede ni caminar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,300",
+				"to": "00:00:54,380"
+			},
+			"offsets": {
+				"from": 51300,
+				"to": 54380
+			},
+			"text": " porque está tan lleno de gente y de cosas, no dice, aquí"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,380",
+				"to": "00:00:55,340"
+			},
+			"offsets": {
+				"from": 54380,
+				"to": 55340
+			},
+			"text": " hay mucha plata."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,440",
+				"to": "00:00:56,180"
+			},
+			"offsets": {
+				"from": 55440,
+				"to": 56180
+			},
+			"text": " Plata es lo que hay."
+		}
+	]
+}

@@ -1,0 +1,42 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 2.0,
+  "texto": "¿Cómo le explicas a tus hijos el divorcio?"
+ },
+ {
+  "ini": 2.0,
+  "fin": 3.2,
+  "texto": "Con la verdad."
+ },
+ {
+  "ini": 3.2,
+  "fin": 3.9,
+  "texto": "Con la verdad."
+ },
+ {
+  "ini": 3.9,
+  "fin": 5.6,
+  "texto": "Ellos saben que su papá me fue infiel."
+ },
+ {
+  "ini": 5.6,
+  "fin": 7.9,
+  "texto": "Saben que hay portada de Tv notas, la han visto."
+ },
+ {
+  "ini": 7.9,
+  "fin": 9.3,
+  "texto": "Saben lo que hay en redes sociales."
+ },
+ {
+  "ini": 9.3,
+  "fin": 12.6,
+  "texto": "Saben que de lo que hay en redes sociales es verdad que no."
+ },
+ {
+  "ini": 12.6,
+  "fin": 15.0,
+  "texto": "Su papá se ha sentado a ofrecerles disculpas a mis hijos."
+ }
+]

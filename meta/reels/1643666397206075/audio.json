@@ -1,0 +1,648 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,900"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2900
+			},
+			"text": " Desde muy temprana edad siempre era hablar de, me acuerdo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,900",
+				"to": "00:00:05,810"
+			},
+			"offsets": {
+				"from": 2900,
+				"to": 5810
+			},
+			"text": " en las comidas familiares se hablaba de negocios, se hablaba"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,810",
+				"to": "00:00:09,740"
+			},
+			"offsets": {
+				"from": 5810,
+				"to": 9740
+			},
+			"text": " de, pues de, de, de, de, siempre, aunque mi abuelo decía"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,740",
+				"to": "00:00:12,340"
+			},
+			"offsets": {
+				"from": 9740,
+				"to": 12340
+			},
+			"text": " siempre en las comidas de los domingos, decía, hoy no vamos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,340",
+				"to": "00:00:14,700"
+			},
+			"offsets": {
+				"from": 12340,
+				"to": 14700
+			},
+			"text": " a hablar de negocios, hoy es comida familiar, y el primero"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,700",
+				"to": "00:00:16,240"
+			},
+			"offsets": {
+				"from": 14700,
+				"to": 16240
+			},
+			"text": " que sacaba el tema era mi abuelo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,600",
+				"to": "00:00:19,250"
+			},
+			"offsets": {
+				"from": 16600,
+				"to": 19250
+			},
+			"text": " Entonces desde muy chiquito siempre estuve muy empapado de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,250",
+				"to": "00:00:21,940"
+			},
+			"offsets": {
+				"from": 19250,
+				"to": 21940
+			},
+			"text": " temas de negocios, y obviamente a mí desde muy temprana edad"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,940",
+				"to": "00:00:24,640"
+			},
+			"offsets": {
+				"from": 21940,
+				"to": 24640
+			},
+			"text": " me gustó, o sea, me gustaba, cuando gané mi primer, o sea,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,640",
+				"to": "00:00:27,220"
+			},
+			"offsets": {
+				"from": 24640,
+				"to": 27220
+			},
+			"text": " la primera lana que me gané, me gustó, entonces desde ahí"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,220",
+				"to": "00:00:29,780"
+			},
+			"offsets": {
+				"from": 27220,
+				"to": 29780
+			},
+			"text": " fue como que yo creo que entré a esta, esta mentalidad de,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,780",
+				"to": "00:00:32,550"
+			},
+			"offsets": {
+				"from": 29780,
+				"to": 32550
+			},
+			"text": " de, de negocios, y obviamente pues hice muchas pendejadas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,550",
+				"to": "00:00:35,730"
+			},
+			"offsets": {
+				"from": 32550,
+				"to": 35730
+			},
+			"text": " hubo muchos errores en el camino, pero pues todo eso es lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,730",
+				"to": "00:00:38,240"
+			},
+			"offsets": {
+				"from": 35730,
+				"to": 38240
+			},
+			"text": " que te ha ayudado, me ha ayudado a, a, a seguir creciendo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,240",
+				"to": "00:00:38,580"
+			},
+			"offsets": {
+				"from": 38240,
+				"to": 38580
+			},
+			"text": " ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,700",
+				"to": "00:00:40,940"
+			},
+			"offsets": {
+				"from": 38700,
+				"to": 40940
+			},
+			"text": " Mi abuelo materno me dice, oye, vente a trabajar conmigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,980",
+				"to": "00:00:43,680"
+			},
+			"offsets": {
+				"from": 40980,
+				"to": 43680
+			},
+			"text": " Mi abuelo materno nomás tenía a mi mamá y a mi tía, que son"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,680",
+				"to": "00:00:44,160"
+			},
+			"offsets": {
+				"from": 43680,
+				"to": 44160
+			},
+			"text": " dos hermanas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,400",
+				"to": "00:00:47,560"
+			},
+			"offsets": {
+				"from": 44400,
+				"to": 47560
+			},
+			"text": " con su socio, que era su hermano, pues tenía muchos hijos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,560",
+				"to": "00:00:48,760"
+			},
+			"offsets": {
+				"from": 47560,
+				"to": 48760
+			},
+			"text": " que estaban ya trabajando en el negocio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,920",
+				"to": "00:00:50,440"
+			},
+			"offsets": {
+				"from": 48920,
+				"to": 50440
+			},
+			"text": " Me dice, vente a trabajar conmigo, ¿por qué nadie le va a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,440",
+				"to": "00:00:52,360"
+			},
+			"offsets": {
+				"from": 50440,
+				"to": 52360
+			},
+			"text": " dar contenido a esto y quiero que te involucres conmigo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,840",
+				"to": "00:00:54,810"
+			},
+			"offsets": {
+				"from": 52840,
+				"to": 54810
+			},
+			"text": " Pero en el Inter mi papá también me decía, vente a trabajar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,810",
+				"to": "00:00:57,400"
+			},
+			"offsets": {
+				"from": 54810,
+				"to": 57400
+			},
+			"text": " conmigo, que ya es hora, yo estoy cansado, vente para acá."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,780",
+				"to": "00:01:00,810"
+			},
+			"offsets": {
+				"from": 57780,
+				"to": 60810
+			},
+			"text": " Y yo decía, pues, ¿qué hago? Y estoy en el negocio que habíamos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,810",
+				"to": "00:01:01,540"
+			},
+			"offsets": {
+				"from": 60810,
+				"to": 61540
+			},
+			"text": " formado."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,060",
+				"to": "00:01:03,600"
+			},
+			"offsets": {
+				"from": 62060,
+				"to": 63600
+			},
+			"text": " Y dije, pues, ¿qué tengo que hacer? A mí no me gustaba ese"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,600",
+				"to": "00:01:03,960"
+			},
+			"offsets": {
+				"from": 63600,
+				"to": 63960
+			},
+			"text": " negocio."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,060",
+				"to": "00:01:05,800"
+			},
+			"offsets": {
+				"from": 64060,
+				"to": 65800
+			},
+			"text": " La verdad, a mí lo que siempre me ha gustado es el tema de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,800",
+				"to": "00:01:07,120"
+			},
+			"offsets": {
+				"from": 65800,
+				"to": 67120
+			},
+			"text": " la joyería, de estar con la gente."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,700",
+				"to": "00:01:11,010"
+			},
+			"offsets": {
+				"from": 68700,
+				"to": 71010
+			},
+			"text": " Tengo dos opciones, o me voy con mi papá, o me voy con mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,010",
+				"to": "00:01:11,580"
+			},
+			"offsets": {
+				"from": 71010,
+				"to": 71580
+			},
+			"text": " abuelo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,060",
+				"to": "00:01:13,910"
+			},
+			"offsets": {
+				"from": 72060,
+				"to": 73910
+			},
+			"text": " Y dije, pues, matemáticamente, ¿a quién le queda más tiempo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,910",
+				"to": "00:01:14,260"
+			},
+			"offsets": {
+				"from": 73910,
+				"to": 74260
+			},
+			"text": " no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,760",
+				"to": "00:01:17,200"
+			},
+			"offsets": {
+				"from": 74760,
+				"to": 77200
+			},
+			"text": " Dije, pues, a mi abuelo, me voy un rato con mi abuelo para"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,200",
+				"to": "00:01:20,380"
+			},
+			"offsets": {
+				"from": 77200,
+				"to": 80380
+			},
+			"text": " aprenderle y después ya me voy acá con el negocio familiar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,960",
+				"to": "00:01:23,260"
+			},
+			"offsets": {
+				"from": 80960,
+				"to": 83260
+			},
+			"text": " Pues, total, cuando decidí irme con mi abuelo, yo creo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,260",
+				"to": "00:01:25,460"
+			},
+			"offsets": {
+				"from": 83260,
+				"to": 85460
+			},
+			"text": " fue la mejor decisión que pude haber tomado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,580",
+				"to": "00:01:27,670"
+			},
+			"offsets": {
+				"from": 85580,
+				"to": 87670
+			},
+			"text": " porque no fue ir a trabajar. Y ahí fue más bien como una"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,670",
+				"to": "00:01:29,540"
+			},
+			"offsets": {
+				"from": 87670,
+				"to": 89540
+			},
+			"text": " universidad, porque él, o sea, me decía,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,620",
+				"to": "00:01:32,030"
+			},
+			"offsets": {
+				"from": 89620,
+				"to": 92030
+			},
+			"text": " no te vas, no quiero que te sientes ahí en cualquier escritorio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,030",
+				"to": "00:01:32,760"
+			},
+			"offsets": {
+				"from": 92030,
+				"to": 92760
+			},
+			"text": " que seas este."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,760",
+				"to": "00:01:35,140"
+			},
+			"offsets": {
+				"from": 92760,
+				"to": 95140
+			},
+			"text": " Estar con él, o sea, y lo acompañaba. En ese entonces él"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,140",
+				"to": "00:01:36,740"
+			},
+			"offsets": {
+				"from": 95140,
+				"to": 96740
+			},
+			"text": " tenía dos empresas muy fuertes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,800",
+				"to": "00:01:39,650"
+			},
+			"offsets": {
+				"from": 96800,
+				"to": 99650
+			},
+			"text": " una que era Mundo de Hogar y otra que es Panel W, y además"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,650",
+				"to": "00:01:42,260"
+			},
+			"offsets": {
+				"from": 99650,
+				"to": 102260
+			},
+			"text": " hacía muchos desarrollos inmobiliarios,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,820",
+				"to": "00:01:45,340"
+			},
+			"offsets": {
+				"from": 102820,
+				"to": 105340
+			},
+			"text": " y le encantaba la grilla, o sea, le encantaba la polaca y"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,340",
+				"to": "00:01:47,800"
+			},
+			"offsets": {
+				"from": 105340,
+				"to": 107800
+			},
+			"text": " andaba metido ahí en comités y tarugada y media."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,280",
+				"to": "00:01:50,510"
+			},
+			"offsets": {
+				"from": 108280,
+				"to": 110510
+			},
+			"text": " Entonces yo la acompañaba y cada que pasaba una reunión me"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,510",
+				"to": "00:01:52,400"
+			},
+			"offsets": {
+				"from": 110510,
+				"to": 112400
+			},
+			"text": " dedicaba 20 minutos acabando."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,500",
+				"to": "00:01:54,800"
+			},
+			"offsets": {
+				"from": 112500,
+				"to": 114800
+			},
+			"text": " Me decía, tú no puedes hablar, no puedes decir nada, te"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,800",
+				"to": "00:01:56,980"
+			},
+			"offsets": {
+				"from": 114800,
+				"to": 116980
+			},
+			"text": " quedas callado y acabando, este..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,980",
+				"to": "00:01:59,220"
+			},
+			"offsets": {
+				"from": 116980,
+				"to": 119220
+			},
+			"text": " Entonces acabando cada reunión con quien fuera, me dedicaba"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,220",
+				"to": "00:02:00,840"
+			},
+			"offsets": {
+				"from": 119220,
+				"to": 120840
+			},
+			"text": " 20, 30 minutos a explicarme."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,840",
+				"to": "00:02:03,000"
+			},
+			"offsets": {
+				"from": 120840,
+				"to": 123000
+			},
+			"text": " Mira, le dije esto, por esto, por esto y por esto, y le pedí"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,000",
+				"to": "00:02:04,880"
+			},
+			"offsets": {
+				"from": 123000,
+				"to": 124880
+			},
+			"text": " esto, por esto, por esto, por esto."
+		}
+	]
+}

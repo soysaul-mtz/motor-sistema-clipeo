@@ -1,0 +1,17 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 7.0,
+  "texto": "Hay algo en mi empresa, una política que tengo, que la podrán preguntar a todos los que trabajan conmigo."
+ },
+ {
+  "ini": 7.0,
+  "fin": 13.0,
+  "texto": "Les tengo estrictamente prohibido engañar a su esposa o a su novia."
+ },
+ {
+  "ini": 13.0,
+  "fin": 15.0,
+  "texto": "A la novia..."
+ }
+]

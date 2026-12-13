@@ -1,0 +1,109 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,240"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3240
+			},
+			"text": " La base de un negocio exitoso es la espiritualidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,160",
+				"to": "00:00:08,000"
+			},
+			"offsets": {
+				"from": 4160,
+				"to": 8000
+			},
+			"text": " Y si te fijas, mucha gente, como te digo, no lo habla,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,700",
+				"to": "00:00:10,760"
+			},
+			"offsets": {
+				"from": 8700,
+				"to": 10760
+			},
+			"text": " pero mucha gente es creyente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,700",
+				"to": "00:00:14,220"
+			},
+			"offsets": {
+				"from": 11700,
+				"to": 14220
+			},
+			"text": " Mucha gente cree que hay algo más que esto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,680",
+				"to": "00:00:16,960"
+			},
+			"offsets": {
+				"from": 14680,
+				"to": 16960
+			},
+			"text": " o que somos más que esto, que este cuerpo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,980",
+				"to": "00:00:20,650"
+			},
+			"offsets": {
+				"from": 17980,
+				"to": 20650
+			},
+			"text": " o que no estamos aquí para pasarla, que esta es una"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,650",
+				"to": "00:00:21,440"
+			},
+			"offsets": {
+				"from": 20650,
+				"to": 21440
+			},
+			"text": " oportunidad."
+		}
+	]
+}

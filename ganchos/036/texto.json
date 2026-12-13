@@ -1,0 +1,17 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 6.0,
+  "texto": "Si yo estoy en ayuno, y le meto café, pues me va a dar un hoy en el estómago, una ulcera y una gastritis."
+ },
+ {
+  "ini": 6.0,
+  "fin": 12.0,
+  "texto": "Ojo, que estás comiendo en ese periodo de ventana donde no estás, ¿me entiendes?"
+ },
+ {
+  "ini": 12.0,
+  "fin": 15.0,
+  "texto": "Trata de no tomar tanto café, trata de tomarte un caldo de hueso."
+ }
+]

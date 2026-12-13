@@ -1,0 +1,186 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,680"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3680
+			},
+			"text": " Para mí es muy simple esta regla, si algo no lo harías delante"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,680",
+				"to": "00:00:05,880"
+			},
+			"offsets": {
+				"from": 3680,
+				"to": 5880
+			},
+			"text": " de tu pareja, no lo hagas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,500",
+				"to": "00:00:10,600"
+			},
+			"offsets": {
+				"from": 6500,
+				"to": 10600
+			},
+			"text": " Este es un gran tema, ¿cómo blindar tu relación de tensiones?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,800",
+				"to": "00:00:13,350"
+			},
+			"offsets": {
+				"from": 10800,
+				"to": 13350
+			},
+			"text": " La infidelidad no empieza en una cama, empieza en una"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,350",
+				"to": "00:00:14,360"
+			},
+			"offsets": {
+				"from": 13350,
+				"to": 14360
+			},
+			"text": " conversación."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,560",
+				"to": "00:00:17,980"
+			},
+			"offsets": {
+				"from": 14560,
+				"to": 17980
+			},
+			"text": " Empieza en un mensaje que escondes, en una amistad sin límites,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,300",
+				"to": "00:00:21,500"
+			},
+			"offsets": {
+				"from": 18300,
+				"to": 21500
+			},
+			"text": " en una queja que compartes con alguien que no es tu pareja."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,700",
+				"to": "00:00:24,940"
+			},
+			"offsets": {
+				"from": 21700,
+				"to": 24940
+			},
+			"text": " Blindar tu matrimonio es poner límites claros, no juegas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,940",
+				"to": "00:00:25,580"
+			},
+			"offsets": {
+				"from": 24940,
+				"to": 25580
+			},
+			"text": " con fuego,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,940",
+				"to": "00:00:27,440"
+			},
+			"offsets": {
+				"from": 25940,
+				"to": 27440
+			},
+			"text": " no busques validación allá afuera."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,440",
+				"to": "00:00:30,480"
+			},
+			"offsets": {
+				"from": 27440,
+				"to": 30480
+			},
+			"text": " La lealtad no se improvisa, es algo que se decide todos los"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,480",
+				"to": "00:00:31,020"
+			},
+			"offsets": {
+				"from": 30480,
+				"to": 31020
+			},
+			"text": " días."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,380",
+				"to": "00:00:33,740"
+			},
+			"offsets": {
+				"from": 31380,
+				"to": 33740
+			},
+			"text": " Quiero recomendarles que hablen de sus límites y no se"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,740",
+				"to": "00:00:35,680"
+			},
+			"offsets": {
+				"from": 33740,
+				"to": 35680
+			},
+			"text": " esperen a que exista un problema."
+		}
+	]
+}

@@ -1,0 +1,483 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,090"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2090
+			},
+			"text": " Si tu hijo tiene acceso a los alimentos, tú se lo vas a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,090",
+				"to": "00:00:02,700"
+			},
+			"offsets": {
+				"from": 2090,
+				"to": 2700
+			},
+			"text": " presentar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,780",
+				"to": "00:00:04,120"
+			},
+			"offsets": {
+				"from": 2780,
+				"to": 4120
+			},
+			"text": " Ejemplo, le voy a presentar los nopales."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,760",
+				"to": "00:00:06,760"
+			},
+			"offsets": {
+				"from": 4760,
+				"to": 6760
+			},
+			"text": " Va a llorar, patalear, mechó."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,460",
+				"to": "00:00:10,460"
+			},
+			"offsets": {
+				"from": 7460,
+				"to": 10460
+			},
+			"text": " Qué pena, no te los quieres comer, yo lo voy a respetar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,040",
+				"to": "00:00:12,600"
+			},
+			"offsets": {
+				"from": 11040,
+				"to": 12600
+			},
+			"text": " Pero eso no quiere decir que yo no voy a dejar de presentar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,600",
+				"to": "00:00:13,260"
+			},
+			"offsets": {
+				"from": 12600,
+				"to": 13260
+			},
+			"text": " los nopales."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,840",
+				"to": "00:00:17,380"
+			},
+			"offsets": {
+				"from": 14840,
+				"to": 17380
+			},
+			"text": " Entonces, cuando los papás empiezan a modificar la alimentación"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,380",
+				"to": "00:00:22,240"
+			},
+			"offsets": {
+				"from": 17380,
+				"to": 22240
+			},
+			"text": " para darles deditos de pescado y nuggets y el huevito con"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,240",
+				"to": "00:00:23,160"
+			},
+			"offsets": {
+				"from": 22240,
+				"to": 23160
+			},
+			"text": " catsup y todo eso,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,820",
+				"to": "00:00:26,280"
+			},
+			"offsets": {
+				"from": 23820,
+				"to": 26280
+			},
+			"text": " ¿quién marcó las reglas? El adulto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,280",
+				"to": "00:00:29,250"
+			},
+			"offsets": {
+				"from": 26280,
+				"to": 29250
+			},
+			"text": " Entonces, claro, ese niño nada más va a condicionar siempre"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,250",
+				"to": "00:00:29,900"
+			},
+			"offsets": {
+				"from": 29250,
+				"to": 29900
+			},
+			"text": " su alimentación"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,900",
+				"to": "00:00:31,160"
+			},
+			"offsets": {
+				"from": 29900,
+				"to": 31160
+			},
+			"text": " de acuerdo a cómo se lo enseñaron."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,800",
+				"to": "00:00:34,650"
+			},
+			"offsets": {
+				"from": 31800,
+				"to": 34650
+			},
+			"text": " Es nuestra responsabilidad como adultos mostrarle a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,650",
+				"to": "00:00:35,720"
+			},
+			"offsets": {
+				"from": 34650,
+				"to": 35720
+			},
+			"text": " nuestros hijos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,720",
+				"to": "00:00:37,060"
+			},
+			"offsets": {
+				"from": 35720,
+				"to": 37060
+			},
+			"text": " cómo es la alimentación."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,660",
+				"to": "00:00:40,820"
+			},
+			"offsets": {
+				"from": 37660,
+				"to": 40820
+			},
+			"text": " Entonces, yo veo niños que comen extraordinariamente bien"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,820",
+				"to": "00:00:43,460"
+			},
+			"offsets": {
+				"from": 40820,
+				"to": 43460
+			},
+			"text": " porque lo único que hicieron es comer lo que comían los papás"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,460",
+				"to": "00:00:44,520"
+			},
+			"offsets": {
+				"from": 43460,
+				"to": 44520
+			},
+			"text": " porque eso es lo que tocaba."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,440",
+				"to": "00:00:48,240"
+			},
+			"offsets": {
+				"from": 45440,
+				"to": 48240
+			},
+			"text": " Pero cuando ya los papás empiezan, ¿qué quieres cenar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,660",
+				"to": "00:00:49,360"
+			},
+			"offsets": {
+				"from": 48660,
+				"to": 49360
+			},
+			"text": " ¿Qué te quieres comer?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,540",
+				"to": "00:00:49,720"
+			},
+			"offsets": {
+				"from": 49540,
+				"to": 49720
+			},
+			"text": " Ay, no."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,580",
+				"to": "00:00:51,960"
+			},
+			"offsets": {
+				"from": 50580,
+				"to": 51960
+			},
+			"text": " Ah, ahora tu hijo decide."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,360",
+				"to": "00:00:54,590"
+			},
+			"offsets": {
+				"from": 52360,
+				"to": 54590
+			},
+			"text": " Yo pongo el ejemplo, tú no levantas a tus hijos en la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,590",
+				"to": "00:00:55,060"
+			},
+			"offsets": {
+				"from": 54590,
+				"to": 55060
+			},
+			"text": " mañana"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,060",
+				"to": "00:00:56,540"
+			},
+			"offsets": {
+				"from": 55060,
+				"to": 56540
+			},
+			"text": " y les dices, ¿quieres ir hoy a la escuela?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,080",
+				"to": "00:00:59,280"
+			},
+			"offsets": {
+				"from": 57080,
+				"to": 59280
+			},
+			"text": " No, lo levantas y lo mandas a la escuela."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,800",
+				"to": "00:01:02,800"
+			},
+			"offsets": {
+				"from": 59800,
+				"to": 62800
+			},
+			"text": " Se podrá ir llorando, pataleando, de buenas, de mal,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,800",
+				"to": "00:01:03,720"
+			},
+			"offsets": {
+				"from": 62800,
+				"to": 63720
+			},
+			"text": " pero lo mandas a la escuela."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,800",
+				"to": "00:01:06,200"
+			},
+			"offsets": {
+				"from": 64800,
+				"to": 66200
+			},
+			"text": " Entonces, ¿por qué no andamos diciendo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,200",
+				"to": "00:01:06,580"
+			},
+			"offsets": {
+				"from": 66200,
+				"to": 66580
+			},
+			"text": " De la comida."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,780",
+				"to": "00:01:07,300"
+			},
+			"offsets": {
+				"from": 66780,
+				"to": 67300
+			},
+			"text": " ¿Te quieres comer?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,420",
+				"to": "00:01:08,640"
+			},
+			"offsets": {
+				"from": 67420,
+				"to": 68640
+			},
+			"text": " ¿No te quieres comer la verdurita?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,700",
+				"to": "00:01:09,340"
+			},
+			"offsets": {
+				"from": 68700,
+				"to": 69340
+			},
+			"text": " Ay, no te comas la verdurita."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,360",
+				"to": "00:01:10,960"
+			},
+			"offsets": {
+				"from": 69360,
+				"to": 70960
+			},
+			"text": " Ay, es que mi criatura no se come la verdurita."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,040",
+				"to": "00:01:13,180"
+			},
+			"offsets": {
+				"from": 71040,
+				"to": 73180
+			},
+			"text": " No, bueno, pues entonces al rato, en la adolescencia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,240",
+				"to": "00:01:14,120"
+			},
+			"offsets": {
+				"from": 73240,
+				"to": 74120
+			},
+			"text": " vas a tener un dicta"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,120",
+				"to": "00:01:18,000"
+			},
+			"offsets": {
+				"from": 74120,
+				"to": 78000
+			},
+			"text": " que va a determinar cómo se hacen las cosas en casa"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,000",
+				"to": "00:01:19,520"
+			},
+			"offsets": {
+				"from": 78000,
+				"to": 79520
+			},
+			"text": " y eso es muy peligroso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,520",
+				"to": "00:01:22,880"
+			},
+			"offsets": {
+				"from": 79520,
+				"to": 82880
+			},
+			"text": " CC por Antarctica Films Argentina"
+		}
+	]
+}

@@ -1,0 +1,692 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,100"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2100
+			},
+			"text": " a veces tú piensas que tu vocación es simplemente porque"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,100",
+				"to": "00:00:03,820"
+			},
+			"offsets": {
+				"from": 2100,
+				"to": 3820
+			},
+			"text": " como tu papá fue abogado toda la vida"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,820",
+				"to": "00:00:05,790"
+			},
+			"offsets": {
+				"from": 3820,
+				"to": 5790
+			},
+			"text": " tú vas a ser abogado también y tienes que ser abogado"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,790",
+				"to": "00:00:06,160"
+			},
+			"offsets": {
+				"from": 5790,
+				"to": 6160
+			},
+			"text": " también"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,160",
+				"to": "00:00:08,420"
+			},
+			"offsets": {
+				"from": 6160,
+				"to": 8420
+			},
+			"text": " porque papá va a estar orgulloso de que tú seas abogado"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,420",
+				"to": "00:00:11,800"
+			},
+			"offsets": {
+				"from": 8420,
+				"to": 11800
+			},
+			"text": " porque hacer lo que no te hace feliz y lo que hace que tú"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,800",
+				"to": "00:00:13,140"
+			},
+			"offsets": {
+				"from": 11800,
+				"to": 13140
+			},
+			"text": " brilles y destaques"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,140",
+				"to": "00:00:17,020"
+			},
+			"offsets": {
+				"from": 13140,
+				"to": 17020
+			},
+			"text": " te puede asegurar un éxito medio"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,020",
+				"to": "00:00:19,540"
+			},
+			"offsets": {
+				"from": 17020,
+				"to": 19540
+			},
+			"text": " es decir, ¿a qué le llamo yo un éxito medio?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,860",
+				"to": "00:00:23,360"
+			},
+			"offsets": {
+				"from": 19860,
+				"to": 23360
+			},
+			"text": " un éxito medio es el medio te va a aplaudir por ese éxito"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,360",
+				"to": "00:00:23,840"
+			},
+			"offsets": {
+				"from": 23360,
+				"to": 23840
+			},
+			"text": " claro"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,840",
+				"to": "00:00:27,530"
+			},
+			"offsets": {
+				"from": 23840,
+				"to": 27530
+			},
+			"text": " la pregunta es si tú vas a ser feliz con que todo el mundo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,530",
+				"to": "00:00:29,000"
+			},
+			"offsets": {
+				"from": 27530,
+				"to": 29000
+			},
+			"text": " te aplauda menos tú"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,240",
+				"to": "00:00:31,340"
+			},
+			"offsets": {
+				"from": 29240,
+				"to": 31340
+			},
+			"text": " cuando no te aceptas realmente como tú eres"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,340",
+				"to": "00:00:32,400"
+			},
+			"offsets": {
+				"from": 31340,
+				"to": 32400
+			},
+			"text": " y no estoy hablando solo de ese"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,400",
+				"to": "00:00:34,460"
+			},
+			"offsets": {
+				"from": 32400,
+				"to": 34460
+			},
+			"text": " ojo con eso"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,460",
+				"to": "00:00:36,600"
+			},
+			"offsets": {
+				"from": 34460,
+				"to": 36600
+			},
+			"text": " estoy hablando en todos los aspectos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,600",
+				"to": "00:00:39,160"
+			},
+			"offsets": {
+				"from": 36600,
+				"to": 39160
+			},
+			"text": " cuando no te aceptas realmente como tú eres"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,160",
+				"to": "00:00:42,060"
+			},
+			"offsets": {
+				"from": 39160,
+				"to": 42060
+			},
+			"text": " difícilmente puedas proyectar a las personas realmente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,060",
+				"to": "00:00:44,980"
+			},
+			"offsets": {
+				"from": 42060,
+				"to": 44980
+			},
+			"text": " lo que tú mereces y lo que ellos merecen de ti"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,980",
+				"to": "00:00:46,100"
+			},
+			"offsets": {
+				"from": 44980,
+				"to": 46100
+			},
+			"text": " que es tu verdad"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,100",
+				"to": "00:00:49,100"
+			},
+			"offsets": {
+				"from": 46100,
+				"to": 49100
+			},
+			"text": " dejar de amarte para ser amado"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,100",
+				"to": "00:00:51,520"
+			},
+			"offsets": {
+				"from": 49100,
+				"to": 51520
+			},
+			"text": " qué fuerte son eso"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,520",
+				"to": "00:00:53,680"
+			},
+			"offsets": {
+				"from": 51520,
+				"to": 53680
+			},
+			"text": " me dejo de amar para ser amado"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,680",
+				"to": "00:00:56,140"
+			},
+			"offsets": {
+				"from": 53680,
+				"to": 56140
+			},
+			"text": " eso va para la conferencia"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,140",
+				"to": "00:00:57,340"
+			},
+			"offsets": {
+				"from": 56140,
+				"to": 57340
+			},
+			"text": " ojo con eso"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,480",
+				"to": "00:01:00,080"
+			},
+			"offsets": {
+				"from": 58480,
+				"to": 60080
+			},
+			"text": " es cuando te achicas tanto"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,080",
+				"to": "00:01:03,260"
+			},
+			"offsets": {
+				"from": 60080,
+				"to": 63260
+			},
+			"text": " y apagas tanto tus colores"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,260",
+				"to": "00:01:03,700"
+			},
+			"offsets": {
+				"from": 63260,
+				"to": 63700
+			},
+			"text": " sí"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,700",
+				"to": "00:01:05,840"
+			},
+			"offsets": {
+				"from": 63700,
+				"to": 65840
+			},
+			"text": " que adoptas el de la otra persona"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,840",
+				"to": "00:01:06,960"
+			},
+			"offsets": {
+				"from": 65840,
+				"to": 66960
+			},
+			"text": " como tuyo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,960",
+				"to": "00:01:09,420"
+			},
+			"offsets": {
+				"from": 66960,
+				"to": 69420
+			},
+			"text": " y no necesariamente tiene que ser una persona"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,420",
+				"to": "00:01:11,420"
+			},
+			"offsets": {
+				"from": 69420,
+				"to": 71420
+			},
+			"text": " puede ser una sociedad"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,420",
+				"to": "00:01:13,980"
+			},
+			"offsets": {
+				"from": 71420,
+				"to": 73980
+			},
+			"text": " puede ser el lugar donde creciste"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,980",
+				"to": "00:01:15,080"
+			},
+			"offsets": {
+				"from": 73980,
+				"to": 75080
+			},
+			"text": " puede ser tu familia"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,080",
+				"to": "00:01:16,200"
+			},
+			"offsets": {
+				"from": 75080,
+				"to": 76200
+			},
+			"text": " o sea, tú"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,200",
+				"to": "00:01:17,520"
+			},
+			"offsets": {
+				"from": 76200,
+				"to": 77520
+			},
+			"text": " amplíalo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,520",
+				"to": "00:01:20,940"
+			},
+			"offsets": {
+				"from": 77520,
+				"to": 80940
+			},
+			"text": " ¿por qué dejas de amarte?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,040",
+				"to": "00:01:22,340"
+			},
+			"offsets": {
+				"from": 81040,
+				"to": 82340
+			},
+			"text": " porque te da más miedo perder"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,340",
+				"to": "00:01:23,960"
+			},
+			"offsets": {
+				"from": 82340,
+				"to": 83960
+			},
+			"text": " la aprobación y el amor"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,960",
+				"to": "00:01:25,220"
+			},
+			"offsets": {
+				"from": 83960,
+				"to": 85220
+			},
+			"text": " de las otras personas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,220",
+				"to": "00:01:26,520"
+			},
+			"offsets": {
+				"from": 85220,
+				"to": 86520
+			},
+			"text": " que perder el tuyo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,520",
+				"to": "00:01:29,400"
+			},
+			"offsets": {
+				"from": 86520,
+				"to": 89400
+			},
+			"text": " siempre dejándote de último"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,400",
+				"to": "00:01:31,640"
+			},
+			"offsets": {
+				"from": 89400,
+				"to": 91640
+			},
+			"text": " simplemente"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,640",
+				"to": "00:01:33,320"
+			},
+			"offsets": {
+				"from": 91640,
+				"to": 93320
+			},
+			"text": " para que los demás te aplaudan"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,320",
+				"to": "00:01:34,160"
+			},
+			"offsets": {
+				"from": 93320,
+				"to": 94160
+			},
+			"text": " y los demás te amen"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,160",
+				"to": "00:01:34,960"
+			},
+			"offsets": {
+				"from": 94160,
+				"to": 94960
+			},
+			"text": " tus gustos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,960",
+				"to": "00:01:36,180"
+			},
+			"offsets": {
+				"from": 94960,
+				"to": 96180
+			},
+			"text": " y es simple"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,180",
+				"to": "00:01:37,120"
+			},
+			"offsets": {
+				"from": 96180,
+				"to": 97120
+			},
+			"text": " pero son tus gustos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,120",
+				"to": "00:01:37,960"
+			},
+			"offsets": {
+				"from": 97120,
+				"to": 97960
+			},
+			"text": " cómo me he visto"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,960",
+				"to": "00:01:39,200"
+			},
+			"offsets": {
+				"from": 97960,
+				"to": 99200
+			},
+			"text": " cómo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,200",
+				"to": "00:01:40,660"
+			},
+			"offsets": {
+				"from": 99200,
+				"to": 100660
+			},
+			"text": " cómo me he visto"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,660",
+				"to": "00:01:41,220"
+			},
+			"offsets": {
+				"from": 100660,
+				"to": 101220
+			},
+			"text": " qué como"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,220",
+				"to": "00:01:42,020"
+			},
+			"offsets": {
+				"from": 101220,
+				"to": 102020
+			},
+			"text": " qué me gusta hacer"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,020",
+				"to": "00:01:42,940"
+			},
+			"offsets": {
+				"from": 102020,
+				"to": 102940
+			},
+			"text": " qué deportes hago"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,940",
+				"to": "00:01:45,400"
+			},
+			"offsets": {
+				"from": 102940,
+				"to": 105400
+			},
+			"text": " parece cualquier cosa"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,400",
+				"to": "00:01:46,640"
+			},
+			"offsets": {
+				"from": 105400,
+				"to": 106640
+			},
+			"text": " pero incluso en esas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,640",
+				"to": "00:01:48,380"
+			},
+			"offsets": {
+				"from": 106640,
+				"to": 108380
+			},
+			"text": " en esas pequeñeces"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,380",
+				"to": "00:01:50,680"
+			},
+			"offsets": {
+				"from": 108380,
+				"to": 110680
+			},
+			"text": " en cosas que dejas de hacer"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,680",
+				"to": "00:01:53,480"
+			},
+			"offsets": {
+				"from": 110680,
+				"to": 113480
+			},
+			"text": " vas desapareciendo"
+		}
+	]
+}

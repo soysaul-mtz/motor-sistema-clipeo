@@ -1,0 +1,1297 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,020"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2020
+			},
+			"text": " ¿Un hacker puede ver tus conversaciones de WhatsApp?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,340",
+				"to": "00:00:03,800"
+			},
+			"offsets": {
+				"from": 2340,
+				"to": 3800
+			},
+			"text": " Sí, sí, sí. Hay diferentes formas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,060",
+				"to": "00:00:07,780"
+			},
+			"offsets": {
+				"from": 4060,
+				"to": 7780
+			},
+			"text": " O sea, si logran instalar un programita, van a poder ver"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,780",
+				"to": "00:00:08,760"
+			},
+			"offsets": {
+				"from": 7780,
+				"to": 8760
+			},
+			"text": " todo lo que pase ahí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,820",
+				"to": "00:00:09,960"
+			},
+			"offsets": {
+				"from": 8820,
+				"to": 9960
+			},
+			"text": " Y es difícil de detectar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,060",
+				"to": "00:00:10,940"
+			},
+			"offsets": {
+				"from": 10060,
+				"to": 10940
+			},
+			"text": " Seguramente les ha pasado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,360",
+				"to": "00:00:16,310"
+			},
+			"offsets": {
+				"from": 12360,
+				"to": 16310
+			},
+			"text": " Alguien crea una cuenta dentro de Facebook y pone el loguito"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,310",
+				"to": "00:00:18,940"
+			},
+			"offsets": {
+				"from": 16310,
+				"to": 18940
+			},
+			"text": " en su perfil como el logo de Meta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,760",
+				"to": "00:00:22,440"
+			},
+			"offsets": {
+				"from": 19760,
+				"to": 22440
+			},
+			"text": " Y te chatean y parece que estás chateando con Meta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,080",
+				"to": "00:00:23,260"
+			},
+			"offsets": {
+				"from": 23080,
+				"to": 23260
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,260",
+				"to": "00:00:26,260"
+			},
+			"offsets": {
+				"from": 23260,
+				"to": 26260
+			},
+			"text": " Y luego te mandan un mensajito muy curioso que dice..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,260",
+				"to": "00:00:30,410"
+			},
+			"offsets": {
+				"from": 26260,
+				"to": 30410
+			},
+			"text": " Has vulnerado los derechos de autor de tal marca o lo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,410",
+				"to": "00:00:31,020"
+			},
+			"offsets": {
+				"from": 30410,
+				"to": 31020
+			},
+			"text": " sea."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,340",
+				"to": "00:00:33,020"
+			},
+			"offsets": {
+				"from": 31340,
+				"to": 33020
+			},
+			"text": " O tu cuenta infringió derechos de autor."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,340",
+				"to": "00:00:34,800"
+			},
+			"offsets": {
+				"from": 33340,
+				"to": 34800
+			},
+			"text": " Corre riesgo de desaparecer."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,200",
+				"to": "00:00:37,520"
+			},
+			"offsets": {
+				"from": 35200,
+				"to": 37520
+			},
+			"text": " Así que dale click a este enlace."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,240",
+				"to": "00:00:39,820"
+			},
+			"offsets": {
+				"from": 38240,
+				"to": 39820
+			},
+			"text": " ¿Qué pasa del administrador que está ahí?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,200",
+				"to": "00:00:41,420"
+			},
+			"offsets": {
+				"from": 40200,
+				"to": 41420
+			},
+			"text": " ¿Le entra el miedo? ¿La angustia?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,780",
+				"to": "00:00:42,280"
+			},
+			"offsets": {
+				"from": 41780,
+				"to": 42280
+			},
+			"text": " Le da click."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,080",
+				"to": "00:00:44,280"
+			},
+			"offsets": {
+				"from": 43080,
+				"to": 44280
+			},
+			"text": " Inocentemente lo manda a una página."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,840",
+				"to": "00:00:47,520"
+			},
+			"offsets": {
+				"from": 44840,
+				"to": 47520
+			},
+			"text": " Una paginita que está muy bien montada y pareciera que es"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,520",
+				"to": "00:00:48,180"
+			},
+			"offsets": {
+				"from": 47520,
+				"to": 48180
+			},
+			"text": " de Meta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,440",
+				"to": "00:00:49,520"
+			},
+			"offsets": {
+				"from": 48440,
+				"to": 49520
+			},
+			"text": " O de la plataforma que sea."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,380",
+				"to": "00:00:53,230"
+			},
+			"offsets": {
+				"from": 50380,
+				"to": 53230
+			},
+			"text": " Y te dice, para seguir con el reclamo, tienes que poner tu"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,230",
+				"to": "00:00:54,300"
+			},
+			"offsets": {
+				"from": 53230,
+				"to": 54300
+			},
+			"text": " contraseña."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,900",
+				"to": "00:00:56,560"
+			},
+			"offsets": {
+				"from": 54900,
+				"to": 56560
+			},
+			"text": " Tienes que poner tu usuario y tu contraseña."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,980",
+				"to": "00:00:57,420"
+			},
+			"offsets": {
+				"from": 56980,
+				"to": 57420
+			},
+			"text": " ¿Y qué pasa?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,980",
+				"to": "00:00:58,620"
+			},
+			"offsets": {
+				"from": 57980,
+				"to": 58620
+			},
+			"text": " Ah, muy bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,700",
+				"to": "00:01:00,720"
+			},
+			"offsets": {
+				"from": 58700,
+				"to": 60720
+			},
+			"text": " Solamente falta la verificación del dos pasos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,820",
+				"to": "00:01:01,700"
+			},
+			"offsets": {
+				"from": 60820,
+				"to": 61700
+			},
+			"text": " Y pones el codillito."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,680",
+				"to": "00:01:03,380"
+			},
+			"offsets": {
+				"from": 62680,
+				"to": 63380
+			},
+			"text": " Y ya le diste acceso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,480",
+				"to": "00:01:04,380"
+			},
+			"offsets": {
+				"from": 63480,
+				"to": 64380
+			},
+			"text": " Ellos capturan la información."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,880",
+				"to": "00:01:06,860"
+			},
+			"offsets": {
+				"from": 64880,
+				"to": 66860
+			},
+			"text": " Inmediatamente la usan para entrar a la plataforma."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,440",
+				"to": "00:01:08,680"
+			},
+			"offsets": {
+				"from": 67440,
+				"to": 68680
+			},
+			"text": " Cambian internamente las cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,000",
+				"to": "00:01:11,300"
+			},
+			"offsets": {
+				"from": 69000,
+				"to": 71300
+			},
+			"text": " Ya no puedes recuperar por el correo ni por la verificación"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,300",
+				"to": "00:01:11,780"
+			},
+			"offsets": {
+				"from": 71300,
+				"to": 71780
+			},
+			"text": " dos pasos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,300",
+				"to": "00:01:12,380"
+			},
+			"offsets": {
+				"from": 72300,
+				"to": 72380
+			},
+			"text": " ¿Sí?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,180",
+				"to": "00:01:13,760"
+			},
+			"offsets": {
+				"from": 73180,
+				"to": 73760
+			},
+			"text": " ¿Ahí qué pasó?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,060",
+				"to": "00:01:14,860"
+			},
+			"offsets": {
+				"from": 74060,
+				"to": 74860
+			},
+			"text": " ¿Quién le dio el acceso?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,000",
+				"to": "00:01:17,640"
+			},
+			"offsets": {
+				"from": 76000,
+				"to": 77640
+			},
+			"text": " Nosotros le dimos el acceso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,800",
+				"to": "00:01:20,980"
+			},
+			"offsets": {
+				"from": 77800,
+				"to": 80980
+			},
+			"text": " O sea, técnicamente no te lo robaron, quitaron o te asaltaron."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,080",
+				"to": "00:01:23,040"
+			},
+			"offsets": {
+				"from": 81080,
+				"to": 83040
+			},
+			"text": " Lo que sucedió es que caímos en una trampa."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,360",
+				"to": "00:01:24,760"
+			},
+			"offsets": {
+				"from": 83360,
+				"to": 84760
+			},
+			"text": " Pero pasan de muchas formas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,380",
+				"to": "00:01:28,980"
+			},
+			"offsets": {
+				"from": 85380,
+				"to": 88980
+			},
+			"text": " En este caso llegó muy falseado, muy bien armado, un mensajito"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,980",
+				"to": "00:01:30,120"
+			},
+			"offsets": {
+				"from": 88980,
+				"to": 90120
+			},
+			"text": " y caímos en la trampa."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,360",
+				"to": "00:01:31,820"
+			},
+			"offsets": {
+				"from": 90360,
+				"to": 91820
+			},
+			"text": " Pero también llegan correos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,500",
+				"to": "00:01:35,710"
+			},
+			"offsets": {
+				"from": 92500,
+				"to": 95710
+			},
+			"text": " Correos que te dicen, te llegó, tienes un paquete en tránsito"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,710",
+				"to": "00:01:36,660"
+			},
+			"offsets": {
+				"from": 95710,
+				"to": 96660
+			},
+			"text": " de estafeta."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,020",
+				"to": "00:01:40,840"
+			},
+			"offsets": {
+				"from": 98020,
+				"to": 100840
+			},
+			"text": " Pero es estafeta log en lugar de estafeta."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,440",
+				"to": "00:01:42,640"
+			},
+			"offsets": {
+				"from": 101440,
+				"to": 102640
+			},
+			"text": " Pero las personas no leemos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,300",
+				"to": "00:01:45,480"
+			},
+			"offsets": {
+				"from": 103300,
+				"to": 105480
+			},
+			"text": " Nos vamos con la finta de los logos y los colores y demás."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,300",
+				"to": "00:01:48,360"
+			},
+			"offsets": {
+				"from": 106300,
+				"to": 108360
+			},
+			"text": " Igual, extraen la información por ahí también."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,320",
+				"to": "00:01:52,740"
+			},
+			"offsets": {
+				"from": 109320,
+				"to": 112740
+			},
+			"text": " Y así pasa con diferentes plataformas y diferentes situaciones."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,400",
+				"to": "00:01:55,000"
+			},
+			"offsets": {
+				"from": 113400,
+				"to": 115000
+			},
+			"text": " ¿Cómo podemos proteger nuestras redes sociales?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,500",
+				"to": "00:01:55,900"
+			},
+			"offsets": {
+				"from": 115500,
+				"to": 115900
+			},
+			"text": " Ahí le va."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,080",
+				"to": "00:01:56,580"
+			},
+			"offsets": {
+				"from": 116080,
+				"to": 116580
+			},
+			"text": " Número uno."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,160",
+				"to": "00:02:02,400"
+			},
+			"offsets": {
+				"from": 117160,
+				"to": 122400
+			},
+			"text": " Siempre que llega algo extraño, pidan evidencia de autenticidad"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,400",
+				"to": "00:02:05,900"
+			},
+			"offsets": {
+				"from": 122400,
+				"to": 125900
+			},
+			"text": " con la persona que supuestamente estás tratando."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,520",
+				"to": "00:02:09,870"
+			},
+			"offsets": {
+				"from": 126520,
+				"to": 129870
+			},
+			"text": " A muchos tal vez ahorita les están llegando mensajes de"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,870",
+				"to": "00:02:13,650"
+			},
+			"offsets": {
+				"from": 129870,
+				"to": 133650
+			},
+			"text": " oportunidades de empleo de TikTok, oportunidades de empleo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,650",
+				"to": "00:02:14,820"
+			},
+			"offsets": {
+				"from": 133650,
+				"to": 134820
+			},
+			"text": " de Instagram."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,120",
+				"to": "00:02:15,800"
+			},
+			"offsets": {
+				"from": 135120,
+				"to": 135800
+			},
+			"text": " Ah, muy cañón."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,880",
+				"to": "00:02:16,360"
+			},
+			"offsets": {
+				"from": 135880,
+				"to": 136360
+			},
+			"text": " Muy cañón."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,900",
+				"to": "00:02:17,380"
+			},
+			"offsets": {
+				"from": 136900,
+				"to": 137380
+			},
+			"text": " ¿Qué pasa?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,940",
+				"to": "00:02:20,140"
+			},
+			"offsets": {
+				"from": 137940,
+				"to": 140140
+			},
+			"text": " Diles, mándame evidencia de que eres de Instagram."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,420",
+				"to": "00:02:20,580"
+			},
+			"offsets": {
+				"from": 140420,
+				"to": 140580
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,780",
+				"to": "00:02:23,100"
+			},
+			"offsets": {
+				"from": 140780,
+				"to": 143100
+			},
+			"text": " Mándame un correo oficial desde Instagram, desde la"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,100",
+				"to": "00:02:25,900"
+			},
+			"offsets": {
+				"from": 143100,
+				"to": 145900
+			},
+			"text": " plataforma que dices, para yo saber que realmente eres tú."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,000",
+				"to": "00:02:26,580"
+			},
+			"offsets": {
+				"from": 146000,
+				"to": 146580
+			},
+			"text": " No lo van a hacer."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,920",
+				"to": "00:02:27,040"
+			},
+			"offsets": {
+				"from": 146920,
+				"to": 147040
+			},
+			"text": " ¿Sí?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,360",
+				"to": "00:02:30,440"
+			},
+			"offsets": {
+				"from": 147360,
+				"to": 150440
+			},
+			"text": " Me ha tocado incluso estar en línea hablando con los atacantes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,440",
+				"to": "00:02:32,880"
+			},
+			"offsets": {
+				"from": 150440,
+				"to": 152880
+			},
+			"text": " fingiendo que no, que soy el atacado, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,840",
+				"to": "00:02:34,960"
+			},
+			"offsets": {
+				"from": 153840,
+				"to": 154960
+			},
+			"text": " Para sacarle más información."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,540",
+				"to": "00:02:37,900"
+			},
+			"offsets": {
+				"from": 155540,
+				"to": 157900
+			},
+			"text": " Y se hacen pasar por el call center de la plataforma."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,980",
+				"to": "00:02:41,180"
+			},
+			"offsets": {
+				"from": 158980,
+				"to": 161180
+			},
+			"text": " ¿Un hacker puede ver tus conversaciones de WhatsApp?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,960",
+				"to": "00:02:43,060"
+			},
+			"offsets": {
+				"from": 161960,
+				"to": 163060
+			},
+			"text": " Si le diste acceso, sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,780",
+				"to": "00:02:44,380"
+			},
+			"offsets": {
+				"from": 163780,
+				"to": 164380
+			},
+			"text": " Sí, sí, sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,940",
+				"to": "00:02:45,880"
+			},
+			"offsets": {
+				"from": 164940,
+				"to": 165880
+			},
+			"text": " Hay diferentes formas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,140",
+				"to": "00:02:49,220"
+			},
+			"offsets": {
+				"from": 166140,
+				"to": 169220
+			},
+			"text": " O sea, si alguien tuvo acceso físico a tu celular, no te"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,220",
+				"to": "00:02:50,140"
+			},
+			"offsets": {
+				"from": 169220,
+				"to": 170140
+			},
+			"text": " diste cuenta."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,740",
+				"to": "00:02:54,310"
+			},
+			"offsets": {
+				"from": 170740,
+				"to": 174310
+			},
+			"text": " Típico, una fiesta, la persona se embriagó, se bruñó, lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,310",
+				"to": "00:02:57,160"
+			},
+			"offsets": {
+				"from": 174310,
+				"to": 177160
+			},
+			"text": " que sea, y alguien tuvo acceso al celular físicamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,780",
+				"to": "00:02:59,160"
+			},
+			"offsets": {
+				"from": 177780,
+				"to": 179160
+			},
+			"text": " Y pues ya es que es con las huellitas, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,540",
+				"to": "00:03:01,560"
+			},
+			"offsets": {
+				"from": 179540,
+				"to": 181560
+			},
+			"text": " ¿Qué pasa si una persona está dormida y le ponen la huellita?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,420",
+				"to": "00:03:03,200"
+			},
+			"offsets": {
+				"from": 182420,
+				"to": 183200
+			},
+			"text": " Pues ya lo desbloquearon."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:03,880",
+				"to": "00:03:07,840"
+			},
+			"offsets": {
+				"from": 183880,
+				"to": 187840
+			},
+			"text": " Si logran instalar un programita especial, van a poder ver"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,840",
+				"to": "00:03:09,600"
+			},
+			"offsets": {
+				"from": 187840,
+				"to": 189600
+			},
+			"text": " todo lo que pase ahí."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,420",
+				"to": "00:03:12,140"
+			},
+			"offsets": {
+				"from": 190420,
+				"to": 192140
+			},
+			"text": " Y no, y es difícil de detectar."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,040",
+				"to": "00:03:16,180"
+			},
+			"offsets": {
+				"from": 193040,
+				"to": 196180
+			},
+			"text": " O sea, pero para hackearte tu WhatsApp, ¿es complicado o no"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,180",
+				"to": "00:03:17,400"
+			},
+			"offsets": {
+				"from": 196180,
+				"to": 197400
+			},
+			"text": " es tan complicado?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:17,900",
+				"to": "00:03:20,580"
+			},
+			"offsets": {
+				"from": 197900,
+				"to": 200580
+			},
+			"text": " No es tan complicado porque puede hackearse desde el punto"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:20,580",
+				"to": "00:03:22,100"
+			},
+			"offsets": {
+				"from": 200580,
+				"to": 202100
+			},
+			"text": " de vista del buzón de voz."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:22,400",
+				"to": "00:03:22,600"
+			},
+			"offsets": {
+				"from": 202400,
+				"to": 202600
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:23,060",
+				"to": "00:03:25,880"
+			},
+			"offsets": {
+				"from": 203060,
+				"to": 205880
+			},
+			"text": " No es tan complicado porque mucha gente pasa."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:26,220",
+				"to": "00:03:29,510"
+			},
+			"offsets": {
+				"from": 206220,
+				"to": 209510
+			},
+			"text": " Ahorita está pasando mucho, porque hackearlo así a la brava"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:29,510",
+				"to": "00:03:32,300"
+			},
+			"offsets": {
+				"from": 209510,
+				"to": 212300
+			},
+			"text": " es complicado, técnicamente es complicado."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:32,780",
+				"to": "00:03:36,920"
+			},
+			"offsets": {
+				"from": 212780,
+				"to": 216920
+			},
+			"text": " Pero hackearlo, por ejemplo, si hackearon el celular de mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:36,920",
+				"to": "00:03:40,020"
+			},
+			"offsets": {
+				"from": 216920,
+				"to": 220020
+			},
+			"text": " mamá y mi mamá me está pidiendo apoyo y me dice,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:40,180",
+				"to": "00:03:42,690"
+			},
+			"offsets": {
+				"from": 220180,
+				"to": 222690
+			},
+			"text": " hijo, mándame por favor este código porque no sé qué, y yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:42,690",
+				"to": "00:03:45,600"
+			},
+			"offsets": {
+				"from": 222690,
+				"to": 225600
+			},
+			"text": " ando ocupado en otras cosas y no estoy capacitado en esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:46,140",
+				"to": "00:03:47,780"
+			},
+			"offsets": {
+				"from": 226140,
+				"to": 227780
+			},
+			"text": " Ah, sí, ya me llevo el código, mamá, te lo envío."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:47,800",
+				"to": "00:03:47,940"
+			},
+			"offsets": {
+				"from": 227800,
+				"to": 227940
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:48,520",
+				"to": "00:03:49,600"
+			},
+			"offsets": {
+				"from": 228520,
+				"to": 229600
+			},
+			"text": " Y ahí ya me roban el mío."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:49,700",
+				"to": "00:03:50,640"
+			},
+			"offsets": {
+				"from": 229700,
+				"to": 230640
+			},
+			"text": " Y se van en cascada."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:51,400",
+				"to": "00:03:54,080"
+			},
+			"offsets": {
+				"from": 231400,
+				"to": 234080
+			},
+			"text": " Entonces se van en cascada, hackean a mamá, al hijo, el"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:54,080",
+				"to": "00:03:56,640"
+			},
+			"offsets": {
+				"from": 234080,
+				"to": 236640
+			},
+			"text": " hijo, a los amigos, los amigos, a los otros amigos."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:56,960",
+				"to": "00:03:58,320"
+			},
+			"offsets": {
+				"from": 236960,
+				"to": 238320
+			},
+			"text": " Y se van hackeando en cascada."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:58,440",
+				"to": "00:04:01,720"
+			},
+			"offsets": {
+				"from": 238440,
+				"to": 241720
+			},
+			"text": " Luego piden dinero prestado, piden favores, etcétera."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:02,120",
+				"to": "00:04:04,440"
+			},
+			"offsets": {
+				"from": 242120,
+				"to": 244440
+			},
+			"text": " Y la gente dice, oye, pero Jorge, te presté 10 mil pesos."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:05,100",
+				"to": "00:04:07,020"
+			},
+			"offsets": {
+				"from": 245100,
+				"to": 247020
+			},
+			"text": " Y tú dices, yo no te pedí 10 mil pesos."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:07,280",
+				"to": "00:04:07,680"
+			},
+			"offsets": {
+				"from": 247280,
+				"to": 247680
+			},
+			"text": " ¿Qué pasó?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:08,320",
+				"to": "00:04:10,090"
+			},
+			"offsets": {
+				"from": 248320,
+				"to": 250090
+			},
+			"text": " Ah, porque realmente se hicieron pasar por ti a través de"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:10,090",
+				"to": "00:04:10,820"
+			},
+			"offsets": {
+				"from": 250090,
+				"to": 250820
+			},
+			"text": " tu WhatsApp."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:11,200",
+				"to": "00:04:12,120"
+			},
+			"offsets": {
+				"from": 251200,
+				"to": 252120
+			},
+			"text": " Y ni cuenta te diste."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:12,120",
+				"to": "00:04:15,980"
+			},
+			"offsets": {
+				"from": 252120,
+				"to": 255980
+			},
+			"text": " ¿Qué pasó?"
+		}
+	]
+}

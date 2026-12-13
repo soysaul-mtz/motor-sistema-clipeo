@@ -1,0 +1,560 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,020"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4020
+			},
+			"text": " Me dijeron familiares, no seas ridículo, no seas ridículo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,520",
+				"to": "00:00:09,380"
+			},
+			"offsets": {
+				"from": 4520,
+				"to": 9380
+			},
+			"text": " Te ves, la palabra que usaron fue, te ves todo sudoroso al"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,380",
+				"to": "00:00:10,080"
+			},
+			"offsets": {
+				"from": 9380,
+				"to": 10080
+			},
+			"text": " agarrar tu celular."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,160",
+				"to": "00:00:12,620"
+			},
+			"offsets": {
+				"from": 10160,
+				"to": 12620
+			},
+			"text": " Te ves todo sudorosito hablando nervioso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,260",
+				"to": "00:00:15,300"
+			},
+			"offsets": {
+				"from": 13260,
+				"to": 15300
+			},
+			"text": " Tú no tienes necesidad, ya te va bien, ¿por qué lo haces?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,120",
+				"to": "00:00:18,980"
+			},
+			"offsets": {
+				"from": 16120,
+				"to": 18980
+			},
+			"text": " Y solo a una persona que si era familiar le quise explicar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,980",
+				"to": "00:00:21,690"
+			},
+			"offsets": {
+				"from": 18980,
+				"to": 21690
+			},
+			"text": " Mira, es que yo creo que si vean mis videos y estoy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,690",
+				"to": "00:00:23,400"
+			},
+			"offsets": {
+				"from": 21690,
+				"to": 23400
+			},
+			"text": " haciendo constantemente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,520",
+				"to": "00:00:24,980"
+			},
+			"offsets": {
+				"from": 23520,
+				"to": 24980
+			},
+			"text": " pues la gente va a tener confianza."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,340",
+				"to": "00:00:29,620"
+			},
+			"offsets": {
+				"from": 26340,
+				"to": 29620
+			},
+			"text": " Y si yo tengo un círculo, yo no lo hice como para enseñar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,620",
+				"to": "00:00:30,920"
+			},
+			"offsets": {
+				"from": 29620,
+				"to": 30920
+			},
+			"text": " que soy realista."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,180",
+				"to": "00:00:33,740"
+			},
+			"offsets": {
+				"from": 31180,
+				"to": 33740
+			},
+			"text": " Mis redes no las hice como para voy a ayudar a la gente ni"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,740",
+				"to": "00:00:34,260"
+			},
+			"offsets": {
+				"from": 33740,
+				"to": 34260
+			},
+			"text": " nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,780",
+				"to": "00:00:35,760"
+			},
+			"offsets": {
+				"from": 34780,
+				"to": 35760
+			},
+			"text": " Seguramente puedo vender más."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,080",
+				"to": "00:00:36,960"
+			},
+			"offsets": {
+				"from": 36080,
+				"to": 36960
+			},
+			"text": " Inicialmente era mi tesis."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,900",
+				"to": "00:00:40,680"
+			},
+			"offsets": {
+				"from": 37900,
+				"to": 40680
+			},
+			"text": " Dije, si mi gente alrededor son 40 personas, pues aquí ya"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,680",
+				"to": "00:00:42,120"
+			},
+			"offsets": {
+				"from": 40680,
+				"to": 42120
+			},
+			"text": " son mil, diez mil."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,340",
+				"to": "00:00:44,060"
+			},
+			"offsets": {
+				"from": 42340,
+				"to": 44060
+			},
+			"text": " Y si hago mucho, igual la gente puede empezar a confiar en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,060",
+				"to": "00:00:44,300"
+			},
+			"offsets": {
+				"from": 44060,
+				"to": 44300
+			},
+			"text": " mí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,160",
+				"to": "00:00:46,240"
+			},
+			"offsets": {
+				"from": 45160,
+				"to": 46240
+			},
+			"text": " Y pues esa tesis se cumplió."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,700",
+				"to": "00:00:48,930"
+			},
+			"offsets": {
+				"from": 46700,
+				"to": 48930
+			},
+			"text": " Claro que ahora sí ya cambiaron mis motivaciones de hacer"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,930",
+				"to": "00:00:49,460"
+			},
+			"offsets": {
+				"from": 48930,
+				"to": 49460
+			},
+			"text": " redes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,560",
+				"to": "00:00:51,600"
+			},
+			"offsets": {
+				"from": 49560,
+				"to": 51600
+			},
+			"text": " Porque si lo hacen nada más por dinero, vas a dejar de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,600",
+				"to": "00:00:54,420"
+			},
+			"offsets": {
+				"from": 51600,
+				"to": 54420
+			},
+			"text": " hacer redes en un año o en seis meses."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,580",
+				"to": "00:00:57,470"
+			},
+			"offsets": {
+				"from": 54580,
+				"to": 57470
+			},
+			"text": " Si no lo haces, yo ahorita ya, mi manera creo que de trascender"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,470",
+				"to": "00:00:58,960"
+			},
+			"offsets": {
+				"from": 57470,
+				"to": 58960
+			},
+			"text": " y de ayudar a muchas personas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,600",
+				"to": "00:01:00,640"
+			},
+			"offsets": {
+				"from": 59600,
+				"to": 60640
+			},
+			"text": " fíjate, son mis redes."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,840",
+				"to": "00:01:03,880"
+			},
+			"offsets": {
+				"from": 61840,
+				"to": 63880
+			},
+			"text": " Y yo he hablado con Dios y ahorita que estoy así digo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,680",
+				"to": "00:01:06,750"
+			},
+			"offsets": {
+				"from": 64680,
+				"to": 66750
+			},
+			"text": " no me había dado cuenta porque yo contesto mi Instagram"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,750",
+				"to": "00:01:07,440"
+			},
+			"offsets": {
+				"from": 66750,
+				"to": 67440
+			},
+			"text": " todavía."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,980",
+				"to": "00:01:10,860"
+			},
+			"offsets": {
+				"from": 67980,
+				"to": 70860
+			},
+			"text": " Aunque me lleguen 200 mensajes y hay chavos que les mando"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,860",
+				"to": "00:01:11,640"
+			},
+			"offsets": {
+				"from": 70860,
+				"to": 71640
+			},
+			"text": " audios y que dicen,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,680",
+				"to": "00:01:12,720"
+			},
+			"offsets": {
+				"from": 71680,
+				"to": 72720
+			},
+			"text": " oye, ¿cómo ves este?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,940",
+				"to": "00:01:13,940"
+			},
+			"offsets": {
+				"from": 72940,
+				"to": 73940
+			},
+			"text": " Pues yo haría esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,400",
+				"to": "00:01:16,400"
+			},
+			"offsets": {
+				"from": 74400,
+				"to": 76400
+			},
+			"text": " Oye, traigo un proyecto de inmuebles, pues fíjate, chécate"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,400",
+				"to": "00:01:16,920"
+			},
+			"offsets": {
+				"from": 76400,
+				"to": 76920
+			},
+			"text": " esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,920",
+				"to": "00:01:21,530"
+			},
+			"offsets": {
+				"from": 76920,
+				"to": 81530
+			},
+			"text": " Todos los días, durante seis años, seguramente le he dado"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,530",
+				"to": "00:01:25,810"
+			},
+			"offsets": {
+				"from": 81530,
+				"to": 85810
+			},
+			"text": " consejos a miles de personas de algo de su vida o de su"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,810",
+				"to": "00:01:26,360"
+			},
+			"offsets": {
+				"from": 85810,
+				"to": 86360
+			},
+			"text": " negocio."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,000",
+				"to": "00:01:29,540"
+			},
+			"offsets": {
+				"from": 87000,
+				"to": 89540
+			},
+			"text": " Pues ya lo veo como una forma personal de poder impactar, ¿sí"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,540",
+				"to": "00:01:30,420"
+			},
+			"offsets": {
+				"from": 89540,
+				"to": 90420
+			},
+			"text": " me explico?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,560",
+				"to": "00:01:33,920"
+			},
+			"offsets": {
+				"from": 90560,
+				"to": 93920
+			},
+			"text": " O sea, gente que confía en mí y que también yo no doy consejos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,920",
+				"to": "00:01:34,580"
+			},
+			"offsets": {
+				"from": 93920,
+				"to": 94580
+			},
+			"text": " de todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,700",
+				"to": "00:01:36,760"
+			},
+			"offsets": {
+				"from": 94700,
+				"to": 96760
+			},
+			"text": " Yo doy consejos de lo que me creo que domino, que he hecho"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,760",
+				"to": "00:01:37,440"
+			},
+			"offsets": {
+				"from": 96760,
+				"to": 97440
+			},
+			"text": " por 15 años,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,540",
+				"to": "00:01:39,700"
+			},
+			"offsets": {
+				"from": 97540,
+				"to": 99700
+			},
+			"text": " que es invertir en bienes raíces o desarrollar o hacer"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,700",
+				"to": "00:01:40,980"
+			},
+			"offsets": {
+				"from": 99700,
+				"to": 100980
+			},
+			"text": " proyectos inmobiliarios."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,980",
+				"to": "00:02:10,960"
+			},
+			"offsets": {
+				"from": 100980,
+				"to": 130960
+			},
+			"text": " ¡Suscríbete al canal!"
+		}
+	]
+}

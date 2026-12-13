@@ -1,0 +1,329 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,520"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1520
+			},
+			"text": " Un sacerdote haciendo contenido"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,520",
+				"to": "00:00:02,100"
+			},
+			"offsets": {
+				"from": 1520,
+				"to": 2100
+			},
+			"text": " ¿Ya viste amor?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,260",
+				"to": "00:00:03,520"
+			},
+			"offsets": {
+				"from": 2260,
+				"to": 3520
+			},
+			"text": " El padre buque anda de influencer"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,520",
+				"to": "00:00:04,980"
+			},
+			"offsets": {
+				"from": 3520,
+				"to": 4980
+			},
+			"text": " A lo antes no se animaba"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,980",
+				"to": "00:00:06,740"
+			},
+			"offsets": {
+				"from": 4980,
+				"to": 6740
+			},
+			"text": " ¿Qué opinas amor que el padre anda de influencer?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,080",
+				"to": "00:00:09,540"
+			},
+			"offsets": {
+				"from": 7080,
+				"to": 9540
+			},
+			"text": " Qué bueno que se anime a visibilizarse en redes"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,540",
+				"to": "00:00:12,240"
+			},
+			"offsets": {
+				"from": 9540,
+				"to": 12240
+			},
+			"text": " Padre, ¿qué andamos haciendo padre?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,520",
+				"to": "00:00:14,160"
+			},
+			"offsets": {
+				"from": 12520,
+				"to": 14160
+			},
+			"text": " Ah, grabando un video"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,160",
+				"to": "00:00:15,120"
+			},
+			"offsets": {
+				"from": 14160,
+				"to": 15120
+			},
+			"text": " ¿Qué video?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,540",
+				"to": "00:00:18,000"
+			},
+			"offsets": {
+				"from": 15540,
+				"to": 18000
+			},
+			"text": " Como el valor de las cosas depende del lugar donde las coloques"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,000",
+				"to": "00:00:20,820"
+			},
+			"offsets": {
+				"from": 18000,
+				"to": 20820
+			},
+			"text": " Y entonces a veces no hay que rebajar ni dar las cuentas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,820",
+				"to": "00:00:22,180"
+			},
+			"offsets": {
+				"from": 20820,
+				"to": 22180
+			},
+			"text": " Hay que movernos, cambiar el lugar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,180",
+				"to": "00:00:23,300"
+			},
+			"offsets": {
+				"from": 22180,
+				"to": 23300
+			},
+			"text": " ¿Qué producto es?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,660",
+				"to": "00:00:24,320"
+			},
+			"offsets": {
+				"from": 23660,
+				"to": 24320
+			},
+			"text": " Miel de abeja"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,320",
+				"to": "00:00:26,340"
+			},
+			"offsets": {
+				"from": 24320,
+				"to": 26340
+			},
+			"text": " El padre le llama la atención la miel de abeja"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,340",
+				"to": "00:00:26,880"
+			},
+			"offsets": {
+				"from": 26340,
+				"to": 26880
+			},
+			"text": " ¿Por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,880",
+				"to": "00:00:29,330"
+			},
+			"offsets": {
+				"from": 26880,
+				"to": 29330
+			},
+			"text": " Nosotros producimos, tenemos colmenas, producimos miel de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,330",
+				"to": "00:00:29,540"
+			},
+			"offsets": {
+				"from": 29330,
+				"to": 29540
+			},
+			"text": " abeja"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,540",
+				"to": "00:00:32,440"
+			},
+			"offsets": {
+				"from": 29540,
+				"to": 32440
+			},
+			"text": " Para mantener una casa de padres antes de los enfermos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,440",
+				"to": "00:00:35,320"
+			},
+			"offsets": {
+				"from": 32440,
+				"to": 35320
+			},
+			"text": " ¿Cuál es la creencia más grande, techo mental o creencia"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,320",
+				"to": "00:00:35,800"
+			},
+			"offsets": {
+				"from": 35320,
+				"to": 35800
+			},
+			"text": " limitante"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,800",
+				"to": "00:00:38,620"
+			},
+			"offsets": {
+				"from": 35800,
+				"to": 38620
+			},
+			"text": " Que has tenido que romper para ser conterido siendo sacerdote?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,160",
+				"to": "00:00:42,840"
+			},
+			"offsets": {
+				"from": 39160,
+				"to": 42840
+			},
+			"text": " No importar lo que la gente va a pensar o puede decir de mí"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,840",
+				"to": "00:00:45,040"
+			},
+			"offsets": {
+				"from": 42840,
+				"to": 45040
+			},
+			"text": " ¿Se tenía que decir?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,380",
+				"to": "00:00:45,940"
+			},
+			"offsets": {
+				"from": 45380,
+				"to": 45940
+			},
+			"text": " Se dijo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,940",
+				"to": "00:00:46,580"
+			},
+			"offsets": {
+				"from": 45940,
+				"to": 46580
+			},
+			"text": " Se dijo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,580",
+				"to": "00:00:48,140"
+			},
+			"offsets": {
+				"from": 46580,
+				"to": 48140
+			},
+			"text": " Sigan al padre"
+		}
+	]
+}

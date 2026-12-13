@@ -1,0 +1,428 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,800"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2800
+			},
+			"text": " Mencionamos al inicio de esta conversación que no es normal"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,800",
+				"to": "00:00:03,640"
+			},
+			"offsets": {
+				"from": 2800,
+				"to": 3640
+			},
+			"text": " estar cansado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,820",
+				"to": "00:00:04,440"
+			},
+			"offsets": {
+				"from": 3820,
+				"to": 4440
+			},
+			"text": " Sí, no es normal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,680",
+				"to": "00:00:07,440"
+			},
+			"offsets": {
+				"from": 4680,
+				"to": 7440
+			},
+			"text": " ¿Hasta dónde sí es normal? ¿Hasta dónde sí lo puedo normalizar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,620",
+				"to": "00:00:11,620"
+			},
+			"offsets": {
+				"from": 8620,
+				"to": 11620
+			},
+			"text": " Hasta el cansancio de que, oye, ya son ocho de la noche, ya"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,620",
+				"to": "00:00:13,980"
+			},
+			"offsets": {
+				"from": 11620,
+				"to": 13980
+			},
+			"text": " me quiero ir a dormir porque estoy cansada, eso es normal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,140",
+				"to": "00:00:16,350"
+			},
+			"offsets": {
+				"from": 14140,
+				"to": 16350
+			},
+			"text": " Esta semana sí estuvo muy pesada porque tuve jet lag,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,350",
+				"to": "00:00:19,080"
+			},
+			"offsets": {
+				"from": 16350,
+				"to": 19080
+			},
+			"text": " porque salí de viaje, regresé, entonces cambiaron mis horarios,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,080",
+				"to": "00:00:20,080"
+			},
+			"offsets": {
+				"from": 19080,
+				"to": 20080
+			},
+			"text": " ese cansancio es normal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,360",
+				"to": "00:00:24,250"
+			},
+			"offsets": {
+				"from": 20360,
+				"to": 24250
+			},
+			"text": " Pero el cansancio de ya empiezas a estar irritable, ya"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,250",
+				"to": "00:00:27,740"
+			},
+			"offsets": {
+				"from": 24250,
+				"to": 27740
+			},
+			"text": " hasta te empieza a cambiar tu estado de ánimo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,740",
+				"to": "00:00:30,900"
+			},
+			"offsets": {
+				"from": 27740,
+				"to": 30900
+			},
+			"text": " ya tu mujer te empieza a decir que estás insoportable."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,040",
+				"to": "00:00:33,440"
+			},
+			"offsets": {
+				"from": 31040,
+				"to": 33440
+			},
+			"text": " Ese cansancio por piedad no lo normalicen."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,660",
+				"to": "00:00:36,280"
+			},
+			"offsets": {
+				"from": 33660,
+				"to": 36280
+			},
+			"text": " Porque, ojo, incluso si me tuve higiene, bueno, es normal"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,280",
+				"to": "00:00:38,940"
+			},
+			"offsets": {
+				"from": 36280,
+				"to": 38940
+			},
+			"text": " que esté cansado porque tengo hijos chiquitos, tengo un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,940",
+				"to": "00:00:40,980"
+			},
+			"offsets": {
+				"from": 38940,
+				"to": 40980
+			},
+			"text": " trabajo, salgo de viaje, no sé qué."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,340",
+				"to": "00:00:43,510"
+			},
+			"offsets": {
+				"from": 41340,
+				"to": 43510
+			},
+			"text": " Yo te voy a decir algo, todos tenemos 24 horas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,510",
+				"to": "00:00:44,860"
+			},
+			"offsets": {
+				"from": 43510,
+				"to": 44860
+			},
+			"text": " absolutamente todos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,000",
+				"to": "00:00:48,100"
+			},
+			"offsets": {
+				"from": 45000,
+				"to": 48100
+			},
+			"text": " Y hay personas que en esas 24 horas logran hacer entrenamientos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,100",
+				"to": "00:00:49,520"
+			},
+			"offsets": {
+				"from": 48100,
+				"to": 49520
+			},
+			"text": " para ir a hacer un Ironman,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,820",
+				"to": "00:00:53,270"
+			},
+			"offsets": {
+				"from": 49820,
+				"to": 53270
+			},
+			"text": " hay personas que en esas 24 horas logran amasar billones y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,270",
+				"to": "00:00:54,740"
+			},
+			"offsets": {
+				"from": 53270,
+				"to": 54740
+			},
+			"text": " fortunas bestiales,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,940",
+				"to": "00:00:59,010"
+			},
+			"offsets": {
+				"from": 55940,
+				"to": 59010
+			},
+			"text": " porque el tema está en que no es que este tenga 26 horas y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,010",
+				"to": "00:01:01,940"
+			},
+			"offsets": {
+				"from": 59010,
+				"to": 61940
+			},
+			"text": " por eso puede ir a entrenar y este tiene 28 horas y le da"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,940",
+				"to": "00:01:02,980"
+			},
+			"offsets": {
+				"from": 61940,
+				"to": 62980
+			},
+			"text": " tiempo de hacer más millones."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,640",
+				"to": "00:01:06,680"
+			},
+			"offsets": {
+				"from": 63640,
+				"to": 66680
+			},
+			"text": " El tema está en nuestra escala de prioridades."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,420",
+				"to": "00:01:09,260"
+			},
+			"offsets": {
+				"from": 67420,
+				"to": 69260
+			},
+			"text": " Entonces, ¿cuál es tu prioridad?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,980",
+				"to": "00:01:13,940"
+			},
+			"offsets": {
+				"from": 69980,
+				"to": 73940
+			},
+			"text": " Si tu prioridad en esta etapa recién acabas de parir y"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,940",
+				"to": "00:01:17,690"
+			},
+			"offsets": {
+				"from": 73940,
+				"to": 77690
+			},
+			"text": " tienes un bebé, pues tu prioridad va a ser la criatura, amamantarlo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,690",
+				"to": "00:01:18,420"
+			},
+			"offsets": {
+				"from": 77690,
+				"to": 78420
+			},
+			"text": " cuidarlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,800",
+				"to": "00:01:22,100"
+			},
+			"offsets": {
+				"from": 78800,
+				"to": 82100
+			},
+			"text": " Tú vas a subir de peso, vas a estar desvelada, agotada a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,100",
+				"to": "00:01:22,820"
+			},
+			"offsets": {
+				"from": 82100,
+				"to": 82820
+			},
+			"text": " morir."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,260",
+				"to": "00:01:26,520"
+			},
+			"offsets": {
+				"from": 83260,
+				"to": 86520
+			},
+			"text": " Es normal porque la prioridad esa es la criatura, tiene lógica."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,600",
+				"to": "00:01:31,520"
+			},
+			"offsets": {
+				"from": 87600,
+				"to": 91520
+			},
+			"text": " Pero si yo no tengo claras mis prioridades, voy a empezar a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,520",
+				"to": "00:01:33,700"
+			},
+			"offsets": {
+				"from": 91520,
+				"to": 93700
+			},
+			"text": " cometer errores muy graves."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,820",
+				"to": "00:01:33,960"
+			},
+			"offsets": {
+				"from": 93820,
+				"to": 93960
+			},
+			"text": " Sí."
+		}
+	]
+}

@@ -1,0 +1,340 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,840"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 840
+			},
+			"text": " ¿Qué es ser sumisa?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,900",
+				"to": "00:00:07,430"
+			},
+			"offsets": {
+				"from": 1900,
+				"to": 7430
+			},
+			"text": " Yo pienso que le tienen un mal concepto a someterse y arrodillarse"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,430",
+				"to": "00:00:09,120"
+			},
+			"offsets": {
+				"from": 7430,
+				"to": 9120
+			},
+			"text": " y limpiar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,400",
+				"to": "00:00:12,590"
+			},
+			"offsets": {
+				"from": 9400,
+				"to": 12590
+			},
+			"text": " Y yo pienso que tienen como ese concepto quebrado de que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,590",
+				"to": "00:00:13,320"
+			},
+			"offsets": {
+				"from": 12590,
+				"to": 13320
+			},
+			"text": " ser sumisa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,420",
+				"to": "00:00:17,080"
+			},
+			"offsets": {
+				"from": 13420,
+				"to": 17080
+			},
+			"text": " Yo pienso que ser sumisa infunde mucho en el factor de respetar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,080",
+				"to": "00:00:18,360"
+			},
+			"offsets": {
+				"from": 17080,
+				"to": 18360
+			},
+			"text": " al líder de tu hogar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,660",
+				"to": "00:00:20,360"
+			},
+			"offsets": {
+				"from": 18660,
+				"to": 20360
+			},
+			"text": " que en este caso debería de ser tu esposo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,740",
+				"to": "00:00:26,190"
+			},
+			"offsets": {
+				"from": 20740,
+				"to": 26190
+			},
+			"text": " El problema es que son sumisas con hombres que no están en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,190",
+				"to": "00:00:28,400"
+			},
+			"offsets": {
+				"from": 26190,
+				"to": 28400
+			},
+			"text": " el lugar en el que deberían de estar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,400",
+				"to": "00:00:33,700"
+			},
+			"offsets": {
+				"from": 28400,
+				"to": 33700
+			},
+			"text": " O sea, un hombre que se la pasa viendo, que se rasca el ombligo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,080",
+				"to": "00:00:36,500"
+			},
+			"offsets": {
+				"from": 34080,
+				"to": 36500
+			},
+			"text": " que lo único que tiene son deudas y se la pasa viendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,500",
+				"to": "00:00:38,900"
+			},
+			"offsets": {
+				"from": 36500,
+				"to": 38900
+			},
+			"text": " televisión y fútbol o games en su cama,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,500",
+				"to": "00:00:41,680"
+			},
+			"offsets": {
+				"from": 39500,
+				"to": 41680
+			},
+			"text": " no puede pedir una mujer sumisa porque imagínate."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,520",
+				"to": "00:00:43,060"
+			},
+			"offsets": {
+				"from": 42520,
+				"to": 43060
+			},
+			"text": " O sea, ¿cómo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,640",
+				"to": "00:00:45,410"
+			},
+			"offsets": {
+				"from": 43640,
+				"to": 45410
+			},
+			"text": " Por eso te digo, haces la lista de lo que quieres, pero no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,410",
+				"to": "00:00:46,860"
+			},
+			"offsets": {
+				"from": 45410,
+				"to": 46860
+			},
+			"text": " en quién te quieres convertir."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,440",
+				"to": "00:00:49,740"
+			},
+			"offsets": {
+				"from": 47440,
+				"to": 49740
+			},
+			"text": " Entonces las mujeres salen a redes sociales a hablar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,160",
+				"to": "00:00:53,280"
+			},
+			"offsets": {
+				"from": 50160,
+				"to": 53280
+			},
+			"text": " ay, que necesitamos hombres que aporten en el hogar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,300",
+				"to": "00:00:54,990"
+			},
+			"offsets": {
+				"from": 53300,
+				"to": 54990
+			},
+			"text": " y luego salen diciendo, no, pero nosotros necesitamos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,990",
+				"to": "00:00:55,900"
+			},
+			"offsets": {
+				"from": 54990,
+				"to": 55900
+			},
+			"text": " mujeres que nos cocinen."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,900",
+				"to": "00:00:58,900"
+			},
+			"offsets": {
+				"from": 55900,
+				"to": 58900
+			},
+			"text": " Empieza a haber una guerra en la que realmente es,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,280",
+				"to": "00:01:01,500"
+			},
+			"offsets": {
+				"from": 59280,
+				"to": 61500
+			},
+			"text": " ¿en quién me tengo que convertir yo para ser merecedora de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,500",
+				"to": "00:01:02,300"
+			},
+			"offsets": {
+				"from": 61500,
+				"to": 62300
+			},
+			"text": " esa persona?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,460",
+				"to": "00:01:06,000"
+			},
+			"offsets": {
+				"from": 62460,
+				"to": 66000
+			},
+			"text": " ¿Y en qué hombre realmente se tienen que convertir para"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,000",
+				"to": "00:01:07,960"
+			},
+			"offsets": {
+				"from": 66000,
+				"to": 67960
+			},
+			"text": " poder que a su vida llegue una mujer sumisa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,060",
+				"to": "00:01:11,020"
+			},
+			"offsets": {
+				"from": 68060,
+				"to": 71020
+			},
+			"text": " que los respete, que los ame, que los cuide, que sea protección"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,020",
+				"to": "00:01:11,760"
+			},
+			"offsets": {
+				"from": 71020,
+				"to": 71760
+			},
+			"text": " en el hogar?"
+		}
+	]
+}

@@ -1,0 +1,549 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:05,790"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 5790
+			},
+			"text": " Cuando yo tomé la decisión drástica en el 2010 de derrumbar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,790",
+				"to": "00:00:07,840"
+			},
+			"offsets": {
+				"from": 5790,
+				"to": 7840
+			},
+			"text": " un centro comercial que no funcionaba"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,840",
+				"to": "00:00:12,340"
+			},
+			"offsets": {
+				"from": 7840,
+				"to": 12340
+			},
+			"text": " para poderle responder a mis clientes que les había vendido"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,340",
+				"to": "00:00:13,300"
+			},
+			"offsets": {
+				"from": 12340,
+				"to": 13300
+			},
+			"text": " los locales"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,300",
+				"to": "00:00:18,120"
+			},
+			"offsets": {
+				"from": 13300,
+				"to": 18120
+			},
+			"text": " y volver a empezarlo bajo un nuevo concepto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,260",
+				"to": "00:00:20,940"
+			},
+			"offsets": {
+				"from": 18260,
+				"to": 20940
+			},
+			"text": " vendí mi casa en la Isla del Padre, vendí mi quinta,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,500",
+				"to": "00:00:24,220"
+			},
+			"offsets": {
+				"from": 21500,
+				"to": 24220
+			},
+			"text": " dispuse de parte de mi patrimonio, pero no de todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,540",
+				"to": "00:00:28,820"
+			},
+			"offsets": {
+				"from": 24540,
+				"to": 28820
+			},
+			"text": " Dejé un guardado por si no funcionaba esto, que era una"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,820",
+				"to": "00:00:32,760"
+			},
+			"offsets": {
+				"from": 28820,
+				"to": 32760
+			},
+			"text": " gran aventura derrumbar una plaza con tres años de inaugurada"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,760",
+				"to": "00:00:34,900"
+			},
+			"offsets": {
+				"from": 32760,
+				"to": 34900
+			},
+			"text": " para responderla a tus clientes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,980",
+				"to": "00:00:35,780"
+			},
+			"offsets": {
+				"from": 34980,
+				"to": 35780
+			},
+			"text": " ¿Por qué la derrumbaste?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,500",
+				"to": "00:00:39,400"
+			},
+			"offsets": {
+				"from": 36500,
+				"to": 39400
+			},
+			"text": " Porque no funcionaba, era la crisis de inseguridad que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,400",
+				"to": "00:00:43,080"
+			},
+			"offsets": {
+				"from": 39400,
+				"to": 43080
+			},
+			"text": " había en el 2010-2011 con Calderón."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,300",
+				"to": "00:00:47,630"
+			},
+			"offsets": {
+				"from": 43300,
+				"to": 47630
+			},
+			"text": " Y Torreón, que fue donde yo hice esa plaza, era la quinta"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,630",
+				"to": "00:00:49,880"
+			},
+			"offsets": {
+				"from": 47630,
+				"to": 49880
+			},
+			"text": " ciudad más insegura del mundo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,720",
+				"to": "00:00:52,960"
+			},
+			"offsets": {
+				"from": 50720,
+				"to": 52960
+			},
+			"text": " Entonces no funcionaba el centro comercial."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,640",
+				"to": "00:00:58,720"
+			},
+			"offsets": {
+				"from": 53640,
+				"to": 58720
+			},
+			"text": " Invitó a los sabasteros a vender comida sin cobrarles renta,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,720",
+				"to": "00:01:00,300"
+			},
+			"offsets": {
+				"from": 58720,
+				"to": 60300
+			},
+			"text": " ni cuota de mantenimiento, ni nada,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,420",
+				"to": "00:01:01,880"
+			},
+			"offsets": {
+				"from": 60420,
+				"to": 61880
+			},
+			"text": " con tal de atraer a la gente."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,380",
+				"to": "00:01:05,260"
+			},
+			"offsets": {
+				"from": 62380,
+				"to": 65260
+			},
+			"text": " Pero dijeron que eran muy chicos para ellos los locales,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,400",
+				"to": "00:01:10,410"
+			},
+			"offsets": {
+				"from": 65400,
+				"to": 70410
+			},
+			"text": " están acostumbrados a bodegas de dos, tres pisos y no quisieron"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,410",
+				"to": "00:01:11,480"
+			},
+			"offsets": {
+				"from": 70410,
+				"to": 71480
+			},
+			"text": " entrar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,860",
+				"to": "00:01:14,730"
+			},
+			"offsets": {
+				"from": 71860,
+				"to": 74730
+			},
+			"text": " Entonces decidí, oye, les propongo, si la derrumbo y la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,730",
+				"to": "00:01:16,120"
+			},
+			"offsets": {
+				"from": 74730,
+				"to": 76120
+			},
+			"text": " vuelvo a construir,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,640",
+				"to": "00:01:20,260"
+			},
+			"offsets": {
+				"from": 76640,
+				"to": 80260
+			},
+			"text": " pero todo alrededor, pongo bodegas de dos pisos, para que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,260",
+				"to": "00:01:23,540"
+			},
+			"offsets": {
+				"from": 80260,
+				"to": 83540
+			},
+			"text": " le vendan hacia adentro a las amas de casa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,760",
+				"to": "00:01:27,580"
+			},
+			"offsets": {
+				"from": 83760,
+				"to": 87580
+			},
+			"text": " hacia afuera a los negocios de la zona de medio mayoreo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,380",
+				"to": "00:01:32,170"
+			},
+			"offsets": {
+				"from": 88380,
+				"to": 92170
+			},
+			"text": " Y los locales comerciales los ponemos en el centro, le"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,170",
+				"to": "00:01:35,120"
+			},
+			"offsets": {
+				"from": 92170,
+				"to": 95120
+			},
+			"text": " entra, así sí, firmamos convenios."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,120",
+				"to": "00:01:38,060"
+			},
+			"offsets": {
+				"from": 95120,
+				"to": 98060
+			},
+			"text": " A la gente que le había vendido los locales les decía,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,500",
+				"to": "00:01:41,650"
+			},
+			"offsets": {
+				"from": 98500,
+				"to": 101650
+			},
+			"text": " ¿me permites derrumbar tu local que está aquí y ahora volvértelo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,650",
+				"to": "00:01:43,700"
+			},
+			"offsets": {
+				"from": 101650,
+				"to": 103700
+			},
+			"text": " a construir acá sin ningún costo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,360",
+				"to": "00:01:48,640"
+			},
+			"offsets": {
+				"from": 104360,
+				"to": 108640
+			},
+			"text": " Pero para que funcione la plaza, obviamente, casi todos nos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,640",
+				"to": "00:01:50,760"
+			},
+			"offsets": {
+				"from": 108640,
+				"to": 110760
+			},
+			"text": " firmaron, derrumbamos la plaza,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,860",
+				"to": "00:01:55,820"
+			},
+			"offsets": {
+				"from": 111860,
+				"to": 115820
+			},
+			"text": " a los dos años estábamos inaugurándola y un éxito tremendo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,820",
+				"to": "00:01:57,560"
+			},
+			"offsets": {
+				"from": 115820,
+				"to": 117560
+			},
+			"text": " no te lo puedes imaginar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,220",
+				"to": "00:02:01,980"
+			},
+			"offsets": {
+				"from": 118220,
+				"to": 121980
+			},
+			"text": " La gente podía encontrar en el mismo lugar todo lo de mol y"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,980",
+				"to": "00:02:05,100"
+			},
+			"offsets": {
+				"from": 121980,
+				"to": 125100
+			},
+			"text": " todo lo de los alimentos de la canasta básica,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,600",
+				"to": "00:02:07,460"
+			},
+			"offsets": {
+				"from": 125600,
+				"to": 127460
+			},
+			"text": " tecnología, etcétera."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,460",
+				"to": "00:02:11,740"
+			},
+			"offsets": {
+				"from": 127460,
+				"to": 131740
+			},
+			"text": " Entonces, pues le respondimos a la gente, pero dejé un"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,740",
+				"to": "00:02:13,360"
+			},
+			"offsets": {
+				"from": 131740,
+				"to": 133360
+			},
+			"text": " patrimonio ahí guardado."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,360",
+				"to": "00:02:16,780"
+			},
+			"offsets": {
+				"from": 134360,
+				"to": 136780
+			},
+			"text": " Entonces, no pude arriesgar a mi familia otra vez."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,880",
+				"to": "00:02:19,860"
+			},
+			"offsets": {
+				"from": 137880,
+				"to": 139860
+			},
+			"text": " ¿Qué pasa? La vida te compensa."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,380",
+				"to": "00:02:24,140"
+			},
+			"offsets": {
+				"from": 140380,
+				"to": 144140
+			},
+			"text": " Funtimos con un tipo de plazas comerciales que son muy exitosas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,140",
+				"to": "00:02:26,000"
+			},
+			"offsets": {
+				"from": 144140,
+				"to": 146000
+			},
+			"text": " no existen en todo el país."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,600",
+				"to": "00:02:29,920"
+			},
+			"offsets": {
+				"from": 146600,
+				"to": 149920
+			},
+			"text": " Regreso a mi tierra, Nuevo León, y empiezo a replicarla."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,540",
+				"to": "00:02:32,800"
+			},
+			"offsets": {
+				"from": 150540,
+				"to": 152800
+			},
+			"text": " Y ahorita ya estamos en algunas ciudades."
+		}
+	]
+}

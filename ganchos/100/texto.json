@@ -1,0 +1,32 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 2.0,
+  "texto": "No todos tienen el mismo corazón que tengo yo."
+ },
+ {
+  "ini": 2.0,
+  "fin": 4.6,
+  "texto": "Punto. Repítete esa frase."
+ },
+ {
+  "ini": 5.1,
+  "fin": 7.2,
+  "texto": "No todos tienen el gran corazón que tengo yo."
+ },
+ {
+  "ini": 7.8,
+  "fin": 8.9,
+  "texto": "Se oye muy soberbia."
+ },
+ {
+  "ini": 8.9,
+  "fin": 10.8,
+  "texto": "Si se oye media sangrona."
+ },
+ {
+  "ini": 10.8,
+  "fin": 14.3,
+  "texto": "Si. Pero eso repítelo cuando alguien note."
+ }
+]

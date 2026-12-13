@@ -1,0 +1,252 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,220"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3220
+			},
+			"text": " Pero el mayor error para un empresario es creérsela."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,300",
+				"to": "00:00:06,000"
+			},
+			"offsets": {
+				"from": 3300,
+				"to": 6000
+			},
+			"text": " Te empieza a ir bien y muchas veces no es para siempre."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,280",
+				"to": "00:00:09,180"
+			},
+			"offsets": {
+				"from": 6280,
+				"to": 9180
+			},
+			"text": " Hay veces, hay límites, hay crisis económicas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,360",
+				"to": "00:00:12,670"
+			},
+			"offsets": {
+				"from": 9360,
+				"to": 12670
+			},
+			"text": " hay competencia que de repente aparece de otros países o en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,670",
+				"to": "00:00:14,060"
+			},
+			"offsets": {
+				"from": 12670,
+				"to": 14060
+			},
+			"text": " tu mismo lugar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,260",
+				"to": "00:00:17,360"
+			},
+			"offsets": {
+				"from": 14260,
+				"to": 17360
+			},
+			"text": " Entonces, de repente crees que va a ser para siempre el éxito"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,360",
+				"to": "00:00:20,020"
+			},
+			"offsets": {
+				"from": 17360,
+				"to": 20020
+			},
+			"text": " y entonces no tomas esas previsiones."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,580",
+				"to": "00:00:22,320"
+			},
+			"offsets": {
+				"from": 20580,
+				"to": 22320
+			},
+			"text": " Fue lo que a mí me pasó con el fraccionamiento,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,680",
+				"to": "00:00:24,080"
+			},
+			"offsets": {
+				"from": 22680,
+				"to": 24080
+			},
+			"text": " pero yo sí aprendí la lección."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,260",
+				"to": "00:00:27,780"
+			},
+			"offsets": {
+				"from": 24260,
+				"to": 27780
+			},
+			"text": " Pero muchos empresarios creen que el éxito siempre va a durar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,780",
+				"to": "00:00:29,840"
+			},
+			"offsets": {
+				"from": 27780,
+				"to": 29840
+			},
+			"text": " Y sí, a veces dura por generaciones."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:32,200"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 32200
+			},
+			"text": " Pero hay veces que al mismo empresario se le acaba"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,200",
+				"to": "00:00:35,640"
+			},
+			"offsets": {
+				"from": 32200,
+				"to": 35640
+			},
+			"text": " o la segunda generación se le acaba el negocio o la tercera."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,800",
+				"to": "00:00:36,860"
+			},
+			"offsets": {
+				"from": 35800,
+				"to": 36860
+			},
+			"text": " Pero siempre hay un límite."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,940",
+				"to": "00:00:39,240"
+			},
+			"offsets": {
+				"from": 36940,
+				"to": 39240
+			},
+			"text": " Creo que el mayor error que cometemos los empresarios"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,240",
+				"to": "00:00:41,560"
+			},
+			"offsets": {
+				"from": 39240,
+				"to": 41560
+			},
+			"text": " es creernos que el éxito siempre va a durar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,560",
+				"to": "00:00:43,320"
+			},
+			"offsets": {
+				"from": 41560,
+				"to": 43320
+			},
+			"text": " y el dinero siempre va a estar ahí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,460",
+				"to": "00:00:46,540"
+			},
+			"offsets": {
+				"from": 43460,
+				"to": 46540
+			},
+			"text": " Entonces siempre hay que hacer un dinerito aparte,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,820",
+				"to": "00:00:49,780"
+			},
+			"offsets": {
+				"from": 46820,
+				"to": 49780
+			},
+			"text": " no todo tenerlo en la misma canasta, en el mismo negocio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,900",
+				"to": "00:00:51,480"
+			},
+			"offsets": {
+				"from": 49900,
+				"to": 51480
+			},
+			"text": " porque no sabemos cuándo se va a acabar."
+		}
+	]
+}

@@ -1,0 +1,17 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 2.0,
+  "texto": "También se puede enviar energía mala."
+ },
+ {
+  "ini": 2.0,
+  "fin": 10.0,
+  "texto": "Claro. Y si hablaste de energía mala, estamos hablando de la brujería, estamos hablando de las malas intenciones."
+ },
+ {
+  "ini": 10.0,
+  "fin": 15.0,
+  "texto": "La brujería sí funciona. La cuestión oscura, la cuestión negra..."
+ }
+]

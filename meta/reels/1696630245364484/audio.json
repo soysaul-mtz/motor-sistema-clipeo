@@ -1,0 +1,637 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,140",
+				"to": "00:00:02,820"
+			},
+			"offsets": {
+				"from": 140,
+				"to": 2820
+			},
+			"text": " Pero yo te voy a decir una cosa fuerte que nunca he escuchado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,320",
+				"to": "00:00:06,060"
+			},
+			"offsets": {
+				"from": 4320,
+				"to": 6060
+			},
+			"text": " AI no tiene a Dios en la ecuación."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,620",
+				"to": "00:00:07,780"
+			},
+			"offsets": {
+				"from": 6620,
+				"to": 7780
+			},
+			"text": " Los robots no tienen a Dios."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,160",
+				"to": "00:00:09,740"
+			},
+			"offsets": {
+				"from": 9160,
+				"to": 9740
+			},
+			"text": " Nosotros sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,100",
+				"to": "00:00:11,000"
+			},
+			"offsets": {
+				"from": 10100,
+				"to": 11000
+			},
+			"text": " No quiero volver a empezar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,460",
+				"to": "00:00:11,920"
+			},
+			"offsets": {
+				"from": 11460,
+				"to": 11920
+			},
+			"text": " Sí, claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,180",
+				"to": "00:00:14,160"
+			},
+			"offsets": {
+				"from": 12180,
+				"to": 14160
+			},
+			"text": " Sí, porque todo el mundo te dice, vuelve a empezar, vuelve"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,160",
+				"to": "00:00:15,140"
+			},
+			"offsets": {
+				"from": 14160,
+				"to": 15140
+			},
+			"text": " a empezar, vuelve a empezar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,980",
+				"to": "00:00:17,600"
+			},
+			"offsets": {
+				"from": 15980,
+				"to": 17600
+			},
+			"text": " Y tú fuiste la única persona, amigo, que me marcó."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,600",
+				"to": "00:00:17,900"
+			},
+			"offsets": {
+				"from": 17600,
+				"to": 17900
+			},
+			"text": " El único."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,200",
+				"to": "00:00:19,620"
+			},
+			"offsets": {
+				"from": 18200,
+				"to": 19620
+			},
+			"text": " El único, la única persona."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,180",
+				"to": "00:00:22,720"
+			},
+			"offsets": {
+				"from": 20180,
+				"to": 22720
+			},
+			"text": " Al principio me caíste un poco gordo, pero yo estaba llorando."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,920",
+				"to": "00:00:28,000"
+			},
+			"offsets": {
+				"from": 22920,
+				"to": 28000
+			},
+			"text": " Estaba más pendiente de mi agüite, de mi victimez y de ese..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,000",
+				"to": "00:00:30,810"
+			},
+			"offsets": {
+				"from": 28000,
+				"to": 30810
+			},
+			"text": " Sí me explico que lo que tú me decías, me hablabas cada"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,810",
+				"to": "00:00:31,520"
+			},
+			"offsets": {
+				"from": 30810,
+				"to": 31520
+			},
+			"text": " hora."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,680",
+				"to": "00:00:32,100"
+			},
+			"offsets": {
+				"from": 31680,
+				"to": 32100
+			},
+			"text": " ¿Cómo vas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,320",
+				"to": "00:00:33,240"
+			},
+			"offsets": {
+				"from": 32320,
+				"to": 33240
+			},
+			"text": " Pues, ¿cómo quieres que vaya?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,320",
+				"to": "00:00:35,340"
+			},
+			"offsets": {
+				"from": 33320,
+				"to": 35340
+			},
+			"text": " Pues, no te decía eso, pero, pues, igual."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,820",
+				"to": "00:00:38,860"
+			},
+			"offsets": {
+				"from": 36820,
+				"to": 38860
+			},
+			"text": " Y yo creo que como que tú no te animabas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,980",
+				"to": "00:00:40,990"
+			},
+			"offsets": {
+				"from": 38980,
+				"to": 40990
+			},
+			"text": " Como que las primeras horas no te animabas los primeros"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,990",
+				"to": "00:00:41,380"
+			},
+			"offsets": {
+				"from": 40990,
+				"to": 41380
+			},
+			"text": " días."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,960",
+				"to": "00:00:44,140"
+			},
+			"offsets": {
+				"from": 41960,
+				"to": 44140
+			},
+			"text": " Estabas ahí y me decías, ¿qué necesitas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,960",
+				"to": "00:00:45,900"
+			},
+			"offsets": {
+				"from": 44960,
+				"to": 45900
+			},
+			"text": " ¿En qué te puedo apoyar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,000",
+				"to": "00:00:48,660"
+			},
+			"offsets": {
+				"from": 47000,
+				"to": 48660
+			},
+			"text": " La respuesta, Alejandro, es que necesitas en qué te puedo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,660",
+				"to": "00:00:49,220"
+			},
+			"offsets": {
+				"from": 48660,
+				"to": 49220
+			},
+			"text": " apoyar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,320",
+				"to": "00:00:50,640"
+			},
+			"offsets": {
+				"from": 49320,
+				"to": 50640
+			},
+			"text": " Le digo, no, pues, estamos esperando."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,500",
+				"to": "00:00:52,740"
+			},
+			"offsets": {
+				"from": 51500,
+				"to": 52740
+			},
+			"text": " Investigación, que resuelvan."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,380",
+				"to": "00:00:54,100"
+			},
+			"offsets": {
+				"from": 53380,
+				"to": 54100
+			},
+			"text": " Esperando, esperando."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,800",
+				"to": "00:00:56,040"
+			},
+			"offsets": {
+				"from": 54800,
+				"to": 56040
+			},
+			"text": " Pero nosotros no fuimos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,260",
+				"to": "00:00:56,740"
+			},
+			"offsets": {
+				"from": 56260,
+				"to": 56740
+			},
+			"text": " O sea, ¿qué pasó?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,860",
+				"to": "00:00:59,750"
+			},
+			"offsets": {
+				"from": 56860,
+				"to": 59750
+			},
+			"text": " Entonces, ya cuando entendiste todo el asunto, si dices, oye,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,750",
+				"to": "00:01:04,060"
+			},
+			"offsets": {
+				"from": 59750,
+				"to": 64060
+			},
+			"text": " el 0.3% dice chat GPT de porcentaje que nos regresen las"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,060",
+				"to": "00:01:04,660"
+			},
+			"offsets": {
+				"from": 64060,
+				"to": 64660
+			},
+			"text": " cuentas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,420",
+				"to": "00:01:07,820"
+			},
+			"offsets": {
+				"from": 65420,
+				"to": 67820
+			},
+			"text": " Y entonces, si mismo hay algo que hizo..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,820",
+				"to": "00:01:10,380"
+			},
+			"offsets": {
+				"from": 67820,
+				"to": 70380
+			},
+			"text": " O sea, que fui..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,380",
+				"to": "00:01:13,380"
+			},
+			"offsets": {
+				"from": 70380,
+				"to": 73380
+			},
+			"text": " Estaba yo en contra de la inteligencia artificial."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,380",
+				"to": "00:01:14,900"
+			},
+			"offsets": {
+				"from": 73380,
+				"to": 74900
+			},
+			"text": " De las probabilidades."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,540",
+				"to": "00:01:16,780"
+			},
+			"offsets": {
+				"from": 75540,
+				"to": 76780
+			},
+			"text": " De las probabilidades."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,120",
+				"to": "00:01:18,260"
+			},
+			"offsets": {
+				"from": 77120,
+				"to": 78260
+			},
+			"text": " Es un tema muy importante."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,460",
+				"to": "00:01:18,760"
+			},
+			"offsets": {
+				"from": 78460,
+				"to": 78760
+			},
+			"text": " De las probabilidades."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,760",
+				"to": "00:01:23,260"
+			},
+			"offsets": {
+				"from": 78760,
+				"to": 83260
+			},
+			"text": " Porque es que ahí es donde el ser humano, o sea, nuestro"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,260",
+				"to": "00:01:27,520"
+			},
+			"offsets": {
+				"from": 83260,
+				"to": 87520
+			},
+			"text": " cerebro está todo el tiempo calculando probabilidades."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,560",
+				"to": "00:01:30,200"
+			},
+			"offsets": {
+				"from": 88560,
+				"to": 90200
+			},
+			"text": " Y el AI y todo esto también."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,200",
+				"to": "00:01:35,020"
+			},
+			"offsets": {
+				"from": 90200,
+				"to": 95020
+			},
+			"text": " Pero yo te voy a decir una cosa fuerte que nunca he escuchado."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,700",
+				"to": "00:01:38,260"
+			},
+			"offsets": {
+				"from": 96700,
+				"to": 98260
+			},
+			"text": " AI no tiene a Dios en la ecuación."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,360",
+				"to": "00:01:42,360"
+			},
+			"offsets": {
+				"from": 101360,
+				"to": 102360
+			},
+			"text": " ¿Sentiste lo que te estoy diciendo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,400",
+				"to": "00:01:43,400"
+			},
+			"offsets": {
+				"from": 102400,
+				"to": 103400
+			},
+			"text": " Sí, como..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,400",
+				"to": "00:01:47,040"
+			},
+			"offsets": {
+				"from": 103400,
+				"to": 107040
+			},
+			"text": " Los robots no tienen Dios."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,420",
+				"to": "00:01:49,000"
+			},
+			"offsets": {
+				"from": 108420,
+				"to": 109000
+			},
+			"text": " Nosotros sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,320",
+				"to": "00:01:55,650"
+			},
+			"offsets": {
+				"from": 112320,
+				"to": 115650
+			},
+			"text": " Y yo me atreví a decirte, me dejo de llamar a Alejandro, me"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,650",
+				"to": "00:01:59,380"
+			},
+			"offsets": {
+				"from": 115650,
+				"to": 119380
+			},
+			"text": " sacas de tu lista de amigos, dejamos ahí..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,380",
+				"to": "00:02:02,240"
+			},
+			"offsets": {
+				"from": 119380,
+				"to": 122240
+			},
+			"text": " Me dejas de hablar, me dejas de hablar, si no te devuelven"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,240",
+				"to": "00:02:04,780"
+			},
+			"offsets": {
+				"from": 122240,
+				"to": 124780
+			},
+			"text": " todas las cuentas en tanto tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,240",
+				"to": "00:02:09,220"
+			},
+			"offsets": {
+				"from": 126240,
+				"to": 129220
+			},
+			"text": " Y ahí es donde viene algo que supera todo el entendimiento."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,240",
+				"to": "00:02:10,540"
+			},
+			"offsets": {
+				"from": 130240,
+				"to": 130540
+			},
+			"text": " ¿Ves?"
+		}
+	]
+}

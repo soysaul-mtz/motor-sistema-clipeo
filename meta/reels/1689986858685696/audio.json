@@ -1,0 +1,1231 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,510"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2510
+			},
+			"text": " ¿Una persona sí sabe realmente y se da cuenta cuando la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,510",
+				"to": "00:00:03,960"
+			},
+			"offsets": {
+				"from": 2510,
+				"to": 3960
+			},
+			"text": " otra persona no te quiere?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,200",
+				"to": "00:00:05,360"
+			},
+			"offsets": {
+				"from": 4200,
+				"to": 5360
+			},
+			"text": " Yo estoy segura que sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,660",
+				"to": "00:00:05,900"
+			},
+			"offsets": {
+				"from": 5660,
+				"to": 5900
+			},
+			"text": " ¿Sí?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,060",
+				"to": "00:00:06,420"
+			},
+			"offsets": {
+				"from": 6060,
+				"to": 6420
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,660",
+				"to": "00:00:06,860"
+			},
+			"offsets": {
+				"from": 6660,
+				"to": 6860
+			},
+			"text": " ¿Sí?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,760",
+				"to": "00:00:08,240"
+			},
+			"offsets": {
+				"from": 7760,
+				"to": 8240
+			},
+			"text": " Sí, piénsalo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,240",
+				"to": "00:00:10,840"
+			},
+			"offsets": {
+				"from": 8240,
+				"to": 10840
+			},
+			"text": " Yo también digo que sí, solo que se justifica."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,180",
+				"to": "00:00:13,700"
+			},
+			"offsets": {
+				"from": 11180,
+				"to": 13700
+			},
+			"text": " Nos la pasamos justificándolo y no lo quieres ver."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,980",
+				"to": "00:00:16,900"
+			},
+			"offsets": {
+				"from": 13980,
+				"to": 16900
+			},
+			"text": " A mí, literal, esta semana hubo una paciente que me decía,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,260",
+				"to": "00:00:20,490"
+			},
+			"offsets": {
+				"from": 17260,
+				"to": 20490
+			},
+			"text": " Mari Carmen, le escribí para pedirle ayuda de unas cosas de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,490",
+				"to": "00:00:22,020"
+			},
+			"offsets": {
+				"from": 20490,
+				"to": 22020
+			},
+			"text": " mi coche y no me contestó."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,120",
+				"to": "00:00:25,020"
+			},
+			"offsets": {
+				"from": 23120,
+				"to": 25020
+			},
+			"text": " Y entonces, ¿qué? Pues no me dijo nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,160",
+				"to": "00:00:28,820"
+			},
+			"offsets": {
+				"from": 25160,
+				"to": 28820
+			},
+			"text": " Y yo, es que no te contestó, te dijo, ya te contestó."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,820",
+				"to": "00:00:30,600"
+			},
+			"offsets": {
+				"from": 28820,
+				"to": 30600
+			},
+			"text": " El silencio es una respuesta, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,040",
+				"to": "00:00:35,100"
+			},
+			"offsets": {
+				"from": 31040,
+				"to": 35100
+			},
+			"text": " Y entonces, al final, ¿qué te dijo con esa no respuesta?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,280",
+				"to": "00:00:36,400"
+			},
+			"offsets": {
+				"from": 35280,
+				"to": 36400
+			},
+			"text": " Con ese dejarte en visto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,500",
+				"to": "00:00:37,660"
+			},
+			"offsets": {
+				"from": 36500,
+				"to": 37660
+			},
+			"text": " Y ya se atrevió a decirlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,060",
+				"to": "00:00:40,850"
+			},
+			"offsets": {
+				"from": 38060,
+				"to": 40850
+			},
+			"text": " Pero sí, sí te alcanzas a dar cuenta, pero no lo quieres"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,850",
+				"to": "00:00:41,760"
+			},
+			"offsets": {
+				"from": 40850,
+				"to": 41760
+			},
+			"text": " reconocer."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,840",
+				"to": "00:00:45,000"
+			},
+			"offsets": {
+				"from": 41840,
+				"to": 45000
+			},
+			"text": " Claro, yo creo que el amor se siente, pero el desamor se siente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,000",
+				"to": "00:00:45,480"
+			},
+			"offsets": {
+				"from": 45000,
+				"to": 45480
+			},
+			"text": " más."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,140",
+				"to": "00:00:49,800"
+			},
+			"offsets": {
+				"from": 46140,
+				"to": 49800
+			},
+			"text": " Lo que pasa es que muchas veces pensamos que si yo te insisto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,920",
+				"to": "00:00:53,180"
+			},
+			"offsets": {
+				"from": 49920,
+				"to": 53180
+			},
+			"text": " que si yo te digo por acá, si te obligo un poquito,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,380",
+				"to": "00:00:55,960"
+			},
+			"offsets": {
+				"from": 53380,
+				"to": 55960
+			},
+			"text": " si te dejo que medio me quieras, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,020",
+				"to": "00:00:57,400"
+			},
+			"offsets": {
+				"from": 56020,
+				"to": 57400
+			},
+			"text": " Pero bueno, ahí sigues."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,800",
+				"to": "00:00:59,440"
+			},
+			"offsets": {
+				"from": 57800,
+				"to": 59440
+			},
+			"text": " Es que, ¿sabes por qué te lo pregunto?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,720",
+				"to": "00:01:02,240"
+			},
+			"offsets": {
+				"from": 59720,
+				"to": 62240
+			},
+			"text": " O sea, y me voy a poner yo de ejemplo para no balconear a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,240",
+				"to": "00:01:02,660"
+			},
+			"offsets": {
+				"from": 62240,
+				"to": 62660
+			},
+			"text": " nadie,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,740",
+				"to": "00:01:04,120"
+			},
+			"offsets": {
+				"from": 62740,
+				"to": 64120
+			},
+			"text": " ni decir que el amigo de un amigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,460",
+				"to": "00:01:08,300"
+			},
+			"offsets": {
+				"from": 65460,
+				"to": 68300
+			},
+			"text": " Hace muchos años, antes de que yo me casara, cuando yo andaba"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,300",
+				"to": "00:01:08,720"
+			},
+			"offsets": {
+				"from": 68300,
+				"to": 68720
+			},
+			"text": " de vago,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,980",
+				"to": "00:01:10,800"
+			},
+			"offsets": {
+				"from": 68980,
+				"to": 70800
+			},
+			"text": " yo tenía una novia muy bonita hace muchos años."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,540",
+				"to": "00:01:14,600"
+			},
+			"offsets": {
+				"from": 71540,
+				"to": 74600
+			},
+			"text": " Y al principio la quería mucho, estábamos enamorados,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,800",
+				"to": "00:01:19,060"
+			},
+			"offsets": {
+				"from": 74800,
+				"to": 79060
+			},
+			"text": " pero pues luego me gustó otra chava y se crea una confusión."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,140",
+				"to": "00:01:23,030"
+			},
+			"offsets": {
+				"from": 79140,
+				"to": 83030
+			},
+			"text": " El punto es que a mí me gustaba ella y me atraía demasiado"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,030",
+				"to": "00:01:24,280"
+			},
+			"offsets": {
+				"from": 83030,
+				"to": 84280
+			},
+			"text": " físicamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,460",
+				"to": "00:01:28,670"
+			},
+			"offsets": {
+				"from": 84460,
+				"to": 88670
+			},
+			"text": " O sea, físicamente era una explosión muy divertida y yo no"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,670",
+				"to": "00:01:29,840"
+			},
+			"offsets": {
+				"from": 88670,
+				"to": 89840
+			},
+			"text": " la podía dejar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,000",
+				"to": "00:01:31,760"
+			},
+			"offsets": {
+				"from": 91000,
+				"to": 91760
+			},
+			"text": " O sea, no la podía dejar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,000",
+				"to": "00:01:35,710"
+			},
+			"offsets": {
+				"from": 92000,
+				"to": 95710
+			},
+			"text": " Yo ya no la quería, ya no estaba enamorado, pero no la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,710",
+				"to": "00:01:36,580"
+			},
+			"offsets": {
+				"from": 95710,
+				"to": 96580
+			},
+			"text": " podía dejar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,740",
+				"to": "00:01:37,260"
+			},
+			"offsets": {
+				"from": 96740,
+				"to": 97260
+			},
+			"text": " ¿Sí me explico?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,380",
+				"to": "00:01:38,020"
+			},
+			"offsets": {
+				"from": 97380,
+				"to": 98020
+			},
+			"text": " Amor tóxico."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,320",
+				"to": "00:01:39,740"
+			},
+			"offsets": {
+				"from": 98320,
+				"to": 99740
+			},
+			"text": " No sé, ustedes me dirán."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,880",
+				"to": "00:01:40,020"
+			},
+			"offsets": {
+				"from": 99880,
+				"to": 100020
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,640",
+				"to": "00:01:44,470"
+			},
+			"offsets": {
+				"from": 100640,
+				"to": 104470
+			},
+			"text": " Pero realmente fueron siete u ocho meses donde lo que más"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,470",
+				"to": "00:01:45,980"
+			},
+			"offsets": {
+				"from": 104470,
+				"to": 105980
+			},
+			"text": " había era por relaciones."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,240",
+				"to": "00:01:48,760"
+			},
+			"offsets": {
+				"from": 107240,
+				"to": 108760
+			},
+			"text": " Y eran muy placenteras."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,280",
+				"to": "00:01:52,430"
+			},
+			"offsets": {
+				"from": 109280,
+				"to": 112430
+			},
+			"text": " Y pues obviamente había, ella sí estaba muy enamorada de mí"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,430",
+				"to": "00:01:53,340"
+			},
+			"offsets": {
+				"from": 112430,
+				"to": 113340
+			},
+			"text": " en ese momento."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,820",
+				"to": "00:01:54,620"
+			},
+			"offsets": {
+				"from": 113820,
+				"to": 114620
+			},
+			"text": " Y seguía enamorada."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,840",
+				"to": "00:01:58,400"
+			},
+			"offsets": {
+				"from": 115840,
+				"to": 118400
+			},
+			"text": " Yo ya no había te amo, ya no había ese tipo de cuestiones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,580",
+				"to": "00:02:01,280"
+			},
+			"offsets": {
+				"from": 118580,
+				"to": 121280
+			},
+			"text": " pero pues había, había este, delicioso."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,240",
+				"to": "00:02:04,680"
+			},
+			"offsets": {
+				"from": 122240,
+				"to": 124680
+			},
+			"text": " Y ahorita que las escucho realmente me pregunto esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,680",
+				"to": "00:02:08,980"
+			},
+			"offsets": {
+				"from": 124680,
+				"to": 128980
+			},
+			"text": " Digo, yo nunca le dije ya no te amo, estoy contigo por esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,100",
+				"to": "00:02:10,540"
+			},
+			"offsets": {
+				"from": 129100,
+				"to": 130540
+			},
+			"text": " Pero seguía perpetuando."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,940",
+				"to": "00:02:13,160"
+			},
+			"offsets": {
+				"from": 130940,
+				"to": 133160
+			},
+			"text": " Sí era más distante, trataba en contestar los mensajes."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,300",
+				"to": "00:02:16,060"
+			},
+			"offsets": {
+				"from": 133300,
+				"to": 136060
+			},
+			"text": " En aquella época era la época del Blackberry Pin."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,480",
+				"to": "00:02:17,700"
+			},
+			"offsets": {
+				"from": 136480,
+				"to": 137700
+			},
+			"text": " Cuando te mandabas un pino."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,420",
+				"to": "00:02:21,250"
+			},
+			"offsets": {
+				"from": 138420,
+				"to": 141250
+			},
+			"text": " Pero, o sea, ella realmente sabía que yo la había dejado de"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,250",
+				"to": "00:02:22,000"
+			},
+			"offsets": {
+				"from": 141250,
+				"to": 142000
+			},
+			"text": " querer."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,100",
+				"to": "00:02:24,660"
+			},
+			"offsets": {
+				"from": 142100,
+				"to": 144660
+			},
+			"text": " Aunque esos siete meses, no lo sé, por eso se los pregunto."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,900",
+				"to": "00:02:25,260"
+			},
+			"offsets": {
+				"from": 144900,
+				"to": 145260
+			},
+			"text": " O sea, es..."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,260",
+				"to": "00:02:27,440"
+			},
+			"offsets": {
+				"from": 145260,
+				"to": 147440
+			},
+			"text": " Yo estoy segura que sí sabía que la había dejado de querer."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,620",
+				"to": "00:02:32,560"
+			},
+			"offsets": {
+				"from": 147620,
+				"to": 152560
+			},
+			"text": " Pero obviamente en ese momento, si yo te amo, ¿qué sucede?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,560",
+				"to": "00:02:34,220"
+			},
+			"offsets": {
+				"from": 152560,
+				"to": 154220
+			},
+			"text": " Voy a hacer todo lo posible, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,280",
+				"to": "00:02:36,360"
+			},
+			"offsets": {
+				"from": 154280,
+				"to": 156360
+			},
+			"text": " Por pensar, porque nos autoconvencemos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,540",
+				"to": "00:02:37,240"
+			},
+			"offsets": {
+				"from": 156540,
+				"to": 157240
+			},
+			"text": " Por eso es que se necesita..."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,240",
+				"to": "00:02:38,640"
+			},
+			"offsets": {
+				"from": 157240,
+				"to": 158640
+			},
+			"text": " A la mujer se autoconvence."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,660",
+				"to": "00:02:38,980"
+			},
+			"offsets": {
+				"from": 158660,
+				"to": 158980
+			},
+			"text": " Claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,280",
+				"to": "00:02:42,400"
+			},
+			"offsets": {
+				"from": 159280,
+				"to": 162400
+			},
+			"text": " Y también los hombres te autoconvences de, bueno, pero, oye..."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,400",
+				"to": "00:02:42,980"
+			},
+			"offsets": {
+				"from": 162400,
+				"to": 162980
+			},
+			"text": " Justificas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,200",
+				"to": "00:02:43,680"
+			},
+			"offsets": {
+				"from": 163200,
+				"to": 163680
+			},
+			"text": " Justificas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,840",
+				"to": "00:02:46,580"
+			},
+			"offsets": {
+				"from": 163840,
+				"to": 166580
+			},
+			"text": " Pero sí me hace caso y aparte el sexo es muy bueno."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,800",
+				"to": "00:02:47,040"
+			},
+			"offsets": {
+				"from": 166800,
+				"to": 167040
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,140",
+				"to": "00:02:50,140"
+			},
+			"offsets": {
+				"from": 167140,
+				"to": 170140
+			},
+			"text": " Que el sexo sea muy bueno no significa que haya amor."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,220",
+				"to": "00:02:51,580"
+			},
+			"offsets": {
+				"from": 170220,
+				"to": 171580
+			},
+			"text": " El amor es construcción."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,180",
+				"to": "00:02:56,080"
+			},
+			"offsets": {
+				"from": 172180,
+				"to": 176080
+			},
+			"text": " De hecho, una relación, una parte y un ingrediente es la atracción."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:56,300",
+				"to": "00:02:59,410"
+			},
+			"offsets": {
+				"from": 176300,
+				"to": 179410
+			},
+			"text": " Pero para tener una relación de pareja se necesitan muchos"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,410",
+				"to": "00:03:00,680"
+			},
+			"offsets": {
+				"from": 179410,
+				"to": 180680
+			},
+			"text": " más ingredientes."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:00,780",
+				"to": "00:03:03,440"
+			},
+			"offsets": {
+				"from": 180780,
+				"to": 183440
+			},
+			"text": " Ahora, yo ahí lo que diría ella, claro que te empiezas a"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:03,440",
+				"to": "00:03:05,380"
+			},
+			"offsets": {
+				"from": 183440,
+				"to": 185380
+			},
+			"text": " dar cuenta cuando alguien ya no te ama."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:05,860",
+				"to": "00:03:07,260"
+			},
+			"offsets": {
+				"from": 185860,
+				"to": 187260
+			},
+			"text": " Pero la mente quiere..."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,260",
+				"to": "00:03:07,820"
+			},
+			"offsets": {
+				"from": 187260,
+				"to": 187820
+			},
+			"text": " Pero la mente quiere..."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,820",
+				"to": "00:03:12,280"
+			},
+			"offsets": {
+				"from": 187820,
+				"to": 192280
+			},
+			"text": " A ver, el ser humano está hecho para evitar el dolor."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,540",
+				"to": "00:03:16,820"
+			},
+			"offsets": {
+				"from": 192540,
+				"to": 196820
+			},
+			"text": " Entonces, ella, como queriendo evitar el dolor, lo que hace"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,820",
+				"to": "00:03:20,300"
+			},
+			"offsets": {
+				"from": 196820,
+				"to": 200300
+			},
+			"text": " es justificar, contarse sus propias historias."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:20,540",
+				"to": "00:03:24,260"
+			},
+			"offsets": {
+				"from": 200540,
+				"to": 204260
+			},
+			"text": " Y sobre todo es como quererte aferrar a una historia que tú"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:24,260",
+				"to": "00:03:26,280"
+			},
+			"offsets": {
+				"from": 204260,
+				"to": 206280
+			},
+			"text": " te estás contando de que..."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:26,280",
+				"to": "00:03:28,700"
+			},
+			"offsets": {
+				"from": 206280,
+				"to": 208700
+			},
+			"text": " Es que sí me ama porque si no, no quisiera estar conmigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:28,800",
+				"to": "00:03:30,160"
+			},
+			"offsets": {
+				"from": 208800,
+				"to": 210160
+			},
+			"text": " Es que sí me ama por esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:30,440",
+				"to": "00:03:33,820"
+			},
+			"offsets": {
+				"from": 210440,
+				"to": 213820
+			},
+			"text": " Y es justo lo que dijo Mónica, cuando ya te pones en descuento"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:33,820",
+				"to": "00:03:35,540"
+			},
+			"offsets": {
+				"from": 213820,
+				"to": 215540
+			},
+			"text": " y aceptas solo migajas."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:36,000",
+				"to": "00:03:37,640"
+			},
+			"offsets": {
+				"from": 216000,
+				"to": 217640
+			},
+			"text": " ¿Quién acabó terminando esa relación?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:38,140",
+				"to": "00:03:38,400"
+			},
+			"offsets": {
+				"from": 218140,
+				"to": 218400
+			},
+			"text": " Yo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:39,120",
+				"to": "00:03:39,520"
+			},
+			"offsets": {
+				"from": 219120,
+				"to": 219520
+			},
+			"text": " Exacto."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:40,440",
+				"to": "00:03:40,840"
+			},
+			"offsets": {
+				"from": 220440,
+				"to": 220840
+			},
+			"text": " Exactamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:41,060",
+				"to": "00:03:42,280"
+			},
+			"offsets": {
+				"from": 221060,
+				"to": 222280
+			},
+			"text": " Pero me costó mucho trabajo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:42,400",
+				"to": "00:03:43,700"
+			},
+			"offsets": {
+				"from": 222400,
+				"to": 223700
+			},
+			"text": " Si se ocupan huevos para terminar una relación."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,740",
+				"to": "00:03:45,660"
+			},
+			"offsets": {
+				"from": 223740,
+				"to": 225660
+			},
+			"text": " No, y es que ahí también estabas en..."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:45,660",
+				"to": "00:03:48,890"
+			},
+			"offsets": {
+				"from": 225660,
+				"to": 228890
+			},
+			"text": " Bueno, no enamorado, pero enganchado de la química cerebral"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:48,890",
+				"to": "00:03:50,540"
+			},
+			"offsets": {
+				"from": 228890,
+				"to": 230540
+			},
+			"text": " que te daba toda la..."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:50,540",
+				"to": "00:03:52,420"
+			},
+			"offsets": {
+				"from": 230540,
+				"to": 232420
+			},
+			"text": " ¿A qué te refieres?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:52,480",
+				"to": "00:03:54,540"
+			},
+			"offsets": {
+				"from": 232480,
+				"to": 234540
+			},
+			"text": " Lo que nosotros los hombres le llamamos..."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:54,540",
+				"to": "00:03:56,040"
+			},
+			"offsets": {
+				"from": 234540,
+				"to": 236040
+			},
+			"text": " ¿A eso te refieres?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:56,040",
+				"to": "00:03:56,460"
+			},
+			"offsets": {
+				"from": 236040,
+				"to": 236460
+			},
+			"text": " Sí, no."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:56,740",
+				"to": "00:03:58,820"
+			},
+			"offsets": {
+				"from": 236740,
+				"to": 238820
+			},
+			"text": " De que es más elegante, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:58,860",
+				"to": "00:03:59,540"
+			},
+			"offsets": {
+				"from": 238860,
+				"to": 239540
+			},
+			"text": " La química..."
+		}
+	]
+}

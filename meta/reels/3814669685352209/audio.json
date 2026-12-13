@@ -1,0 +1,120 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,130"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3130
+			},
+			"text": " No heredarás el reino de los cielos porque te gustan las"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,130",
+				"to": "00:00:04,500"
+			},
+			"offsets": {
+				"from": 3130,
+				"to": 4500
+			},
+			"text": " mujeres, ¿qué piensas de eso?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,160",
+				"to": "00:00:06,860"
+			},
+			"offsets": {
+				"from": 5160,
+				"to": 6860
+			},
+			"text": " Que nadie me puede juzgar más que Dios."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,220",
+				"to": "00:00:11,560"
+			},
+			"offsets": {
+				"from": 8220,
+				"to": 11560
+			},
+			"text": " El día que yo esté frente a Él, Él me dirá sí o no, y será"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,560",
+				"to": "00:00:12,780"
+			},
+			"offsets": {
+				"from": 11560,
+				"to": 12780
+			},
+			"text": " su decisión."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,000",
+				"to": "00:00:16,760"
+			},
+			"offsets": {
+				"from": 14000,
+				"to": 16760
+			},
+			"text": " Pero mientras tanto yo voy a seguir recaudando corazones"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,760",
+				"to": "00:00:17,600"
+			},
+			"offsets": {
+				"from": 16760,
+				"to": 17600
+			},
+			"text": " para Él."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,140",
+				"to": "00:00:21,280"
+			},
+			"offsets": {
+				"from": 20140,
+				"to": 21280
+			},
+			"text": " Es lo que te puedo decir."
+		}
+	]
+}

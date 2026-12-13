@@ -1,0 +1,373 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,700"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1700
+			},
+			"text": " Yo toda mi vida he acumulado por miedo, Alejandro."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,800",
+				"to": "00:00:05,240"
+			},
+			"offsets": {
+				"from": 1800,
+				"to": 5240
+			},
+			"text": " Que para mí la acumulación, por ejemplo, de oro, plata, acciones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,240",
+				"to": "00:00:05,980"
+			},
+			"offsets": {
+				"from": 5240,
+				"to": 5980
+			},
+			"text": " es un hobby."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,220",
+				"to": "00:00:06,800"
+			},
+			"offsets": {
+				"from": 6220,
+				"to": 6800
+			},
+			"text": " Ahí está la clave."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,980",
+				"to": "00:00:07,320"
+			},
+			"offsets": {
+				"from": 6980,
+				"to": 7320
+			},
+			"text": " Me fascina."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,320",
+				"to": "00:00:08,060"
+			},
+			"offsets": {
+				"from": 7320,
+				"to": 8060
+			},
+			"text": " Ven lo que acabo de decir."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,160",
+				"to": "00:00:08,780"
+			},
+			"offsets": {
+				"from": 8160,
+				"to": 8780
+			},
+			"text": " Esto es poderoso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,240",
+				"to": "00:00:11,700"
+			},
+			"offsets": {
+				"from": 9240,
+				"to": 11700
+			},
+			"text": " Miedo, miedo a la pobreza."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,380",
+				"to": "00:00:14,000"
+			},
+			"offsets": {
+				"from": 12380,
+				"to": 14000
+			},
+			"text": " Miedo al internado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,120",
+				"to": "00:00:15,620"
+			},
+			"offsets": {
+				"from": 14120,
+				"to": 15620
+			},
+			"text": " Miedo a todas las cosas que me pasaron."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,680",
+				"to": "00:00:16,320"
+			},
+			"offsets": {
+				"from": 15680,
+				"to": 16320
+			},
+			"text": " Ahí salió ya."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,540",
+				"to": "00:00:17,340"
+			},
+			"offsets": {
+				"from": 16540,
+				"to": 17340
+			},
+			"text": " Pero no soy el único."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,300",
+				"to": "00:00:20,320"
+			},
+			"offsets": {
+				"from": 18300,
+				"to": 20320
+			},
+			"text": " Mucha gente está haciendo plata, amigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,320",
+				"to": "00:00:25,140"
+			},
+			"offsets": {
+				"from": 20320,
+				"to": 25140
+			},
+			"text": " No por la abundancia, no por un hobby, no por divertirse,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,140",
+				"to": "00:00:27,380"
+			},
+			"offsets": {
+				"from": 25140,
+				"to": 27380
+			},
+			"text": " no por miedo, por miedo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,500",
+				"to": "00:00:30,610"
+			},
+			"offsets": {
+				"from": 27500,
+				"to": 30610
+			},
+			"text": " Por esa hambre, esa hambre que nos hizo crecer, que nos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,610",
+				"to": "00:00:32,300"
+			},
+			"offsets": {
+				"from": 30610,
+				"to": 32300
+			},
+			"text": " hizo alejarnos del miedo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,380",
+				"to": "00:00:35,220"
+			},
+			"offsets": {
+				"from": 32380,
+				"to": 35220
+			},
+			"text": " Yo sé muy bien, el público que me sigue, conectan conmigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,380",
+				"to": "00:00:35,860"
+			},
+			"offsets": {
+				"from": 35380,
+				"to": 35860
+			},
+			"text": " ¿Sí me explico?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,200",
+				"to": "00:00:36,820"
+			},
+			"offsets": {
+				"from": 36200,
+				"to": 36820
+			},
+			"text": " Ahí está la clave."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,980",
+				"to": "00:00:38,540"
+			},
+			"offsets": {
+				"from": 36980,
+				"to": 38540
+			},
+			"text": " Ese es un bloque que se me acaba de quitar, amigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,720",
+				"to": "00:00:41,810"
+			},
+			"offsets": {
+				"from": 38720,
+				"to": 41810
+			},
+			"text": " Pero cuando visualicen, cuando decreten, cuando manifiesten,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,810",
+				"to": "00:00:43,600"
+			},
+			"offsets": {
+				"from": 41810,
+				"to": 43600
+			},
+			"text": " va por hobby, va por propósito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,620",
+				"to": "00:00:44,140"
+			},
+			"offsets": {
+				"from": 43620,
+				"to": 44140
+			},
+			"text": " Sí, por gozo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,300",
+				"to": "00:00:46,320"
+			},
+			"offsets": {
+				"from": 44300,
+				"to": 46320
+			},
+			"text": " Por gozo, porque te gusta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,340",
+				"to": "00:00:47,300"
+			},
+			"offsets": {
+				"from": 46340,
+				"to": 47300
+			},
+			"text": " No acumular por miedo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,300",
+				"to": "00:00:50,160"
+			},
+			"offsets": {
+				"from": 47300,
+				"to": 50160
+			},
+			"text": " No acumular por miedo, sino porque te gusta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,260",
+				"to": "00:00:50,680"
+			},
+			"offsets": {
+				"from": 50260,
+				"to": 50680
+			},
+			"text": " Es un hábito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,680",
+				"to": "00:00:54,010"
+			},
+			"offsets": {
+				"from": 50680,
+				"to": 54010
+			},
+			"text": " Es decir, de moneda en moneda, de moneda de plata en moneda"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,010",
+				"to": "00:00:55,780"
+			},
+			"offsets": {
+				"from": 54010,
+				"to": 55780
+			},
+			"text": " de plata, de acción en acción."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,500",
+				"to": "00:00:58,820"
+			},
+			"offsets": {
+				"from": 57500,
+				"to": 58820
+			},
+			"text": " CC por Antarctica Films Argentina"
+		}
+	]
+}

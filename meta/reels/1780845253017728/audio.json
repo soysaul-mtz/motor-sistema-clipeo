@@ -1,0 +1,549 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,740"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4740
+			},
+			"text": " Porque todo el mundo quiere tu dinero, el SAT, los impuestos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,740",
+				"to": "00:00:07,580"
+			},
+			"offsets": {
+				"from": 4740,
+				"to": 7580
+			},
+			"text": " todo el mundo quiere tu dinero, entonces ¿a qué te dedicas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,580",
+				"to": "00:00:11,340"
+			},
+			"offsets": {
+				"from": 7580,
+				"to": 11340
+			},
+			"text": " A cuidarlo, no te vas a llevar nada, pero estás cuidándolo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,340",
+				"to": "00:00:14,980"
+			},
+			"offsets": {
+				"from": 11340,
+				"to": 14980
+			},
+			"text": " Dice en tu libro, cuanto más tienes, más miedo te va a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,980",
+				"to": "00:00:18,620"
+			},
+			"offsets": {
+				"from": 14980,
+				"to": 18620
+			},
+			"text": " perder, cuanto más eres, más libre te vuelves."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,340",
+				"to": "00:00:22,040"
+			},
+			"offsets": {
+				"from": 19340,
+				"to": 22040
+			},
+			"text": " A ver, todos los estudios te dicen, si tú estás en nivel de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,040",
+				"to": "00:00:25,560"
+			},
+			"offsets": {
+				"from": 22040,
+				"to": 25560
+			},
+			"text": " pobreza, claro que el dinero es muy importante, porque te"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,560",
+				"to": "00:00:28,680"
+			},
+			"offsets": {
+				"from": 25560,
+				"to": 28680
+			},
+			"text": " cubre alimentación, enfermedad, todo esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,680",
+				"to": "00:00:33,260"
+			},
+			"offsets": {
+				"from": 29680,
+				"to": 33260
+			},
+			"text": " Y pasar de esos niveles es importante, pero cuando empiezas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,260",
+				"to": "00:00:36,340"
+			},
+			"offsets": {
+				"from": 33260,
+				"to": 36340
+			},
+			"text": " a tener más de lo que necesitas y no sabes pararle,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,340",
+				"to": "00:00:38,280"
+			},
+			"offsets": {
+				"from": 36340,
+				"to": 38280
+			},
+			"text": " entonces ¿a qué te dedicas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,280",
+				"to": "00:00:42,180"
+			},
+			"offsets": {
+				"from": 38280,
+				"to": 42180
+			},
+			"text": " En un capitalismo desbordante, a cuidarlo, porque todo el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,180",
+				"to": "00:00:45,840"
+			},
+			"offsets": {
+				"from": 42180,
+				"to": 45840
+			},
+			"text": " mundo quiere tu dinero, el SAT, los impuestos, todo el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,840",
+				"to": "00:00:50,350"
+			},
+			"offsets": {
+				"from": 45840,
+				"to": 50350
+			},
+			"text": " mundo quiere tu dinero, entonces ¿a qué te dedicas? A cuidarlo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,350",
+				"to": "00:00:53,360"
+			},
+			"offsets": {
+				"from": 50350,
+				"to": 53360
+			},
+			"text": " no te vas a llevar nada, pero estás cuidándolo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,360",
+				"to": "00:00:57,140"
+			},
+			"offsets": {
+				"from": 53360,
+				"to": 57140
+			},
+			"text": " Entonces, por eso, estar en el medio y saber dónde pararle"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,140",
+				"to": "00:01:00,860"
+			},
+			"offsets": {
+				"from": 57140,
+				"to": 60860
+			},
+			"text": " y dónde frenarte, y lo mismo lo que tú dices en una empresa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,860",
+				"to": "00:01:02,920"
+			},
+			"offsets": {
+				"from": 60860,
+				"to": 62920
+			},
+			"text": " ¿qué tamaño quieres tener?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,160",
+				"to": "00:01:07,200"
+			},
+			"offsets": {
+				"from": 63160,
+				"to": 67200
+			},
+			"text": " La empresa es un fin o es un medio, pero pareciera que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,200",
+				"to": "00:01:11,880"
+			},
+			"offsets": {
+				"from": 67200,
+				"to": 71880
+			},
+			"text": " estamos en una ruta en la que, que siga, que siga, que siga"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,880",
+				"to": "00:01:14,320"
+			},
+			"offsets": {
+				"from": 71880,
+				"to": 74320
+			},
+			"text": " produciendo, ¿está bien?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,660",
+				"to": "00:01:17,370"
+			},
+			"offsets": {
+				"from": 74660,
+				"to": 77370
+			},
+			"text": " ¿Y qué tienes que hacer? Ah, tengo que sacrificar mi tiempo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,370",
+				"to": "00:01:20,280"
+			},
+			"offsets": {
+				"from": 77370,
+				"to": 80280
+			},
+			"text": " y dedicar más tiempo y no puedo hacer las cosas que me gustan,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,280",
+				"to": "00:01:21,540"
+			},
+			"offsets": {
+				"from": 80280,
+				"to": 81540
+			},
+			"text": " pues no seas bruto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,260",
+				"to": "00:01:26,830"
+			},
+			"offsets": {
+				"from": 83260,
+				"to": 86830
+			},
+			"text": " A lo mejor es tiempo de vender tu empresa, poner menos riesgo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,830",
+				"to": "00:01:30,040"
+			},
+			"offsets": {
+				"from": 86830,
+				"to": 90040
+			},
+			"text": " en tu empresa y dedicarte a las cosas que quieres, a la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,040",
+				"to": "00:01:34,130"
+			},
+			"offsets": {
+				"from": 90040,
+				"to": 94130
+			},
+			"text": " música, lo que tú quieras hacer, pero nadie lo hace, ¿sabes"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,130",
+				"to": "00:01:35,000"
+			},
+			"offsets": {
+				"from": 94130,
+				"to": 95000
+			},
+			"text": " por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,540",
+				"to": "00:01:38,780"
+			},
+			"offsets": {
+				"from": 95540,
+				"to": 98780
+			},
+			"text": " Porque eso no está bien visto en el mundo capitalista. ¿Cómo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,780",
+				"to": "00:01:41,180"
+			},
+			"offsets": {
+				"from": 98780,
+				"to": 101180
+			},
+			"text": " que te frenaste? ¿Por qué no la creces?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,460",
+				"to": "00:01:46,000"
+			},
+			"offsets": {
+				"from": 102460,
+				"to": 106000
+			},
+			"text": " Y luego te pasa, le heredas a los hijos. A mí me ha tocado"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,000",
+				"to": "00:01:49,050"
+			},
+			"offsets": {
+				"from": 106000,
+				"to": 109050
+			},
+			"text": " muchos emprendedores que les digo, a ver, ustedes trabajan"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,050",
+				"to": "00:01:52,280"
+			},
+			"offsets": {
+				"from": 109050,
+				"to": 112280
+			},
+			"text": " en el negocio que heredaron de papá, y les preguntaron si"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,280",
+				"to": "00:01:53,180"
+			},
+			"offsets": {
+				"from": 112280,
+				"to": 113180
+			},
+			"text": " lo querían."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,940",
+				"to": "00:01:56,820"
+			},
+			"offsets": {
+				"from": 113940,
+				"to": 116820
+			},
+			"text": " Pues no, me dice, dice uno, no, pues no nos preguntaron,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,820",
+				"to": "00:01:59,460"
+			},
+			"offsets": {
+				"from": 116820,
+				"to": 119460
+			},
+			"text": " pero nos pagan lo que nadie nos pagaría."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,460",
+				"to": "00:02:03,630"
+			},
+			"offsets": {
+				"from": 120460,
+				"to": 123630
+			},
+			"text": " Ok, y si ustedes pudieran ese dinero tenerlo y trabajaron"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,630",
+				"to": "00:02:08,020"
+			},
+			"offsets": {
+				"from": 123630,
+				"to": 128020
+			},
+			"text": " en otra cosa, ¿quiénes preferirían? 98% levantan la mano."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,820",
+				"to": "00:02:09,620"
+			},
+			"offsets": {
+				"from": 128820,
+				"to": 129620
+			},
+			"text": " Los compraron."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,240",
+				"to": "00:02:10,400"
+			},
+			"offsets": {
+				"from": 130240,
+				"to": 130400
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,520",
+				"to": "00:02:13,980"
+			},
+			"offsets": {
+				"from": 131520,
+				"to": 133980
+			},
+			"text": " Entonces estamos usando el dinero para comprar voluntades."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,420",
+				"to": "00:02:17,680"
+			},
+			"offsets": {
+				"from": 134420,
+				"to": 137680
+			},
+			"text": " Y mejor decir, oigan, a ver, pues este es el patrimonio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,680",
+				"to": "00:02:21,170"
+			},
+			"offsets": {
+				"from": 137680,
+				"to": 141170
+			},
+			"text": " creen proyectos ustedes que sean acordes a su visión y a lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,170",
+				"to": "00:02:23,320"
+			},
+			"offsets": {
+				"from": 141170,
+				"to": 143320
+			},
+			"text": " que ustedes quieren en la vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,340",
+				"to": "00:02:28,560"
+			},
+			"offsets": {
+				"from": 145340,
+				"to": 148560
+			},
+			"text": " Pero la realidad es que seguimos el dinero como el ancla"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,560",
+				"to": "00:02:31,860"
+			},
+			"offsets": {
+				"from": 148560,
+				"to": 151860
+			},
+			"text": " que controla y decide la vida, y entonces terminamos viviendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,860",
+				"to": "00:02:33,360"
+			},
+			"offsets": {
+				"from": 151860,
+				"to": 153360
+			},
+			"text": " las vidas que no son nuestras."
+		}
+	]
+}

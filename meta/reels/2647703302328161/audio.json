@@ -1,0 +1,230 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,340"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3340
+			},
+			"text": " Yo no me di cuenta que yo no salía a la calle a decir,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,740",
+				"to": "00:00:05,400"
+			},
+			"offsets": {
+				"from": 3740,
+				"to": 5400
+			},
+			"text": " si usted a mí no me pega, no me ama."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,780",
+				"to": "00:00:07,640"
+			},
+			"offsets": {
+				"from": 5780,
+				"to": 7640
+			},
+			"text": " Si usted no me ha pegado, quiere decir que usted no me ama."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,740",
+				"to": "00:00:09,200"
+			},
+			"offsets": {
+				"from": 7740,
+				"to": 9200
+			},
+			"text": " No, yo no salía a gritar eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,500",
+				"to": "00:00:12,120"
+			},
+			"offsets": {
+				"from": 9500,
+				"to": 12120
+			},
+			"text": " Pero mi mente inconsciente entendía eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,480",
+				"to": "00:00:15,140"
+			},
+			"offsets": {
+				"from": 12480,
+				"to": 15140
+			},
+			"text": " Que si a mí alguien no me pegaba, significaba que no me amabas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,500",
+				"to": "00:00:18,480"
+			},
+			"offsets": {
+				"from": 15500,
+				"to": 18480
+			},
+			"text": " Entonces yo empecé a construir esa falsa realidad en mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,480",
+				"to": "00:00:20,200"
+			},
+			"offsets": {
+				"from": 18480,
+				"to": 20200
+			},
+			"text": " cabeza inconscientemente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,720",
+				"to": "00:00:23,180"
+			},
+			"offsets": {
+				"from": 20720,
+				"to": 23180
+			},
+			"text": " Que suena muy ilógico, pero mi mente lo pensaba."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,060",
+				"to": "00:00:26,740"
+			},
+			"offsets": {
+				"from": 24060,
+				"to": 26740
+			},
+			"text": " Entonces lo que yo hacía era repetir el patrón."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,740",
+				"to": "00:00:28,930"
+			},
+			"offsets": {
+				"from": 26740,
+				"to": 28930
+			},
+			"text": " ¿Por qué? Porque mi mamá me pegaba y me decía, yo quiero lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,930",
+				"to": "00:00:29,780"
+			},
+			"offsets": {
+				"from": 28930,
+				"to": 29780
+			},
+			"text": " mejor para ti."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,300",
+				"to": "00:00:32,920"
+			},
+			"offsets": {
+				"from": 30300,
+				"to": 32920
+			},
+			"text": " Te pego porque quiero lo mejor para tu futuro."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,060",
+				"to": "00:00:36,260"
+			},
+			"offsets": {
+				"from": 33060,
+				"to": 36260
+			},
+			"text": " Y el otro me decía, te pego porque quiero que estés bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,440",
+				"to": "00:00:38,080"
+			},
+			"offsets": {
+				"from": 36440,
+				"to": 38080
+			},
+			"text": " Y quiero que estés conmigo y porque te amo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,200",
+				"to": "00:00:42,220"
+			},
+			"offsets": {
+				"from": 38200,
+				"to": 42220
+			},
+			"text": " Entonces esas palabras que yo empecé a construir en mi nido"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,220",
+				"to": "00:00:43,300"
+			},
+			"offsets": {
+				"from": 42220,
+				"to": 43300
+			},
+			"text": " de mi cabeza,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,840",
+				"to": "00:00:44,720"
+			},
+			"offsets": {
+				"from": 43840,
+				"to": 44720
+			},
+			"text": " las empecé a sembrar."
+		}
+	]
+}

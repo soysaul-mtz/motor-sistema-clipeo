@@ -1,0 +1,813 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,710"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2710
+			},
+			"text": " Entonces, el peor error que he cometido en los negocios es"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,710",
+				"to": "00:00:04,120"
+			},
+			"offsets": {
+				"from": 2710,
+				"to": 4120
+			},
+			"text": " confiar en la amistad."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,940",
+				"to": "00:00:08,060"
+			},
+			"offsets": {
+				"from": 4940,
+				"to": 8060
+			},
+			"text": " Es más, recomiendo no hacer negocios con los amigos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,260",
+				"to": "00:00:11,400"
+			},
+			"offsets": {
+				"from": 8260,
+				"to": 11400
+			},
+			"text": " ¿Cuál ha sido la decisión más tonta que has cometido que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,400",
+				"to": "00:00:13,040"
+			},
+			"offsets": {
+				"from": 11400,
+				"to": 13040
+			},
+			"text": " hoy te has dado cuenta?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,820",
+				"to": "00:00:21,300"
+			},
+			"offsets": {
+				"from": 16820,
+				"to": 21300
+			},
+			"text": " Confiar en la gente, sin tener que firmar un contrato."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,880",
+				"to": "00:00:28,280"
+			},
+			"offsets": {
+				"from": 21880,
+				"to": 28280
+			},
+			"text": " Yo fui a dar por segunda vez a la cárcel, gracias a un compadre"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,280",
+				"to": "00:00:33,890"
+			},
+			"offsets": {
+				"from": 28280,
+				"to": 33890
+			},
+			"text": " que descontaba los documentos de mis clientes que los"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,890",
+				"to": "00:00:34,680"
+			},
+			"offsets": {
+				"from": 33890,
+				"to": 34680
+			},
+			"text": " financiaba."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,580",
+				"to": "00:00:38,990"
+			},
+			"offsets": {
+				"from": 35580,
+				"to": 38990
+			},
+			"text": " Él me los descontaba, fue el que me metió a la cárcel la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,990",
+				"to": "00:00:43,870"
+			},
+			"offsets": {
+				"from": 38990,
+				"to": 43870
+			},
+			"text": " segunda vez para poder demostrar su supuestamente hacerse"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,870",
+				"to": "00:00:47,060"
+			},
+			"offsets": {
+				"from": 43870,
+				"to": 47060
+			},
+			"text": " pasar la víctima y no victimario."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,680",
+				"to": "00:00:49,520"
+			},
+			"offsets": {
+				"from": 48680,
+				"to": 49520
+			},
+			"text": " ¿Un compadre?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,740",
+				"to": "00:00:52,680"
+			},
+			"offsets": {
+				"from": 49740,
+				"to": 52680
+			},
+			"text": " Mi compadre doble, yo le bauticé un hijo, él me bauticé un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,680",
+				"to": "00:00:53,220"
+			},
+			"offsets": {
+				"from": 52680,
+				"to": 53220
+			},
+			"text": " hijo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,640",
+				"to": "00:00:55,940"
+			},
+			"offsets": {
+				"from": 53640,
+				"to": 55940
+			},
+			"text": " Yo le bauticé un Jorge, él me bauticé un Jorge."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,640",
+				"to": "00:00:58,820"
+			},
+			"offsets": {
+				"from": 57640,
+				"to": 58820
+			},
+			"text": " Coincidentemente con tu nombre."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,920",
+				"to": "00:00:59,700"
+			},
+			"offsets": {
+				"from": 58920,
+				"to": 59700
+			},
+			"text": " Ay, esos Jorges."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,760",
+				"to": "00:01:03,320"
+			},
+			"offsets": {
+				"from": 59760,
+				"to": 63320
+			},
+			"text": " Entonces, esos Jorges nos hicieron dobles, compadres,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,320",
+				"to": "00:01:06,000"
+			},
+			"offsets": {
+				"from": 63320,
+				"to": 66000
+			},
+			"text": " amigos de 20 años, mil anécdotas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,780",
+				"to": "00:01:09,710"
+			},
+			"offsets": {
+				"from": 66780,
+				"to": 69710
+			},
+			"text": " No pudieras creer, parece de película, yo nada más lo había"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,710",
+				"to": "00:01:11,360"
+			},
+			"offsets": {
+				"from": 69710,
+				"to": 71360
+			},
+			"text": " visto en las películas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,880",
+				"to": "00:01:14,840"
+			},
+			"offsets": {
+				"from": 71880,
+				"to": 74840
+			},
+			"text": " que te meta a la cárcel tu compadre, pero sin haberle hecho"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,840",
+				"to": "00:01:15,420"
+			},
+			"offsets": {
+				"from": 74840,
+				"to": 75420
+			},
+			"text": " nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,420",
+				"to": "00:01:16,240"
+			},
+			"offsets": {
+				"from": 75420,
+				"to": 76240
+			},
+			"text": " Al revés."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,320",
+				"to": "00:01:21,820"
+			},
+			"offsets": {
+				"from": 77320,
+				"to": 81820
+			},
+			"text": " Esa traición fue a raíz, contestando tu pregunta, el mayor"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,820",
+				"to": "00:01:26,800"
+			},
+			"offsets": {
+				"from": 81820,
+				"to": 86800
+			},
+			"text": " de mis errores fue que gracias a que él no quiso devolver"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,800",
+				"to": "00:01:30,560"
+			},
+			"offsets": {
+				"from": 86800,
+				"to": 90560
+			},
+			"text": " el dinero de los clientes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,040",
+				"to": "00:01:33,250"
+			},
+			"offsets": {
+				"from": 91040,
+				"to": 93250
+			},
+			"text": " porque el trato era que él tenía que devolverle el dinero a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,250",
+				"to": "00:01:36,100"
+			},
+			"offsets": {
+				"from": 93250,
+				"to": 96100
+			},
+			"text": " los clientes y cancelaban y quedarse con los terrenos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,640",
+				"to": "00:01:39,800"
+			},
+			"offsets": {
+				"from": 96640,
+				"to": 99800
+			},
+			"text": " Pero en ese entonces, con una crisis, los terrenos no valían"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,800",
+				"to": "00:01:42,560"
+			},
+			"offsets": {
+				"from": 99800,
+				"to": 102560
+			},
+			"text": " nada y el dinero valía mucho porque los intereses en el"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,560",
+				"to": "00:01:44,640"
+			},
+			"offsets": {
+				"from": 102560,
+				"to": 104640
+			},
+			"text": " banco multiplicaban el capital."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,560",
+				"to": "00:01:49,180"
+			},
+			"offsets": {
+				"from": 105560,
+				"to": 109180
+			},
+			"text": " Entonces, él dijo, ya no me conviene, mejor no cumplo el trato,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,180",
+				"to": "00:01:52,990"
+			},
+			"offsets": {
+				"from": 109180,
+				"to": 112990
+			},
+			"text": " me quedo con el dinero y me repongo con los intereses en el"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,990",
+				"to": "00:01:53,860"
+			},
+			"offsets": {
+				"from": 112990,
+				"to": 113860
+			},
+			"text": " banco."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,220",
+				"to": "00:01:56,910"
+			},
+			"offsets": {
+				"from": 114220,
+				"to": 116910
+			},
+			"text": " Eso fue lo que nos llevó a la cárcel, el que él no devolviera"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,910",
+				"to": "00:01:57,580"
+			},
+			"offsets": {
+				"from": 116910,
+				"to": 117580
+			},
+			"text": " el dinero."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,160",
+				"to": "00:02:00,720"
+			},
+			"offsets": {
+				"from": 118160,
+				"to": 120720
+			},
+			"text": " Pero si yo he tenido algo firmado, un contrato con él, el"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,720",
+				"to": "00:02:02,600"
+			},
+			"offsets": {
+				"from": 120720,
+				"to": 122600
+			},
+			"text": " que va a la cárcel es él, no yo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,440",
+				"to": "00:02:05,760"
+			},
+			"offsets": {
+				"from": 123440,
+				"to": 125760
+			},
+			"text": " Entonces, el peor error que he cometido en los negocios es"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,760",
+				"to": "00:02:07,220"
+			},
+			"offsets": {
+				"from": 125760,
+				"to": 127220
+			},
+			"text": " confiar en la amistad."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,060",
+				"to": "00:02:11,700"
+			},
+			"offsets": {
+				"from": 128060,
+				"to": 131700
+			},
+			"text": " Es más, recomiendo no hacer negocios con los amigos, porque"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,700",
+				"to": "00:02:14,600"
+			},
+			"offsets": {
+				"from": 131700,
+				"to": 134600
+			},
+			"text": " cuando el negocio va bien, la amistad va bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,280",
+				"to": "00:02:17,820"
+			},
+			"offsets": {
+				"from": 135280,
+				"to": 137820
+			},
+			"text": " Pero cuando el negocio va mal, si tú te inclinas por el"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,820",
+				"to": "00:02:19,960"
+			},
+			"offsets": {
+				"from": 137820,
+				"to": 139960
+			},
+			"text": " negocio, pierdes la amistad."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,220",
+				"to": "00:02:20,420"
+			},
+			"offsets": {
+				"from": 140220,
+				"to": 140420
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,660",
+				"to": "00:02:23,240"
+			},
+			"offsets": {
+				"from": 140660,
+				"to": 143240
+			},
+			"text": " Y si te inclinas por la amistad, puedes perder ambos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,580",
+				"to": "00:02:26,420"
+			},
+			"offsets": {
+				"from": 144580,
+				"to": 146420
+			},
+			"text": " O sea, ya lo viví en varios aspectos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,920",
+				"to": "00:02:29,880"
+			},
+			"offsets": {
+				"from": 146920,
+				"to": 149880
+			},
+			"text": " Entonces, lo más recomendable es que si aprecias una amistad"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,880",
+				"to": "00:02:34,180"
+			},
+			"offsets": {
+				"from": 149880,
+				"to": 154180
+			},
+			"text": " o una familiaridad, es preferible no arriesgarla y no asociarte"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,180",
+				"to": "00:02:35,140"
+			},
+			"offsets": {
+				"from": 154180,
+				"to": 155140
+			},
+			"text": " con ellos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,040",
+				"to": "00:02:39,600"
+			},
+			"offsets": {
+				"from": 156040,
+				"to": 159600
+			},
+			"text": " Y si lo haces, todo por escrito, todo bien documentado."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,000",
+				"to": "00:02:42,440"
+			},
+			"offsets": {
+				"from": 160000,
+				"to": 162440
+			},
+			"text": " Ese es el peor error que he cometido en mis negocios."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,080",
+				"to": "00:02:45,770"
+			},
+			"offsets": {
+				"from": 163080,
+				"to": 165770
+			},
+			"text": " Fíjate que yo, algo que le he platicado a mi socio, a mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,770",
+				"to": "00:02:49,110"
+			},
+			"offsets": {
+				"from": 165770,
+				"to": 169110
+			},
+			"text": " compadre, si yo volviera a empezar los negocios con lo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,110",
+				"to": "00:02:52,400"
+			},
+			"offsets": {
+				"from": 169110,
+				"to": 172400
+			},
+			"text": " sé ahora, no me asociaría con familia."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,920",
+				"to": "00:02:55,980"
+			},
+			"offsets": {
+				"from": 172920,
+				"to": 175980
+			},
+			"text": " No me asociaría a trabajar a la familia, al negocio."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:56,680",
+				"to": "00:02:58,340"
+			},
+			"offsets": {
+				"from": 176680,
+				"to": 178340
+			},
+			"text": " Se convierte en un freno."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,560",
+				"to": "00:02:58,760"
+			},
+			"offsets": {
+				"from": 178560,
+				"to": 178760
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,220",
+				"to": "00:03:01,400"
+			},
+			"offsets": {
+				"from": 179220,
+				"to": 181400
+			},
+			"text": " Ni siquiera emplear familiares."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,480",
+				"to": "00:03:02,360"
+			},
+			"offsets": {
+				"from": 181480,
+				"to": 182360
+			},
+			"text": " Yo tengo una regla."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:03,600",
+				"to": "00:03:04,860"
+			},
+			"offsets": {
+				"from": 183600,
+				"to": 184860
+			},
+			"text": " Mis hijos no son familiares."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:05,740",
+				"to": "00:03:06,540"
+			},
+			"offsets": {
+				"from": 185740,
+				"to": 186540
+			},
+			"text": " Son mis hijos."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,740",
+				"to": "00:03:06,940"
+			},
+			"offsets": {
+				"from": 186740,
+				"to": 186940
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,100",
+				"to": "00:03:10,060"
+			},
+			"offsets": {
+				"from": 187100,
+				"to": 190060
+			},
+			"text": " Por eso están en mi negocio y son socios del negocio."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,880",
+				"to": "00:03:16,980"
+			},
+			"offsets": {
+				"from": 190880,
+				"to": 196980
+			},
+			"text": " Pero empleados míos o asociados míos, familiares, no existen."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:17,160",
+				"to": "00:03:17,760"
+			},
+			"offsets": {
+				"from": 197160,
+				"to": 197760
+			},
+			"text": " Ni uno solo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:18,560",
+				"to": "00:03:21,900"
+			},
+			"offsets": {
+				"from": 198560,
+				"to": 201900
+			},
+			"text": " He preferido ayudar a familiares económicamente a que"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:21,900",
+				"to": "00:03:23,540"
+			},
+			"offsets": {
+				"from": 201900,
+				"to": 203540
+			},
+			"text": " trabajen conmigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:23,540",
+				"to": "00:03:27,240"
+			},
+			"offsets": {
+				"from": 203540,
+				"to": 207240
+			},
+			"text": " ¡Suscríbete al canal!"
+		}
+	]
+}

@@ -1,0 +1,230 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,700"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2700
+			},
+			"text": " A partir de los 40 todos nos deberíamos de hacer una colonoscopía"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,700",
+				"to": "00:00:05,700"
+			},
+			"offsets": {
+				"from": 2700,
+				"to": 5700
+			},
+			"text": " y dependiendo de lo que encuentre tu médico ya determinará"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,700",
+				"to": "00:00:07,860"
+			},
+			"offsets": {
+				"from": 5700,
+				"to": 7860
+			},
+			"text": " si tienes que repetir antes o después."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,320",
+				"to": "00:00:12,180"
+			},
+			"offsets": {
+				"from": 8320,
+				"to": 12180
+			},
+			"text": " Pero sí es un procedimiento que te puede ayudar a prevenir"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,180",
+				"to": "00:00:14,900"
+			},
+			"offsets": {
+				"from": 12180,
+				"to": 14900
+			},
+			"text": " el colon que genera varias a nivel mundial"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,900",
+				"to": "00:00:19,480"
+			},
+			"offsets": {
+				"from": 14900,
+				"to": 19480
+			},
+			"text": " y que 100% está relacionado con una vida no saludable, llámese"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,480",
+				"to": "00:00:22,080"
+			},
+			"offsets": {
+				"from": 19480,
+				"to": 22080
+			},
+			"text": " una mala alimentación y una vida sedentaria."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,580",
+				"to": "00:00:25,530"
+			},
+			"offsets": {
+				"from": 22580,
+				"to": 25530
+			},
+			"text": " Entonces este estudio sí va a requerir de que un día antes"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,530",
+				"to": "00:00:27,800"
+			},
+			"offsets": {
+				"from": 25530,
+				"to": 27800
+			},
+			"text": " literal te tienes que limpiar tus intestinos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,800",
+				"to": "00:00:32,500"
+			},
+			"offsets": {
+				"from": 27800,
+				"to": 32500
+			},
+			"text": " a través de algún que te mande el médico, hay muchísimas opciones."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,160",
+				"to": "00:00:36,730"
+			},
+			"offsets": {
+				"from": 33160,
+				"to": 36730
+			},
+			"text": " Y ya que limpias perfectamente bien tus intestinos, al día"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,730",
+				"to": "00:00:38,720"
+			},
+			"offsets": {
+				"from": 36730,
+				"to": 38720
+			},
+			"text": " siguiente en una anestesia"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,720",
+				"to": "00:00:43,650"
+			},
+			"offsets": {
+				"from": 38720,
+				"to": 43650
+			},
+			"text": " meten literal una camarita para que viaje por todo el colon"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,650",
+				"to": "00:00:46,900"
+			},
+			"offsets": {
+				"from": 43650,
+				"to": 46900
+			},
+			"text": " y llegue por todos tus intestinos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,040",
+				"to": "00:00:47,980"
+			},
+			"offsets": {
+				"from": 47040,
+				"to": 47980
+			},
+			"text": " Por eso nadie se lo hace."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,100",
+				"to": "00:00:49,920"
+			},
+			"offsets": {
+				"from": 48100,
+				"to": 49920
+			},
+			"text": " Lo dirás de broma, pero me queda claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,920",
+				"to": "00:00:50,700"
+			},
+			"offsets": {
+				"from": 49920,
+				"to": 50700
+			},
+			"text": " Por eso nadie se lo hace."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,720",
+				"to": "00:00:52,660"
+			},
+			"offsets": {
+				"from": 50720,
+				"to": 52660
+			},
+			"text": " Por eso nadie se lo hace, me queda claro."
+		}
+	]
+}

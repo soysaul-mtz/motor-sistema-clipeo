@@ -1,0 +1,42 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 2.0,
+  "texto": "¿Cómo se curan las enfermedades?"
+ },
+ {
+  "ini": 2.0,
+  "fin": 4.0,
+  "texto": "Entendiendo de dónde vienen."
+ },
+ {
+  "ini": 4.0,
+  "fin": 6.0,
+  "texto": "¿Lo crees genuinamente?"
+ },
+ {
+  "ini": 6.0,
+  "fin": 8.0,
+  "texto": "¿Es tu creencia lo crees?"
+ },
+ {
+  "ini": 8.0,
+  "fin": 10.0,
+  "texto": "Sí, totalmente."
+ },
+ {
+  "ini": 10.0,
+  "fin": 12.0,
+  "texto": "O sea, mi creencia y todo lo que hemos visto."
+ },
+ {
+  "ini": 12.0,
+  "fin": 14.0,
+  "texto": "Fíjate que ahorita, igual"
+ },
+ {
+  "ini": 14.0,
+  "fin": 16.0,
+  "texto": "le voy a tocar una parte muy..."
+ }
+]

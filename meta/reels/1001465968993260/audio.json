@@ -1,0 +1,857 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,880"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1880
+			},
+			"text": " Oye jefe, pues ya no me alcanza lo que me estás dando, me"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,880",
+				"to": "00:00:02,140"
+			},
+			"offsets": {
+				"from": 1880,
+				"to": 2140
+			},
+			"text": " das más."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,780",
+				"to": "00:00:04,890"
+			},
+			"offsets": {
+				"from": 2780,
+				"to": 4890
+			},
+			"text": " Me dice, ¿cuál te voy a dar más? Si quieres más lana, te pones"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,890",
+				"to": "00:00:05,820"
+			},
+			"offsets": {
+				"from": 4890,
+				"to": 5820
+			},
+			"text": " a chingar, mi cabrón."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,340",
+				"to": "00:00:09,750"
+			},
+			"offsets": {
+				"from": 6340,
+				"to": 9750
+			},
+			"text": " Cuando tenía yo alrededor de 14, 15 años, pues siempre en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,750",
+				"to": "00:00:12,000"
+			},
+			"offsets": {
+				"from": 9750,
+				"to": 12000
+			},
+			"text": " la casa, en casa de mis papás,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,080",
+				"to": "00:00:14,730"
+			},
+			"offsets": {
+				"from": 12080,
+				"to": 14730
+			},
+			"text": " siempre era el famoso domingo, ¿no? Te daban tu domingo, se"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,730",
+				"to": "00:00:17,420"
+			},
+			"offsets": {
+				"from": 14730,
+				"to": 17420
+			},
+			"text": " te acababa y pues no había billete hasta el siguiente domingo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,000",
+				"to": "00:00:19,870"
+			},
+			"offsets": {
+				"from": 18000,
+				"to": 19870
+			},
+			"text": " Pues todo iba muy bien hasta que entro en la etapa de la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,870",
+				"to": "00:00:22,000"
+			},
+			"offsets": {
+				"from": 19870,
+				"to": 22000
+			},
+			"text": " vagancia, pues ya con novias, este..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,660",
+				"to": "00:00:26,000"
+			},
+			"offsets": {
+				"from": 22660,
+				"to": 26000
+			},
+			"text": " Pues ya empezaba un poquito en la etapa de la adolescencia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,000",
+				"to": "00:00:27,880"
+			},
+			"offsets": {
+				"from": 26000,
+				"to": 27880
+			},
+			"text": " este, hacer más vagancias."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,360",
+				"to": "00:00:30,320"
+			},
+			"offsets": {
+				"from": 28360,
+				"to": 30320
+			},
+			"text": " Y pues llegó un día con mi jefe, le digo, oye jefe, pues ya"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,320",
+				"to": "00:00:32,020"
+			},
+			"offsets": {
+				"from": 30320,
+				"to": 32020
+			},
+			"text": " no me alcanza lo que me estás dando, me das más."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,660",
+				"to": "00:00:34,500"
+			},
+			"offsets": {
+				"from": 32660,
+				"to": 34500
+			},
+			"text": " Me dice, ¿cuál te voy a dar más? Si quieres más lana, te pones"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,500",
+				"to": "00:00:35,700"
+			},
+			"offsets": {
+				"from": 34500,
+				"to": 35700
+			},
+			"text": " a chingar, mi cabrón."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,420",
+				"to": "00:00:39,620"
+			},
+			"offsets": {
+				"from": 36420,
+				"to": 39620
+			},
+			"text": " Y dice, ah, pues órale, este, me dice, vente a trabajar conmigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,180",
+				"to": "00:00:41,810"
+			},
+			"offsets": {
+				"from": 40180,
+				"to": 41810
+			},
+			"text": " Dije, no, ni madre, yo no quiero trabajar para ti, no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,810",
+				"to": "00:00:43,180"
+			},
+			"offsets": {
+				"from": 41810,
+				"to": 43180
+			},
+			"text": " quiero trabajar para nadie,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,220",
+				"to": "00:00:45,140"
+			},
+			"offsets": {
+				"from": 43220,
+				"to": 45140
+			},
+			"text": " porque yo se lo había aprendido mucho a él en ese entonces,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,140",
+				"to": "00:00:46,780"
+			},
+			"offsets": {
+				"from": 45140,
+				"to": 46780
+			},
+			"text": " Nice, la empresa que tenemos hoy en día,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,940",
+				"to": "00:00:51,000"
+			},
+			"offsets": {
+				"from": 46940,
+				"to": 51000
+			},
+			"text": " que el rato vamos a platicar más de esto, empezó en el 96."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,660",
+				"to": "00:00:53,310"
+			},
+			"offsets": {
+				"from": 51660,
+				"to": 53310
+			},
+			"text": " Y yo siempre he sido muy pegado a, de hecho estamos por"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,310",
+				"to": "00:00:54,760"
+			},
+			"offsets": {
+				"from": 53310,
+				"to": 54760
+			},
+			"text": " cumplir 30 años ahorita,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,760",
+				"to": "00:00:56,780"
+			},
+			"offsets": {
+				"from": 54760,
+				"to": 56780
+			},
+			"text": " la semana que entra a tener nuestro 30 aniversario."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,680",
+				"to": "00:00:59,720"
+			},
+			"offsets": {
+				"from": 57680,
+				"to": 59720
+			},
+			"text": " Y yo siempre fui, siempre he sido muy pegado a mi papá."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,020",
+				"to": "00:01:01,840"
+			},
+			"offsets": {
+				"from": 60020,
+				"to": 61840
+			},
+			"text": " Entonces yo lo acompañaba siempre en las juntas, desde que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,840",
+				"to": "00:01:02,160"
+			},
+			"offsets": {
+				"from": 61840,
+				"to": 62160
+			},
+			"text": " inició,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,280",
+				"to": "00:01:04,960"
+			},
+			"offsets": {
+				"from": 62280,
+				"to": 64960
+			},
+			"text": " llegábamos a lugares que había, pues cinco o diez personas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,500",
+				"to": "00:01:07,300"
+			},
+			"offsets": {
+				"from": 65500,
+				"to": 67300
+			},
+			"text": " y él siempre platicaba de la oportunidad de negocio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,400",
+				"to": "00:01:09,460"
+			},
+			"offsets": {
+				"from": 67400,
+				"to": 69460
+			},
+			"text": " de cómo es mejor trabajar para ti que trabajar para alguien"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,460",
+				"to": "00:01:09,880"
+			},
+			"offsets": {
+				"from": 69460,
+				"to": 69880
+			},
+			"text": " más."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,500",
+				"to": "00:01:11,960"
+			},
+			"offsets": {
+				"from": 70500,
+				"to": 71960
+			},
+			"text": " Te fue codificando, te fue codificando."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,020",
+				"to": "00:01:13,600"
+			},
+			"offsets": {
+				"from": 72020,
+				"to": 73600
+			},
+			"text": " Sí, ahí me entró el chip y dije, no, pues ni madre, yo no"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,600",
+				"to": "00:01:14,400"
+			},
+			"offsets": {
+				"from": 73600,
+				"to": 74400
+			},
+			"text": " quiero trabajar para ti."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,040",
+				"to": "00:01:16,680"
+			},
+			"offsets": {
+				"from": 75040,
+				"to": 76680
+			},
+			"text": " Y me dice, pues, ¿qué vas a hacer? Dije, no sé, déjame"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,680",
+				"to": "00:01:17,200"
+			},
+			"offsets": {
+				"from": 76680,
+				"to": 77200
+			},
+			"text": " pensarle."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,680",
+				"to": "00:01:19,720"
+			},
+			"offsets": {
+				"from": 77680,
+				"to": 79720
+			},
+			"text": " A mí, en ese entonces tenía una lana ahorrada que me había"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,720",
+				"to": "00:01:20,820"
+			},
+			"offsets": {
+				"from": 79720,
+				"to": 80820
+			},
+			"text": " regalado mi abuelo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,380",
+				"to": "00:01:22,700"
+			},
+			"offsets": {
+				"from": 81380,
+				"to": 82700
+			},
+			"text": " Y dije, pues, déjame pensarle."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,760",
+				"to": "00:01:25,690"
+			},
+			"offsets": {
+				"from": 82760,
+				"to": 85690
+			},
+			"text": " Entonces, pasaron dos, tres días y se nos ocurrió con un"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,690",
+				"to": "00:01:26,700"
+			},
+			"offsets": {
+				"from": 85690,
+				"to": 86700
+			},
+			"text": " compañero que tenía,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,060",
+				"to": "00:01:28,400"
+			},
+			"offsets": {
+				"from": 87060,
+				"to": 88400
+			},
+			"text": " que iba dos años arriba que yo en la escuela."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,940",
+				"to": "00:01:31,920"
+			},
+			"offsets": {
+				"from": 88940,
+				"to": 91920
+			},
+			"text": " Se nos ocurrió, en aquel entonces había campañas políticas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,380",
+				"to": "00:01:34,040"
+			},
+			"offsets": {
+				"from": 92380,
+				"to": 94040
+			},
+			"text": " ¿Te acuerdas que regalaban camisetas en todas las esquinas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,120",
+				"to": "00:01:36,460"
+			},
+			"offsets": {
+				"from": 94120,
+				"to": 96460
+			},
+			"text": " Dijimos, a ver, vamos a venderles camisetas a estos canijos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,940",
+				"to": "00:01:38,340"
+			},
+			"offsets": {
+				"from": 96940,
+				"to": 98340
+			},
+			"text": " Porque su familia eran textileros."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,120",
+				"to": "00:01:41,400"
+			},
+			"offsets": {
+				"from": 99120,
+				"to": 101400
+			},
+			"text": " Y hablé con mi abuelo y dije, oye, ¿nos puedes ayudar a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,400",
+				"to": "00:01:42,700"
+			},
+			"offsets": {
+				"from": 101400,
+				"to": 102700
+			},
+			"text": " concretar citas ahí con...?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,700",
+				"to": "00:01:44,400"
+			},
+			"offsets": {
+				"from": 102700,
+				"to": 104400
+			},
+			"text": " Dice, pues yo te abro la puerta con uno, que son a los que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,400",
+				"to": "00:01:45,040"
+			},
+			"offsets": {
+				"from": 104400,
+				"to": 105040
+			},
+			"text": " los conozco."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,820",
+				"to": "00:01:47,780"
+			},
+			"offsets": {
+				"from": 105820,
+				"to": 107780
+			},
+			"text": " Entonces llegamos, va a hacerte el cuento cortito."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,340",
+				"to": "00:01:50,320"
+			},
+			"offsets": {
+				"from": 108340,
+				"to": 110320
+			},
+			"text": " Dos chamacos, uno de 14, el otro de 16."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,780",
+				"to": "00:01:51,920"
+			},
+			"offsets": {
+				"from": 110780,
+				"to": 111920
+			},
+			"text": " Este, pues, bien curioso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,980",
+				"to": "00:01:53,600"
+			},
+			"offsets": {
+				"from": 111980,
+				"to": 113600
+			},
+			"text": " Dice, si eso va a estar chistoso recibiendo, pues, estábamos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,600",
+				"to": "00:01:54,240"
+			},
+			"offsets": {
+				"from": 113600,
+				"to": 114240
+			},
+			"text": " bien chiquillos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,280",
+				"to": "00:01:54,460"
+			},
+			"offsets": {
+				"from": 114280,
+				"to": 114460
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,980",
+				"to": "00:01:57,040"
+			},
+			"offsets": {
+				"from": 114980,
+				"to": 117040
+			},
+			"text": " Y nos dice, bueno, como me cayeron bien, les vamos a dar la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,040",
+				"to": "00:01:57,900"
+			},
+			"offsets": {
+				"from": 117040,
+				"to": 117900
+			},
+			"text": " oportunidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,900",
+				"to": "00:02:01,240"
+			},
+			"offsets": {
+				"from": 117900,
+				"to": 121240
+			},
+			"text": " Ahí te van a un pedido de X cantidad de camisetas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,300",
+				"to": "00:02:02,200"
+			},
+			"offsets": {
+				"from": 121300,
+				"to": 122200
+			},
+			"text": " ¿Lo pueden surtir? Claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,800",
+				"to": "00:02:04,520"
+			},
+			"offsets": {
+				"from": 122800,
+				"to": 124520
+			},
+			"text": " Nunca calculamos que había que pagar impuestos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,100",
+				"to": "00:02:06,540"
+			},
+			"offsets": {
+				"from": 125100,
+				"to": 126540
+			},
+			"text": " O sea, a la hora de dar el costo, se los dimos más barato"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,540",
+				"to": "00:02:07,240"
+			},
+			"offsets": {
+				"from": 126540,
+				"to": 127240
+			},
+			"text": " que los otros."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,400",
+				"to": "00:02:08,720"
+			},
+			"offsets": {
+				"from": 127400,
+				"to": 128720
+			},
+			"text": " Pero, pues, salimos bien raspados, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,180",
+				"to": "00:02:10,220"
+			},
+			"offsets": {
+				"from": 129180,
+				"to": 130220
+			},
+			"text": " Entonces, así empezamos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,340",
+				"to": "00:02:11,040"
+			},
+			"offsets": {
+				"from": 130340,
+				"to": 131040
+			},
+			"text": " Esa empresa creció."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,740",
+				"to": "00:02:15,420"
+			},
+			"offsets": {
+				"from": 131740,
+				"to": 135420
+			},
+			"text": " Hasta llegamos a tener alrededor de 70 colaboradores."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,580",
+				"to": "00:02:16,840"
+			},
+			"offsets": {
+				"from": 135580,
+				"to": 136840
+			},
+			"text": " Teníamos ya unas máquinas borradoras."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,900",
+				"to": "00:02:19,740"
+			},
+			"offsets": {
+				"from": 136900,
+				"to": 139740
+			},
+			"text": " O sea, se convirtió ya en una empresa de uniformes."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,300",
+				"to": "00:02:23,460"
+			},
+			"offsets": {
+				"from": 140300,
+				"to": 143460
+			},
+			"text": " Uniformes para empresas, para, pues, para, para publicitar."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,680",
+				"to": "00:02:24,260"
+			},
+			"offsets": {
+				"from": 143680,
+				"to": 144260
+			},
+			"text": " O sea, ¿cómo se llama?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,360",
+				"to": "00:02:26,580"
+			},
+			"offsets": {
+				"from": 144360,
+				"to": 146580
+			},
+			"text": " Para temas de publicidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,620",
+				"to": "00:02:29,200"
+			},
+			"offsets": {
+				"from": 147620,
+				"to": 149200
+			},
+			"text": " Creció muy bien, pero a mí, la verdad, no me gustaba."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,480",
+				"to": "00:02:32,980"
+			},
+			"offsets": {
+				"from": 151480,
+				"to": 152980
+			},
+			"text": " CC por Antarctica Films Argentina"
+		}
+	]
+}

@@ -1,0 +1,2716 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,900"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1900
+			},
+			"text": " ¿Endeudé con un carro? Sí, con un tida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,000",
+				"to": "00:00:04,060"
+			},
+			"offsets": {
+				"from": 2000,
+				"to": 4060
+			},
+			"text": " El pinche tida lo pagué cinco veces, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,640",
+				"to": "00:00:05,380"
+			},
+			"offsets": {
+				"from": 4640,
+				"to": 5380
+			},
+			"text": " ¿Cinco veces?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,460",
+				"to": "00:00:06,280"
+			},
+			"offsets": {
+				"from": 5460,
+				"to": 6280
+			},
+			"text": " Cinco veces, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,400",
+				"to": "00:00:09,240"
+			},
+			"offsets": {
+				"from": 6400,
+				"to": 9240
+			},
+			"text": " Pero pedí un crédito muy, este..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,240",
+				"to": "00:00:11,040"
+			},
+			"offsets": {
+				"from": 9240,
+				"to": 11040
+			},
+			"text": " Porque no sabía de créditos y nadie me daba crédito y no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,040",
+				"to": "00:00:11,580"
+			},
+			"offsets": {
+				"from": 11040,
+				"to": 11580
+			},
+			"text": " tenía dinero."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,920",
+				"to": "00:00:13,300"
+			},
+			"offsets": {
+				"from": 11920,
+				"to": 13300
+			},
+			"text": " Me costó 90 mil pesos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,660",
+				"to": "00:00:16,260"
+			},
+			"offsets": {
+				"from": 13660,
+				"to": 16260
+			},
+			"text": " Y terminé pagando el crédito en seis años, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,280",
+				"to": "00:00:18,440"
+			},
+			"offsets": {
+				"from": 16280,
+				"to": 18440
+			},
+			"text": " En cinco años, no sé ni cuánto, como 400, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,940",
+				"to": "00:00:20,300"
+			},
+			"offsets": {
+				"from": 18940,
+				"to": 20300
+			},
+			"text": " Estaba bien poderoso, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,640",
+				"to": "00:00:23,040"
+			},
+			"offsets": {
+				"from": 20640,
+				"to": 23040
+			},
+			"text": " Un día se inundó en Vallarta, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,340",
+				"to": "00:00:24,900"
+			},
+			"offsets": {
+				"from": 23340,
+				"to": 24900
+			},
+			"text": " Se le metió el pinche agua, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,900",
+				"to": "00:00:26,960"
+			},
+			"offsets": {
+				"from": 24900,
+				"to": 26960
+			},
+			"text": " Y como barco, güey, no se quedó el..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,960",
+				"to": "00:00:28,600"
+			},
+			"offsets": {
+				"from": 26960,
+				"to": 28600
+			},
+			"text": " Tida, güey. Los Nissan son garantía, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,220",
+				"to": "00:00:30,500"
+			},
+			"offsets": {
+				"from": 29220,
+				"to": 30500
+			},
+			"text": " No se quedó el tida, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,780",
+				"to": "00:00:31,480"
+			},
+			"offsets": {
+				"from": 30780,
+				"to": 31480
+			},
+			"text": " Sí, estaba muy bueno."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,540",
+				"to": "00:00:32,740"
+			},
+			"offsets": {
+				"from": 31540,
+				"to": 32740
+			},
+			"text": " Es el carro que más años he tenido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,380",
+				"to": "00:00:34,460"
+			},
+			"offsets": {
+				"from": 33380,
+				"to": 34460
+			},
+			"text": " Lo tuve fácil, fácil."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,040",
+				"to": "00:00:35,680"
+			},
+			"offsets": {
+				"from": 35040,
+				"to": 35680
+			},
+			"text": " Cinco años."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,060",
+				"to": "00:00:37,800"
+			},
+			"offsets": {
+				"from": 36060,
+				"to": 37800
+			},
+			"text": " Como desde los..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,800",
+				"to": "00:00:39,040"
+			},
+			"offsets": {
+				"from": 37800,
+				"to": 39040
+			},
+			"text": " De los..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,040",
+				"to": "00:00:40,320"
+			},
+			"offsets": {
+				"from": 39040,
+				"to": 40320
+			},
+			"text": " Mira, yo llegué con el bote pateado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,400",
+				"to": "00:00:41,580"
+			},
+			"offsets": {
+				"from": 40400,
+				"to": 41580
+			},
+			"text": " Llegué con un Sentra, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,340",
+				"to": "00:00:44,040"
+			},
+			"offsets": {
+				"from": 42340,
+				"to": 44040
+			},
+			"text": " Pinche Sentra le pusieron el bote pateado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,440",
+				"to": "00:00:45,960"
+			},
+			"offsets": {
+				"from": 44440,
+				"to": 45960
+			},
+			"text": " Pero el güey era..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,960",
+				"to": "00:00:46,940"
+			},
+			"offsets": {
+				"from": 45960,
+				"to": 46940
+			},
+			"text": " Se me desvieló, pues."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,960",
+				"to": "00:00:50,160"
+			},
+			"offsets": {
+				"from": 47960,
+				"to": 50160
+			},
+			"text": " Cada quince días estaba en el taller, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,260",
+				"to": "00:00:53,800"
+			},
+			"offsets": {
+				"from": 50260,
+				"to": 53800
+			},
+			"text": " Con don Miguel, pinche mecánico, ratero, hijo de madre, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,800",
+				"to": "00:00:55,660"
+			},
+			"offsets": {
+				"from": 53800,
+				"to": 55660
+			},
+			"text": " Es bien feo tener un carro madreado, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,700",
+				"to": "00:00:57,480"
+			},
+			"offsets": {
+				"from": 55700,
+				"to": 57480
+			},
+			"text": " Que todo el tiempo lo estés manejando, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,520",
+				"to": "00:00:59,680"
+			},
+			"offsets": {
+				"from": 57520,
+				"to": 59680
+			},
+			"text": " Que vivas con esa zozobra, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,240",
+				"to": "00:01:02,040"
+			},
+			"offsets": {
+				"from": 60240,
+				"to": 62040
+			},
+			"text": " De que se va a quedar el pinche carro, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,160",
+				"to": "00:01:02,840"
+			},
+			"offsets": {
+				"from": 62160,
+				"to": 62840
+			},
+			"text": " Y se queda, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,840",
+				"to": "00:01:03,840"
+			},
+			"offsets": {
+				"from": 62840,
+				"to": 63840
+			},
+			"text": " Cuando dices se va a quedar, se queda."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,460",
+				"to": "00:01:07,880"
+			},
+			"offsets": {
+				"from": 64460,
+				"to": 67880
+			},
+			"text": " Entonces, después de ese carro, me armé de valor y di de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,880",
+				"to": "00:01:09,140"
+			},
+			"offsets": {
+				"from": 67880,
+				"to": 69140
+			},
+			"text": " anticipo 20 mil pesos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,140",
+				"to": "00:01:10,600"
+			},
+			"offsets": {
+				"from": 70140,
+				"to": 70600
+			},
+			"text": " El tida..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,600",
+				"to": "00:01:12,440"
+			},
+			"offsets": {
+				"from": 70600,
+				"to": 72440
+			},
+			"text": " No di 30, porque yo pagué..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,440",
+				"to": "00:01:15,200"
+			},
+			"offsets": {
+				"from": 72440,
+				"to": 75200
+			},
+			"text": " Pedí 90 mil de crédito y di 30 mil de entre."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,920",
+				"to": "00:01:16,920"
+			},
+			"offsets": {
+				"from": 75920,
+				"to": 76920
+			},
+			"text": " Y este..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,760",
+				"to": "00:01:18,640"
+			},
+			"offsets": {
+				"from": 77760,
+				"to": 78640
+			},
+			"text": " Que me prestó Memo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,440",
+				"to": "00:01:20,840"
+			},
+			"offsets": {
+				"from": 79440,
+				"to": 80840
+			},
+			"text": " Y ese fue mi tida."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,960",
+				"to": "00:01:23,640"
+			},
+			"offsets": {
+				"from": 80960,
+				"to": 83640
+			},
+			"text": " Entonces, el tida lo agarré fácil, fácil, fácil."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,780",
+				"to": "00:01:24,280"
+			},
+			"offsets": {
+				"from": 83780,
+				"to": 84280
+			},
+			"text": " Cinco años."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,520",
+				"to": "00:01:26,320"
+			},
+			"offsets": {
+				"from": 84520,
+				"to": 86320
+			},
+			"text": " No, está bien bueno el carro, compadre."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,320",
+				"to": "00:01:27,600"
+			},
+			"offsets": {
+				"from": 87320,
+				"to": 87600
+			},
+			"text": " Este..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,600",
+				"to": "00:01:28,480"
+			},
+			"offsets": {
+				"from": 87600,
+				"to": 88480
+			},
+			"text": " Está bien bueno..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,480",
+				"to": "00:01:30,240"
+			},
+			"offsets": {
+				"from": 88480,
+				"to": 90240
+			},
+			"text": " Ya sabes, la pinche vieja confiable."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,600",
+				"to": "00:01:32,000"
+			},
+			"offsets": {
+				"from": 90600,
+				"to": 92000
+			},
+			"text": " Está bien bueno el carro, compadre."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,040",
+				"to": "00:01:33,200"
+			},
+			"offsets": {
+				"from": 92040,
+				"to": 93200
+			},
+			"text": " No le duele nada, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,920",
+				"to": "00:01:35,040"
+			},
+			"offsets": {
+				"from": 93920,
+				"to": 95040
+			},
+			"text": " A ojo cerrado, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,040",
+				"to": "00:01:35,260"
+			},
+			"offsets": {
+				"from": 95040,
+				"to": 95260
+			},
+			"text": " A ojo cerrado, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,260",
+				"to": "00:01:35,980"
+			},
+			"offsets": {
+				"from": 95260,
+				"to": 95980
+			},
+			"text": " A ojo cerrado, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,200",
+				"to": "00:01:38,120"
+			},
+			"offsets": {
+				"from": 96200,
+				"to": 98120
+			},
+			"text": " Y un checarro desvielado."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,800",
+				"to": "00:01:40,320"
+			},
+			"offsets": {
+				"from": 98800,
+				"to": 100320
+			},
+			"text": " Sabes que nunca agarré el rollo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,680",
+				"to": "00:01:44,100"
+			},
+			"offsets": {
+				"from": 100680,
+				"to": 104100
+			},
+			"text": " Se lo compré al Eric, pero el error que yo cometí es que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,100",
+				"to": "00:01:46,320"
+			},
+			"offsets": {
+				"from": 104100,
+				"to": 106320
+			},
+			"text": " antes de venirme con la lana..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,320",
+				"to": "00:01:48,640"
+			},
+			"offsets": {
+				"from": 106320,
+				"to": 108640
+			},
+			"text": " Recuérdate que yo juntaba dinero en Estados Unidos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,980",
+				"to": "00:01:51,720"
+			},
+			"offsets": {
+				"from": 108980,
+				"to": 111720
+			},
+			"text": " Yo era rico como de..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,720",
+				"to": "00:01:54,420"
+			},
+			"offsets": {
+				"from": 111720,
+				"to": 114420
+			},
+			"text": " Enero, febrero y marzo era rico."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,640",
+				"to": "00:01:57,520"
+			},
+			"offsets": {
+				"from": 114640,
+				"to": 117520
+			},
+			"text": " Y mi pobreza entraba por ahí de abril hasta noviembre."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,600",
+				"to": "00:01:58,340"
+			},
+			"offsets": {
+				"from": 117600,
+				"to": 118340
+			},
+			"text": " Mira, así con el cuello."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,800",
+				"to": "00:02:00,910"
+			},
+			"offsets": {
+				"from": 118800,
+				"to": 120910
+			},
+			"text": " Porque yo trabajaba en Estados Unidos cargando árboles de"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,910",
+				"to": "00:02:01,540"
+			},
+			"offsets": {
+				"from": 120910,
+				"to": 121540
+			},
+			"text": " Navidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,660",
+				"to": "00:02:02,900"
+			},
+			"offsets": {
+				"from": 121660,
+				"to": 122900
+			},
+			"text": " Del Thanksgiving hasta Navidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,560",
+				"to": "00:02:04,720"
+			},
+			"offsets": {
+				"from": 123560,
+				"to": 124720
+			},
+			"text": " Y agarraba mucha lana."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,940",
+				"to": "00:02:07,180"
+			},
+			"offsets": {
+				"from": 124940,
+				"to": 127180
+			},
+			"text": " O sea, te estoy hablando que en un buen día de propinas"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,180",
+				"to": "00:02:09,500"
+			},
+			"offsets": {
+				"from": 127180,
+				"to": 129500
+			},
+			"text": " podía ganar 200, 300 dólares."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,500",
+				"to": "00:02:10,260"
+			},
+			"offsets": {
+				"from": 129500,
+				"to": 130260
+			},
+			"text": " Era un dineral."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,880",
+				"to": "00:02:14,500"
+			},
+			"offsets": {
+				"from": 130880,
+				"to": 134500
+			},
+			"text": " Era un dineral porque, aunque yo estaba atrás en la bodega,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,500",
+				"to": "00:02:16,260"
+			},
+			"offsets": {
+				"from": 134500,
+				"to": 136260
+			},
+			"text": " mi chamba era cortar la base."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,100",
+				"to": "00:02:18,880"
+			},
+			"offsets": {
+				"from": 137100,
+				"to": 138880
+			},
+			"text": " Taladrar y poner la base, el estén."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,600",
+				"to": "00:02:21,520"
+			},
+			"offsets": {
+				"from": 139600,
+				"to": 141520
+			},
+			"text": " Cargar el árbol y aventarlo hacia enfrente."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,640",
+				"to": "00:02:22,820"
+			},
+			"offsets": {
+				"from": 141640,
+				"to": 142820
+			},
+			"text": " Había cuatro tipos de árbol."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,200",
+				"to": "00:02:25,980"
+			},
+			"offsets": {
+				"from": 143200,
+				"to": 145980
+			},
+			"text": " El Noble, el Fredscher, el Grant y el Douglas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,100",
+				"to": "00:02:27,400"
+			},
+			"offsets": {
+				"from": 146100,
+				"to": 147400
+			},
+			"text": " El Douglas era el corrientito."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,720",
+				"to": "00:02:29,720"
+			},
+			"offsets": {
+				"from": 147720,
+				"to": 149720
+			},
+			"text": " El Noble es como el más bonito."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,600",
+				"to": "00:02:31,640"
+			},
+			"offsets": {
+				"from": 150600,
+				"to": 151640
+			},
+			"text": " Y a mí no me daban chance."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,780",
+				"to": "00:02:34,350"
+			},
+			"offsets": {
+				"from": 151780,
+				"to": 154350
+			},
+			"text": " Entonces, lo que hacía Gary es que agarraba a todos los de"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,350",
+				"to": "00:02:35,700"
+			},
+			"offsets": {
+				"from": 154350,
+				"to": 155700
+			},
+			"text": " los high school y les decía,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,000",
+				"to": "00:02:37,900"
+			},
+			"offsets": {
+				"from": 156000,
+				"to": 157900
+			},
+			"text": " vénganse y ganen por propina."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,940",
+				"to": "00:02:38,660"
+			},
+			"offsets": {
+				"from": 157940,
+				"to": 158660
+			},
+			"text": " No les daba sueldo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,860",
+				"to": "00:02:43,400"
+			},
+			"offsets": {
+				"from": 158860,
+				"to": 163400
+			},
+			"text": " Pero los morros, en fin de semana, trabajaban 4, 5, 6 horas"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,400",
+				"to": "00:02:44,320"
+			},
+			"offsets": {
+				"from": 163400,
+				"to": 164320
+			},
+			"text": " y se iban."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,220",
+				"to": "00:02:46,220"
+			},
+			"offsets": {
+				"from": 165220,
+				"to": 166220
+			},
+			"text": " Y entonces dejaban solo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,560",
+				"to": "00:02:47,660"
+			},
+			"offsets": {
+				"from": 166560,
+				"to": 167660
+			},
+			"text": " Entonces, nosotros teníamos acomodados."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,740",
+				"to": "00:02:49,360"
+			},
+			"offsets": {
+				"from": 167740,
+				"to": 169360
+			},
+			"text": " Estoy hablando que había 500, 600 árboles."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,420",
+				"to": "00:02:50,800"
+			},
+			"offsets": {
+				"from": 169420,
+				"to": 170800
+			},
+			"text": " Era una cosa muy grande."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:51,520",
+				"to": "00:02:54,160"
+			},
+			"offsets": {
+				"from": 171520,
+				"to": 174160
+			},
+			"text": " Y lo dejaban y se empezaban a desesperar porque en Estados"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,160",
+				"to": "00:02:57,800"
+			},
+			"offsets": {
+				"from": 174160,
+				"to": 177800
+			},
+			"text": " Unidos es toda una tradición comprar un árbol de Navidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,140",
+				"to": "00:03:00,920"
+			},
+			"offsets": {
+				"from": 178140,
+				"to": 180920
+			},
+			"text": " O sea, va el papá, la mamá, los abuelos."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,180",
+				"to": "00:03:02,240"
+			},
+			"offsets": {
+				"from": 181180,
+				"to": 182240
+			},
+			"text": " Like this, like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,280",
+				"to": "00:03:03,180"
+			},
+			"offsets": {
+				"from": 182280,
+				"to": 183180
+			},
+			"text": " Y empiezan a hablar ellos."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:04,960",
+				"to": "00:03:06,220"
+			},
+			"offsets": {
+				"from": 184960,
+				"to": 186220
+			},
+			"text": " Pero es algo muy bonito."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,800",
+				"to": "00:03:08,700"
+			},
+			"offsets": {
+				"from": 186800,
+				"to": 188700
+			},
+			"text": " Entonces, el gringo, el mexicano."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:08,940",
+				"to": "00:03:11,050"
+			},
+			"offsets": {
+				"from": 188940,
+				"to": 191050
+			},
+			"text": " Es bien sencillo darse cuenta cuando es un mexicano y un"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:11,050",
+				"to": "00:03:11,600"
+			},
+			"offsets": {
+				"from": 191050,
+				"to": 191600
+			},
+			"text": " latino."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,000",
+				"to": "00:03:13,020"
+			},
+			"offsets": {
+				"from": 192000,
+				"to": 193020
+			},
+			"text": " Agarra, llega solo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,160",
+				"to": "00:03:14,100"
+			},
+			"offsets": {
+				"from": 193160,
+				"to": 194100
+			},
+			"text": " ¿Cuál es el más barato, güey?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:14,440",
+				"to": "00:03:14,960"
+			},
+			"offsets": {
+				"from": 194440,
+				"to": 194960
+			},
+			"text": " ¿Cuál es el más barato?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:15,040",
+				"to": "00:03:18,870"
+			},
+			"offsets": {
+				"from": 195040,
+				"to": 198870
+			},
+			"text": " O llegan ya cuando va casi a acabarse la Navidad para que"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:18,870",
+				"to": "00:03:20,700"
+			},
+			"offsets": {
+				"from": 198870,
+				"to": 200700
+			},
+			"text": " le des una promoción."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:20,820",
+				"to": "00:03:22,040"
+			},
+			"offsets": {
+				"from": 200820,
+				"to": 202040
+			},
+			"text": " Y ellos llegan de la construcción."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:22,220",
+				"to": "00:03:23,540"
+			},
+			"offsets": {
+				"from": 202220,
+				"to": 203540
+			},
+			"text": " Agarran ellos y ellos lo suben, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:23,540",
+				"to": "00:03:24,540"
+			},
+			"offsets": {
+				"from": 203540,
+				"to": 204540
+			},
+			"text": " Su camioneta, su troca."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:24,840",
+				"to": "00:03:26,380"
+			},
+			"offsets": {
+				"from": 204840,
+				"to": 206380
+			},
+			"text": " ¿De cuántos años tienes con tu árbol?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:26,560",
+				"to": "00:03:26,760"
+			},
+			"offsets": {
+				"from": 206560,
+				"to": 206760
+			},
+			"text": " ¿Eh?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:26,980",
+				"to": "00:03:27,500"
+			},
+			"offsets": {
+				"from": 206980,
+				"to": 207500
+			},
+			"text": " ¿Cuántos años?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:28,460",
+				"to": "00:03:32,220"
+			},
+			"offsets": {
+				"from": 208460,
+				"to": 212220
+			},
+			"text": " Pero los gringos sí es como toda una tradición."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:32,680",
+				"to": "00:03:33,980"
+			},
+			"offsets": {
+				"from": 212680,
+				"to": 213980
+			},
+			"text": " Y yo ahí es donde pasé a mi agosto."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:34,120",
+				"to": "00:03:37,010"
+			},
+			"offsets": {
+				"from": 214120,
+				"to": 217010
+			},
+			"text": " Como ya no había nadie, me aprendí lo que tenía que decir,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:37,010",
+				"to": "00:03:37,420"
+			},
+			"offsets": {
+				"from": 217010,
+				"to": 217420
+			},
+			"text": " ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:37,560",
+				"to": "00:03:39,280"
+			},
+			"offsets": {
+				"from": 217560,
+				"to": 219280
+			},
+			"text": " Do you like this, this, or this, or that."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:39,360",
+				"to": "00:03:40,400"
+			},
+			"offsets": {
+				"from": 219360,
+				"to": 220400
+			},
+			"text": " Era lo único que yo decía, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:40,820",
+				"to": "00:03:43,200"
+			},
+			"offsets": {
+				"from": 220820,
+				"to": 223200
+			},
+			"text": " Y decía, no, dice, agarraba el árbol y me iba en chinga."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,600",
+				"to": "00:03:46,720"
+			},
+			"offsets": {
+				"from": 223600,
+				"to": 226720
+			},
+			"text": " Había como un círculo rojo así verde y ahí está como la net,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:46,720",
+				"to": "00:03:47,460"
+			},
+			"offsets": {
+				"from": 226720,
+				"to": 227460
+			},
+			"text": " la red."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:47,940",
+				"to": "00:03:50,870"
+			},
+			"offsets": {
+				"from": 227940,
+				"to": 230870
+			},
+			"text": " Le quitas la base, lo pones en una mesa, le das vuelta, lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:50,870",
+				"to": "00:03:51,780"
+			},
+			"offsets": {
+				"from": 230870,
+				"to": 231780
+			},
+			"text": " aventabas por la base,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:51,780",
+				"to": "00:03:55,800"
+			},
+			"offsets": {
+				"from": 231780,
+				"to": 235800
+			},
+			"text": " lo amarrabas en la red, lo cargabas y lo subías arriba de"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:55,800",
+				"to": "00:03:56,840"
+			},
+			"offsets": {
+				"from": 235800,
+				"to": 236840
+			},
+			"text": " la camioneta"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:56,840",
+				"to": "00:04:00,060"
+			},
+			"offsets": {
+				"from": 236840,
+				"to": 240060
+			},
+			"text": " y con un lazo lo amarrabas, tran, tran, tran, tran."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:00,280",
+				"to": "00:04:01,200"
+			},
+			"offsets": {
+				"from": 240280,
+				"to": 241200
+			},
+			"text": " Happy Merry Christmas."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:02,060",
+				"to": "00:04:04,520"
+			},
+			"offsets": {
+				"from": 242060,
+				"to": 244520
+			},
+			"text": " Y te daban, fíjate, un güey me dijo, un día me dio 100"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:04,520",
+				"to": "00:04:05,700"
+			},
+			"offsets": {
+				"from": 244520,
+				"to": 245700
+			},
+			"text": " dólares de propina"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:05,700",
+				"to": "00:04:06,840"
+			},
+			"offsets": {
+				"from": 245700,
+				"to": 246840
+			},
+			"text": " porque para eso es una tradición."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:06,920",
+				"to": "00:04:08,800"
+			},
+			"offsets": {
+				"from": 246920,
+				"to": 248800
+			},
+			"text": " El que menos te daba, te daba 5, 10 dólares."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:09,340",
+				"to": "00:04:11,420"
+			},
+			"offsets": {
+				"from": 249340,
+				"to": 251420
+			},
+			"text": " Entonces, mal, yo cargaba esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:11,980",
+				"to": "00:04:14,040"
+			},
+			"offsets": {
+				"from": 251980,
+				"to": 254040
+			},
+			"text": " Iba corriendo y estabas cazando."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:14,140",
+				"to": "00:04:15,780"
+			},
+			"offsets": {
+				"from": 254140,
+				"to": 255780
+			},
+			"text": " O sea, era una cosa muy bonita."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:16,400",
+				"to": "00:04:21,700"
+			},
+			"offsets": {
+				"from": 256400,
+				"to": 261700
+			},
+			"text": " En dos horas hacía 200 dólares de propina."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:22,080",
+				"to": "00:04:25,300"
+			},
+			"offsets": {
+				"from": 262080,
+				"to": 265300
+			},
+			"text": " Ponte a pensar lo que los morros hacían en 6, 7 horas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:25,760",
+				"to": "00:04:27,120"
+			},
+			"offsets": {
+				"from": 265760,
+				"to": 267120
+			},
+			"text": " que solamente iban por las propinas."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:27,120",
+				"to": "00:04:30,730"
+			},
+			"offsets": {
+				"from": 267120,
+				"to": 270730
+			},
+			"text": " Entonces, con esa lana que yo tenía, estoy hablando que yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:30,730",
+				"to": "00:04:31,520"
+			},
+			"offsets": {
+				"from": 270730,
+				"to": 271520
+			},
+			"text": " llegué a juntar"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:31,520",
+				"to": "00:04:34,780"
+			},
+			"offsets": {
+				"from": 271520,
+				"to": 274780
+			},
+			"text": " en mi época más próspera 3,000 dólares."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:35,400",
+				"to": "00:04:37,970"
+			},
+			"offsets": {
+				"from": 275400,
+				"to": 277970
+			},
+			"text": " Tenía un maletín negro, un belice, la contraseña era 0, 0,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:37,970",
+				"to": "00:04:38,700"
+			},
+			"offsets": {
+				"from": 277970,
+				"to": 278700
+			},
+			"text": " 0, 0, 0."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:38,780",
+				"to": "00:04:40,920"
+			},
+			"offsets": {
+				"from": 278780,
+				"to": 280920
+			},
+			"text": " Era muy, él lo tenía clavado bajo la cama."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:41,580",
+				"to": "00:04:43,500"
+			},
+			"offsets": {
+				"from": 281580,
+				"to": 283500
+			},
+			"text": " Y con eso, ojo, no que no se malentienda,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:43,700",
+				"to": "00:04:46,340"
+			},
+			"offsets": {
+				"from": 283700,
+				"to": 286340
+			},
+			"text": " con ese dinero yo tenía que subsistir todo el año"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:46,340",
+				"to": "00:04:50,680"
+			},
+			"offsets": {
+				"from": 286340,
+				"to": 290680
+			},
+			"text": " porque no había tanto trabajo con mi tío Ramiro"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:50,680",
+				"to": "00:04:53,180"
+			},
+			"offsets": {
+				"from": 290680,
+				"to": 293180
+			},
+			"text": " y tenía que entrenar básquetbol y tenía que mantener la beca."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:53,200",
+				"to": "00:04:56,240"
+			},
+			"offsets": {
+				"from": 293200,
+				"to": 296240
+			},
+			"text": " A lo mejor podía ir una vez al mes, dos veces al mes."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:56,620",
+				"to": "00:04:58,960"
+			},
+			"offsets": {
+				"from": 296620,
+				"to": 298960
+			},
+			"text": " Esa era como mi válvula de oxígeno."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:59,240",
+				"to": "00:05:01,740"
+			},
+			"offsets": {
+				"from": 299240,
+				"to": 301740
+			},
+			"text": " Entonces, decidí comprarle el carro al Eric."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:02,060",
+				"to": "00:05:03,140"
+			},
+			"offsets": {
+				"from": 302060,
+				"to": 303140
+			},
+			"text": " El Eric me vendió el carro."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:03,580",
+				"to": "00:05:06,080"
+			},
+			"offsets": {
+				"from": 303580,
+				"to": 306080
+			},
+			"text": " El famosísimo bote pateado, el que estaba a ojo cerrado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:06,620",
+				"to": "00:05:10,940"
+			},
+			"offsets": {
+				"from": 306620,
+				"to": 310940
+			},
+			"text": " porque el carro que yo tenía era un Chrysler Relian año 86."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:11,160",
+				"to": "00:05:12,360"
+			},
+			"offsets": {
+				"from": 311160,
+				"to": 312360
+			},
+			"text": " Le pusimos la mortera."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:13,100",
+				"to": "00:05:13,700"
+			},
+			"offsets": {
+				"from": 313100,
+				"to": 313700
+			},
+			"text": " Una carroza."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:13,920",
+				"to": "00:05:15,180"
+			},
+			"offsets": {
+				"from": 313920,
+				"to": 315180
+			},
+			"text": " Así como esos carros fúnebres."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:15,760",
+				"to": "00:05:17,180"
+			},
+			"offsets": {
+				"from": 315760,
+				"to": 317180
+			},
+			"text": " La mortera se llamaba."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:17,680",
+				"to": "00:05:20,910"
+			},
+			"offsets": {
+				"from": 317680,
+				"to": 320910
+			},
+			"text": " Ese carro, a mi tío le costó 500, 400 dólares en Estados"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:20,910",
+				"to": "00:05:21,300"
+			},
+			"offsets": {
+				"from": 320910,
+				"to": 321300
+			},
+			"text": " Unidos."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:22,140",
+				"to": "00:05:25,880"
+			},
+			"offsets": {
+				"from": 322140,
+				"to": 325880
+			},
+			"text": " Y imagínate, me dijo mi tío, sur, sur, sur, sur."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:25,980",
+				"to": "00:05:28,630"
+			},
+			"offsets": {
+				"from": 325980,
+				"to": 328630
+			},
+			"text": " Te digo que yo no sé cómo, yo le he armado porque de veras"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:28,630",
+				"to": "00:05:29,620"
+			},
+			"offsets": {
+				"from": 328630,
+				"to": 329620
+			},
+			"text": " que soy trincado."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:30,180",
+				"to": "00:05:31,120"
+			},
+			"offsets": {
+				"from": 330180,
+				"to": 331120
+			},
+			"text": " Imagínate esta expresión."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:31,780",
+				"to": "00:05:33,260"
+			},
+			"offsets": {
+				"from": 331780,
+				"to": 333260
+			},
+			"text": " Yo no tengo licencia en Estados Unidos."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:33,700",
+				"to": "00:05:35,140"
+			},
+			"offsets": {
+				"from": 333700,
+				"to": 335140
+			},
+			"text": " No tengo licencia mexicana."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:35,580",
+				"to": "00:05:38,220"
+			},
+			"offsets": {
+				"from": 335580,
+				"to": 338220
+			},
+			"text": " Y había manejado dos veces en mi vida acomodando los carros"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:38,220",
+				"to": "00:05:39,360"
+			},
+			"offsets": {
+				"from": 338220,
+				"to": 339360
+			},
+			"text": " de la Dan en la cochera."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:39,940",
+				"to": "00:05:40,940"
+			},
+			"offsets": {
+				"from": 339940,
+				"to": 340940
+			},
+			"text": " Era lo que sabía yo manejar."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:41,020",
+				"to": "00:05:42,340"
+			},
+			"offsets": {
+				"from": 341020,
+				"to": 342340
+			},
+			"text": " Y me enseñó, nosotros no teníamos carro."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:42,840",
+				"to": "00:05:45,400"
+			},
+			"offsets": {
+				"from": 342840,
+				"to": 345400
+			},
+			"text": " Cuando conozco a mi papá y conozco a mi tío Ramiro,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:45,540",
+				"to": "00:05:47,500"
+			},
+			"offsets": {
+				"from": 345540,
+				"to": 347500
+			},
+			"text": " me voy a Estados Unidos, me sacan la veca y dicen,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:47,780",
+				"to": "00:05:49,340"
+			},
+			"offsets": {
+				"from": 347780,
+				"to": 349340
+			},
+			"text": " este muchacho necesita en qué moverse."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:49,700",
+				"to": "00:05:50,460"
+			},
+			"offsets": {
+				"from": 349700,
+				"to": 350460
+			},
+			"text": " Hay que darle un carro."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:50,940",
+				"to": "00:05:53,820"
+			},
+			"offsets": {
+				"from": 350940,
+				"to": 353820
+			},
+			"text": " Y con el famoso Cuatachón, un amigo de la construcción,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:54,180",
+				"to": "00:05:56,040"
+			},
+			"offsets": {
+				"from": 354180,
+				"to": 356040
+			},
+			"text": " le compró el carro que era para los obreros."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:56,160",
+				"to": "00:05:57,500"
+			},
+			"offsets": {
+				"from": 356160,
+				"to": 357500
+			},
+			"text": " Creo que fueron 400 y 500."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:58,020",
+				"to": "00:06:00,540"
+			},
+			"offsets": {
+				"from": 358020,
+				"to": 360540
+			},
+			"text": " Me lo da y me dijo, sobrinazo, pues le tengo una noticia."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:01,000",
+				"to": "00:06:01,860"
+			},
+			"offsets": {
+				"from": 361000,
+				"to": 361860
+			},
+			"text": " Una buena y una mala."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:01,960",
+				"to": "00:06:02,600"
+			},
+			"offsets": {
+				"from": 361960,
+				"to": 362600
+			},
+			"text": " ¿Cuál quiere primero?"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:02,700",
+				"to": "00:06:03,280"
+			},
+			"offsets": {
+				"from": 362700,
+				"to": 363280
+			},
+			"text": " ¿La buena o la mala?"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:03,380",
+				"to": "00:06:05,460"
+			},
+			"offsets": {
+				"from": 363380,
+				"to": 365460
+			},
+			"text": " No, pues la buena."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:05,460",
+				"to": "00:06:06,800"
+			},
+			"offsets": {
+				"from": 365460,
+				"to": 366800
+			},
+			"text": " Pues la buena es que ya tiene carro."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:06,880",
+				"to": "00:06:08,200"
+			},
+			"offsets": {
+				"from": 366880,
+				"to": 368200
+			},
+			"text": " Esa camioneta que está ahí nomás."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:08,480",
+				"to": "00:06:09,400"
+			},
+			"offsets": {
+				"from": 368480,
+				"to": 369400
+			},
+			"text": " Cero millas, me dijo."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:09,520",
+				"to": "00:06:11,680"
+			},
+			"offsets": {
+				"from": 369520,
+				"to": 371680
+			},
+			"text": " Parece del año la camioneta bien fea."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:13,000",
+				"to": "00:06:13,500"
+			},
+			"offsets": {
+				"from": 373000,
+				"to": 373500
+			},
+			"text": " Es de usted."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:13,940",
+				"to": "00:06:14,620"
+			},
+			"offsets": {
+				"from": 373940,
+				"to": 374620
+			},
+			"text": " Aquí está sobrino."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:14,680",
+				"to": "00:06:15,440"
+			},
+			"offsets": {
+				"from": 374680,
+				"to": 375440
+			},
+			"text": " Yo se la voy a dar."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:15,840",
+				"to": "00:06:17,120"
+			},
+			"offsets": {
+				"from": 375840,
+				"to": 377120
+			},
+			"text": " Bueno, me la va a pagar con trabajo."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:17,720",
+				"to": "00:06:18,700"
+			},
+			"offsets": {
+				"from": 377720,
+				"to": 378700
+			},
+			"text": " ¿Y cuál es la mala, tío?"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:18,800",
+				"to": "00:06:20,460"
+			},
+			"offsets": {
+				"from": 378800,
+				"to": 380460
+			},
+			"text": " La mala es que se la tiene que llevar."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:22,340",
+				"to": "00:06:23,360"
+			},
+			"offsets": {
+				"from": 382340,
+				"to": 383360
+			},
+			"text": " ¿Cómo la voy a tener que llevar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:23,700",
+				"to": "00:06:24,300"
+			},
+			"offsets": {
+				"from": 383700,
+				"to": 384300
+			},
+			"text": " ¿Y cómo le hago?"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:24,360",
+				"to": "00:06:25,760"
+			},
+			"offsets": {
+				"from": 384360,
+				"to": 385760
+			},
+			"text": " En aquel entonces no había Google Maps,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:25,840",
+				"to": "00:06:26,760"
+			},
+			"offsets": {
+				"from": 385840,
+				"to": 386760
+			},
+			"text": " no había Waze, no había nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:26,820",
+				"to": "00:06:27,580"
+			},
+			"offsets": {
+				"from": 386820,
+				"to": 387580
+			},
+			"text": " No, está bien fácil."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:28,060",
+				"to": "00:06:30,000"
+			},
+			"offsets": {
+				"from": 388060,
+				"to": 390000
+			},
+			"text": " Te vas a salir aquí por la Magnolia."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:30,360",
+				"to": "00:06:32,040"
+			},
+			"offsets": {
+				"from": 390360,
+				"to": 392040
+			},
+			"text": " Vas a ver el freeway cuando diga sur"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:32,040",
+				"to": "00:06:33,900"
+			},
+			"offsets": {
+				"from": 392040,
+				"to": 393900
+			},
+			"text": " y le vas a dar sur, sur, sur, sur, sur, sur, sur."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:33,900",
+				"to": "00:06:35,800"
+			},
+			"offsets": {
+				"from": 393900,
+				"to": 395800
+			},
+			"text": " Y en cinco horas ya llegaste en cenada."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:37,420",
+				"to": "00:06:38,380"
+			},
+			"offsets": {
+				"from": 397420,
+				"to": 398380
+			},
+			"text": " ¿Qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:39,520",
+				"to": "00:06:41,240"
+			},
+			"offsets": {
+				"from": 399520,
+				"to": 401240
+			},
+			"text": " Si no te la llevas, la regalo."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:41,700",
+				"to": "00:06:42,300"
+			},
+			"offsets": {
+				"from": 401700,
+				"to": 402300
+			},
+			"text": " Tú decídelo."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:42,360",
+				"to": "00:06:42,920"
+			},
+			"offsets": {
+				"from": 402360,
+				"to": 402920
+			},
+			"text": " Buenas noches."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:43,820",
+				"to": "00:06:47,200"
+			},
+			"offsets": {
+				"from": 403820,
+				"to": 407200
+			},
+			"text": " Imagínate yo, para qué dimensiones."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:47,380",
+				"to": "00:06:51,380"
+			},
+			"offsets": {
+				"from": 407380,
+				"to": 411380
+			},
+			"text": " Si me hubiese tocado foquito rojo en la aduana en Tijuana,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:51,560",
+				"to": "00:06:52,180"
+			},
+			"offsets": {
+				"from": 411560,
+				"to": 412180
+			},
+			"text": " ¿me quitan el carro?"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:52,320",
+				"to": "00:06:53,180"
+			},
+			"offsets": {
+				"from": 412320,
+				"to": 413180
+			},
+			"text": " Yo no soy residente."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:53,440",
+				"to": "00:06:54,360"
+			},
+			"offsets": {
+				"from": 413440,
+				"to": 414360
+			},
+			"text": " Yo no podía traer."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:54,560",
+				"to": "00:06:58,740"
+			},
+			"offsets": {
+				"from": 414560,
+				"to": 418740
+			},
+			"text": " O sea, pasé un carro con placas sin ser,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:59,620",
+				"to": "00:07:00,580"
+			},
+			"offsets": {
+				"from": 419620,
+				"to": 420580
+			},
+			"text": " aquí está el sargento, él sabe."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:00,700",
+				"to": "00:07:03,060"
+			},
+			"offsets": {
+				"from": 420700,
+				"to": 423060
+			},
+			"text": " No, no puedes pasar un carro con placas americanas."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:03,140",
+				"to": "00:07:05,800"
+			},
+			"offsets": {
+				"from": 423140,
+				"to": 425800
+			},
+			"text": " Tienes que tener la green cab, tienes que tener la ciudadanía."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:06,280",
+				"to": "00:07:07,000"
+			},
+			"offsets": {
+				"from": 426280,
+				"to": 427000
+			},
+			"text": " Mi tío le valió madre."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:07,120",
+				"to": "00:07:08,620"
+			},
+			"offsets": {
+				"from": 427120,
+				"to": 428620
+			},
+			"text": " Me dijo, sur, sur, sur, sur, sur, sur, sur, sur."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:09,420",
+				"to": "00:07:09,640"
+			},
+			"offsets": {
+				"from": 429420,
+				"to": 429640
+			},
+			"text": " ¿Va?"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:10,500",
+				"to": "00:07:11,900"
+			},
+			"offsets": {
+				"from": 430500,
+				"to": 431900
+			},
+			"text": " No, tú nomás vas a ver puro sur."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:11,980",
+				"to": "00:07:14,060"
+			},
+			"offsets": {
+				"from": 431980,
+				"to": 434060
+			},
+			"text": " Si agarras para el liso, para el west, ya te perdiste."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:14,140",
+				"to": "00:07:15,700"
+			},
+			"offsets": {
+				"from": 434140,
+				"to": 435700
+			},
+			"text": " Te fuiste para Mar o te fuiste para la montaña."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:15,960",
+				"to": "00:07:17,380"
+			},
+			"offsets": {
+				"from": 435960,
+				"to": 437380
+			},
+			"text": " Esas eran las explicaciones de mi tío."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:17,900",
+				"to": "00:07:19,600"
+			},
+			"offsets": {
+				"from": 437900,
+				"to": 439600
+			},
+			"text": " Pues agarré el carro, me levanté temprano"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:19,600",
+				"to": "00:07:20,880"
+			},
+			"offsets": {
+				"from": 439600,
+				"to": 440880
+			},
+			"text": " y llegué en cinco horas en cenada."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:21,540",
+				"to": "00:07:24,540"
+			},
+			"offsets": {
+				"from": 441540,
+				"to": 444540
+			},
+			"text": " Entonces, ese carro, a la par, pues no funcionaba"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:24,540",
+				"to": "00:07:27,800"
+			},
+			"offsets": {
+				"from": 444540,
+				"to": 447800
+			},
+			"text": " porque para traértelo a Guadalajara,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:27,880",
+				"to": "00:07:28,680"
+			},
+			"offsets": {
+				"from": 447880,
+				"to": 448680
+			},
+			"text": " para estudiar la maestría,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:28,780",
+				"to": "00:07:31,400"
+			},
+			"offsets": {
+				"from": 448780,
+				"to": 451400
+			},
+			"text": " tenías que pedir un permiso de internación vehicular al SAT."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:31,400",
+				"to": "00:07:33,320"
+			},
+			"offsets": {
+				"from": 451400,
+				"to": 453320
+			},
+			"text": " Y ese permiso duraba seis meses."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:33,840",
+				"to": "00:07:34,560"
+			},
+			"offsets": {
+				"from": 453840,
+				"to": 454560
+			},
+			"text": " Estaba yo bien jodido."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:34,660",
+				"to": "00:07:35,980"
+			},
+			"offsets": {
+				"from": 454660,
+				"to": 455980
+			},
+			"text": " Entonces dije, ¿lo traigo seis meses?"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:36,040",
+				"to": "00:07:36,820"
+			},
+			"offsets": {
+				"from": 456040,
+				"to": 456820
+			},
+			"text": " ¿Quién sabe si llegue?"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:37,040",
+				"to": "00:07:39,920"
+			},
+			"offsets": {
+				"from": 457040,
+				"to": 459920
+			},
+			"text": " Pero si llega, en seis meses lo tengo que regresar a la frontera"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:39,920",
+				"to": "00:07:41,340"
+			},
+			"offsets": {
+				"from": 459920,
+				"to": 461340
+			},
+			"text": " y tengo que renovar."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:41,680",
+				"to": "00:07:43,000"
+			},
+			"offsets": {
+				"from": 461680,
+				"to": 463000
+			},
+			"text": " Y ahí fue donde el Eric me vendió el carro."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:43,220",
+				"to": "00:07:43,800"
+			},
+			"offsets": {
+				"from": 463220,
+				"to": 463800
+			},
+			"text": " Ese es el famoso,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:43,860",
+				"to": "00:07:46,160"
+			},
+			"offsets": {
+				"from": 463860,
+				"to": 466160
+			},
+			"text": " y esa es la famosa historia del bote pateado."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:46,680",
+				"to": "00:07:48,880"
+			},
+			"offsets": {
+				"from": 466680,
+				"to": 468880
+			},
+			"text": " El bote pateado terminó desvielándose."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:48,920",
+				"to": "00:07:50,500"
+			},
+			"offsets": {
+				"from": 468920,
+				"to": 470500
+			},
+			"text": " Aquí está Mayra, que no me deja mentir,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:51,080",
+				"to": "00:07:55,160"
+			},
+			"offsets": {
+				"from": 471080,
+				"to": 475160
+			},
+			"text": " que cada cuánto me la pasaba en el mecánico con don Miguel."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:56,000",
+				"to": "00:07:57,400"
+			},
+			"offsets": {
+				"from": 476000,
+				"to": 477400
+			},
+			"text": " Como dos veces al mes."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:57,520",
+				"to": "00:07:58,400"
+			},
+			"offsets": {
+				"from": 477520,
+				"to": 478400
+			},
+			"text": " Dos veces al mes."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:58,400",
+				"to": "00:08:00,380"
+			},
+			"offsets": {
+				"from": 478400,
+				"to": 480380
+			},
+			"text": " O sea, ese mecánico me hizo su agosto."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:00,520",
+				"to": "00:08:03,640"
+			},
+			"offsets": {
+				"from": 480520,
+				"to": 483640
+			},
+			"text": " Yo digo que ese mecánico pagó los 15 años de su hijo conmigo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:03,640",
+				"to": "00:08:03,880"
+			},
+			"offsets": {
+				"from": 483640,
+				"to": 483880
+			},
+			"text": " güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:04,700",
+				"to": "00:08:05,920"
+			},
+			"offsets": {
+				"from": 484700,
+				"to": 485920
+			},
+			"text": " Así te la pongo, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:06,040",
+				"to": "00:08:07,780"
+			},
+			"offsets": {
+				"from": 486040,
+				"to": 487780
+			},
+			"text": " Y me echaban carrillas, mira, ya les pagó."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:08,240",
+				"to": "00:08:09,900"
+			},
+			"offsets": {
+				"from": 488240,
+				"to": 489900
+			},
+			"text": " Pero no sabía, no sabía."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:10,000",
+				"to": "00:08:10,480"
+			},
+			"offsets": {
+				"from": 490000,
+				"to": 490480
+			},
+			"text": " Esa es la historia."
+		}
+	]
+}

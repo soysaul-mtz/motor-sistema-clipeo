@@ -1,0 +1,692 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,380"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3380
+			},
+			"text": " Por ejemplo, hay muchísimas parejas o personas que llegan,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,380",
+				"to": "00:00:04,740"
+			},
+			"offsets": {
+				"from": 3380,
+				"to": 4740
+			},
+			"text": " los casi algos, por ejemplo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,140",
+				"to": "00:00:08,460"
+			},
+			"offsets": {
+				"from": 5140,
+				"to": 8460
+			},
+			"text": " están llenos de muchísima, muchísima atracción química y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,460",
+				"to": "00:00:10,020"
+			},
+			"offsets": {
+				"from": 8460,
+				"to": 10020
+			},
+			"text": " por aquí sí se ríen."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,140",
+				"to": "00:00:11,700"
+			},
+			"offsets": {
+				"from": 10140,
+				"to": 11700
+			},
+			"text": " Por acá tiramos pedradas, ¿eh?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,200",
+				"to": "00:00:12,960"
+			},
+			"offsets": {
+				"from": 12200,
+				"to": 12960
+			},
+			"text": " Por acá."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,500",
+				"to": "00:00:14,340"
+			},
+			"offsets": {
+				"from": 13500,
+				"to": 14340
+			},
+			"text": " ¡Ay, Dios!"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,360",
+				"to": "00:00:17,640"
+			},
+			"offsets": {
+				"from": 14360,
+				"to": 17640
+			},
+			"text": " ¿Pero qué crees? Les falta la compatibilidad, compatibilidad"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,640",
+				"to": "00:00:18,340"
+			},
+			"offsets": {
+				"from": 17640,
+				"to": 18340
+			},
+			"text": " de vidas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,480",
+				"to": "00:00:21,660"
+			},
+			"offsets": {
+				"from": 18480,
+				"to": 21660
+			},
+			"text": " O sea, hay gente con la que puedes tener muchísima química,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,040",
+				"to": "00:00:25,340"
+			},
+			"offsets": {
+				"from": 22040,
+				"to": 25340
+			},
+			"text": " pero no es material para formar una pareja o poder crear"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,340",
+				"to": "00:00:26,780"
+			},
+			"offsets": {
+				"from": 25340,
+				"to": 26780
+			},
+			"text": " una vida en común."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,920",
+				"to": "00:00:30,860"
+			},
+			"offsets": {
+				"from": 26920,
+				"to": 30860
+			},
+			"text": " Podríamos decir que esta chava, ¿no? Cuando estabas más joven,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,860",
+				"to": "00:00:31,860"
+			},
+			"offsets": {
+				"from": 30860,
+				"to": 31860
+			},
+			"text": " era tu casi algo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,620",
+				"to": "00:00:34,020"
+			},
+			"offsets": {
+				"from": 32620,
+				"to": 34020
+			},
+			"text": " Pero de ahí no iba a pasar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,200",
+				"to": "00:00:36,080"
+			},
+			"offsets": {
+				"from": 34200,
+				"to": 36080
+			},
+			"text": " Traducción. ¿Qué es un casi algo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,500",
+				"to": "00:00:39,120"
+			},
+			"offsets": {
+				"from": 36500,
+				"to": 39120
+			},
+			"text": " Somos, pero no somos, pero parece que sí somos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,420",
+				"to": "00:00:43,090"
+			},
+			"offsets": {
+				"from": 40420,
+				"to": 43090
+			},
+			"text": " Pero lo más interesante de todo esto, Jorge, es que para"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,090",
+				"to": "00:00:45,300"
+			},
+			"offsets": {
+				"from": 43090,
+				"to": 45300
+			},
+			"text": " todos se necesitan huevos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,120",
+				"to": "00:00:49,160"
+			},
+			"offsets": {
+				"from": 46120,
+				"to": 49160
+			},
+			"text": " Porque para construir lo que tú estás construyendo hoy con"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,160",
+				"to": "00:00:49,940"
+			},
+			"offsets": {
+				"from": 49160,
+				"to": 49940
+			},
+			"text": " tu esposa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,040",
+				"to": "00:00:53,110"
+			},
+			"offsets": {
+				"from": 50040,
+				"to": 53110
+			},
+			"text": " que me encanta oírte decir, oye, o sea, estoy enamorado, la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,110",
+				"to": "00:00:54,040"
+			},
+			"offsets": {
+				"from": 53110,
+				"to": 54040
+			},
+			"text": " amo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,040",
+				"to": "00:00:54,540"
+			},
+			"offsets": {
+				"from": 54040,
+				"to": 54540
+			},
+			"text": " Por favor."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,780",
+				"to": "00:00:58,420"
+			},
+			"offsets": {
+				"from": 55780,
+				"to": 58420
+			},
+			"text": " Pero se necesitan huevos para amar, porque no todo es"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,420",
+				"to": "00:00:59,820"
+			},
+			"offsets": {
+				"from": 58420,
+				"to": 59820
+			},
+			"text": " perfecto, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,900",
+				"to": "00:01:01,420"
+			},
+			"offsets": {
+				"from": 59900,
+				"to": 61420
+			},
+			"text": " Y pero tú quieres construir."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,620",
+				"to": "00:01:04,280"
+			},
+			"offsets": {
+				"from": 61620,
+				"to": 64280
+			},
+			"text": " Pero también se necesitaban muchísimos huevos para dejar a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,280",
+				"to": "00:01:05,460"
+			},
+			"offsets": {
+				"from": 64280,
+				"to": 65460
+			},
+			"text": " la casa y algo, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,880",
+				"to": "00:01:07,240"
+			},
+			"offsets": {
+				"from": 65880,
+				"to": 67240
+			},
+			"text": " Que no ibas a llegar a nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,540",
+				"to": "00:01:10,460"
+			},
+			"offsets": {
+				"from": 67540,
+				"to": 70460
+			},
+			"text": " Entonces, al final, no importa."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,880",
+				"to": "00:01:12,260"
+			},
+			"offsets": {
+				"from": 70880,
+				"to": 72260
+			},
+			"text": " Para amar se necesitan huevos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,060",
+				"to": "00:01:16,880"
+			},
+			"offsets": {
+				"from": 73060,
+				"to": 76880
+			},
+			"text": " Y yo te preguntaría a ti y a todos, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,280",
+				"to": "00:01:20,470"
+			},
+			"offsets": {
+				"from": 77280,
+				"to": 80470
+			},
+			"text": " ¿Cuánto hubiéramos cambiado nuestras historias tal vez de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,470",
+				"to": "00:01:23,790"
+			},
+			"offsets": {
+				"from": 80470,
+				"to": 83790
+			},
+			"text": " amor si hubiéramos tenido los suficientes huevos en su"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,790",
+				"to": "00:01:24,240"
+			},
+			"offsets": {
+				"from": 83790,
+				"to": 84240
+			},
+			"text": " momento?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,400",
+				"to": "00:01:27,440"
+			},
+			"offsets": {
+				"from": 84400,
+				"to": 87440
+			},
+			"text": " Ya sea para luchar por una relación o para irnos de una"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,440",
+				"to": "00:01:31,500"
+			},
+			"offsets": {
+				"from": 87440,
+				"to": 91500
+			},
+			"text": " relación o para hacer que funcionara o para dejar de mendigar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,660",
+				"to": "00:01:35,520"
+			},
+			"offsets": {
+				"from": 91660,
+				"to": 95520
+			},
+			"text": " O sea, ¿cuánto podría cambiar de verdad el tener la valentía?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,720",
+				"to": "00:01:39,100"
+			},
+			"offsets": {
+				"from": 95720,
+				"to": 99100
+			},
+			"text": " Ahora, yo aquí me iría, ¿por qué no tenemos huevos, no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,240",
+				"to": "00:01:41,080"
+			},
+			"offsets": {
+				"from": 99240,
+				"to": 101080
+			},
+			"text": " Que si eso, ¿por qué no tenemos huevos?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,200",
+				"to": "00:01:42,620"
+			},
+			"offsets": {
+				"from": 101200,
+				"to": 102620
+			},
+			"text": " ¿Por qué no somos valientes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,240",
+				"to": "00:01:47,560"
+			},
+			"offsets": {
+				"from": 103240,
+				"to": 107560
+			},
+			"text": " Mi respuesta casi, y ustedes díganlo, pero sería por miedo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,300",
+				"to": "00:01:50,060"
+			},
+			"offsets": {
+				"from": 108300,
+				"to": 110060
+			},
+			"text": " Miedo a estar solos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,180",
+				"to": "00:01:52,160"
+			},
+			"offsets": {
+				"from": 110180,
+				"to": 112160
+			},
+			"text": " Le tenemos terror a estar solos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,280",
+				"to": "00:01:55,560"
+			},
+			"offsets": {
+				"from": 112280,
+				"to": 115560
+			},
+			"text": " Por eso, prefieremos quedarnos en una mala relación."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,180",
+				"to": "00:01:59,480"
+			},
+			"offsets": {
+				"from": 116180,
+				"to": 119480
+			},
+			"text": " Por eso, prefieres conformarte con tal de no estar solos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,560",
+				"to": "00:02:02,600"
+			},
+			"offsets": {
+				"from": 119560,
+				"to": 122600
+			},
+			"text": " Porque se necesitan muchos huevos para atreverte a estar"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,600",
+				"to": "00:02:05,320"
+			},
+			"offsets": {
+				"from": 122600,
+				"to": 125320
+			},
+			"text": " solo y hacer lo que hace rato decía Mónica, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,000",
+				"to": "00:02:08,400"
+			},
+			"offsets": {
+				"from": 126000,
+				"to": 128400
+			},
+			"text": " Reconectar contigo y reconocerte."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,480",
+				"to": "00:02:08,880"
+			},
+			"offsets": {
+				"from": 128480,
+				"to": 128880
+			},
+			"text": " Y amarte."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,960",
+				"to": "00:02:12,530"
+			},
+			"offsets": {
+				"from": 128960,
+				"to": 132530
+			},
+			"text": " Pero sobre todo también es que es infinito esto de los huevos"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,530",
+				"to": "00:02:13,420"
+			},
+			"offsets": {
+				"from": 132530,
+				"to": 133420
+			},
+			"text": " en el amor."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,660",
+				"to": "00:02:18,260"
+			},
+			"offsets": {
+				"from": 133660,
+				"to": 138260
+			},
+			"text": " Para ser fiel se necesitan muchísimos huevos para ser leal."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,360",
+				"to": "00:02:20,860"
+			},
+			"offsets": {
+				"from": 139360,
+				"to": 140860
+			},
+			"text": " Y esa es la construcción del amor."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,060",
+				"to": "00:02:23,680"
+			},
+			"offsets": {
+				"from": 142060,
+				"to": 143680
+			},
+			"text": " O sea, tú tienes un matrimonio lindo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,800",
+				"to": "00:02:24,580"
+			},
+			"offsets": {
+				"from": 143800,
+				"to": 144580
+			},
+			"text": " Se necesitan, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,800",
+				"to": "00:02:28,330"
+			},
+			"offsets": {
+				"from": 144800,
+				"to": 148330
+			},
+			"text": " O sea, muchos huevos para respetar, para ser fiel, para"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,330",
+				"to": "00:02:30,280"
+			},
+			"offsets": {
+				"from": 148330,
+				"to": 150280
+			},
+			"text": " quedarte en lo que estás."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,700",
+				"to": "00:02:32,440"
+			},
+			"offsets": {
+				"from": 150700,
+				"to": 152440
+			},
+			"text": " Para todos se necesitan huevos."
+		}
+	]
+}

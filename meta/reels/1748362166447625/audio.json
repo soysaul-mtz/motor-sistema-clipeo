@@ -1,0 +1,362 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,600"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2600
+			},
+			"text": " La derrota dura mismo que la victoria, un instante."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,280",
+				"to": "00:00:05,480"
+			},
+			"offsets": {
+				"from": 3280,
+				"to": 5480
+			},
+			"text": " Terminó el partido, gané. Terminó el partido, perdí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,960",
+				"to": "00:00:08,480"
+			},
+			"offsets": {
+				"from": 5960,
+				"to": 8480
+			},
+			"text": " ¿Qué sigue? Prepará el siguiente partido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,900",
+				"to": "00:00:11,070"
+			},
+			"offsets": {
+				"from": 8900,
+				"to": 11070
+			},
+			"text": " Porque ni me voy a quedar llorando porque perdí, ni me voy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,070",
+				"to": "00:00:12,540"
+			},
+			"offsets": {
+				"from": 11070,
+				"to": 12540
+			},
+			"text": " a pasar festejando porque gané."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,000",
+				"to": "00:00:15,180"
+			},
+			"offsets": {
+				"from": 13000,
+				"to": 15180
+			},
+			"text": " Ya gané, este partido ya fue historia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,640",
+				"to": "00:00:17,290"
+			},
+			"offsets": {
+				"from": 15640,
+				"to": 17290
+			},
+			"text": " Hay que preparar el que siga hoy, disfrútenlo, digo los"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,290",
+				"to": "00:00:17,980"
+			},
+			"offsets": {
+				"from": 17290,
+				"to": 17980
+			},
+			"text": " muchachos hoy,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,140",
+				"to": "00:00:20,160"
+			},
+			"offsets": {
+				"from": 18140,
+				"to": 20160
+			},
+			"text": " porque mañana estamos a trabajar para el siguiente partido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,160",
+				"to": "00:00:22,590"
+			},
+			"offsets": {
+				"from": 20160,
+				"to": 22590
+			},
+			"text": " Y también, si perdimos hoy, corregimos los errores, lo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,590",
+				"to": "00:00:23,300"
+			},
+			"offsets": {
+				"from": 22590,
+				"to": 23300
+			},
+			"text": " hicimos mal,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,380",
+				"to": "00:00:24,700"
+			},
+			"offsets": {
+				"from": 23380,
+				"to": 24700
+			},
+			"text": " pero este partido ya pasó."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,040",
+				"to": "00:00:27,820"
+			},
+			"offsets": {
+				"from": 25040,
+				"to": 27820
+			},
+			"text": " Si yo mañana les digo, no, es que en lugar de haber hecho,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,920",
+				"to": "00:00:30,200"
+			},
+			"offsets": {
+				"from": 27920,
+				"to": 30200
+			},
+			"text": " si haces esto, esto, no me van a regresar los puntos, no me"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,200",
+				"to": "00:00:30,760"
+			},
+			"offsets": {
+				"from": 30200,
+				"to": 30760
+			},
+			"text": " van a..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,760",
+				"to": "00:00:31,400"
+			},
+			"offsets": {
+				"from": 30760,
+				"to": 31400
+			},
+			"text": " Y eso ya se fueron."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,220",
+				"to": "00:00:34,040"
+			},
+			"offsets": {
+				"from": 32220,
+				"to": 34040
+			},
+			"text": " Preparamos y corregimos lo que nos hicimos mal,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,180",
+				"to": "00:00:35,580"
+			},
+			"offsets": {
+				"from": 34180,
+				"to": 35580
+			},
+			"text": " pero para que el siguiente partido sea mejor."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,820",
+				"to": "00:00:38,540"
+			},
+			"offsets": {
+				"from": 35820,
+				"to": 38540
+			},
+			"text": " Entonces, cada partido es una historia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,980",
+				"to": "00:00:41,660"
+			},
+			"offsets": {
+				"from": 38980,
+				"to": 41660
+			},
+			"text": " Ya pasó, fue buena o fue mala, ya pasó."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,120",
+				"to": "00:00:43,180"
+			},
+			"offsets": {
+				"from": 42120,
+				"to": 43180
+			},
+			"text": " Hay que preparar el que sigue."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,800",
+				"to": "00:00:45,900"
+			},
+			"offsets": {
+				"from": 43800,
+				"to": 45900
+			},
+			"text": " Hay que vivir del presente, porque el pasado ya pasó"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,900",
+				"to": "00:00:47,140"
+			},
+			"offsets": {
+				"from": 45900,
+				"to": 47140
+			},
+			"text": " y el futuro no sabe si va a llegar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,560",
+				"to": "00:00:49,560"
+			},
+			"offsets": {
+				"from": 47560,
+				"to": 49560
+			},
+			"text": " Yo no te puedo decir, es que mañana te voy a ver."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,740",
+				"to": "00:00:51,820"
+			},
+			"offsets": {
+				"from": 49740,
+				"to": 51820
+			},
+			"text": " Si me muero hoy en la noche, ya no te vi."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,380",
+				"to": "00:00:53,340"
+			},
+			"offsets": {
+				"from": 52380,
+				"to": 53340
+			},
+			"text": " Entonces hay que vivir el hoy."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,920",
+				"to": "00:00:56,860"
+			},
+			"offsets": {
+				"from": 53920,
+				"to": 56860
+			},
+			"text": " Y cuando termina el partido, es lo mejor que puedes pensar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,300",
+				"to": "00:00:58,700"
+			},
+			"offsets": {
+				"from": 57300,
+				"to": 58700
+			},
+			"text": " Se acabó, gané."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,460",
+				"to": "00:01:00,640"
+			},
+			"offsets": {
+				"from": 59460,
+				"to": 60640
+			},
+			"text": " Madrísimo, disfrutémoslo ahorita,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,740",
+				"to": "00:01:02,600"
+			},
+			"offsets": {
+				"from": 60740,
+				"to": 62600
+			},
+			"text": " porque mañana hay que trabajar para el siguiente partido."
+		}
+	]
+}

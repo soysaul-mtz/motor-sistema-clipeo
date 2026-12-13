@@ -1,0 +1,769 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,720"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2720
+			},
+			"text": " ¿Cómo te da cuenta uno cuando está en las mieles del éxito?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,960",
+				"to": "00:00:05,170"
+			},
+			"offsets": {
+				"from": 2960,
+				"to": 5170
+			},
+			"text": " Cuando no tienes que preguntar el precio de lo que vas a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,170",
+				"to": "00:00:05,620"
+			},
+			"offsets": {
+				"from": 5170,
+				"to": 5620
+			},
+			"text": " comprar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,120",
+				"to": "00:00:11,040"
+			},
+			"offsets": {
+				"from": 6120,
+				"to": 11040
+			},
+			"text": " Yo creo que ahí te puedes dar cuenta que ya está yendo muy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,040",
+				"to": "00:00:11,600"
+			},
+			"offsets": {
+				"from": 11040,
+				"to": 11600
+			},
+			"text": " bien,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,040",
+				"to": "00:00:13,680"
+			},
+			"offsets": {
+				"from": 12040,
+				"to": 13680
+			},
+			"text": " porque tú sabes que lo puedes pagar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,800",
+				"to": "00:00:17,320"
+			},
+			"offsets": {
+				"from": 14800,
+				"to": 17320
+			},
+			"text": " Mi papá decía que cuando preguntas el precio es porque no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,320",
+				"to": "00:00:18,700"
+			},
+			"offsets": {
+				"from": 17320,
+				"to": 18700
+			},
+			"text": " lo puedes pagar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,000",
+				"to": "00:00:22,700"
+			},
+			"offsets": {
+				"from": 20000,
+				"to": 22700
+			},
+			"text": " Cuando no preguntas el precio es porque no te importa cuánto"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,700",
+				"to": "00:00:23,400"
+			},
+			"offsets": {
+				"from": 22700,
+				"to": 23400
+			},
+			"text": " cueste,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,500",
+				"to": "00:00:24,180"
+			},
+			"offsets": {
+				"from": 23500,
+				"to": 24180
+			},
+			"text": " no lo puedes pagar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,760",
+				"to": "00:00:27,680"
+			},
+			"offsets": {
+				"from": 24760,
+				"to": 27680
+			},
+			"text": " Fue cuando me di cuenta que me estaba yendo muy bien,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,680",
+				"to": "00:00:31,940"
+			},
+			"offsets": {
+				"from": 27680,
+				"to": 31940
+			},
+			"text": " cuando me gusta ese BMW, ¿lo quieres?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,380",
+				"to": "00:00:34,600"
+			},
+			"offsets": {
+				"from": 32380,
+				"to": 34600
+			},
+			"text": " Y lo podías comprar, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,820",
+				"to": "00:00:37,540"
+			},
+			"offsets": {
+				"from": 35820,
+				"to": 37540
+			},
+			"text": " Podías comprarte una casa con alberca,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,360",
+				"to": "00:00:40,980"
+			},
+			"offsets": {
+				"from": 38360,
+				"to": 40980
+			},
+			"text": " podías comprarte un departamento,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,300",
+				"to": "00:00:44,260"
+			},
+			"offsets": {
+				"from": 41300,
+				"to": 44260
+			},
+			"text": " o sea, yo tenía,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,380",
+				"to": "00:00:50,560"
+			},
+			"offsets": {
+				"from": 45380,
+				"to": 50560
+			},
+			"text": " estaba en un momento de mucho éxito económico y de popularidad,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,280",
+				"to": "00:00:53,420"
+			},
+			"offsets": {
+				"from": 51280,
+				"to": 53420
+			},
+			"text": " pero estaba perdido, como dicen,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,420",
+				"to": "00:00:57,140"
+			},
+			"offsets": {
+				"from": 53420,
+				"to": 57140
+			},
+			"text": " ¿de qué sirve conquistar el mundo si te perdiste a ti mismo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,680",
+				"to": "00:00:59,260"
+			},
+			"offsets": {
+				"from": 57680,
+				"to": 59260
+			},
+			"text": " ¿Y tú sabías que estabas perdido?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,360",
+				"to": "00:01:00,180"
+			},
+			"offsets": {
+				"from": 59360,
+				"to": 60180
+			},
+			"text": " ¿Eras consciente o no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,460",
+				"to": "00:01:01,480"
+			},
+			"offsets": {
+				"from": 60460,
+				"to": 61480
+			},
+			"text": " No, no, no."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,560",
+				"to": "00:01:03,720"
+			},
+			"offsets": {
+				"from": 61560,
+				"to": 63720
+			},
+			"text": " Yo estaba seguro que..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,720",
+				"to": "00:01:06,220"
+			},
+			"offsets": {
+				"from": 63720,
+				"to": 66220
+			},
+			"text": " Yo pensaba que era como un Rolling Stone,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,520",
+				"to": "00:01:10,280"
+			},
+			"offsets": {
+				"from": 66520,
+				"to": 70280
+			},
+			"text": " como Mick Jagger o como Jim Morrison,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,580",
+				"to": "00:01:13,220"
+			},
+			"offsets": {
+				"from": 70580,
+				"to": 73220
+			},
+			"text": " que eres muy famoso, tienes mucho dinero,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,580",
+				"to": "00:01:15,240"
+			},
+			"offsets": {
+				"from": 73580,
+				"to": 75240
+			},
+			"text": " y estás en las dos, tienes el alcohol,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,940",
+				"to": "00:01:18,640"
+			},
+			"offsets": {
+				"from": 75940,
+				"to": 78640
+			},
+			"text": " y todo es rock and roll."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,140",
+				"to": "00:01:20,800"
+			},
+			"offsets": {
+				"from": 79140,
+				"to": 80800
+			},
+			"text": " Entonces, para mí era una vida divertida,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,460",
+				"to": "00:01:24,500"
+			},
+			"offsets": {
+				"from": 81460,
+				"to": 84500
+			},
+			"text": " hasta que, por lógica, entras en depresión,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,740",
+				"to": "00:01:27,620"
+			},
+			"offsets": {
+				"from": 84740,
+				"to": 87620
+			},
+			"text": " primero porque pierdes a las personas cercanas a ti,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,040",
+				"to": "00:01:28,980"
+			},
+			"offsets": {
+				"from": 88040,
+				"to": 88980
+			},
+			"text": " vas lastimándolas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,480",
+				"to": "00:01:32,600"
+			},
+			"offsets": {
+				"from": 89480,
+				"to": 92600
+			},
+			"text": " y posteriormente porque te das cuenta que estás solo en"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,600",
+				"to": "00:01:33,080"
+			},
+			"offsets": {
+				"from": 92600,
+				"to": 93080
+			},
+			"text": " realidad,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,780",
+				"to": "00:01:35,620"
+			},
+			"offsets": {
+				"from": 93780,
+				"to": 95620
+			},
+			"text": " y que esa felicidad es ficticia."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,740",
+				"to": "00:01:39,340"
+			},
+			"offsets": {
+				"from": 97740,
+				"to": 99340
+			},
+			"text": " Así fue cuando me topé con la pared,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,840",
+				"to": "00:01:41,720"
+			},
+			"offsets": {
+				"from": 99840,
+				"to": 101720
+			},
+			"text": " y fue que me aventé de un segundo piso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,240",
+				"to": "00:01:45,460"
+			},
+			"offsets": {
+				"from": 102240,
+				"to": 105460
+			},
+			"text": " Me quise quitar la vida porque yo estaba muy hastiado"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,460",
+				"to": "00:01:47,400"
+			},
+			"offsets": {
+				"from": 105460,
+				"to": 107400
+			},
+			"text": " de lastimar a los demás,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,160",
+				"to": "00:01:50,160"
+			},
+			"offsets": {
+				"from": 108160,
+				"to": 110160
+			},
+			"text": " y mi remordimiento era muy grande."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,740",
+				"to": "00:01:53,120"
+			},
+			"offsets": {
+				"from": 110740,
+				"to": 113120
+			},
+			"text": " Saber que había dejado a mi hija y a mi esposa"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,120",
+				"to": "00:01:54,540"
+			},
+			"offsets": {
+				"from": 113120,
+				"to": 114540
+			},
+			"text": " por alcanzar la fama,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,080",
+				"to": "00:01:58,380"
+			},
+			"offsets": {
+				"from": 115080,
+				"to": 118380
+			},
+			"text": " sabía que había sido grosero con todo mundo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,380",
+				"to": "00:02:03,700"
+			},
+			"offsets": {
+				"from": 118380,
+				"to": 123700
+			},
+			"text": " O sea, en realidad es muy difícil estar tan joven,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,600",
+				"to": "00:02:06,680"
+			},
+			"offsets": {
+				"from": 124600,
+				"to": 126680
+			},
+			"text": " tener éxito y no perder piso."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,200",
+				"to": "00:02:09,860"
+			},
+			"offsets": {
+				"from": 128200,
+				"to": 129860
+			},
+			"text": " Necesitas estar muy bien apoyado."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,040",
+				"to": "00:02:13,000"
+			},
+			"offsets": {
+				"from": 131040,
+				"to": 133000
+			},
+			"text": " Apoyado por tus papás."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,840",
+				"to": "00:02:16,980"
+			},
+			"offsets": {
+				"from": 133840,
+				"to": 136980
+			},
+			"text": " Pero yo tuve un alejamiento de mi papá"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,980",
+				"to": "00:02:18,840"
+			},
+			"offsets": {
+				"from": 136980,
+				"to": 138840
+			},
+			"text": " desde muy corta edad,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,360",
+				"to": "00:02:22,100"
+			},
+			"offsets": {
+				"from": 139360,
+				"to": 142100
+			},
+			"text": " porque él era un militar que estaba en contra"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,100",
+				"to": "00:02:23,980"
+			},
+			"offsets": {
+				"from": 142100,
+				"to": 143980
+			},
+			"text": " de que mi carrera fuera de actor."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,060",
+				"to": "00:02:26,620"
+			},
+			"offsets": {
+				"from": 145060,
+				"to": 146620
+			},
+			"text": " Tú tenías que tener un título,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,180",
+				"to": "00:02:30,460"
+			},
+			"offsets": {
+				"from": 147180,
+				"to": 150460
+			},
+			"text": " arquitecto, ingeniero, doctor, licenciado."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,120",
+				"to": "00:02:32,200"
+			},
+			"offsets": {
+				"from": 151120,
+				"to": 152200
+			},
+			"text": " Él tenía la carrera de la CES."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,000",
+				"to": "00:02:36,500"
+			},
+			"offsets": {
+				"from": 153000,
+				"to": 156500
+			},
+			"text": " Pero en la carrera de la CES estudió para contador."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,940",
+				"to": "00:02:38,140"
+			},
+			"offsets": {
+				"from": 156940,
+				"to": 158140
+			},
+			"text": " Él era contador público."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,920",
+				"to": "00:02:39,720"
+			},
+			"offsets": {
+				"from": 158920,
+				"to": 159720
+			},
+			"text": " Entonces me decía,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,820",
+				"to": "00:02:40,860"
+			},
+			"offsets": {
+				"from": 159820,
+				"to": 160860
+			},
+			"text": " si no tienes un título,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,900",
+				"to": "00:02:44,000"
+			},
+			"offsets": {
+				"from": 161900,
+				"to": 164000
+			},
+			"text": " vas a terminar vendiendo pipas"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,000",
+				"to": "00:02:45,220"
+			},
+			"offsets": {
+				"from": 164000,
+				"to": 165220
+			},
+			"text": " en el mercado hippie."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,360",
+				"to": "00:02:48,160"
+			},
+			"offsets": {
+				"from": 166360,
+				"to": 168160
+			},
+			"text": " Esa era la idea que tenía de los actores."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:48,160",
+				"to": "00:02:49,180"
+			},
+			"offsets": {
+				"from": 168160,
+				"to": 169180
+			},
+			"text": " Yo soy dibujante."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,640",
+				"to": "00:02:50,880"
+			},
+			"offsets": {
+				"from": 169640,
+				"to": 170880
+			},
+			"text": " Soy un buen dibujante."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:51,400",
+				"to": "00:02:52,880"
+			},
+			"offsets": {
+				"from": 171400,
+				"to": 172880
+			},
+			"text": " Y tenía prohibido dibujar."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,540",
+				"to": "00:02:55,760"
+			},
+			"offsets": {
+				"from": 173540,
+				"to": 175760
+			},
+			"text": " Porque él tenía pavor de que yo fuera a terminar"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,760",
+				"to": "00:02:58,400"
+			},
+			"offsets": {
+				"from": 175760,
+				"to": 178400
+			},
+			"text": " vendiendo pipas en el mercado hippie."
+		}
+	]
+}

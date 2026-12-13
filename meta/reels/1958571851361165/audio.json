@@ -1,0 +1,1814 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,220"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3220
+			},
+			"text": " que me admiran el matrimonio que tengo con Ana, la relación,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,220",
+				"to": "00:00:04,980"
+			},
+			"offsets": {
+				"from": 3220,
+				"to": 4980
+			},
+			"text": " la sinergia que he construido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,840",
+				"to": "00:00:08,820"
+			},
+			"offsets": {
+				"from": 5840,
+				"to": 8820
+			},
+			"text": " Para mí, mi esposa nunca ha estado detrás de mí, nunca ha"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,820",
+				"to": "00:00:10,520"
+			},
+			"offsets": {
+				"from": 8820,
+				"to": 10520
+			},
+			"text": " estado delante de mí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,680",
+				"to": "00:00:12,780"
+			},
+			"offsets": {
+				"from": 10680,
+				"to": 12780
+			},
+			"text": " Para mí, ella es la mejor representación de lo que dice mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,780",
+				"to": "00:00:13,320"
+			},
+			"offsets": {
+				"from": 12780,
+				"to": 13320
+			},
+			"text": " camisa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,060",
+				"to": "00:00:15,060"
+			},
+			"offsets": {
+				"from": 14060,
+				"to": 15060
+			},
+			"text": " Uno más uno es igual a tres."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,440",
+				"to": "00:00:17,520"
+			},
+			"offsets": {
+				"from": 16440,
+				"to": 17520
+			},
+			"text": " Nos complementamos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,880",
+				"to": "00:00:22,480"
+			},
+			"offsets": {
+				"from": 17880,
+				"to": 22480
+			},
+			"text": " Ana ha entendido muy bien sus roles y yo he entendido muy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,480",
+				"to": "00:00:24,220"
+			},
+			"offsets": {
+				"from": 22480,
+				"to": 24220
+			},
+			"text": " bien mis roles."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,260",
+				"to": "00:00:28,460"
+			},
+			"offsets": {
+				"from": 25260,
+				"to": 28460
+			},
+			"text": " Ana quiere ser portera y yo quiero ser delantero."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,840",
+				"to": "00:00:31,740"
+			},
+			"offsets": {
+				"from": 28840,
+				"to": 31740
+			},
+			"text": " Ana quiere ser medio y yo quiero ser defensa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,980",
+				"to": "00:00:34,970"
+			},
+			"offsets": {
+				"from": 31980,
+				"to": 34970
+			},
+			"text": " Siempre hemos entendido esto, que no somos competencia y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,970",
+				"to": "00:00:36,840"
+			},
+			"offsets": {
+				"from": 34970,
+				"to": 36840
+			},
+			"text": " que nos vamos a complementar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,740",
+				"to": "00:00:40,240"
+			},
+			"offsets": {
+				"from": 37740,
+				"to": 40240
+			},
+			"text": " Entonces, ella capta muy bien el plan."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,280",
+				"to": "00:00:43,930"
+			},
+			"offsets": {
+				"from": 41280,
+				"to": 43930
+			},
+			"text": " Para mí, el matrimonio es como un plan de juego, es como un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,930",
+				"to": "00:00:44,800"
+			},
+			"offsets": {
+				"from": 43930,
+				"to": 44800
+			},
+			"text": " partido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,960",
+				"to": "00:00:49,800"
+			},
+			"offsets": {
+				"from": 45960,
+				"to": 49800
+			},
+			"text": " Y se gana si jugamos en equipo, pero los partidos van cambiando"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,800",
+				"to": "00:00:50,820"
+			},
+			"offsets": {
+				"from": 49800,
+				"to": 50820
+			},
+			"text": " cada año."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,600",
+				"to": "00:00:53,890"
+			},
+			"offsets": {
+				"from": 51600,
+				"to": 53890
+			},
+			"text": " A veces hay depresiones posparto, a veces hay hijos, a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,890",
+				"to": "00:00:56,660"
+			},
+			"offsets": {
+				"from": 53890,
+				"to": 56660
+			},
+			"text": " veces hay enfermedades, a veces hay insomnio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,660",
+				"to": "00:01:00,500"
+			},
+			"offsets": {
+				"from": 56660,
+				"to": 60500
+			},
+			"text": " a veces hay cáncer de la mamá, a veces tus hermanos caen al"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,500",
+				"to": "00:01:02,440"
+			},
+			"offsets": {
+				"from": 60500,
+				"to": 62440
+			},
+			"text": " hospital, a veces llega una pandemia."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,160",
+				"to": "00:01:05,960"
+			},
+			"offsets": {
+				"from": 63160,
+				"to": 65960
+			},
+			"text": " Entonces, el plan de juego tiene que cambiar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,460",
+				"to": "00:01:08,210"
+			},
+			"offsets": {
+				"from": 66460,
+				"to": 68210
+			},
+			"text": " Y hay que abrir el tablero y decir, hoy estamos en esta"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,210",
+				"to": "00:01:08,880"
+			},
+			"offsets": {
+				"from": 68210,
+				"to": 68880
+			},
+			"text": " situación."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,600",
+				"to": "00:01:12,660"
+			},
+			"offsets": {
+				"from": 69600,
+				"to": 72660
+			},
+			"text": " Y creo que muchas personas no tienen un plan de vida, no"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,660",
+				"to": "00:01:14,580"
+			},
+			"offsets": {
+				"from": 72660,
+				"to": 74580
+			},
+			"text": " tienen un plan de juego."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,300",
+				"to": "00:01:17,720"
+			},
+			"offsets": {
+				"from": 75300,
+				"to": 77720
+			},
+			"text": " No lo diseñan con su pareja, yo lo pongo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,120",
+				"to": "00:01:19,520"
+			},
+			"offsets": {
+				"from": 78120,
+				"to": 79520
+			},
+			"text": " Esa parte sí la hago muy bien yo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,020",
+				"to": "00:01:22,480"
+			},
+			"offsets": {
+				"from": 80020,
+				"to": 82480
+			},
+			"text": " Ana no le gustaba, no le gustaba hablar de la muerte, no le"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,480",
+				"to": "00:01:24,620"
+			},
+			"offsets": {
+				"from": 82480,
+				"to": 84620
+			},
+			"text": " gustaba hablar de seguros, no le gustaba..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,620",
+				"to": "00:01:27,420"
+			},
+			"offsets": {
+				"from": 84620,
+				"to": 87420
+			},
+			"text": " Ay, no te fijes en eso, no lo atraigas, pero lo vas a atraer."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,480",
+				"to": "00:01:28,360"
+			},
+			"offsets": {
+				"from": 87480,
+				"to": 88360
+			},
+			"text": " No, no, espérate, es vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,860",
+				"to": "00:01:32,000"
+			},
+			"offsets": {
+				"from": 89860,
+				"to": 92000
+			},
+			"text": " El papá de mi amigo, Adán Pelayo, cuando él estaba en la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,000",
+				"to": "00:01:33,460"
+			},
+			"offsets": {
+				"from": 92000,
+				"to": 93460
+			},
+			"text": " universidad, estaba muy joven."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,260",
+				"to": "00:01:36,240"
+			},
+			"offsets": {
+				"from": 94260,
+				"to": 96240
+			},
+			"text": " Le pregunté a Ramos Cerebral y en una semana..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,240",
+				"to": "00:01:38,670"
+			},
+			"offsets": {
+				"from": 96240,
+				"to": 98670
+			},
+			"text": " Cuando hace una semana estaban planeando irse de vacaciones"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,670",
+				"to": "00:01:39,980"
+			},
+			"offsets": {
+				"from": 98670,
+				"to": 99980
+			},
+			"text": " a Hawái y la vida les cambió."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,160",
+				"to": "00:01:42,440"
+			},
+			"offsets": {
+				"from": 100160,
+				"to": 102440
+			},
+			"text": " He visto la muerte, he visto la muerte."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,220",
+				"to": "00:01:46,000"
+			},
+			"offsets": {
+				"from": 103220,
+				"to": 106000
+			},
+			"text": " Entonces, lo que a mí me ha funcionado es esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,520",
+				"to": "00:01:49,130"
+			},
+			"offsets": {
+				"from": 106520,
+				"to": 109130
+			},
+			"text": " El plan de vida, el plan de juego y el poderlo cambiar y el"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,130",
+				"to": "00:01:50,400"
+			},
+			"offsets": {
+				"from": 109130,
+				"to": 110400
+			},
+			"text": " poderlo adaptar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,060",
+				"to": "00:01:55,000"
+			},
+			"offsets": {
+				"from": 111060,
+				"to": 115000
+			},
+			"text": " Y el que, la verdad, Ana, a veces me toca ir de copiloto a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,000",
+				"to": "00:01:55,600"
+			},
+			"offsets": {
+				"from": 115000,
+				"to": 115600
+			},
+			"text": " mí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,380",
+				"to": "00:01:57,620"
+			},
+			"offsets": {
+				"from": 116380,
+				"to": 117620
+			},
+			"text": " Y a veces ella va de copiloto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,620",
+				"to": "00:01:59,720"
+			},
+			"offsets": {
+				"from": 118620,
+				"to": 119720
+			},
+			"text": " Eso lo hemos hecho muy bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,080",
+				"to": "00:02:02,160"
+			},
+			"offsets": {
+				"from": 120080,
+				"to": 122160
+			},
+			"text": " Eso me lo ha entendido súper bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,260",
+				"to": "00:02:05,290"
+			},
+			"offsets": {
+				"from": 122260,
+				"to": 125290
+			},
+			"text": " ¿Tú crees que yo pudiese ir con la tranquilidad que me voy"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,290",
+				"to": "00:02:07,660"
+			},
+			"offsets": {
+				"from": 125290,
+				"to": 127660
+			},
+			"text": " ahora a dar conferencia a Nueva York?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,900",
+				"to": "00:02:10,080"
+			},
+			"offsets": {
+				"from": 127900,
+				"to": 130080
+			},
+			"text": " Luego vamos a Chicago, luego regresamos a Ciudad de México."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,080",
+				"to": "00:02:12,780"
+			},
+			"offsets": {
+				"from": 130080,
+				"to": 132780
+			},
+			"text": " Voy a estar una semana fuera de la casa con reclamos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,880",
+				"to": "00:02:15,840"
+			},
+			"offsets": {
+				"from": 132880,
+				"to": 135840
+			},
+			"text": " Es que tú no estás, es que tú ya no me quieres y de seguro"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,840",
+				"to": "00:02:17,020"
+			},
+			"offsets": {
+				"from": 135840,
+				"to": 137020
+			},
+			"text": " vas a andar con otra."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,440",
+				"to": "00:02:19,900"
+			},
+			"offsets": {
+				"from": 137440,
+				"to": 139900
+			},
+			"text": " Y la chingada, y tú nomás eres buen proveedor."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,980",
+				"to": "00:02:21,520"
+			},
+			"offsets": {
+				"from": 140980,
+				"to": 141520
+			},
+			"text": " ¿Sí me explico?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,580",
+				"to": "00:02:24,740"
+			},
+			"offsets": {
+				"from": 142580,
+				"to": 144740
+			},
+			"text": " Entonces, yo diseño un plan de juego y le digo, a ver, amor."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,560",
+				"to": "00:02:31,270"
+			},
+			"offsets": {
+				"from": 145560,
+				"to": 151270
+			},
+			"text": " Pasé de tener empresas a operar a ser vendedor, a ser cara,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,270",
+				"to": "00:02:33,820"
+			},
+			"offsets": {
+				"from": 151270,
+				"to": 153820
+			},
+			"text": " a ser marca, a ser líder de un movimiento,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,380",
+				"to": "00:02:38,780"
+			},
+			"offsets": {
+				"from": 154380,
+				"to": 158780
+			},
+			"text": " a ser la fundación, el tema de la casa que estamos construyendo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,780",
+				"to": "00:02:40,140"
+			},
+			"offsets": {
+				"from": 158780,
+				"to": 160140
+			},
+			"text": " a ser conferencista."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,240",
+				"to": "00:02:42,460"
+			},
+			"offsets": {
+				"from": 160240,
+				"to": 162460
+			},
+			"text": " Y eso me va a implicar mucho tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,540",
+				"to": "00:02:44,920"
+			},
+			"offsets": {
+				"from": 162540,
+				"to": 164920
+			},
+			"text": " Esto es tres o cuatro años porque estamos construyendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,320",
+				"to": "00:02:45,960"
+			},
+			"offsets": {
+				"from": 165320,
+				"to": 165960
+			},
+			"text": " ¿Cómo ves?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,780",
+				"to": "00:02:49,100"
+			},
+			"offsets": {
+				"from": 166780,
+				"to": 169100
+			},
+			"text": " Y entonces ella me lo respeta y me dice, ok, que vamos a"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,100",
+				"to": "00:02:50,280"
+			},
+			"offsets": {
+				"from": 169100,
+				"to": 170280
+			},
+			"text": " pros y contras."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,620",
+				"to": "00:02:53,420"
+			},
+			"offsets": {
+				"from": 170620,
+				"to": 173420
+			},
+			"text": " Pero siéntete muy tranquila que si tú sacas la tarjeta roja,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,420",
+				"to": "00:02:55,040"
+			},
+			"offsets": {
+				"from": 173420,
+				"to": 175040
+			},
+			"text": " significa que yo dejo de hacerlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:56,000",
+				"to": "00:02:58,990"
+			},
+			"offsets": {
+				"from": 176000,
+				"to": 178990
+			},
+			"text": " Y entonces, cuando tienes ese nivel de comunicación, está"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,990",
+				"to": "00:02:59,720"
+			},
+			"offsets": {
+				"from": 178990,
+				"to": 179720
+			},
+			"text": " muy padre."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:00,460",
+				"to": "00:03:03,340"
+			},
+			"offsets": {
+				"from": 180460,
+				"to": 183340
+			},
+			"text": " O sea, logramos entender esos acuerdos y funciona."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:03,480",
+				"to": "00:03:04,740"
+			},
+			"offsets": {
+				"from": 183480,
+				"to": 184740
+			},
+			"text": " Hacemos acuerdos que respetamos."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:05,620",
+				"to": "00:03:07,020"
+			},
+			"offsets": {
+				"from": 185620,
+				"to": 187020
+			},
+			"text": " Mucha gente le doy consejo y no lo hace."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,720",
+				"to": "00:03:11,070"
+			},
+			"offsets": {
+				"from": 187720,
+				"to": 191070
+			},
+			"text": " Yo tengo ya, ya completé casi año y medio, que yo mis teléfonos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:11,070",
+				"to": "00:03:12,120"
+			},
+			"offsets": {
+				"from": 191070,
+				"to": 192120
+			},
+			"text": " Mayra está de testigo, ¿verdad?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,120",
+				"to": "00:03:13,360"
+			},
+			"offsets": {
+				"from": 192120,
+				"to": 193360
+			},
+			"text": " Mis teléfonos no se meten a mi cuarto."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,740",
+				"to": "00:03:14,680"
+			},
+			"offsets": {
+				"from": 193740,
+				"to": 194680
+			},
+			"text": " Siempre que llegas tú, ¿dónde están?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:15,680",
+				"to": "00:03:16,000"
+			},
+			"offsets": {
+				"from": 195680,
+				"to": 196000
+			},
+			"text": " Afuera."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,840",
+				"to": "00:03:18,120"
+			},
+			"offsets": {
+				"from": 196840,
+				"to": 198120
+			},
+			"text": " Mucha gente no logra hacer eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:18,140",
+				"to": "00:03:20,270"
+			},
+			"offsets": {
+				"from": 198140,
+				"to": 200270
+			},
+			"text": " Tú pregúntate si te puedes dormir sin tus teléfonos en la"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:20,270",
+				"to": "00:03:20,720"
+			},
+			"offsets": {
+				"from": 200270,
+				"to": 200720
+			},
+			"text": " cama."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:21,560",
+				"to": "00:03:23,000"
+			},
+			"offsets": {
+				"from": 201560,
+				"to": 203000
+			},
+			"text": " Pregúntale a Manu si puede hacer eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:23,080",
+				"to": "00:03:24,200"
+			},
+			"offsets": {
+				"from": 203080,
+				"to": 204200
+			},
+			"text": " Tacos, tacos, tacos, y lo avientan."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:24,560",
+				"to": "00:03:27,750"
+			},
+			"offsets": {
+				"from": 204560,
+				"to": 207750
+			},
+			"text": " Yo entro a mi cuarto y a veces ya no más me voltea a ver"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:27,750",
+				"to": "00:03:28,980"
+			},
+			"offsets": {
+				"from": 207750,
+				"to": 208980
+			},
+			"text": " qué quedamos."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:29,360",
+				"to": "00:03:30,440"
+			},
+			"offsets": {
+				"from": 209360,
+				"to": 210440
+			},
+			"text": " Mis teléfonos los pongo afuera."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:31,100",
+				"to": "00:03:33,220"
+			},
+			"offsets": {
+				"from": 211100,
+				"to": 213220
+			},
+			"text": " Yo me meto, prendo la tele, leo, ¿qué onda?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:33,640",
+				"to": "00:03:34,900"
+			},
+			"offsets": {
+				"from": 213640,
+				"to": 214900
+			},
+			"text": " Estoy echando cotorrado con ella."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:35,620",
+				"to": "00:03:36,960"
+			},
+			"offsets": {
+				"from": 215620,
+				"to": 216960
+			},
+			"text": " Eso me ha funcionado bastante."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:37,120",
+				"to": "00:03:39,940"
+			},
+			"offsets": {
+				"from": 217120,
+				"to": 219940
+			},
+			"text": " Y aprender a saber hacer ese equipo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:40,820",
+				"to": "00:03:41,840"
+			},
+			"offsets": {
+				"from": 220820,
+				"to": 221840
+			},
+			"text": " Ella entiende muy bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:41,920",
+				"to": "00:03:45,760"
+			},
+			"offsets": {
+				"from": 221920,
+				"to": 225760
+			},
+			"text": " Ella me lee muy bien cuando ando estresado, cuando ando agüitado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:45,760",
+				"to": "00:03:46,720"
+			},
+			"offsets": {
+				"from": 225760,
+				"to": 226720
+			},
+			"text": " cuando algo me preocupa."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:47,020",
+				"to": "00:03:48,300"
+			},
+			"offsets": {
+				"from": 227020,
+				"to": 228300
+			},
+			"text": " ¿Qué tienes? ¿Qué haces?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:48,800",
+				"to": "00:03:50,000"
+			},
+			"offsets": {
+				"from": 228800,
+				"to": 230000
+			},
+			"text": " Es brillante mi esposa."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:50,080",
+				"to": "00:03:51,500"
+			},
+			"offsets": {
+				"from": 230080,
+				"to": 231500
+			},
+			"text": " La verdad, mi esposa es brillante en eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:51,500",
+				"to": "00:03:52,300"
+			},
+			"offsets": {
+				"from": 231500,
+				"to": 232300
+			},
+			"text": " Es muy buena."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:52,860",
+				"to": "00:03:53,980"
+			},
+			"offsets": {
+				"from": 232860,
+				"to": 233980
+			},
+			"text": " Es estratega nata."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:55,360",
+				"to": "00:03:57,100"
+			},
+			"offsets": {
+				"from": 235360,
+				"to": 237100
+			},
+			"text": " He tenido días complicados."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:57,300",
+				"to": "00:04:00,540"
+			},
+			"offsets": {
+				"from": 237300,
+				"to": 240540
+			},
+			"text": " Se ha juntado la chamba en ACL, Cinertegia, el tema de grabar"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:00,540",
+				"to": "00:04:01,520"
+			},
+			"offsets": {
+				"from": 240540,
+				"to": 241520
+			},
+			"text": " contenido."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:02,040",
+				"to": "00:04:04,560"
+			},
+			"offsets": {
+				"from": 242040,
+				"to": 244560
+			},
+			"text": " Porque estamos posicionando ahora otra página, crecer el"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:04,560",
+				"to": "00:04:06,720"
+			},
+			"offsets": {
+				"from": 244560,
+				"to": 246720
+			},
+			"text": " canal de YouTube, el tercer formato."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:07,400",
+				"to": "00:04:09,700"
+			},
+			"offsets": {
+				"from": 247400,
+				"to": 249700
+			},
+			"text": " Ha sido, estas dos semanas está un poco saturado."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:10,020",
+				"to": "00:04:10,780"
+			},
+			"offsets": {
+				"from": 250020,
+				"to": 250780
+			},
+			"text": " ¿Sabes qué hizo Ana ayer?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:11,540",
+				"to": "00:04:13,660"
+			},
+			"offsets": {
+				"from": 251540,
+				"to": 253660
+			},
+			"text": " Me compró boletos para ir al cine a ver una película que"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:13,660",
+				"to": "00:04:15,140"
+			},
+			"offsets": {
+				"from": 253660,
+				"to": 255140
+			},
+			"text": " jamás hubiese visto yo."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:15,240",
+				"to": "00:04:18,750"
+			},
+			"offsets": {
+				"from": 255240,
+				"to": 258750
+			},
+			"text": " Porque a mí me gustan las películas de drama para llorar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:18,750",
+				"to": "00:04:21,020"
+			},
+			"offsets": {
+				"from": 258750,
+				"to": 261020
+			},
+			"text": " de guerra, de las mexicanas."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:21,020",
+				"to": "00:04:24,860"
+			},
+			"offsets": {
+				"from": 261020,
+				"to": 264860
+			},
+			"text": " Me compró para ir a ver una película que se llama, creo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:24,860",
+				"to": "00:04:28,120"
+			},
+			"offsets": {
+				"from": 264860,
+				"to": 268120
+			},
+			"text": " mi papá es un peligro, una cosa así, con Robert De Niro."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:28,840",
+				"to": "00:04:30,200"
+			},
+			"offsets": {
+				"from": 268840,
+				"to": 270200
+			},
+			"text": " Me morí de la risa, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:30,840",
+				"to": "00:04:31,900"
+			},
+			"offsets": {
+				"from": 270840,
+				"to": 271900
+			},
+			"text": " Me morí de la risa, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:33,300",
+				"to": "00:04:34,960"
+			},
+			"offsets": {
+				"from": 273300,
+				"to": 274960
+			},
+			"text": " ¿Sabes qué me dijo Ana cuando terminamos del cine?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:35,200",
+				"to": "00:04:36,440"
+			},
+			"offsets": {
+				"from": 275200,
+				"to": 276440
+			},
+			"text": " Me dio un abrazo, me dio un beso."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:36,800",
+				"to": "00:04:38,240"
+			},
+			"offsets": {
+				"from": 276800,
+				"to": 278240
+			},
+			"text": " Me dijo, qué bueno que quisiste venir al cine."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:38,560",
+				"to": "00:04:39,800"
+			},
+			"offsets": {
+				"from": 278560,
+				"to": 279800
+			},
+			"text": " Te hacía falta reírte."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:39,860",
+				"to": "00:04:40,920"
+			},
+			"offsets": {
+				"from": 279860,
+				"to": 280920
+			},
+			"text": " Te hace falta reírte más."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:41,400",
+				"to": "00:04:42,380"
+			},
+			"offsets": {
+				"from": 281400,
+				"to": 282380
+			},
+			"text": " Te van a acordar y me dio risa."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:42,440",
+				"to": "00:04:43,220"
+			},
+			"offsets": {
+				"from": 282440,
+				"to": 283220
+			},
+			"text": " Está buenísima, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:43,480",
+				"to": "00:04:50,330"
+			},
+			"offsets": {
+				"from": 283480,
+				"to": 290330
+			},
+			"text": " Eso, eso, amigo, es ese ser ese team, es darme cuenta que"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:50,330",
+				"to": "00:04:55,640"
+			},
+			"offsets": {
+				"from": 290330,
+				"to": 295640
+			},
+			"text": " somos, en nuestro anillo hay un eslogan."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:55,800",
+				"to": "00:04:56,460"
+			},
+			"offsets": {
+				"from": 295800,
+				"to": 296460
+			},
+			"text": " Una inscripción."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:56,960",
+				"to": "00:04:58,720"
+			},
+			"offsets": {
+				"from": 296960,
+				"to": 298720
+			},
+			"text": " Aquí una inscripción que dice, somos uno solo."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:59,700",
+				"to": "00:05:02,380"
+			},
+			"offsets": {
+				"from": 299700,
+				"to": 302380
+			},
+			"text": " El matrimonio como yo lo consigo y lo concibe ella es,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:02,380",
+				"to": "00:05:04,480"
+			},
+			"offsets": {
+				"from": 302380,
+				"to": 304480
+			},
+			"text": " somos súper imperfectos."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:04,580",
+				"to": "00:05:05,880"
+			},
+			"offsets": {
+				"from": 304580,
+				"to": 305880
+			},
+			"text": " No quiero que se confundan."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:05,920",
+				"to": "00:05:06,900"
+			},
+			"offsets": {
+				"from": 305920,
+				"to": 306900
+			},
+			"text": " Ay, son bonitos y perfectos."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:06,920",
+				"to": "00:05:08,220"
+			},
+			"offsets": {
+				"from": 306920,
+				"to": 308220
+			},
+			"text": " No, no, tengo un chico de desmadria también."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:08,920",
+				"to": "00:05:11,160"
+			},
+			"offsets": {
+				"from": 308920,
+				"to": 311160
+			},
+			"text": " Pero entendemos que después de todos nuestros defectos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:11,160",
+				"to": "00:05:12,100"
+			},
+			"offsets": {
+				"from": 311160,
+				"to": 312100
+			},
+			"text": " somos uno solo."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:13,280",
+				"to": "00:05:14,560"
+			},
+			"offsets": {
+				"from": 313280,
+				"to": 314560
+			},
+			"text": " Eso ha funcionado bastante bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:14,700",
+				"to": "00:05:18,180"
+			},
+			"offsets": {
+				"from": 314700,
+				"to": 318180
+			},
+			"text": " O sea, es, no se tocan las palabras, no conocemos en el vocabulario"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:18,180",
+				"to": "00:05:19,920"
+			},
+			"offsets": {
+				"from": 318180,
+				"to": 319920
+			},
+			"text": " en este momento, en este momento,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:20,400",
+				"to": "00:05:23,940"
+			},
+			"offsets": {
+				"from": 320400,
+				"to": 323940
+			},
+			"text": " y espero que no lleguen, divorcio, separación."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:24,260",
+				"to": "00:05:24,860"
+			},
+			"offsets": {
+				"from": 324260,
+				"to": 324860
+			},
+			"text": " Somos uno solo."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:25,640",
+				"to": "00:05:28,060"
+			},
+			"offsets": {
+				"from": 325640,
+				"to": 328060
+			},
+			"text": " Y vamos a sacar este tema."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:29,120",
+				"to": "00:05:29,520"
+			},
+			"offsets": {
+				"from": 329120,
+				"to": 329520
+			},
+			"text": " ¿Sí?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:29,820",
+				"to": "00:05:32,100"
+			},
+			"offsets": {
+				"from": 329820,
+				"to": 332100
+			},
+			"text": " ¿Quieres hacer una casa del tamaño que la vas a hacer?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:32,380",
+				"to": "00:05:33,640"
+			},
+			"offsets": {
+				"from": 332380,
+				"to": 333640
+			},
+			"text": " ¿Cuántos millones va a costar tanto?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:34,160",
+				"to": "00:05:35,480"
+			},
+			"offsets": {
+				"from": 334160,
+				"to": 335480
+			},
+			"text": " Sí, pero si vas a estar tranquilo."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:35,560",
+				"to": "00:05:36,500"
+			},
+			"offsets": {
+				"from": 335560,
+				"to": 336500
+			},
+			"text": " Si no vas a estar estresado."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:36,800",
+				"to": "00:05:39,180"
+			},
+			"offsets": {
+				"from": 336800,
+				"to": 339180
+			},
+			"text": " Si vas a hacer esto, prefiero estar aquí."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:39,900",
+				"to": "00:05:41,140"
+			},
+			"offsets": {
+				"from": 339900,
+				"to": 341140
+			},
+			"text": " ¿Te fijas las respuestas que ella tiene?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:42,360",
+				"to": "00:05:44,080"
+			},
+			"offsets": {
+				"from": 342360,
+				"to": 344080
+			},
+			"text": " Amor, si me tuve que ir a Estados Unidos a hacer una"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:44,080",
+				"to": "00:05:44,720"
+			},
+			"offsets": {
+				"from": 344080,
+				"to": 344720
+			},
+			"text": " empresa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:45,080",
+				"to": "00:05:45,620"
+			},
+			"offsets": {
+				"from": 345080,
+				"to": 345620
+			},
+			"text": " ¿te irías conmigo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:45,720",
+				"to": "00:05:47,080"
+			},
+			"offsets": {
+				"from": 345720,
+				"to": 347080
+			},
+			"text": " Me iría contigo a donde tú quieras."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:47,740",
+				"to": "00:05:48,400"
+			},
+			"offsets": {
+				"from": 347740,
+				"to": 348400
+			},
+			"text": " Somos uno solo."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:48,880",
+				"to": "00:05:49,760"
+			},
+			"offsets": {
+				"from": 348880,
+				"to": 349760
+			},
+			"text": " ¿Te fijas las respuestas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:50,380",
+				"to": "00:05:51,840"
+			},
+			"offsets": {
+				"from": 350380,
+				"to": 351840
+			},
+			"text": " La otra vez le mandé un mensaje en la semana."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:51,920",
+				"to": "00:05:54,980"
+			},
+			"offsets": {
+				"from": 351920,
+				"to": 354980
+			},
+			"text": " Gracias por no juzgarme, por no criticarme, por..."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:54,980",
+				"to": "00:05:56,540"
+			},
+			"offsets": {
+				"from": 354980,
+				"to": 356540
+			},
+			"text": " Me dice, no, no, no me tienes que decir eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:57,820",
+				"to": "00:05:58,640"
+			},
+			"offsets": {
+				"from": 357820,
+				"to": 358640
+			},
+			"text": " Somos uno solo."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:58,860",
+				"to": "00:06:02,700"
+			},
+			"offsets": {
+				"from": 358860,
+				"to": 362700
+			},
+			"text": " ¿Te fijas cómo cuando tienes un propósito es todo mucho más"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:02,700",
+				"to": "00:06:03,300"
+			},
+			"offsets": {
+				"from": 362700,
+				"to": 363300
+			},
+			"text": " fácil?"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:03,380",
+				"to": "00:06:06,040"
+			},
+			"offsets": {
+				"from": 363380,
+				"to": 366040
+			},
+			"text": " Por eso creo que nos ha salido bien, pero no cantamos victoria."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:06,460",
+				"to": "00:06:08,000"
+			},
+			"offsets": {
+				"from": 366460,
+				"to": 368000
+			},
+			"text": " Estamos muy chavos todavía."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:08,680",
+				"to": "00:06:12,680"
+			},
+			"offsets": {
+				"from": 368680,
+				"to": 372680
+			},
+			"text": " Tenemos el deseo y la juventud todavía a nuestro favor."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:13,580",
+				"to": "00:06:15,920"
+			},
+			"offsets": {
+				"from": 373580,
+				"to": 375920
+			},
+			"text": " Espérate, espérate cuando lleguen las crisis de los 40 y de"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:15,920",
+				"to": "00:06:16,700"
+			},
+			"offsets": {
+				"from": 375920,
+				"to": 376700
+			},
+			"text": " los 50."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:17,740",
+				"to": "00:06:18,860"
+			},
+			"offsets": {
+				"from": 377740,
+				"to": 378860
+			},
+			"text": " Ahí me vuelves a hacer la pregunta."
+		}
+	]
+}

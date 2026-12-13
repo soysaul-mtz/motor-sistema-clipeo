@@ -1,0 +1,318 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,800"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4800
+			},
+			"text": " donde castigan realmente la pobreza más que el delito como"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,800",
+				"to": "00:00:06,600"
+			},
+			"offsets": {
+				"from": 4800,
+				"to": 6600
+			},
+			"text": " te detienen como te das cuenta que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,600",
+				"to": "00:00:10,310"
+			},
+			"offsets": {
+				"from": 6600,
+				"to": 10310
+			},
+			"text": " te van a meter a la cárcel hicimos un fraccionamiento campestre"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,310",
+				"to": "00:00:11,240"
+			},
+			"offsets": {
+				"from": 10310,
+				"to": 11240
+			},
+			"text": " vendimos todos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,240",
+				"to": "00:00:15,410"
+			},
+			"offsets": {
+				"from": 11240,
+				"to": 15410
+			},
+			"text": " los terrenos fue un exitazo tremendo pero los vendimos al"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,410",
+				"to": "00:00:18,240"
+			},
+			"offsets": {
+				"from": 15410,
+				"to": 18240
+			},
+			"text": " crédito de repente nosotros el error"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,240",
+				"to": "00:00:23,240"
+			},
+			"offsets": {
+				"from": 18240,
+				"to": 23240
+			},
+			"text": " que cometimos como desarrolladores es para beneficiar a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,240",
+				"to": "00:00:25,080"
+			},
+			"offsets": {
+				"from": 23240,
+				"to": 25080
+			},
+			"text": " nuestros clientes pusimos una"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,080",
+				"to": "00:00:29,290"
+			},
+			"offsets": {
+				"from": 25080,
+				"to": 29290
+			},
+			"text": " clápsula que decía que si te atorabas en tus mensualidades"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,290",
+				"to": "00:00:31,560"
+			},
+			"offsets": {
+				"from": 29290,
+				"to": 31560
+			},
+			"text": " no te preocuparás no vas a perder"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,560",
+				"to": "00:00:35,780"
+			},
+			"offsets": {
+				"from": 31560,
+				"to": 35780
+			},
+			"text": " tu dinero te lo regreso y tú me regresas el terreno lo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,780",
+				"to": "00:00:39,120"
+			},
+			"offsets": {
+				"from": 35780,
+				"to": 39120
+			},
+			"text": " no esperábamos es que se fueran a atorar en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,120",
+				"to": "00:00:42,840"
+			},
+			"offsets": {
+				"from": 39120,
+				"to": 42840
+			},
+			"text": " los pagos el 90% de nuestros clientes y nos pidieran el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,840",
+				"to": "00:00:46,320"
+			},
+			"offsets": {
+				"from": 42840,
+				"to": 46320
+			},
+			"text": " dinero de regreso todos al mismo tiempo entonces"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,320",
+				"to": "00:00:49,430"
+			},
+			"offsets": {
+				"from": 46320,
+				"to": 49430
+			},
+			"text": " de dónde si ya lo habíamos invertido en los servicios la alberca"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,430",
+				"to": "00:00:52,840"
+			},
+			"offsets": {
+				"from": 49430,
+				"to": 52840
+			},
+			"text": " las canchas deportivas etcétera entonces"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,840",
+				"to": "00:00:56,200"
+			},
+			"offsets": {
+				"from": 52840,
+				"to": 56200
+			},
+			"text": " tantos clientes que nos demandaron por todas las vías penales"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,200",
+				"to": "00:00:58,400"
+			},
+			"offsets": {
+				"from": 56200,
+				"to": 58400
+			},
+			"text": " civiles profecos hasta que un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,400",
+				"to": "00:01:02,350"
+			},
+			"offsets": {
+				"from": 58400,
+				"to": 62350
+			},
+			"text": " abogado inventó un truco para podernos meter a la cárcel y"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,350",
+				"to": "00:01:05,200"
+			},
+			"offsets": {
+				"from": 62350,
+				"to": 65200
+			},
+			"text": " presionarnos cosa que no logró más que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,200",
+				"to": "00:01:09,780"
+			},
+			"offsets": {
+				"from": 65200,
+				"to": 69780
+			},
+			"text": " perjudicarnos pero nosotros ya logramos demostrar después"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,780",
+				"to": "00:01:13,360"
+			},
+			"offsets": {
+				"from": 69780,
+				"to": 73360
+			},
+			"text": " de 105 días nuestra inocencia pero los"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,360",
+				"to": "00:01:17,670"
+			},
+			"offsets": {
+				"from": 73360,
+				"to": 77670
+			},
+			"text": " tres días yo vuelvo a entrar y tardé 107 días en volver a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,670",
+				"to": "00:01:20,440"
+			},
+			"offsets": {
+				"from": 77670,
+				"to": 80440
+			},
+			"text": " demostrar mi inocencia para que veas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,440",
+				"to": "00:01:25,440"
+			},
+			"offsets": {
+				"from": 80440,
+				"to": 85440
+			},
+			"text": " cómo son las leyes en nuestro país donde castigan realmente"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,440",
+				"to": "00:01:27,580"
+			},
+			"offsets": {
+				"from": 85440,
+				"to": 87580
+			},
+			"text": " la pobreza más que el delito"
+		}
+	]
+}

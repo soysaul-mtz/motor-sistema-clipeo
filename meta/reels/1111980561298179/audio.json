@@ -1,0 +1,351 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,610"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2610
+			},
+			"text": " Lo que les está faltando a los jóvenes hoy en día son ganas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,610",
+				"to": "00:00:04,240"
+			},
+			"offsets": {
+				"from": 2610,
+				"to": 4240
+			},
+			"text": " es disciplina y no es su culpa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,600",
+				"to": "00:00:07,740"
+			},
+			"offsets": {
+				"from": 4600,
+				"to": 7740
+			},
+			"text": " La culpa la tienen las redes sociales, las distracciones y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,740",
+				"to": "00:00:09,240"
+			},
+			"offsets": {
+				"from": 7740,
+				"to": 9240
+			},
+			"text": " la sobreprotección."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,600",
+				"to": "00:00:12,710"
+			},
+			"offsets": {
+				"from": 9600,
+				"to": 12710
+			},
+			"text": " Vivimos en un mundo, Jorge, donde un joven tristemente está"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,710",
+				"to": "00:00:14,840"
+			},
+			"offsets": {
+				"from": 12710,
+				"to": 14840
+			},
+			"text": " todo el tiempo sobreestimulado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,140",
+				"to": "00:00:17,550"
+			},
+			"offsets": {
+				"from": 15140,
+				"to": 17550
+			},
+			"text": " Agarro mi teléfono, veo qué tal, qué me dijo mi amigo, qué"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,550",
+				"to": "00:00:20,480"
+			},
+			"offsets": {
+				"from": 17550,
+				"to": 20480
+			},
+			"text": " dice esta persona, qué dicen las noticias, y nunca está"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,480",
+				"to": "00:00:21,300"
+			},
+			"offsets": {
+				"from": 20480,
+				"to": 21300
+			},
+			"text": " presente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,720",
+				"to": "00:00:23,220"
+			},
+			"offsets": {
+				"from": 21720,
+				"to": 23220
+			},
+			"text": " Después, la sobreprotección."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,700",
+				"to": "00:00:26,390"
+			},
+			"offsets": {
+				"from": 23700,
+				"to": 26390
+			},
+			"text": " Un joven, como lo era yo, que tiene absolutamente todo asegurado"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,390",
+				"to": "00:00:27,080"
+			},
+			"offsets": {
+				"from": 26390,
+				"to": 27080
+			},
+			"text": " en la vida,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,080",
+				"to": "00:00:29,390"
+			},
+			"offsets": {
+				"from": 27080,
+				"to": 29390
+			},
+			"text": " yo perfectamente podría no trabajar jamás en la vida y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,390",
+				"to": "00:00:31,920"
+			},
+			"offsets": {
+				"from": 29390,
+				"to": 31920
+			},
+			"text": " vivir perfectamente de mis papás, podría hacerlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,060",
+				"to": "00:00:35,360"
+			},
+			"offsets": {
+				"from": 32060,
+				"to": 35360
+			},
+			"text": " ¿Qué razón tendría para él querer salir a ganarse el pan?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,580",
+				"to": "00:00:36,460"
+			},
+			"offsets": {
+				"from": 35580,
+				"to": 36460
+			},
+			"text": " ¿Qué razón tendría él?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,040",
+				"to": "00:00:37,820"
+			},
+			"offsets": {
+				"from": 37040,
+				"to": 37820
+			},
+			"text": " Absolutamente ninguna."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,180",
+				"to": "00:00:38,500"
+			},
+			"offsets": {
+				"from": 38180,
+				"to": 38500
+			},
+			"text": " ¿Por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,720",
+				"to": "00:00:41,210"
+			},
+			"offsets": {
+				"from": 38720,
+				"to": 41210
+			},
+			"text": " Porque sus papás le están llenando el estómago, porque sus"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,210",
+				"to": "00:00:43,260"
+			},
+			"offsets": {
+				"from": 41210,
+				"to": 43260
+			},
+			"text": " papás le están dando todo lo que él pide."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,660",
+				"to": "00:00:45,660"
+			},
+			"offsets": {
+				"from": 43660,
+				"to": 45660
+			},
+			"text": " Absolutamente todo lo que él pide, lo tiene."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,060",
+				"to": "00:00:47,620"
+			},
+			"offsets": {
+				"from": 46060,
+				"to": 47620
+			},
+			"text": " ¿Qué crees que aprende ese niño?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,980",
+				"to": "00:00:49,820"
+			},
+			"offsets": {
+				"from": 47980,
+				"to": 49820
+			},
+			"text": " Pues si le estás dando todo, no mucho."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,300",
+				"to": "00:00:52,480"
+			},
+			"offsets": {
+				"from": 50300,
+				"to": 52480
+			},
+			"text": " Lo único que aprende es que ya lo tiene todo, que no tiene"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,480",
+				"to": "00:00:54,800"
+			},
+			"offsets": {
+				"from": 52480,
+				"to": 54800
+			},
+			"text": " que esforzarse para nada, porque ya lo tiene todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,800",
+				"to": "00:00:58,050"
+			},
+			"offsets": {
+				"from": 54800,
+				"to": 58050
+			},
+			"text": " Tú lo hiciste desde, no tengo nada, pero voy a hallar la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,050",
+				"to": "00:00:59,360"
+			},
+			"offsets": {
+				"from": 58050,
+				"to": 59360
+			},
+			"text": " manera de hacerlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,640",
+				"to": "00:01:02,130"
+			},
+			"offsets": {
+				"from": 59640,
+				"to": 62130
+			},
+			"text": " Y cuando alguien tiene todo, dice, yo lo tengo todo, ¿por"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,130",
+				"to": "00:01:04,500"
+			},
+			"offsets": {
+				"from": 62130,
+				"to": 64500
+			},
+			"text": " qué tendría que hallar una manera de hacerlo?"
+		}
+	]
+}

@@ -1,0 +1,538 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,840"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2840
+			},
+			"text": " sería el que todos hiciéramos lo que amamos porque ahí"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,840",
+				"to": "00:00:04,080"
+			},
+			"offsets": {
+				"from": 2840,
+				"to": 4080
+			},
+			"text": " estás utilizando tus"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,080",
+				"to": "00:00:07,980"
+			},
+			"offsets": {
+				"from": 4080,
+				"to": 7980
+			},
+			"text": " talentos naturales nosotros en general otra vez aprendiste"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,980",
+				"to": "00:00:08,940"
+			},
+			"offsets": {
+				"from": 7980,
+				"to": 8940
+			},
+			"text": " algo fuiste a la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,940",
+				"to": "00:00:13,520"
+			},
+			"offsets": {
+				"from": 8940,
+				"to": 13520
+			},
+			"text": " escuela esto es lo no yo podía haber seguido de contadora y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,520",
+				"to": "00:00:14,460"
+			},
+			"offsets": {
+				"from": 13520,
+				"to": 14460
+			},
+			"text": " te digo no es que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,460",
+				"to": "00:00:18,130"
+			},
+			"offsets": {
+				"from": 14460,
+				"to": 18130
+			},
+			"text": " no me gustaba porque ayudaba pero evidentemente esto es lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,130",
+				"to": "00:00:18,780"
+			},
+			"offsets": {
+				"from": 18130,
+				"to": 18780
+			},
+			"text": " que haría"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,780",
+				"to": "00:00:24,590"
+			},
+			"offsets": {
+				"from": 18780,
+				"to": 24590
+			},
+			"text": " aunque no me pagase lo otro no entonces bueno fue todo un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,590",
+				"to": "00:00:24,760"
+			},
+			"offsets": {
+				"from": 24590,
+				"to": 24760
+			},
+			"text": " camino"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,760",
+				"to": "00:00:28,290"
+			},
+			"offsets": {
+				"from": 24760,
+				"to": 28290
+			},
+			"text": " todo un camino pero fue mucho soltar y confiar fue empezar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,290",
+				"to": "00:00:29,100"
+			},
+			"offsets": {
+				"from": 28290,
+				"to": 29100
+			},
+			"text": " a creer yo no era"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,100",
+				"to": "00:00:32,980"
+			},
+			"offsets": {
+				"from": 29100,
+				"to": 32980
+			},
+			"text": " creyente pero un día yo estuve 10 años con un maestro que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,980",
+				"to": "00:00:34,080"
+			},
+			"offsets": {
+				"from": 32980,
+				"to": 34080
+			},
+			"text": " podía ver y escuchar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,080",
+				"to": "00:00:37,300"
+			},
+			"offsets": {
+				"from": 34080,
+				"to": 37300
+			},
+			"text": " cosas que yo no podía ver ni escuchar y entonces me volví"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,300",
+				"to": "00:00:38,280"
+			},
+			"offsets": {
+				"from": 37300,
+				"to": 38280
+			},
+			"text": " como digo menos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,280",
+				"to": "00:00:42,600"
+			},
+			"offsets": {
+				"from": 38280,
+				"to": 42600
+			},
+			"text": " argentina me volví más humilde y dije a lo mejor no sé"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,600",
+				"to": "00:00:44,820"
+			},
+			"offsets": {
+				"from": 42600,
+				"to": 44820
+			},
+			"text": " tanto como yo pensaba y me"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,820",
+				"to": "00:00:47,770"
+			},
+			"offsets": {
+				"from": 44820,
+				"to": 47770
+			},
+			"text": " abría todo un mundo que a lo mejor no veo pero que está ahí"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,770",
+				"to": "00:00:49,020"
+			},
+			"offsets": {
+				"from": 47770,
+				"to": 49020
+			},
+			"text": " para apoyarme y yo lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,020",
+				"to": "00:00:52,360"
+			},
+			"offsets": {
+				"from": 49020,
+				"to": 52360
+			},
+			"text": " único que tengo que hacer es soltar y dar permiso entonces"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,360",
+				"to": "00:00:53,880"
+			},
+			"offsets": {
+				"from": 52360,
+				"to": 53880
+			},
+			"text": " soy guiada se abren"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,880",
+				"to": "00:00:57,220"
+			},
+			"offsets": {
+				"from": 53880,
+				"to": 57220
+			},
+			"text": " puertas yo mirando para atrás jorge si yo hubiese utilizado"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,220",
+				"to": "00:00:58,200"
+			},
+			"offsets": {
+				"from": 57220,
+				"to": 58200
+			},
+			"text": " afirmaciones"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,200",
+				"to": "00:01:03,180"
+			},
+			"offsets": {
+				"from": 58200,
+				"to": 63180
+			},
+			"text": " visualizaciones y todo yo no sé si estaría donde estoy hoy"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,180",
+				"to": "00:01:03,180"
+			},
+			"offsets": {
+				"from": 63180,
+				"to": 63180
+			},
+			"text": " aquí"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,180",
+				"to": "00:01:07,380"
+			},
+			"offsets": {
+				"from": 63180,
+				"to": 67380
+			},
+			"text": " o sea aprendí a confiar aprendí a soltar aprendí que todo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,380",
+				"to": "00:01:08,380"
+			},
+			"offsets": {
+				"from": 67380,
+				"to": 68380
+			},
+			"text": " es correcto y perfecto"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,380",
+				"to": "00:01:11,380"
+			},
+			"offsets": {
+				"from": 68380,
+				"to": 71380
+			},
+			"text": " aunque no parezca te costó trabajo cuando tomaste la decisión"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,380",
+				"to": "00:01:13,180"
+			},
+			"offsets": {
+				"from": 71380,
+				"to": 73180
+			},
+			"text": " de decir yo no hago más"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,180",
+				"to": "00:01:17,060"
+			},
+			"offsets": {
+				"from": 73180,
+				"to": 77060
+			},
+			"text": " esto por dedicarme a esto la verdad que no fue solo que en"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,060",
+				"to": "00:01:18,880"
+			},
+			"offsets": {
+				"from": 77060,
+				"to": 78880
+			},
+			"text": " ese momento yo contaba yo ya"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,880",
+				"to": "00:01:23,860"
+			},
+			"offsets": {
+				"from": 78880,
+				"to": 83860
+			},
+			"text": " tenía empleados para esta nueva profesión y entonces tenía"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,860",
+				"to": "00:01:27,060"
+			},
+			"offsets": {
+				"from": 83860,
+				"to": 87060
+			},
+			"text": " cierta responsabilidad pero contaba vendía unos productos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,060",
+				"to": "00:01:29,060"
+			},
+			"offsets": {
+				"from": 87060,
+				"to": 89060
+			},
+			"text": " que eso me daba la tranquilidad"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,060",
+				"to": "00:01:32,820"
+			},
+			"offsets": {
+				"from": 89060,
+				"to": 92820
+			},
+			"text": " mensual como para cubrir los sueldos o las necesidades pero"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,820",
+				"to": "00:01:34,820"
+			},
+			"offsets": {
+				"from": 92820,
+				"to": 94820
+			},
+			"text": " a los pocos meses me sacan el"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,820",
+				"to": "00:01:39,800"
+			},
+			"offsets": {
+				"from": 94820,
+				"to": 99800
+			},
+			"text": " derecho de vender esos productos y te cuento lo que me pasó"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,800",
+				"to": "00:01:43,000"
+			},
+			"offsets": {
+				"from": 99800,
+				"to": 103000
+			},
+			"text": " claro que una parte mía que se quiso preocupar y mi intelecto"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,000",
+				"to": "00:01:45,000"
+			},
+			"offsets": {
+				"from": 103000,
+				"to": 105000
+			},
+			"text": " muy inteligente me dijo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,000",
+				"to": "00:01:47,630"
+			},
+			"offsets": {
+				"from": 105000,
+				"to": 107630
+			},
+			"text": " hay te vas a tener que volver a preparar impuestos y vas a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,630",
+				"to": "00:01:49,980"
+			},
+			"offsets": {
+				"from": 107630,
+				"to": 109980
+			},
+			"text": " tener que echar a tus a tus empleados"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,980",
+				"to": "00:01:55,180"
+			},
+			"offsets": {
+				"from": 109980,
+				"to": 115180
+			},
+			"text": " pero lo van a entender porque pasó esto pero creo que solté"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,180",
+				"to": "00:02:00,260"
+			},
+			"offsets": {
+				"from": 115180,
+				"to": 120260
+			},
+			"text": " y confié y tuve otro tipo de conversación y la conversación"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,260",
+				"to": "00:02:03,980"
+			},
+			"offsets": {
+				"from": 120260,
+				"to": 123980
+			},
+			"text": " fue Dios sabe por qué estoy aquí sabe cuánto necesito y cuándo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,980",
+				"to": "00:02:05,160"
+			},
+			"offsets": {
+				"from": 123980,
+				"to": 125160
+			},
+			"text": " Yo no me voy a preocupar."
+		}
+	]
+}

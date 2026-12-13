@@ -1,0 +1,161 @@
+[
+ {
+  "cod": "CLIP 1",
+  "formato": "clip",
+  "titulo": "Tus hijos tienen todo y no se dan cuenta",
+  "rojo": "no se dan cuenta",
+  "tramos": [
+   [
+    "si no notan eso",
+    4694,
+    "cada vez más, más, más",
+    4701
+   ],
+   [
+    "Los admiro mucho por un lado",
+    4562,
+    "que disfrutar lo que hay",
+    4730
+   ]
+  ]
+ },
+ {
+  "cod": "CLIP 2",
+  "formato": "clip",
+  "titulo": "Llegó una hora tarde a su propio homenaje",
+  "rojo": "su propio homenaje",
+  "tramos": [
+   [
+    "admiro mucho un líder",
+    5048,
+    "y llegó una hora tarde",
+    5063
+   ],
+   [
+    "a veces cuando comienzan a grabar",
+    4994,
+    "pero conduciendo como colombiano",
+    5154
+   ]
+  ]
+ },
+ {
+  "cod": "REEL 1",
+  "formato": "reel",
+  "titulo": "Mi mensaje para el mundo son solo dos palabras",
+  "tramos": [
+   [
+    "vamos a pensar que en esta cámara",
+    5313,
+    "lo que desconozco es un océano",
+    5421
+   ]
+  ],
+  "arreglos": [
+   [
+    "todos los días",
+    "todos digan: ∅"
+   ],
+   [
+    "si no sabía que habla",
+    "si no sabe Yokoi,_que habla"
+   ],
+   [
+    "es esta es muy profundo",
+    "∅ ∅ es muy profundo,"
+   ]
+  ]
+ },
+ {
+  "cod": "REEL 2",
+  "formato": "reel",
+  "titulo": "Los japoneses le ponen oro a sus heridas",
+  "tramos": [
+   [
+    "hay oro en las grietas",
+    2092,
+    "de eso se trata la vida",
+    2160
+   ]
+  ]
+ },
+ {
+  "cod": "REEL 3",
+  "formato": "reel",
+  "titulo": "Que te digan no cambies nunca es un insulto",
+  "tramos": [
+   [
+    "Es muy sano mirar al público",
+    411,
+    "por favor dígame lo contrario",
+    437
+   ]
+  ],
+  "arreglos": [
+   [
+    "yo, Coy,",
+    "Yokoi, ∅"
+   ]
+  ]
+ },
+ {
+  "cod": "REEL 4",
+  "formato": "reel",
+  "titulo": "En mi casa soy más colombiano que japonés",
+  "tramos": [
+   [
+    "Habría que preguntarle a mi esposa",
+    573,
+    "Bailando solo por ahí",
+    621
+   ]
+  ],
+  "arreglos": [
+   [
+    "Japones o colombian",
+    "¿Japonés o colombiano?"
+   ],
+   [
+    "¿Usted tiene una combinación?",
+    "∅ ∅ ∅ ∅"
+   ],
+   [
+    "Diciendo Soeses",
+    "Diciendo soeces"
+   ],
+   [
+    "Yo creo que en la carta es más colombiana",
+    "∅ ∅ ∅ ∅ ∅ ∅ ∅ ∅ ∅"
+   ],
+   [
+    "Yo sí creo. Yo me siento",
+    "Yo sí creo. Más_colombiano_en_la_casa. me siento"
+   ]
+  ]
+ },
+ {
+  "cod": "REEL 5",
+  "formato": "reel",
+  "titulo": "Baila aunque nadie te esté grabando",
+  "tramos": [
+   [
+    "demasiado método demasiado hook",
+    4852,
+    "se requiere tener ese personaje",
+    4913
+   ],
+   [
+    "necesitamos más cursos",
+    4931,
+    "porque no tiene el personaje",
+    4955
+   ]
+  ],
+  "arreglos": [
+   [
+    "grabando no haga",
+    "grabando o_no. Haga"
+   ]
+  ]
+ }
+]

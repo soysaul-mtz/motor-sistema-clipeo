@@ -1,0 +1,527 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,180"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3180
+			},
+			"text": " ¿Cómo se le hace para, decimos hombres, para no tener sexo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,180",
+				"to": "00:00:07,430"
+			},
+			"offsets": {
+				"from": 3180,
+				"to": 7430
+			},
+			"text": " no picar, no coger en un año, no ser el amor, para que se"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,430",
+				"to": "00:00:11,750"
+			},
+			"offsets": {
+				"from": 7430,
+				"to": 11750
+			},
+			"text": " escuche más bonito, pues, en un año seis meses? ¿Cuál es el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,750",
+				"to": "00:00:12,280"
+			},
+			"offsets": {
+				"from": 11750,
+				"to": 12280
+			},
+			"text": " secreto?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,040",
+				"to": "00:00:14,540"
+			},
+			"offsets": {
+				"from": 14040,
+				"to": 14540
+			},
+			"text": " Mantener tu mente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,540",
+				"to": "00:00:17,410"
+			},
+			"offsets": {
+				"from": 14540,
+				"to": 17410
+			},
+			"text": " Pero muchos hombres que están escuchando esto, no creen, o"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,410",
+				"to": "00:00:20,140"
+			},
+			"offsets": {
+				"from": 17410,
+				"to": 20140
+			},
+			"text": " sea, te puedo decir que no, no, no, no, yo sé que eres mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,140",
+				"to": "00:00:21,280"
+			},
+			"offsets": {
+				"from": 20140,
+				"to": 21280
+			},
+			"text": " amigo y yo te creo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,280",
+				"to": "00:00:24,790"
+			},
+			"offsets": {
+				"from": 21280,
+				"to": 24790
+			},
+			"text": " La otra vez fue a un retiro y había muchos chavitos, y me"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,790",
+				"to": "00:00:28,840"
+			},
+			"offsets": {
+				"from": 24790,
+				"to": 28840
+			},
+			"text": " dice, oye, tú no estás con tu esposa, pero, pero, claro que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,840",
+				"to": "00:00:33,300"
+			},
+			"offsets": {
+				"from": 28840,
+				"to": 33300
+			},
+			"text": " no, o sea, yo decidí, yo sé que es pecado, o sea, ¿por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,300",
+				"to": "00:00:37,470"
+			},
+			"offsets": {
+				"from": 33300,
+				"to": 37470
+			},
+			"text": " Porque es el, el, el placer, o el, lo más egoísta que puede"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,470",
+				"to": "00:00:39,780"
+			},
+			"offsets": {
+				"from": 37470,
+				"to": 39780
+			},
+			"text": " ser un hombre, es más fácil."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,480",
+				"to": "00:00:42,060"
+			},
+			"offsets": {
+				"from": 40480,
+				"to": 42060
+			},
+			"text": " No te la jalas, amigo, tampoco."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,920",
+				"to": "00:00:45,780"
+			},
+			"offsets": {
+				"from": 42920,
+				"to": 45780
+			},
+			"text": " Pero sin nada, hermano, no, no, para mí, yo sí, yo dije,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,780",
+				"to": "00:00:50,920"
+			},
+			"offsets": {
+				"from": 45780,
+				"to": 50920
+			},
+			"text": " cuando yo me case, lo último que voy a hacer es, ¿por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,920",
+				"to": "00:00:53,760"
+			},
+			"offsets": {
+				"from": 50920,
+				"to": 53760
+			},
+			"text": " Porque, pues, tengo a mi esposa, o sea, si explico, o sea,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,760",
+				"to": "00:00:57,690"
+			},
+			"offsets": {
+				"from": 53760,
+				"to": 57690
+			},
+			"text": " ¿cómo voy a, a, a, oye, poner una película, lo que te afecta"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,690",
+				"to": "00:01:00,190"
+			},
+			"offsets": {
+				"from": 57690,
+				"to": 60190
+			},
+			"text": " hoy día a los hombres, los que más les afecta es la porrita"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,190",
+				"to": "00:01:01,020"
+			},
+			"offsets": {
+				"from": 60190,
+				"to": 61020
+			},
+			"text": " y la masculación?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,460",
+				"to": "00:01:01,760"
+			},
+			"offsets": {
+				"from": 61460,
+				"to": 61760
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,960",
+				"to": "00:01:05,600"
+			},
+			"offsets": {
+				"from": 61960,
+				"to": 65600
+			},
+			"text": " Pierden enfoque, es un, es un acto 100% egoísta, es para ti,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,600",
+				"to": "00:01:09,070"
+			},
+			"offsets": {
+				"from": 65600,
+				"to": 69070
+			},
+			"text": " 100% es para ti, para mí es lo más egocéntrico que puedes"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,070",
+				"to": "00:01:13,010"
+			},
+			"offsets": {
+				"from": 69070,
+				"to": 73010
+			},
+			"text": " hacer, entonces yo dije, no voy a ni mal, no, obviamente no"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,010",
+				"to": "00:01:17,260"
+			},
+			"offsets": {
+				"from": 73010,
+				"to": 77260
+			},
+			"text": " voy a estar íntimamente con mi esposa, voy a estar enfocado"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,260",
+				"to": "00:01:20,950"
+			},
+			"offsets": {
+				"from": 77260,
+				"to": 80950
+			},
+			"text": " en mi crecimiento espiritual, en qué quiere Dios para mí,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,950",
+				"to": "00:01:24,220"
+			},
+			"offsets": {
+				"from": 80950,
+				"to": 84220
+			},
+			"text": " en cómo puedo comunicarle esto a las nuevas generaciones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,220",
+				"to": "00:01:28,270"
+			},
+			"offsets": {
+				"from": 84220,
+				"to": 88270
+			},
+			"text": " porque yo he visto muchos, hoy por hoy, gente adicta a la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,270",
+				"to": "00:01:31,380"
+			},
+			"offsets": {
+				"from": 88270,
+				"to": 91380
+			},
+			"text": " porrita, muchísimo más en el ejército,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,460",
+				"to": "00:01:35,760"
+			},
+			"offsets": {
+				"from": 91460,
+				"to": 95760
+			},
+			"text": " Porque, ¿qué? Pues, estás en el, un año, imagínate, ellos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,760",
+				"to": "00:01:39,690"
+			},
+			"offsets": {
+				"from": 95760,
+				"to": 99690
+			},
+			"text": " son obligados, un año en, en, en zona de combate, pues,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,690",
+				"to": "00:01:43,460"
+			},
+			"offsets": {
+				"from": 99690,
+				"to": 103460
+			},
+			"text": " todos, todos veían, todos acudían a la masculación."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,040",
+				"to": "00:01:45,040"
+			},
+			"offsets": {
+				"from": 104040,
+				"to": 105040
+			},
+			"text": " ¿Y cómo sabes eso?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,400",
+				"to": "00:01:46,360"
+			},
+			"offsets": {
+				"from": 105400,
+				"to": 106360
+			},
+			"text": " Porque todos me lo contaban."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,920",
+				"to": "00:01:47,200"
+			},
+			"offsets": {
+				"from": 106920,
+				"to": 107200
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,700",
+				"to": "00:01:50,630"
+			},
+			"offsets": {
+				"from": 107700,
+				"to": 110630
+			},
+			"text": " Yo tenía muchos de mis soldados, y cuál era lo número uno,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,630",
+				"to": "00:01:54,270"
+			},
+			"offsets": {
+				"from": 110630,
+				"to": 114270
+			},
+			"text": " pues, la masculación, y, y veían pornografía, o, o sea,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,270",
+				"to": "00:01:58,500"
+			},
+			"offsets": {
+				"from": 114270,
+				"to": 118500
+			},
+			"text": " entonces, ¿cómo lo he hecho yo? Claro, ha sido dificilísimo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,500",
+				"to": "00:01:59,760"
+			},
+			"offsets": {
+				"from": 118500,
+				"to": 119760
+			},
+			"text": " pero,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,960",
+				"to": "00:02:04,000"
+			},
+			"offsets": {
+				"from": 120960,
+				"to": 124000
+			},
+			"text": " Sé la solución, o sea, si voy al gimnasio, y sé que va a"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,000",
+				"to": "00:02:07,640"
+			},
+			"offsets": {
+				"from": 124000,
+				"to": 127640
+			},
+			"text": " haber una, una chica guapa, porque, pues, va al gimnasio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,640",
+				"to": "00:02:11,470"
+			},
+			"offsets": {
+				"from": 127640,
+				"to": 131470
+			},
+			"text": " muchas, se llevan unas, unas licras, y, o sea, lo vivimos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,470",
+				"to": "00:02:11,880"
+			},
+			"offsets": {
+				"from": 131470,
+				"to": 131880
+			},
+			"text": " ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,420",
+				"to": "00:02:14,200"
+			},
+			"offsets": {
+				"from": 132420,
+				"to": 134200
+			},
+			"text": " Entonces, decía yo, pues, mejor me voy, me voy a las cinco"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,200",
+				"to": "00:02:16,020"
+			},
+			"offsets": {
+				"from": 134200,
+				"to": 136020
+			},
+			"text": " de la mañana, que casi no va nadie."
+		}
+	]
+}

@@ -1,0 +1,450 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,230"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2230
+			},
+			"text": " ¿Cómo se ve la vida cuando te dicen que te quedan tres"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,230",
+				"to": "00:00:03,060"
+			},
+			"offsets": {
+				"from": 2230,
+				"to": 3060
+			},
+			"text": " meses de vida?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,820",
+				"to": "00:00:13,940"
+			},
+			"offsets": {
+				"from": 7820,
+				"to": 13940
+			},
+			"text": " Creo que todo pasa mucho más rápido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,500",
+				"to": "00:00:20,920"
+			},
+			"offsets": {
+				"from": 15500,
+				"to": 20920
+			},
+			"text": " Al principio es súper impactante."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,100",
+				"to": "00:00:29,360"
+			},
+			"offsets": {
+				"from": 25100,
+				"to": 29360
+			},
+			"text": " Gracias a muchas herramientas que encontré aquí en la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,360",
+				"to": "00:00:30,440"
+			},
+			"offsets": {
+				"from": 29360,
+				"to": 30440
+			},
+			"text": " comunidad,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,300",
+				"to": "00:00:33,620"
+			},
+			"offsets": {
+				"from": 31300,
+				"to": 33620
+			},
+			"text": " a muchos compañeros que me han tirado la mano,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,500",
+				"to": "00:00:37,880"
+			},
+			"offsets": {
+				"from": 34500,
+				"to": 37880
+			},
+			"text": " que me han guiado por puertas y caminos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,240",
+				"to": "00:00:46,460"
+			},
+			"offsets": {
+				"from": 39240,
+				"to": 46460
+			},
+			"text": " ahorita se ve como una miel segunda a segunda."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,460",
+				"to": "00:00:54,620"
+			},
+			"offsets": {
+				"from": 46460,
+				"to": 54620
+			},
+			"text": " Es decir, ahorita lo único que quiero es dejar lo más que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,620",
+				"to": "00:00:56,680"
+			},
+			"offsets": {
+				"from": 54620,
+				"to": 56680
+			},
+			"text": " pueda dejar en el camino."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,360",
+				"to": "00:01:02,200"
+			},
+			"offsets": {
+				"from": 58360,
+				"to": 62200
+			},
+			"text": " Sin importar si sano o me voy rápido."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,040",
+				"to": "00:01:08,910"
+			},
+			"offsets": {
+				"from": 64040,
+				"to": 68910
+			},
+			"text": " Pero la perspectiva del día uno del diagnóstico a hoy es"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,910",
+				"to": "00:01:11,900"
+			},
+			"offsets": {
+				"from": 68910,
+				"to": 71900
+			},
+			"text": " terriblemente distinta."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,740",
+				"to": "00:01:14,380"
+			},
+			"offsets": {
+				"from": 72740,
+				"to": 74380
+			},
+			"text": " ¿Por qué? ¿Qué ha cambiado en perspectiva?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,380",
+				"to": "00:01:19,680"
+			},
+			"offsets": {
+				"from": 74380,
+				"to": 79680
+			},
+			"text": " A pesar de que aparentemente cada vez tengo menos tiempo, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,680",
+				"to": "00:01:24,940"
+			},
+			"offsets": {
+				"from": 79680,
+				"to": 84940
+			},
+			"text": " Y a pesar de que aparentemente cada vez mi cuerpo está peor."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,080",
+				"to": "00:01:34,520"
+			},
+			"offsets": {
+				"from": 86080,
+				"to": 94520
+			},
+			"text": " En perspectiva, cambia el hecho del entendimiento divino"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,520",
+				"to": "00:01:36,360"
+			},
+			"offsets": {
+				"from": 94520,
+				"to": 96360
+			},
+			"text": " para mí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,460",
+				"to": "00:01:45,620"
+			},
+			"offsets": {
+				"from": 97460,
+				"to": 105620
+			},
+			"text": " Es decir, yo ya venía creyendo desde antes que todos elegimos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,620",
+				"to": "00:01:48,900"
+			},
+			"offsets": {
+				"from": 105620,
+				"to": 108900
+			},
+			"text": " la vida que venimos a vivir,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,620",
+				"to": "00:01:50,740"
+			},
+			"offsets": {
+				"from": 109620,
+				"to": 110740
+			},
+			"text": " de alguna forma."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,440",
+				"to": "00:01:58,500"
+			},
+			"offsets": {
+				"from": 113440,
+				"to": 118500
+			},
+			"text": " Y de pronto la vida me manda este mensaje, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,160",
+				"to": "00:02:05,000"
+			},
+			"offsets": {
+				"from": 120160,
+				"to": 125000
+			},
+			"text": " A ver si es cierto que creo lo que digo creer."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,820",
+				"to": "00:02:12,100"
+			},
+			"offsets": {
+				"from": 126820,
+				"to": 132100
+			},
+			"text": " Y si yo lo elegí, imagino que es para algo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,120",
+				"to": "00:02:19,130"
+			},
+			"offsets": {
+				"from": 133120,
+				"to": 139130
+			},
+			"text": " Y ese para algo, para mí, implica, gracias a lo que nos has"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,130",
+				"to": "00:02:20,340"
+			},
+			"offsets": {
+				"from": 139130,
+				"to": 140340
+			},
+			"text": " enseñado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,120",
+				"to": "00:02:25,310"
+			},
+			"offsets": {
+				"from": 141120,
+				"to": 145310
+			},
+			"text": " impactar y tratar de cambiar la mayor cantidad de vidas que"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,310",
+				"to": "00:02:31,440"
+			},
+			"offsets": {
+				"from": 145310,
+				"to": 151440
+			},
+			"text": " pueda con mi experiencia, con mi vida, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,440",
+				"to": "00:02:40,350"
+			},
+			"offsets": {
+				"from": 153440,
+				"to": 160350
+			},
+			"text": " Desde el punto de vista del autor del libro El Pleno, que"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,350",
+				"to": "00:02:44,660"
+			},
+			"offsets": {
+				"from": 160350,
+				"to": 164660
+			},
+			"text": " también es muy buen amigo tuyo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,760",
+				"to": "00:02:52,180"
+			},
+			"offsets": {
+				"from": 165760,
+				"to": 172180
+			},
+			"text": " Cuando leí esa frase por primera vez, que ahora tú la modificaste"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,180",
+				"to": "00:02:54,160"
+			},
+			"offsets": {
+				"from": 172180,
+				"to": 174160
+			},
+			"text": " por la vida a Dios,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,680",
+				"to": "00:03:00,440"
+			},
+			"offsets": {
+				"from": 175680,
+				"to": 180440
+			},
+			"text": " dije, wow, ¿tiene tanto sentido para mí eso?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,360",
+				"to": "00:03:06,420"
+			},
+			"offsets": {
+				"from": 182360,
+				"to": 186420
+			},
+			"text": " E insisto, ahora la vida me está llevando a probar"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,420",
+				"to": "00:03:11,820"
+			},
+			"offsets": {
+				"from": 186420,
+				"to": 191820
+			},
+			"text": " si lo que dije que una vez tenía sentido, realmente lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:11,820",
+				"to": "00:03:13,920"
+			},
+			"offsets": {
+				"from": 191820,
+				"to": 193920
+			},
+			"text": " tiene en la aplicación."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:14,620",
+				"to": "00:03:15,580"
+			},
+			"offsets": {
+				"from": 194620,
+				"to": 195580
+			},
+			"text": " Y creo que sí."
+		}
+	]
+}

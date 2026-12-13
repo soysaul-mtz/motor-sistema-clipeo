@@ -1,0 +1,461 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,860"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1860
+			},
+			"text": " Si no actúas, no hay beneficio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,900",
+				"to": "00:00:04,220"
+			},
+			"offsets": {
+				"from": 2900,
+				"to": 4220
+			},
+			"text": " Activación es la firme"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,220",
+				"to": "00:00:05,940"
+			},
+			"offsets": {
+				"from": 4220,
+				"to": 5940
+			},
+			"text": " determinación de ir por lo que es tuyo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,380",
+				"to": "00:00:07,720"
+			},
+			"offsets": {
+				"from": 6380,
+				"to": 7720
+			},
+			"text": " Voy a poner un ejemplo bien estúpido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,860",
+				"to": "00:00:10,180"
+			},
+			"offsets": {
+				"from": 7860,
+				"to": 10180
+			},
+			"text": " Si yo quiero entrar a una cafetería o un Starbucks y tomarme"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,180",
+				"to": "00:00:12,140"
+			},
+			"offsets": {
+				"from": 10180,
+				"to": 12140
+			},
+			"text": " un café, tengo que entrar, pedirlo, pagarlo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,140",
+				"to": "00:00:13,940"
+			},
+			"offsets": {
+				"from": 12140,
+				"to": 13940
+			},
+			"text": " y recibirlo. Esa es la firme determinación."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,500",
+				"to": "00:00:16,200"
+			},
+			"offsets": {
+				"from": 14500,
+				"to": 16200
+			},
+			"text": " Entonces, si yo estoy afuera ya, ojalá y me traigan"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,200",
+				"to": "00:00:17,460"
+			},
+			"offsets": {
+				"from": 16200,
+				"to": 17460
+			},
+			"text": " un Starbucks, no te va a llegar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,600",
+				"to": "00:00:20,280"
+			},
+			"offsets": {
+				"from": 18600,
+				"to": 20280
+			},
+			"text": " Ojalá y mi marca personal vuele."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,480",
+				"to": "00:00:21,900"
+			},
+			"offsets": {
+				"from": 20480,
+				"to": 21900
+			},
+			"text": " Si tú no estás dispuesto"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,900",
+				"to": "00:00:24,260"
+			},
+			"offsets": {
+				"from": 21900,
+				"to": 24260
+			},
+			"text": " a la firme determinación"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,260",
+				"to": "00:00:26,260"
+			},
+			"offsets": {
+				"from": 24260,
+				"to": 26260
+			},
+			"text": " a romper todos tus patrones de miedo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,260",
+				"to": "00:00:27,680"
+			},
+			"offsets": {
+				"from": 26260,
+				"to": 27680
+			},
+			"text": " tus patrones de carencia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,080",
+				"to": "00:00:29,980"
+			},
+			"offsets": {
+				"from": 28080,
+				"to": 29980
+			},
+			"text": " que todo mundo te rechace, no, porque"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:32,480"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 32480
+			},
+			"text": " la vida te va a hacer una pregunta, Jorge, ¿tú quieres?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,760",
+				"to": "00:00:34,480"
+			},
+			"offsets": {
+				"from": 33760,
+				"to": 34480
+			},
+			"text": " ¿Realmente quieres?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,780",
+				"to": "00:00:35,600"
+			},
+			"offsets": {
+				"from": 34780,
+				"to": 35600
+			},
+			"text": " Realmente lo quieres."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,880",
+				"to": "00:00:38,260"
+			},
+			"offsets": {
+				"from": 35880,
+				"to": 38260
+			},
+			"text": " Y tú se lo vas a decir con tu vida. No con tu pensamiento,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,700",
+				"to": "00:00:40,400"
+			},
+			"offsets": {
+				"from": 38700,
+				"to": 40400
+			},
+			"text": " no con tu vision board, no con el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,400",
+				"to": "00:00:42,020"
+			},
+			"offsets": {
+				"from": 40400,
+				"to": 42020
+			},
+			"text": " comando, sino con la acción."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,340",
+				"to": "00:00:44,500"
+			},
+			"offsets": {
+				"from": 42340,
+				"to": 44500
+			},
+			"text": " Ahora, no te tienes que matar. No se trata"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,500",
+				"to": "00:00:46,380"
+			},
+			"offsets": {
+				"from": 44500,
+				"to": 46380
+			},
+			"text": " de exigencias, no. Se trata"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,380",
+				"to": "00:00:47,860"
+			},
+			"offsets": {
+				"from": 46380,
+				"to": 47860
+			},
+			"text": " del siguiente paso. Next step."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,820",
+				"to": "00:00:50,080"
+			},
+			"offsets": {
+				"from": 48820,
+				"to": 50080
+			},
+			"text": " ¿Cuál es el siguiente paso? Este."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,260",
+				"to": "00:00:52,500"
+			},
+			"offsets": {
+				"from": 50260,
+				"to": 52500
+			},
+			"text": " Y este te va a llevar a este. Entonces, cada día"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,500",
+				"to": "00:00:54,260"
+			},
+			"offsets": {
+				"from": 52500,
+				"to": 54260
+			},
+			"text": " tienes que activar tu propósito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,540",
+				"to": "00:00:56,380"
+			},
+			"offsets": {
+				"from": 54540,
+				"to": 56380
+			},
+			"text": " Y entonces la vida se convierte en una fiesta,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,520",
+				"to": "00:00:58,220"
+			},
+			"offsets": {
+				"from": 56520,
+				"to": 58220
+			},
+			"text": " porque estás activando todo el tiempo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,220",
+				"to": "00:01:00,640"
+			},
+			"offsets": {
+				"from": 58220,
+				"to": 60640
+			},
+			"text": " tu ejercicio, tu conexión con tu mujer, con tu hijo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,080",
+				"to": "00:01:02,740"
+			},
+			"offsets": {
+				"from": 61080,
+				"to": 62740
+			},
+			"text": " Estás yendo a la oficina, activando a la gente."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,900",
+				"to": "00:01:04,380"
+			},
+			"offsets": {
+				"from": 62900,
+				"to": 64380
+			},
+			"text": " Entonces estás bajando la energía"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,380",
+				"to": "00:01:06,620"
+			},
+			"offsets": {
+				"from": 64380,
+				"to": 66620
+			},
+			"text": " y entonces todos se están moviendo a tu alrededor."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,160",
+				"to": "00:01:08,500"
+			},
+			"offsets": {
+				"from": 67160,
+				"to": 68500
+			},
+			"text": " Entonces, lo que pasa"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,500",
+				"to": "00:01:10,240"
+			},
+			"offsets": {
+				"from": 68500,
+				"to": 70240
+			},
+			"text": " es que estamos tan metidos en los péndulos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,380",
+				"to": "00:01:12,280"
+			},
+			"offsets": {
+				"from": 70380,
+				"to": 72280
+			},
+			"text": " en los campos de la defensa, que la gente no sabe"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,280",
+				"to": "00:01:14,360"
+			},
+			"offsets": {
+				"from": 72280,
+				"to": 74360
+			},
+			"text": " vivir activo. O sea, pilas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,420",
+				"to": "00:01:16,020"
+			},
+			"offsets": {
+				"from": 74420,
+				"to": 76020
+			},
+			"text": " ¿qué estás construyendo? ¿Qué estás haciendo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,100",
+				"to": "00:01:18,180"
+			},
+			"offsets": {
+				"from": 78100,
+				"to": 78180
+			},
+			"text": " ¿No?"
+		}
+	]
+}

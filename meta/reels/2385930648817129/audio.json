@@ -1,0 +1,340 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,700"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2700
+			},
+			"text": " A los 15 a 20 minutos de la plática le dice mi papá, ¿y por"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,700",
+				"to": "00:00:03,380"
+			},
+			"offsets": {
+				"from": 2700,
+				"to": 3380
+			},
+			"text": " qué no has puesto tú?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,920",
+				"to": "00:00:05,920"
+			},
+			"offsets": {
+				"from": 3920,
+				"to": 5920
+			},
+			"text": " Dice que con cualquier producto, ¿por qué no has hecho tu"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,920",
+				"to": "00:00:06,680"
+			},
+			"offsets": {
+				"from": 5920,
+				"to": 6680
+			},
+			"text": " multinivel?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,240",
+				"to": "00:00:10,010"
+			},
+			"offsets": {
+				"from": 7240,
+				"to": 10010
+			},
+			"text": " Y sabes que ya no quiero tener intermediarios, quiero"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,010",
+				"to": "00:00:12,300"
+			},
+			"offsets": {
+				"from": 10010,
+				"to": 12300
+			},
+			"text": " llegarle directamente al cliente final."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,900",
+				"to": "00:00:15,110"
+			},
+			"offsets": {
+				"from": 12900,
+				"to": 15110
+			},
+			"text": " Entonces ahí es donde le nace esta idea y se puso a estudiar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,110",
+				"to": "00:00:16,360"
+			},
+			"offsets": {
+				"from": 15110,
+				"to": 16360
+			},
+			"text": " empezó a capacitarse,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,480",
+				"to": "00:00:19,740"
+			},
+			"offsets": {
+				"from": 16480,
+				"to": 19740
+			},
+			"text": " hasta que dio con este modelo de negocio, había uno que se"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,740",
+				"to": "00:00:22,160"
+			},
+			"offsets": {
+				"from": 19740,
+				"to": 22160
+			},
+			"text": " hacía llamar el gurú del multinivel."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,420",
+				"to": "00:00:25,680"
+			},
+			"offsets": {
+				"from": 22420,
+				"to": 25680
+			},
+			"text": " Era un cuate de Utah, que para recibirte te cobraba como"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,680",
+				"to": "00:00:29,260"
+			},
+			"offsets": {
+				"from": 25680,
+				"to": 29260
+			},
+			"text": " 100 mil dólares por venir a darte una consultoría."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,560",
+				"to": "00:00:32,240"
+			},
+			"offsets": {
+				"from": 29560,
+				"to": 32240
+			},
+			"text": " Total, dice mi jefe, siempre ha sido muy aventado de decir,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,240",
+				"to": "00:00:32,540"
+			},
+			"offsets": {
+				"from": 32240,
+				"to": 32540
+			},
+			"text": " ¿sabes qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,620",
+				"to": "00:00:34,600"
+			},
+			"offsets": {
+				"from": 32620,
+				"to": 34600
+			},
+			"text": " Si vamos a hacer las cosas hay que hacerlas bien, vamos a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,600",
+				"to": "00:00:36,480"
+			},
+			"offsets": {
+				"from": 34600,
+				"to": 36480
+			},
+			"text": " traernos al mejor para que nos dé la asesoría."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,040",
+				"to": "00:00:42,040"
+			},
+			"offsets": {
+				"from": 37040,
+				"to": 42040
+			},
+			"text": " Total, este señor pidió que mandara una limusina por el aeropuerto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,580",
+				"to": "00:00:44,860"
+			},
+			"offsets": {
+				"from": 42580,
+				"to": 44860
+			},
+			"text": " ya lo llevaron a la fábrica, yo estaba sentado ahí con mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,860",
+				"to": "00:00:46,460"
+			},
+			"offsets": {
+				"from": 44860,
+				"to": 46460
+			},
+			"text": " papá, me acuerdo perfecto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,700",
+				"to": "00:00:49,360"
+			},
+			"offsets": {
+				"from": 46700,
+				"to": 49360
+			},
+			"text": " empieza a hablar y hablar y hablar, y decía, es que con mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,360",
+				"to": "00:00:52,620"
+			},
+			"offsets": {
+				"from": 49360,
+				"to": 52620
+			},
+			"text": " sistema cualquier producto va a ser un exitazo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,080",
+				"to": "00:00:55,080"
+			},
+			"offsets": {
+				"from": 53080,
+				"to": 55080
+			},
+			"text": " A los 15 a 20 minutos de la plática le dice mi papá, ¿y por"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,080",
+				"to": "00:00:56,080"
+			},
+			"offsets": {
+				"from": 55080,
+				"to": 56080
+			},
+			"text": " qué no has puesto tú?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,080",
+				"to": "00:00:58,620"
+			},
+			"offsets": {
+				"from": 56080,
+				"to": 58620
+			},
+			"text": " Dice que con cualquier producto, ¿por qué no has hecho tu"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,620",
+				"to": "00:00:59,400"
+			},
+			"offsets": {
+				"from": 58620,
+				"to": 59400
+			},
+			"text": " multinivel?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,820",
+				"to": "00:01:01,700"
+			},
+			"offsets": {
+				"from": 59820,
+				"to": 61700
+			},
+			"text": " Dice, no, pues es que no he encontrado el producto adecuado."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,200",
+				"to": "00:01:05,080"
+			},
+			"offsets": {
+				"from": 62200,
+				"to": 65080
+			},
+			"text": " Agarra, me dije, ¿sabes qué? Muchas gracias por tu asesoría,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,080",
+				"to": "00:01:07,040"
+			},
+			"offsets": {
+				"from": 65080,
+				"to": 67040
+			},
+			"text": " débelo de regreso al aeropuerto."
+		}
+	]
+}

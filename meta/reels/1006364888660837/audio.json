@@ -1,0 +1,175 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,980"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3980
+			},
+			"text": " Paulito me está grabando, viene Mayra, Dani, estamos tras"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,980",
+				"to": "00:00:07,940"
+			},
+			"offsets": {
+				"from": 3980,
+				"to": 7940
+			},
+			"text": " de cámaras, estamos backstage, familia, estamos en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,940",
+				"to": "00:00:12,090"
+			},
+			"offsets": {
+				"from": 7940,
+				"to": 12090
+			},
+			"text": " República Dominicana, hoy tenemos doble turno, en mil queridas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,090",
+				"to": "00:00:14,970"
+			},
+			"offsets": {
+				"from": 12090,
+				"to": 14970
+			},
+			"text": " personas, estoy muy contento, ahí Manuel se está escuchando,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,970",
+				"to": "00:00:17,170"
+			},
+			"offsets": {
+				"from": 14970,
+				"to": 17170
+			},
+			"text": " ya me hago para acá porque si no me van a escuchar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,170",
+				"to": "00:00:19,670"
+			},
+			"offsets": {
+				"from": 17170,
+				"to": 19670
+			},
+			"text": " solamente hago este video para saludarnos, para dar las"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,670",
+				"to": "00:00:22,460"
+			},
+			"offsets": {
+				"from": 19670,
+				"to": 22460
+			},
+			"text": " gracias a todas las personas que conforman el movimiento"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,460",
+				"to": "00:00:25,620"
+			},
+			"offsets": {
+				"from": 22460,
+				"to": 25620
+			},
+			"text": " sinergético, recuerden que esta semana estamos en semanas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,620",
+				"to": "00:00:29,300"
+			},
+			"offsets": {
+				"from": 25620,
+				"to": 29300
+			},
+			"text": " de votaciones, no se les olvide que pueden votar todos los"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,300",
+				"to": "00:00:29,840"
+			},
+			"offsets": {
+				"from": 29300,
+				"to": 29840
+			},
+			"text": " días,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:33,150"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 33150
+			},
+			"text": " pero sobre todo puedes compartir este video con alguien más,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,150",
+				"to": "00:00:36,280"
+			},
+			"offsets": {
+				"from": 33150,
+				"to": 36280
+			},
+			"text": " saludos, me voy a subir al escenario, voten voten, Dios los"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,280",
+				"to": "00:00:36,820"
+			},
+			"offsets": {
+				"from": 36280,
+				"to": 36820
+			},
+			"text": " bendiga."
+		}
+	]
+}

@@ -1,0 +1,703 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,460"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2460
+			},
+			"text": " La gente no se prepara para hablar y por eso hay tantas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,460",
+				"to": "00:00:03,360"
+			},
+			"offsets": {
+				"from": 2460,
+				"to": 3360
+			},
+			"text": " bronques."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,560",
+				"to": "00:00:05,350"
+			},
+			"offsets": {
+				"from": 3560,
+				"to": 5350
+			},
+			"text": " Por eso se dividen las familias y se dejan de hablar entre"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,350",
+				"to": "00:00:05,900"
+			},
+			"offsets": {
+				"from": 5350,
+				"to": 5900
+			},
+			"text": " hermanos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,900",
+				"to": "00:00:09,850"
+			},
+			"offsets": {
+				"from": 5900,
+				"to": 9850
+			},
+			"text": " Sabes que soy muy precavido y a eso no le gustaba a Ana"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,850",
+				"to": "00:00:11,280"
+			},
+			"offsets": {
+				"from": 9850,
+				"to": 11280
+			},
+			"text": " cuando nos casamos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,420",
+				"to": "00:00:13,860"
+			},
+			"offsets": {
+				"from": 11420,
+				"to": 13860
+			},
+			"text": " Desde el día uno empecé a hablar de la gente porque la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,860",
+				"to": "00:00:16,420"
+			},
+			"offsets": {
+				"from": 13860,
+				"to": 16420
+			},
+			"text": " gente ha estado siempre cercana de mi vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,120",
+				"to": "00:00:20,760"
+			},
+			"offsets": {
+				"from": 18120,
+				"to": 20760
+			},
+			"text": " Y empecé con seguros, con testamentos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,400",
+				"to": "00:00:22,000"
+			},
+			"offsets": {
+				"from": 21400,
+				"to": 22000
+			},
+			"text": " Siempre lo hacemos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,160",
+				"to": "00:00:25,080"
+			},
+			"offsets": {
+				"from": 22160,
+				"to": 25080
+			},
+			"text": " Recuerda que nos fuimos a Amsterdam, le decía amor, este"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,080",
+				"to": "00:00:30,880"
+			},
+			"offsets": {
+				"from": 25080,
+				"to": 30880
+			},
+			"text": " año te explico estas propiedades, este tema, este seguro,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,880",
+				"to": "00:00:34,000"
+			},
+			"offsets": {
+				"from": 30880,
+				"to": 34000
+			},
+			"text": " qué es lo que tienes que hacer, cómo tomar las decisiones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,000",
+				"to": "00:00:36,240"
+			},
+			"offsets": {
+				"from": 34000,
+				"to": 36240
+			},
+			"text": " vendes esto, vendes esto, el seguro,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,380",
+				"to": "00:00:37,700"
+			},
+			"offsets": {
+				"from": 36380,
+				"to": 37700
+			},
+			"text": " en lo que te quieres poner a llorar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,800",
+				"to": "00:00:39,620"
+			},
+			"offsets": {
+				"from": 37800,
+				"to": 39620
+			},
+			"text": " Si quieres llorar tienes 10 años para que no te preocupes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,100",
+				"to": "00:00:43,580"
+			},
+			"offsets": {
+				"from": 40100,
+				"to": 43580
+			},
+			"text": " Y después tienes tu vida resuelta en esto, en esto, en esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,800",
+				"to": "00:00:46,940"
+			},
+			"offsets": {
+				"from": 44800,
+				"to": 46940
+			},
+			"text": " Si te vuelves a casar nomás ponte el tiro con este y le da"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,940",
+				"to": "00:00:47,260"
+			},
+			"offsets": {
+				"from": 46940,
+				"to": 47260
+			},
+			"text": " risa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,720",
+				"to": "00:00:51,730"
+			},
+			"offsets": {
+				"from": 48720,
+				"to": 51730
+			},
+			"text": " Es lo que haría, simplemente como un recordatorio de ponte"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,730",
+				"to": "00:00:52,720"
+			},
+			"offsets": {
+				"from": 51730,
+				"to": 52720
+			},
+			"text": " trucha en esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,800",
+				"to": "00:00:55,660"
+			},
+			"offsets": {
+				"from": 52800,
+				"to": 55660
+			},
+			"text": " Yo sin pensarlo te diría que la última cena o la última"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,660",
+				"to": "00:00:59,220"
+			},
+			"offsets": {
+				"from": 55660,
+				"to": 59220
+			},
+			"text": " conversación que me gustaría tener sería con mi esposa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,720",
+				"to": "00:01:02,540"
+			},
+			"offsets": {
+				"from": 59720,
+				"to": 62540
+			},
+			"text": " Creo que esta respuesta debería ir cambiando conforme vayan"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,540",
+				"to": "00:01:04,540"
+			},
+			"offsets": {
+				"from": 62540,
+				"to": 64540
+			},
+			"text": " pasando los años y los estadios."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,280",
+				"to": "00:01:08,740"
+			},
+			"offsets": {
+				"from": 65280,
+				"to": 68740
+			},
+			"text": " Pero sin lugar a dudas, hoy tengo 38, voy a cumplir 39 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,500",
+				"to": "00:01:13,080"
+			},
+			"offsets": {
+				"from": 69500,
+				"to": 73080
+			},
+			"text": " Creo que por los próximos 5, 5, 7 años la respuesta debería"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,080",
+				"to": "00:01:14,160"
+			},
+			"offsets": {
+				"from": 73080,
+				"to": 74160
+			},
+			"text": " ser la misma."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,360",
+				"to": "00:01:15,020"
+			},
+			"offsets": {
+				"from": 74360,
+				"to": 75020
+			},
+			"text": " Sería mi esposa."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,600",
+				"to": "00:01:17,820"
+			},
+			"offsets": {
+				"from": 76600,
+				"to": 77820
+			},
+			"text": " Le agradecería."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,720",
+				"to": "00:01:25,410"
+			},
+			"offsets": {
+				"from": 78720,
+				"to": 85410
+			},
+			"text": " Y me dedicaría a no a despedirme, sino a darle una serie de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,410",
+				"to": "00:01:30,580"
+			},
+			"offsets": {
+				"from": 85410,
+				"to": 90580
+			},
+			"text": " pasos, de indicaciones o de instrucciones de cómo hacerle"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,580",
+				"to": "00:01:32,680"
+			},
+			"offsets": {
+				"from": 90580,
+				"to": 92680
+			},
+			"text": " para no vivir con un drama."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,240",
+				"to": "00:01:36,820"
+			},
+			"offsets": {
+				"from": 93240,
+				"to": 96820
+			},
+			"text": " Ella y mis hijas y mi familia se vuelven muy joven, pobrecito"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,820",
+				"to": "00:01:39,740"
+			},
+			"offsets": {
+				"from": 96820,
+				"to": 99740
+			},
+			"text": " y que hubiera sido y que es de nosotras."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,080",
+				"to": "00:01:41,060"
+			},
+			"offsets": {
+				"from": 100080,
+				"to": 101060
+			},
+			"text": " La gente vive en un drama."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,980",
+				"to": "00:01:43,980"
+			},
+			"offsets": {
+				"from": 101980,
+				"to": 103980
+			},
+			"text": " Me dedicaría a..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,980",
+				"to": "00:01:47,160"
+			},
+			"offsets": {
+				"from": 103980,
+				"to": 107160
+			},
+			"text": " Yo estoy en paz y me ha preparado para muchas cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,460",
+				"to": "00:01:50,520"
+			},
+			"offsets": {
+				"from": 107460,
+				"to": 110520
+			},
+			"text": " Para mí, mi esposa nunca ha estado detrás de mí, nunca ha"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,520",
+				"to": "00:01:52,000"
+			},
+			"offsets": {
+				"from": 110520,
+				"to": 112000
+			},
+			"text": " estado delante de mí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,140",
+				"to": "00:01:54,350"
+			},
+			"offsets": {
+				"from": 112140,
+				"to": 114350
+			},
+			"text": " Para mí, ella es la mejor representación de lo que dice mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,350",
+				"to": "00:01:54,800"
+			},
+			"offsets": {
+				"from": 114350,
+				"to": 114800
+			},
+			"text": " camisa."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,520",
+				"to": "00:01:56,520"
+			},
+			"offsets": {
+				"from": 115520,
+				"to": 116520
+			},
+			"text": " Uno más uno es igual a tres."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,920",
+				"to": "00:01:59,000"
+			},
+			"offsets": {
+				"from": 117920,
+				"to": 119000
+			},
+			"text": " Nos complementamos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,360",
+				"to": "00:01:59,940"
+			},
+			"offsets": {
+				"from": 119360,
+				"to": 119940
+			},
+			"text": " Ana..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,940",
+				"to": "00:02:04,550"
+			},
+			"offsets": {
+				"from": 119940,
+				"to": 124550
+			},
+			"text": " Ana ha entendido muy bien sus roles y yo he entendido muy"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,550",
+				"to": "00:02:05,680"
+			},
+			"offsets": {
+				"from": 124550,
+				"to": 125680
+			},
+			"text": " bien mis roles."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,640",
+				"to": "00:02:09,940"
+			},
+			"offsets": {
+				"from": 126640,
+				"to": 129940
+			},
+			"text": " Ana quiere ser portera y yo quiero ser delantero."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,620",
+				"to": "00:02:13,200"
+			},
+			"offsets": {
+				"from": 130620,
+				"to": 133200
+			},
+			"text": " Ana quiere ser medio y yo quiero ser defensa."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,460",
+				"to": "00:02:16,430"
+			},
+			"offsets": {
+				"from": 133460,
+				"to": 136430
+			},
+			"text": " Siempre hemos entendido esto, que no somos competencia y"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,430",
+				"to": "00:02:18,320"
+			},
+			"offsets": {
+				"from": 136430,
+				"to": 138320
+			},
+			"text": " que nos vamos a complementar."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,160",
+				"to": "00:02:21,720"
+			},
+			"offsets": {
+				"from": 139160,
+				"to": 141720
+			},
+			"text": " Entonces, ella capta muy bien el plan."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,700",
+				"to": "00:02:26,280"
+			},
+			"offsets": {
+				"from": 142700,
+				"to": 146280
+			},
+			"text": " Yo la prepararía a ella para recordarle lo que le he dicho"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,280",
+				"to": "00:02:29,080"
+			},
+			"offsets": {
+				"from": 146280,
+				"to": 149080
+			},
+			"text": " durante siempre y le daría las gracias."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,520",
+				"to": "00:02:31,940"
+			},
+			"offsets": {
+				"from": 149520,
+				"to": 151940
+			},
+			"text": " Le daría las gracias por el tiempo que hemos compartido y"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,940",
+				"to": "00:02:34,960"
+			},
+			"offsets": {
+				"from": 151940,
+				"to": 154960
+			},
+			"text": " porque me ha dado los dos regalos más bonitos de mi vida,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,960",
+				"to": "00:02:35,900"
+			},
+			"offsets": {
+				"from": 154960,
+				"to": 155900
+			},
+			"text": " que son mis dos hijas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,620",
+				"to": "00:02:37,280"
+			},
+			"offsets": {
+				"from": 156620,
+				"to": 157280
+			},
+			"text": " Eso es lo que haría."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,460",
+				"to": "00:02:40,360"
+			},
+			"offsets": {
+				"from": 157460,
+				"to": 160360
+			},
+			"text": " Y es lo que le diría y nos podemos venir en paz."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,700",
+				"to": "00:02:41,900"
+			},
+			"offsets": {
+				"from": 160700,
+				"to": 161900
+			},
+			"text": " En este momento eso es lo que haría."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,420",
+				"to": "00:02:44,320"
+			},
+			"offsets": {
+				"from": 162420,
+				"to": 164320
+			},
+			"text": " Más adelante, no lo sé."
+		}
+	]
+}

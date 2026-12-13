@@ -1,0 +1,274 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,400"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4400
+			},
+			"text": " El peor error que una persona que logra ser el número uno"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,400",
+				"to": "00:00:05,100"
+			},
+			"offsets": {
+				"from": 4400,
+				"to": 5100
+			},
+			"text": " es descuidarse."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,280",
+				"to": "00:00:07,690"
+			},
+			"offsets": {
+				"from": 5280,
+				"to": 7690
+			},
+			"text": " Yo primero no estoy pensando en que soy el número uno ni"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,690",
+				"to": "00:00:08,580"
+			},
+			"offsets": {
+				"from": 7690,
+				"to": 8580
+			},
+			"text": " nada de estas cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,760",
+				"to": "00:00:12,840"
+			},
+			"offsets": {
+				"from": 8760,
+				"to": 12840
+			},
+			"text": " Yo lo que pienso es que me enfoco mucho en la gente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,060",
+				"to": "00:00:17,870"
+			},
+			"offsets": {
+				"from": 14060,
+				"to": 17870
+			},
+			"text": " Yo quiero que esa persona entienda que esa es una habilidad"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,870",
+				"to": "00:00:20,080"
+			},
+			"offsets": {
+				"from": 17870,
+				"to": 20080
+			},
+			"text": " que he ido desarrollando"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,080",
+				"to": "00:00:24,890"
+			},
+			"offsets": {
+				"from": 20080,
+				"to": 24890
+			},
+			"text": " de volverlo difícil, fácil, de mantenerme humilde, de darle"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,890",
+				"to": "00:00:27,060"
+			},
+			"offsets": {
+				"from": 24890,
+				"to": 27060
+			},
+			"text": " toda la gloria a Dios."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,280",
+				"to": "00:00:30,170"
+			},
+			"offsets": {
+				"from": 27280,
+				"to": 30170
+			},
+			"text": " Yo te decía en el evento que hicimos, me tengo que arrodillar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,170",
+				"to": "00:00:31,920"
+			},
+			"offsets": {
+				"from": 30170,
+				"to": 31920
+			},
+			"text": " aquí, lo hago ahora mismo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,580",
+				"to": "00:00:40,400"
+			},
+			"offsets": {
+				"from": 32580,
+				"to": 40400
+			},
+			"text": " Así es el respeto y lo importante que para mí es entender"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,400",
+				"to": "00:00:43,540"
+			},
+			"offsets": {
+				"from": 40400,
+				"to": 43540
+			},
+			"text": " que uno tiene que ser humilde"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,540",
+				"to": "00:00:46,020"
+			},
+			"offsets": {
+				"from": 43540,
+				"to": 46020
+			},
+			"text": " y entender que él es el que te da las herramientas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,940",
+				"to": "00:00:49,820"
+			},
+			"offsets": {
+				"from": 46940,
+				"to": 49820
+			},
+			"text": " Hay otras personas que se enfocan, es por ejemplo, en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,820",
+				"to": "00:00:51,260"
+			},
+			"offsets": {
+				"from": 49820,
+				"to": 51260
+			},
+			"text": " hablar más de ti."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,040",
+				"to": "00:00:54,930"
+			},
+			"offsets": {
+				"from": 53040,
+				"to": 54930
+			},
+			"text": " Vamos a hablar más de Jorge, porque quieren hacer tu mismo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,930",
+				"to": "00:00:55,700"
+			},
+			"offsets": {
+				"from": 54930,
+				"to": 55700
+			},
+			"text": " negocio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,600",
+				"to": "00:00:57,360"
+			},
+			"offsets": {
+				"from": 56600,
+				"to": 57360
+			},
+			"text": " Nunca funciona."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,680",
+				"to": "00:00:58,960"
+			},
+			"offsets": {
+				"from": 58680,
+				"to": 58960
+			},
+			"text": " Nunca."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,640",
+				"to": "00:01:00,520"
+			},
+			"offsets": {
+				"from": 59640,
+				"to": 60520
+			},
+			"text": " Te hacen el más famoso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,120",
+				"to": "00:01:01,640"
+			},
+			"offsets": {
+				"from": 61120,
+				"to": 61640
+			},
+			"text": " ¿Sí me entiendes?"
+		}
+	]
+}

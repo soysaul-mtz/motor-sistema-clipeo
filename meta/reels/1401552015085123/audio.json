@@ -1,0 +1,175 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,140"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3140
+			},
+			"text": " Porque si algo te puedo decir, y le puedo decir a la gente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,140",
+				"to": "00:00:04,120"
+			},
+			"offsets": {
+				"from": 3140,
+				"to": 4120
+			},
+			"text": " que está viendo este video,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,740",
+				"to": "00:00:08,810"
+			},
+			"offsets": {
+				"from": 4740,
+				"to": 8810
+			},
+			"text": " es que ese alcance de 500 vistas en las historias a 250 mil"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,810",
+				"to": "00:00:10,060"
+			},
+			"offsets": {
+				"from": 8810,
+				"to": 10060
+			},
+			"text": " vistas en las historias"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,060",
+				"to": "00:00:14,280"
+			},
+			"offsets": {
+				"from": 10060,
+				"to": 14280
+			},
+			"text": " fue una cosa, fue método, fue sistema, fue metodología."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,840",
+				"to": "00:00:17,200"
+			},
+			"offsets": {
+				"from": 14840,
+				"to": 17200
+			},
+			"text": " Y si algo me he dado cuenta que yo he tenido éxito hoy,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,320",
+				"to": "00:00:19,660"
+			},
+			"offsets": {
+				"from": 17320,
+				"to": 19660
+			},
+			"text": " es porque sigo metodologías y sigo sistemas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,160",
+				"to": "00:00:23,220"
+			},
+			"offsets": {
+				"from": 20160,
+				"to": 23220
+			},
+			"text": " Lo que separa a las personas que están aquí en el autoempleo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,220",
+				"to": "00:00:24,120"
+			},
+			"offsets": {
+				"from": 23220,
+				"to": 24120
+			},
+			"text": " muchas veces"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,120",
+				"to": "00:00:27,400"
+			},
+			"offsets": {
+				"from": 24120,
+				"to": 27400
+			},
+			"text": " y que tienen 10 años atrapados en su negocio, en su cárcel,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,400",
+				"to": "00:00:30,000"
+			},
+			"offsets": {
+				"from": 27400,
+				"to": 30000
+			},
+			"text": " de poder ser libres en su negocio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,480",
+				"to": "00:00:33,660"
+			},
+			"offsets": {
+				"from": 30480,
+				"to": 33660
+			},
+			"text": " esta puente se llama método, se llama metodología,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,000",
+				"to": "00:00:37,240"
+			},
+			"offsets": {
+				"from": 34000,
+				"to": 37240
+			},
+			"text": " se llama sistema, traducido, información."
+		}
+	]
+}

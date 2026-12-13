@@ -1,0 +1,417 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,040"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3040
+			},
+			"text": " Me di cuenta y empecé a entender que cuando una mujer tiene"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,040",
+				"to": "00:00:05,000"
+			},
+			"offsets": {
+				"from": 3040,
+				"to": 5000
+			},
+			"text": " dinero puede tomar mejores decisiones."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,680",
+				"to": "00:00:07,720"
+			},
+			"offsets": {
+				"from": 5680,
+				"to": 7720
+			},
+			"text": " Cualquier persona, cuando tú tomas una decisión en base a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,720",
+				"to": "00:00:09,620"
+			},
+			"offsets": {
+				"from": 7720,
+				"to": 9620
+			},
+			"text": " lo que necesitas, tomas malas decisiones."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,700",
+				"to": "00:00:12,530"
+			},
+			"offsets": {
+				"from": 9700,
+				"to": 12530
+			},
+			"text": " Por eso la gente roba, por eso las personas hacen cosas malas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,530",
+				"to": "00:00:13,660"
+			},
+			"offsets": {
+				"from": 12530,
+				"to": 13660
+			},
+			"text": " que no quieren hacer"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,660",
+				"to": "00:00:16,000"
+			},
+			"offsets": {
+				"from": 13660,
+				"to": 16000
+			},
+			"text": " o estás en un empleo en el que no quieres estar o estás con"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,000",
+				"to": "00:00:17,700"
+			},
+			"offsets": {
+				"from": 16000,
+				"to": 17700
+			},
+			"text": " una persona con la que no quieres estar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,840",
+				"to": "00:00:21,130"
+			},
+			"offsets": {
+				"from": 17840,
+				"to": 21130
+			},
+			"text": " Cuando tú tienes dinero, tú logras dentro de una libertad"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,130",
+				"to": "00:00:22,260"
+			},
+			"offsets": {
+				"from": 21130,
+				"to": 22260
+			},
+			"text": " tomar decisiones"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,260",
+				"to": "00:00:25,510"
+			},
+			"offsets": {
+				"from": 22260,
+				"to": 25510
+			},
+			"text": " en base a lo que tú realmente quieres para ti, para tu vida,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,510",
+				"to": "00:00:27,480"
+			},
+			"offsets": {
+				"from": 25510,
+				"to": 27480
+			},
+			"text": " para tu futuro, para tu empresa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,480",
+				"to": "00:00:31,460"
+			},
+			"offsets": {
+				"from": 27480,
+				"to": 31460
+			},
+			"text": " para tu trabajo, con tus compañeros de trabajo, con tus jefes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,460",
+				"to": "00:00:33,480"
+			},
+			"offsets": {
+				"from": 31460,
+				"to": 33480
+			},
+			"text": " o sea, en todas las áreas de tu vida"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,480",
+				"to": "00:00:36,400"
+			},
+			"offsets": {
+				"from": 33480,
+				"to": 36400
+			},
+			"text": " te da una libertad de poder decidir."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,280",
+				"to": "00:00:40,590"
+			},
+			"offsets": {
+				"from": 38280,
+				"to": 40590
+			},
+			"text": " Empecé a tener muchos trabajos, pero empecé a entrar a una"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,590",
+				"to": "00:00:42,240"
+			},
+			"offsets": {
+				"from": 40590,
+				"to": 42240
+			},
+			"text": " nueva etapa de mi vida"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,240",
+				"to": "00:00:44,860"
+			},
+			"offsets": {
+				"from": 42240,
+				"to": 44860
+			},
+			"text": " en la que comprendí que entre más trabajaba, menos dinero"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,860",
+				"to": "00:00:45,320"
+			},
+			"offsets": {
+				"from": 44860,
+				"to": 45320
+			},
+			"text": " veía."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,900",
+				"to": "00:00:49,010"
+			},
+			"offsets": {
+				"from": 45900,
+				"to": 49010
+			},
+			"text": " Entonces me vendí también la idea de mi infancia de que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,010",
+				"to": "00:00:51,760"
+			},
+			"offsets": {
+				"from": 49010,
+				"to": 51760
+			},
+			"text": " tengo que trabajar duro por dinero."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,540",
+				"to": "00:00:54,910"
+			},
+			"offsets": {
+				"from": 52540,
+				"to": 54910
+			},
+			"text": " Entonces me convencí de eso y a mí no me quedaban horas ni"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,910",
+				"to": "00:00:55,880"
+			},
+			"offsets": {
+				"from": 54910,
+				"to": 55880
+			},
+			"text": " de respirar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,460",
+				"to": "00:00:58,280"
+			},
+			"offsets": {
+				"from": 56460,
+				"to": 58280
+			},
+			"text": " Trabajaba y trabajaba y trabajaba y trabajaba."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,320",
+				"to": "00:00:58,840"
+			},
+			"offsets": {
+				"from": 58320,
+				"to": 58840
+			},
+			"text": " Trabajar duro."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,080",
+				"to": "00:01:01,140"
+			},
+			"offsets": {
+				"from": 59080,
+				"to": 61140
+			},
+			"text": " Duro por dinero y no veía dinero."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,660",
+				"to": "00:01:04,430"
+			},
+			"offsets": {
+				"from": 61660,
+				"to": 64430
+			},
+			"text": " O sea, la cuenta si me alcanzaba para un chipotle una vez"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,430",
+				"to": "00:01:05,620"
+			},
+			"offsets": {
+				"from": 64430,
+				"to": 65620
+			},
+			"text": " al mes era mucho."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,460",
+				"to": "00:01:11,240"
+			},
+			"offsets": {
+				"from": 67460,
+				"to": 71240
+			},
+			"text": " Y cuando empecé a reconocer mis patrones, mi pasado, empecé"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,240",
+				"to": "00:01:12,820"
+			},
+			"offsets": {
+				"from": 71240,
+				"to": 72820
+			},
+			"text": " a reconocer más a Dios en mi vida,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,100",
+				"to": "00:01:14,940"
+			},
+			"offsets": {
+				"from": 73100,
+				"to": 74940
+			},
+			"text": " porque yo decía, yo creo en Dios."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,200",
+				"to": "00:01:18,980"
+			},
+			"offsets": {
+				"from": 75200,
+				"to": 78980
+			},
+			"text": " Pero una cosa es creer en Dios y otra cosa es conocerlo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,980",
+				"to": "00:01:21,500"
+			},
+			"offsets": {
+				"from": 78980,
+				"to": 81500
+			},
+			"text": " saber de Él, leer la Biblia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,940",
+				"to": "00:01:24,790"
+			},
+			"offsets": {
+				"from": 81940,
+				"to": 84790
+			},
+			"text": " aprender de Él, reconocer que cada cosa que te sucede,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,790",
+				"to": "00:01:27,360"
+			},
+			"offsets": {
+				"from": 84790,
+				"to": 87360
+			},
+			"text": " buena o mala, también es gracias a Él y es por algo."
+		}
+	]
+}

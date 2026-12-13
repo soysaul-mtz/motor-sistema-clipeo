@@ -1,0 +1,340 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,870"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2870
+			},
+			"text": " Yo, en un momento de mi vida, estaba debiendo un millón de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,870",
+				"to": "00:00:03,340"
+			},
+			"offsets": {
+				"from": 2870,
+				"to": 3340
+			},
+			"text": " dólares."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,660",
+				"to": "00:00:05,440"
+			},
+			"offsets": {
+				"from": 3660,
+				"to": 5440
+			},
+			"text": " Yo tenía 27, 28 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,900",
+				"to": "00:00:07,970"
+			},
+			"offsets": {
+				"from": 5900,
+				"to": 7970
+			},
+			"text": " Por ejemplo, hay gente que uno puede hablar muy bonito y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,970",
+				"to": "00:00:08,360"
+			},
+			"offsets": {
+				"from": 7970,
+				"to": 8360
+			},
+			"text": " todo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,480",
+				"to": "00:00:10,700"
+			},
+			"offsets": {
+				"from": 8480,
+				"to": 10700
+			},
+			"text": " pero les da pánico invertir."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,100",
+				"to": "00:00:13,580"
+			},
+			"offsets": {
+				"from": 11100,
+				"to": 13580
+			},
+			"text": " El miedo que siente la gente en las casas del terror, en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,580",
+				"to": "00:00:14,600"
+			},
+			"offsets": {
+				"from": 13580,
+				"to": 14600
+			},
+			"text": " Horror Nights,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,660",
+				"to": "00:00:17,020"
+			},
+			"offsets": {
+				"from": 14660,
+				"to": 17020
+			},
+			"text": " eso no es nada, comparado con el pánico que le da a la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,020",
+				"to": "00:00:18,120"
+			},
+			"offsets": {
+				"from": 17020,
+				"to": 18120
+			},
+			"text": " gente invertir."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,420",
+				"to": "00:00:22,300"
+			},
+			"offsets": {
+				"from": 18420,
+				"to": 22300
+			},
+			"text": " Y cuando yo escucho a Jeff Bezos, a Mark Zuckerberg,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,500",
+				"to": "00:00:24,740"
+			},
+			"offsets": {
+				"from": 22500,
+				"to": 24740
+			},
+			"text": " ellos no cometen errores como lo que nosotros cometemos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,860",
+				"to": "00:00:26,900"
+			},
+			"offsets": {
+				"from": 24860,
+				"to": 26900
+			},
+			"text": " Ellos cometen errores que valen 100 billones."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,120",
+				"to": "00:00:27,820"
+			},
+			"offsets": {
+				"from": 27120,
+				"to": 27820
+			},
+			"text": " Y lo dicen abiertamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,280",
+				"to": "00:00:30,240"
+			},
+			"offsets": {
+				"from": 28280,
+				"to": 30240
+			},
+			"text": " No, pues me equivoqué, perdí 100 billones."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,360",
+				"to": "00:00:33,600"
+			},
+			"offsets": {
+				"from": 30360,
+				"to": 33600
+			},
+			"text": " Cuando yo digo que la otra vez no se me dio tal negocio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,680",
+				"to": "00:00:36,460"
+			},
+			"offsets": {
+				"from": 33680,
+				"to": 36460
+			},
+			"text": " ya estoy, perdí un millón o 100 mil o 500 mil."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,520",
+				"to": "00:00:37,680"
+			},
+			"offsets": {
+				"from": 36520,
+				"to": 37680
+			},
+			"text": " Yo digo, no, eso no es nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,640",
+				"to": "00:00:39,820"
+			},
+			"offsets": {
+				"from": 38640,
+				"to": 39820
+			},
+			"text": " Eso no es nada, no pasa nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,180",
+				"to": "00:00:40,880"
+			},
+			"offsets": {
+				"from": 40180,
+				"to": 40880
+			},
+			"text": " Y me leí un libro."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,080",
+				"to": "00:00:42,520"
+			},
+			"offsets": {
+				"from": 41080,
+				"to": 42520
+			},
+			"text": " Y la persona que escribió ese libro dijo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,680",
+				"to": "00:00:44,700"
+			},
+			"offsets": {
+				"from": 42680,
+				"to": 44700
+			},
+			"text": " en algún momento de mi vida, después de tener yo no sé"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,700",
+				"to": "00:00:45,760"
+			},
+			"offsets": {
+				"from": 44700,
+				"to": 45760
+			},
+			"text": " cuántos miles de millones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,920",
+				"to": "00:00:47,280"
+			},
+			"offsets": {
+				"from": 45920,
+				"to": 47280
+			},
+			"text": " estaba abajo en 9 mil millones."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,380",
+				"to": "00:00:49,160"
+			},
+			"offsets": {
+				"from": 47380,
+				"to": 49160
+			},
+			"text": " Yo cerré ese libro y dije, yo no debo nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,400",
+				"to": "00:00:51,860"
+			},
+			"offsets": {
+				"from": 49400,
+				"to": 51860
+			},
+			"text": " Entonces, no es el tamaño del problema, sino quien lo está"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,860",
+				"to": "00:00:52,380"
+			},
+			"offsets": {
+				"from": 51860,
+				"to": 52380
+			},
+			"text": " enfrentando"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,380",
+				"to": "00:00:53,380"
+			},
+			"offsets": {
+				"from": 52380,
+				"to": 53380
+			},
+			"text": " y con quién está."
+		}
+	]
+}

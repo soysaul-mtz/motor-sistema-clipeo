@@ -1,0 +1,384 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,420"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1420
+			},
+			"text": " ¿Qué opinas de que un niño consuma azúcar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,900",
+				"to": "00:00:09,620"
+			},
+			"offsets": {
+				"from": 5900,
+				"to": 9620
+			},
+			"text": " Depende de la cantidad de azúcar y de cómo le presentemos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,620",
+				"to": "00:00:10,320"
+			},
+			"offsets": {
+				"from": 9620,
+				"to": 10320
+			},
+			"text": " el azúcar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,520",
+				"to": "00:00:13,940"
+			},
+			"offsets": {
+				"from": 10520,
+				"to": 13940
+			},
+			"text": " Ejemplo, los niños nunca deben de entender los alimentos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,940",
+				"to": "00:00:15,200"
+			},
+			"offsets": {
+				"from": 13940,
+				"to": 15200
+			},
+			"text": " como buenos y malos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,400",
+				"to": "00:00:18,460"
+			},
+			"offsets": {
+				"from": 15400,
+				"to": 18460
+			},
+			"text": " Y a mí me enfurece que los papás digan, bueno, si te comes"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,460",
+				"to": "00:00:20,960"
+			},
+			"offsets": {
+				"from": 18460,
+				"to": 20960
+			},
+			"text": " la verdura, te puedo comer el postre."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,060",
+				"to": "00:00:23,100"
+			},
+			"offsets": {
+				"from": 21060,
+				"to": 23100
+			},
+			"text": " Si te portas bien, te voy a dar postre."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,160",
+				"to": "00:00:25,020"
+			},
+			"offsets": {
+				"from": 23160,
+				"to": 25020
+			},
+			"text": " Porque entonces están poniendo como en connotaciones"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,020",
+				"to": "00:00:25,620"
+			},
+			"offsets": {
+				"from": 25020,
+				"to": 25620
+			},
+			"text": " diferentes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,080",
+				"to": "00:00:28,460"
+			},
+			"offsets": {
+				"from": 26080,
+				"to": 28460
+			},
+			"text": " Esto es bueno y esto es malo, esto es premio, esto es castigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,840",
+				"to": "00:00:31,760"
+			},
+			"offsets": {
+				"from": 28840,
+				"to": 31760
+			},
+			"text": " Debe de entrar el azúcar de una forma muy natural."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,440",
+				"to": "00:00:34,260"
+			},
+			"offsets": {
+				"from": 32440,
+				"to": 34260
+			},
+			"text": " Porque incluso en nuestra naturaleza hay personas con una"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,260",
+				"to": "00:00:36,420"
+			},
+			"offsets": {
+				"from": 34260,
+				"to": 36420
+			},
+			"text": " genética que les gusta comer cosas más dulces."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,480",
+				"to": "00:00:38,780"
+			},
+			"offsets": {
+				"from": 36480,
+				"to": 38780
+			},
+			"text": " A mí me encanta comer y terminar con algo dulce."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,180",
+				"to": "00:00:42,740"
+			},
+			"offsets": {
+				"from": 39180,
+				"to": 42740
+			},
+			"text": " Ahora, eso con lo que terminas dulce puede ser desde unos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,740",
+				"to": "00:00:48,080"
+			},
+			"offsets": {
+				"from": 42740,
+				"to": 48080
+			},
+			"text": " frutos rojos o, obviamente, un alimento ultraprocesado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,360",
+				"to": "00:00:49,840"
+			},
+			"offsets": {
+				"from": 48360,
+				"to": 49840
+			},
+			"text": " La decisión la toma el adulto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,900",
+				"to": "00:00:50,060"
+			},
+			"offsets": {
+				"from": 49900,
+				"to": 50060
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,660",
+				"to": "00:00:53,560"
+			},
+			"offsets": {
+				"from": 50660,
+				"to": 53560
+			},
+			"text": " Pero no dejes que tus hijos no disfruten de cosas dulces."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,700",
+				"to": "00:00:55,420"
+			},
+			"offsets": {
+				"from": 53700,
+				"to": 55420
+			},
+			"text": " Es su cumpleaños y quieres hacerles un pastel."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,760",
+				"to": "00:00:57,020"
+			},
+			"offsets": {
+				"from": 55760,
+				"to": 57020
+			},
+			"text": " Se van a la fiesta y se comen los dulces."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,180",
+				"to": "00:01:00,340"
+			},
+			"offsets": {
+				"from": 57180,
+				"to": 60340
+			},
+			"text": " Lo que luego les tienes que ayudar es administrar esos dulces."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,060",
+				"to": "00:01:04,200"
+			},
+			"offsets": {
+				"from": 61060,
+				"to": 64200
+			},
+			"text": " Pero va a ser normal que coman dulces porque es parte de la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,200",
+				"to": "00:01:05,180"
+			},
+			"offsets": {
+				"from": 64200,
+				"to": 65180
+			},
+			"text": " infancia."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,280",
+				"to": "00:01:08,400"
+			},
+			"offsets": {
+				"from": 65280,
+				"to": 68400
+			},
+			"text": " Va a ser normal que tendrás un hijo más salado, otro más"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,400",
+				"to": "00:01:11,450"
+			},
+			"offsets": {
+				"from": 68400,
+				"to": 71450
+			},
+			"text": " dulcer, otro más carnívoro, otro que le gusten más las frutas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,450",
+				"to": "00:01:12,060"
+			},
+			"offsets": {
+				"from": 71450,
+				"to": 72060
+			},
+			"text": " otro menos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,540",
+				"to": "00:01:15,340"
+			},
+			"offsets": {
+				"from": 72540,
+				"to": 75340
+			},
+			"text": " Entonces, tengan mucho cuidado en no poner connotaciones"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,340",
+				"to": "00:01:18,950"
+			},
+			"offsets": {
+				"from": 75340,
+				"to": 78950
+			},
+			"text": " emocionales de es que el azúcar te va a hacer daño porque"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,950",
+				"to": "00:01:22,460"
+			},
+			"offsets": {
+				"from": 78950,
+				"to": 82460
+			},
+			"text": " entonces el niño va a aprender lo bueno, lo malo y eso me"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,460",
+				"to": "00:01:24,220"
+			},
+			"offsets": {
+				"from": 82460,
+				"to": 84220
+			},
+			"text": " parece muy peligroso."
+		}
+	]
+}

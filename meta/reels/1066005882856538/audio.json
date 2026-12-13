@@ -1,0 +1,527 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,420"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1420
+			},
+			"text": " Y me dice, ¿tú crees en mí?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,320",
+				"to": "00:00:06,020"
+			},
+			"offsets": {
+				"from": 2320,
+				"to": 6020
+			},
+			"text": " Le dije, así como tú creíste en mí para ser actor, yo creo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,020",
+				"to": "00:00:06,420"
+			},
+			"offsets": {
+				"from": 6020,
+				"to": 6420
+			},
+			"text": " en ti."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,740",
+				"to": "00:00:07,000"
+			},
+			"offsets": {
+				"from": 6740,
+				"to": 7000
+			},
+			"text": " Amén."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,400",
+				"to": "00:00:10,860"
+			},
+			"offsets": {
+				"from": 8400,
+				"to": 10860
+			},
+			"text": " Le digo, ¿cuánto ocupas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,980",
+				"to": "00:00:11,800"
+			},
+			"offsets": {
+				"from": 10980,
+				"to": 11800
+			},
+			"text": " Me hizo una cantidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,980",
+				"to": "00:00:14,240"
+			},
+			"offsets": {
+				"from": 11980,
+				"to": 14240
+			},
+			"text": " Le digo, yo te pongo el dinero."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,880",
+				"to": "00:00:15,680"
+			},
+			"offsets": {
+				"from": 14880,
+				"to": 15680
+			},
+			"text": " ¿Quieres ser mi socio?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,020",
+				"to": "00:00:17,920"
+			},
+			"offsets": {
+				"from": 16020,
+				"to": 17920
+			},
+			"text": " Yo te ayudo a hacer ese proyecto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,260",
+				"to": "00:00:20,600"
+			},
+			"offsets": {
+				"from": 18260,
+				"to": 20600
+			},
+			"text": " Y dijo, va, juega."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,600",
+				"to": "00:00:25,800"
+			},
+			"offsets": {
+				"from": 20600,
+				"to": 25800
+			},
+			"text": " Entonces, un día hicimos un video en TikTok que llegó como"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,800",
+				"to": "00:00:27,600"
+			},
+			"offsets": {
+				"from": 25800,
+				"to": 27600
+			},
+			"text": " a 700 mil reproducciones."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,820",
+				"to": "00:00:31,220"
+			},
+			"offsets": {
+				"from": 28820,
+				"to": 31220
+			},
+			"text": " Donde salimos al cuadro mi amigo y yo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,860",
+				"to": "00:00:34,300"
+			},
+			"offsets": {
+				"from": 31860,
+				"to": 34300
+			},
+			"text": " Le decimos, Gustavo Soto es actor número uno."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,180",
+				"to": "00:00:37,610"
+			},
+			"offsets": {
+				"from": 35180,
+				"to": 37610
+			},
+			"text": " Refiriéndome a que yo soy Gustavo Soto y que mi amigo es"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,610",
+				"to": "00:00:38,280"
+			},
+			"offsets": {
+				"from": 37610,
+				"to": 38280
+			},
+			"text": " actor."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,000",
+				"to": "00:00:42,860"
+			},
+			"offsets": {
+				"from": 39000,
+				"to": 42860
+			},
+			"text": " Entonces, unas pseudo periodistas de esas de YouTube."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,400",
+				"to": "00:00:45,520"
+			},
+			"offsets": {
+				"from": 43400,
+				"to": 45520
+			},
+			"text": " Que se hacen llamar pseudo periodistas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,620",
+				"to": "00:00:48,160"
+			},
+			"offsets": {
+				"from": 45620,
+				"to": 48160
+			},
+			"text": " Que hablan de pura farándulas y chismes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,640",
+				"to": "00:00:49,820"
+			},
+			"offsets": {
+				"from": 48640,
+				"to": 49820
+			},
+			"text": " Cortó el video."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,240",
+				"to": "00:00:50,480"
+			},
+			"offsets": {
+				"from": 50240,
+				"to": 50480
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,040",
+				"to": "00:00:54,100"
+			},
+			"offsets": {
+				"from": 51040,
+				"to": 54100
+			},
+			"text": " Donde salgo diciendo, Gustavo Soto, número uno."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,740",
+				"to": "00:00:58,120"
+			},
+			"offsets": {
+				"from": 54740,
+				"to": 58120
+			},
+			"text": " Pero nosotros estábamos anunciando un video que él me invitó."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,120",
+				"to": "00:01:00,100"
+			},
+			"offsets": {
+				"from": 58120,
+				"to": 60100
+			},
+			"text": " A grabar con un grupo La Fiebre."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,440",
+				"to": "00:01:03,600"
+			},
+			"offsets": {
+				"from": 60440,
+				"to": 63600
+			},
+			"text": " Que de hecho fue nominado para Latin Grammy en 2021."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,060",
+				"to": "00:01:04,220"
+			},
+			"offsets": {
+				"from": 64060,
+				"to": 64220
+			},
+			"text": " Wow."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,280",
+				"to": "00:01:07,160"
+			},
+			"offsets": {
+				"from": 65280,
+				"to": 67160
+			},
+			"text": " Entonces, hacen esos recortes."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,160",
+				"to": "00:01:11,560"
+			},
+			"offsets": {
+				"from": 67160,
+				"to": 71560
+			},
+			"text": " Y sale esa pseudo periodista diciendo, miren, dice que él"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,560",
+				"to": "00:01:13,520"
+			},
+			"offsets": {
+				"from": 71560,
+				"to": 73520
+			},
+			"text": " es un maldor y una c******."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,680",
+				"to": "00:01:13,960"
+			},
+			"offsets": {
+				"from": 73680,
+				"to": 73960
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,300",
+				"to": "00:01:16,020"
+			},
+			"offsets": {
+				"from": 74300,
+				"to": 76020
+			},
+			"text": " Que maldor y haces lo mismo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,140",
+				"to": "00:01:20,780"
+			},
+			"offsets": {
+				"from": 76140,
+				"to": 80780
+			},
+			"text": " Y sale burlándose, mofándose de la joven que p*** la vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,740",
+				"to": "00:01:26,100"
+			},
+			"offsets": {
+				"from": 81740,
+				"to": 86100
+			},
+			"text": " Y eso, hermano, me trajo otra bola de odio."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,100",
+				"to": "00:01:29,160"
+			},
+			"offsets": {
+				"from": 86100,
+				"to": 89160
+			},
+			"text": " Tiene más de doscientos mil seguidores."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,160",
+				"to": "00:01:32,160"
+			},
+			"offsets": {
+				"from": 89160,
+				"to": 92160
+			},
+			"text": " Esa periodista."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,160",
+				"to": "00:01:35,270"
+			},
+			"offsets": {
+				"from": 92160,
+				"to": 95270
+			},
+			"text": " Se van a mis redes sociales, que ya las conocía en todo el"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,270",
+				"to": "00:01:39,300"
+			},
+			"offsets": {
+				"from": 95270,
+				"to": 99300
+			},
+			"text": " mundo porque en un grupo de búsqueda La Joven me etiquetaron."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,220",
+				"to": "00:01:45,600"
+			},
+			"offsets": {
+				"from": 101220,
+				"to": 105600
+			},
+			"text": " Y como yo salí en redes sociales con mi amigo Mario, van y"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,600",
+				"to": "00:01:46,980"
+			},
+			"offsets": {
+				"from": 105600,
+				"to": 106980
+			},
+			"text": " lo atacan a él."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,760",
+				"to": "00:01:48,440"
+			},
+			"offsets": {
+				"from": 107760,
+				"to": 108440
+			},
+			"text": " Dios mío."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,600",
+				"to": "00:01:50,420"
+			},
+			"offsets": {
+				"from": 108600,
+				"to": 110420
+			},
+			"text": " Él pierde su trabajo, hermano."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,680",
+				"to": "00:01:53,660"
+			},
+			"offsets": {
+				"from": 110680,
+				"to": 113660
+			},
+			"text": " De más de diez años, perdió su trabajo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,360",
+				"to": "00:01:56,460"
+			},
+			"offsets": {
+				"from": 114360,
+				"to": 116460
+			},
+			"text": " Y tenía un segundo trabajo de locutor."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,180",
+				"to": "00:01:59,500"
+			},
+			"offsets": {
+				"from": 117180,
+				"to": 119500
+			},
+			"text": " Y todos sus patrocinadores se los quitaron."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,040",
+				"to": "00:02:01,320"
+			},
+			"offsets": {
+				"from": 120040,
+				"to": 121320
+			},
+			"text": " ¿Hasta dónde escaló esto?"
+		}
+	]
+}

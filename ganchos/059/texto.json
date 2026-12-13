@@ -1,0 +1,27 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 2.7,
+  "texto": "Si van a tomar alcohol, siempre tomen agua."
+ },
+ {
+  "ini": 2.7,
+  "fin": 5.3,
+  "texto": "El agua diluye la cantidad de alcohol que tienes en la sangre."
+ },
+ {
+  "ini": 5.3,
+  "fin": 8.7,
+  "texto": "Entonces, si tú te la vas llevando pisteando y con agua pisteando y con agua,"
+ },
+ {
+  "ini": 8.7,
+  "fin": 9.8,
+  "texto": "puedes durar mucho más."
+ },
+ {
+  "ini": 9.8,
+  "fin": 14.4,
+  "texto": "La idea es no irte hacia el lado en donde el alcohol."
+ }
+]

@@ -1,0 +1,538 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,030"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3030
+			},
+			"text": " Que normalmente la gente piensa, y él me empezaba a hablar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,030",
+				"to": "00:00:07,040"
+			},
+			"offsets": {
+				"from": 3030,
+				"to": 7040
+			},
+			"text": " del tema del sexo tántrico y de la energía y que venían a Pachuca"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,040",
+				"to": "00:00:08,740"
+			},
+			"offsets": {
+				"from": 7040,
+				"to": 8740
+			},
+			"text": " a conocer a algunas personas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,400",
+				"to": "00:00:11,740"
+			},
+			"offsets": {
+				"from": 9400,
+				"to": 11740
+			},
+			"text": " Y recuerdo que me hacía esta expresión, me decía Jorge, lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,740",
+				"to": "00:00:14,240"
+			},
+			"offsets": {
+				"from": 11740,
+				"to": 14240
+			},
+			"text": " que pasa es que el sexo es una energía creadora."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,420",
+				"to": "00:00:17,390"
+			},
+			"offsets": {
+				"from": 14420,
+				"to": 17390
+			},
+			"text": " Yo no lo entendí, la verdad, no lo entendí mucho, me dice,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,390",
+				"to": "00:00:20,660"
+			},
+			"offsets": {
+				"from": 17390,
+				"to": 20660
+			},
+			"text": " pero cuando tú le pones los cuernos a tu mujer o viceversa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,660",
+				"to": "00:00:24,050"
+			},
+			"offsets": {
+				"from": 20660,
+				"to": 24050
+			},
+			"text": " estás dejando energía y eso hace que te vaya mal en los"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,050",
+				"to": "00:00:25,000"
+			},
+			"offsets": {
+				"from": 24050,
+				"to": 25000
+			},
+			"text": " negocios."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,000",
+				"to": "00:00:28,800"
+			},
+			"offsets": {
+				"from": 25000,
+				"to": 28800
+			},
+			"text": " No, vieras el carrillón que le pusieron en la comida, te va"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,800",
+				"to": "00:00:31,960"
+			},
+			"offsets": {
+				"from": 28800,
+				"to": 31960
+			},
+			"text": " a ir mal, ¿cómo es eso? Platícame, ¿cómo es eso de que el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,960",
+				"to": "00:00:33,300"
+			},
+			"offsets": {
+				"from": 31960,
+				"to": 33300
+			},
+			"text": " sexo es energía creadora?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,900",
+				"to": "00:00:40,840"
+			},
+			"offsets": {
+				"from": 34900,
+				"to": 40840
+			},
+			"text": " Mira, de alguna manera todos, digamos, todos nacemos con un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,840",
+				"to": "00:00:43,080"
+			},
+			"offsets": {
+				"from": 40840,
+				"to": 43080
+			},
+			"text": " impulso vital."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,440",
+				"to": "00:00:47,520"
+			},
+			"offsets": {
+				"from": 44440,
+				"to": 47520
+			},
+			"text": " Ahorita voy al tema de la energía creadora."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,000",
+				"to": "00:00:50,530"
+			},
+			"offsets": {
+				"from": 48000,
+				"to": 50530
+			},
+			"text": " Entonces, este impulso vital es un impulso de vida, y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,530",
+				"to": "00:00:53,950"
+			},
+			"offsets": {
+				"from": 50530,
+				"to": 53950
+			},
+			"text": " realmente el impulso de vida, el impulso habitual es impulso"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,950",
+				"to": "00:00:54,680"
+			},
+			"offsets": {
+				"from": 53950,
+				"to": 54680
+			},
+			"text": " sexual."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,460",
+				"to": "00:00:58,470"
+			},
+			"offsets": {
+				"from": 55460,
+				"to": 58470
+			},
+			"text": " Entonces, cuando tú tienes una conexión con tu pareja en el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,470",
+				"to": "00:01:02,260"
+			},
+			"offsets": {
+				"from": 58470,
+				"to": 62260
+			},
+			"text": " sexo, estás conectando tu impulso de vida con el impulso de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,260",
+				"to": "00:01:03,580"
+			},
+			"offsets": {
+				"from": 62260,
+				"to": 63580
+			},
+			"text": " vida de tu pareja,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,660",
+				"to": "00:01:05,980"
+			},
+			"offsets": {
+				"from": 63660,
+				"to": 65980
+			},
+			"text": " y entonces pueden crear lo que hay en su conciencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,040",
+				"to": "00:01:11,730"
+			},
+			"offsets": {
+				"from": 67040,
+				"to": 71730
+			},
+			"text": " Al final del día, energía masculina es penetradora o penetrante,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,730",
+				"to": "00:01:15,080"
+			},
+			"offsets": {
+				"from": 71730,
+				"to": 75080
+			},
+			"text": " y la energía femenina es receptiva."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,160",
+				"to": "00:01:19,160"
+			},
+			"offsets": {
+				"from": 75160,
+				"to": 79160
+			},
+			"text": " Entonces, cuando queremos penetrar o queremos recibir en la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,160",
+				"to": "00:01:23,740"
+			},
+			"offsets": {
+				"from": 79160,
+				"to": 83740
+			},
+			"text": " vida algo, éxito, prosperidad, riqueza, abundancia, salud,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,740",
+				"to": "00:01:25,180"
+			},
+			"offsets": {
+				"from": 83740,
+				"to": 85180
+			},
+			"text": " absolutamente lo que tú quieras,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,580",
+				"to": "00:01:29,420"
+			},
+			"offsets": {
+				"from": 85580,
+				"to": 89420
+			},
+			"text": " tú necesitas tener como esta conexión, esta colaboración,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,420",
+				"to": "00:01:33,450"
+			},
+			"offsets": {
+				"from": 89420,
+				"to": 93450
+			},
+			"text": " esta sociedad, y esta conciencia de con mi pareja puedo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,450",
+				"to": "00:01:36,000"
+			},
+			"offsets": {
+				"from": 93450,
+				"to": 96000
+			},
+			"text": " desde mi conciencia plantar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,080",
+				"to": "00:01:39,880"
+			},
+			"offsets": {
+				"from": 96080,
+				"to": 99880
+			},
+			"text": " incluso nosotros lo hacemos, plantar en la cama, en la conciencia"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,880",
+				"to": "00:01:41,840"
+			},
+			"offsets": {
+				"from": 99880,
+				"to": 101840
+			},
+			"text": " como desde dónde y a dónde vamos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,200",
+				"to": "00:01:44,320"
+			},
+			"offsets": {
+				"from": 102200,
+				"to": 104320
+			},
+			"text": " Cuando decimos eso, nosotros hacemos ese trabajo, y les"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,320",
+				"to": "00:01:45,680"
+			},
+			"offsets": {
+				"from": 104320,
+				"to": 105680
+			},
+			"text": " enseñamos a las parejas a hacerlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,780",
+				"to": "00:01:47,900"
+			},
+			"offsets": {
+				"from": 105780,
+				"to": 107900
+			},
+			"text": " Desde dónde, desde qué lugar, cuando hablamos desde dónde,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,900",
+				"to": "00:01:49,880"
+			},
+			"offsets": {
+				"from": 107900,
+				"to": 109880
+			},
+			"text": " desde qué lugar de conciencia, y a dónde."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,200",
+				"to": "00:01:53,700"
+			},
+			"offsets": {
+				"from": 110200,
+				"to": 113700
+			},
+			"text": " Ah, a realizar esto, a lograr esto, a tener esto, ¿sabes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,740",
+				"to": "00:01:56,590"
+			},
+			"offsets": {
+				"from": 113740,
+				"to": 116590
+			},
+			"text": " A accesar a lugares donde no habíamos accesado antes, y que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,590",
+				"to": "00:01:58,540"
+			},
+			"offsets": {
+				"from": 116590,
+				"to": 118540
+			},
+			"text": " queríamos crecer y queríamos triunfar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,540",
+				"to": "00:02:05,720"
+			},
+			"offsets": {
+				"from": 118540,
+				"to": 125720
+			},
+			"text": " Y entonces, lo platicamos, y luego lo, digamos, lo creamos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,720",
+				"to": "00:02:07,020"
+			},
+			"offsets": {
+				"from": 125720,
+				"to": 127020
+			},
+			"text": " ¿sabes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,280",
+				"to": "00:02:11,360"
+			},
+			"offsets": {
+				"from": 127280,
+				"to": 131360
+			},
+			"text": " O sea, hacemos esta cópula entre nosotros, nos dejamos"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,360",
+				"to": "00:02:15,550"
+			},
+			"offsets": {
+				"from": 131360,
+				"to": 135550
+			},
+			"text": " sentir, no es una cuestión nada más de cuerpo, como dice"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,550",
+				"to": "00:02:15,740"
+			},
+			"offsets": {
+				"from": 135550,
+				"to": 135740
+			},
+			"text": " Jaime,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,860",
+				"to": "00:02:19,700"
+			},
+			"offsets": {
+				"from": 135860,
+				"to": 139700
+			},
+			"text": " sino nos dejamos sentir como estamos embarazándonos de ese"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,700",
+				"to": "00:02:20,480"
+			},
+			"offsets": {
+				"from": 139700,
+				"to": 140480
+			},
+			"text": " proyecto, ¿sabes?"
+		}
+	]
+}

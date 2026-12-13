@@ -1,0 +1,637 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:06,530"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 6530
+			},
+			"text": " En tu familia, hermanos, todo, ¿cuántas personas tienen éxito"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,530",
+				"to": "00:00:07,620"
+			},
+			"offsets": {
+				"from": 6530,
+				"to": 7620
+			},
+			"text": " como tú?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,380",
+				"to": "00:00:09,220"
+			},
+			"offsets": {
+				"from": 8380,
+				"to": 9220
+			},
+			"text": " A ese mismo nivel."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,620",
+				"to": "00:00:09,980"
+			},
+			"offsets": {
+				"from": 9620,
+				"to": 9980
+			},
+			"text": " Solo yo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,260",
+				"to": "00:00:12,460"
+			},
+			"offsets": {
+				"from": 10260,
+				"to": 12460
+			},
+			"text": " Bueno, ya vas viendo lo grave que es."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,720",
+				"to": "00:00:13,140"
+			},
+			"offsets": {
+				"from": 12720,
+				"to": 13140
+			},
+			"text": " Solo yo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,540",
+				"to": "00:00:14,440"
+			},
+			"offsets": {
+				"from": 13540,
+				"to": 14440
+			},
+			"text": " ¿Qué quiere decir eso?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,420",
+				"to": "00:00:17,590"
+			},
+			"offsets": {
+				"from": 15420,
+				"to": 17590
+			},
+			"text": " Esto te va a sonar fuerte y tal vez es de lo más fuerte que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,590",
+				"to": "00:00:18,420"
+			},
+			"offsets": {
+				"from": 17590,
+				"to": 18420
+			},
+			"text": " te van a decir"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,420",
+				"to": "00:00:20,020"
+			},
+			"offsets": {
+				"from": 18420,
+				"to": 20020
+			},
+			"text": " o que te han dicho en un podcast."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,460",
+				"to": "00:00:24,470"
+			},
+			"offsets": {
+				"from": 21460,
+				"to": 24470
+			},
+			"text": " Si tú te descuidas y no sigues entrenando tu mente, tus"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,470",
+				"to": "00:00:26,000"
+			},
+			"offsets": {
+				"from": 24470,
+				"to": 26000
+			},
+			"text": " emociones y eso,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,000",
+				"to": "00:00:29,860"
+			},
+			"offsets": {
+				"from": 26000,
+				"to": 29860
+			},
+			"text": " el subconsciente te va a llevar a donde están ellos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:33,980"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 33980
+			},
+			"text": " Fuertes, ¿cierto?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,120",
+				"to": "00:00:34,340"
+			},
+			"offsets": {
+				"from": 34120,
+				"to": 34340
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,120",
+				"to": "00:00:36,120"
+			},
+			"offsets": {
+				"from": 35120,
+				"to": 36120
+			},
+			"text": " Lo mismo en mi caso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,160",
+				"to": "00:00:40,010"
+			},
+			"offsets": {
+				"from": 37160,
+				"to": 40010
+			},
+			"text": " Yo soy el único en todas las familias juntas que ha llegado"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,010",
+				"to": "00:00:40,920"
+			},
+			"offsets": {
+				"from": 40010,
+				"to": 40920
+			},
+			"text": " a este punto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,300",
+				"to": "00:00:46,650"
+			},
+			"offsets": {
+				"from": 42300,
+				"to": 46650
+			},
+			"text": " Y te puedo decir que primos, familiares, muchas, no toda"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,650",
+				"to": "00:00:48,220"
+			},
+			"offsets": {
+				"from": 46650,
+				"to": 48220
+			},
+			"text": " gente tiene éxito igual,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,220",
+				"to": "00:00:49,300"
+			},
+			"offsets": {
+				"from": 48220,
+				"to": 49300
+			},
+			"text": " pero no a estos niveles."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,800",
+				"to": "00:00:55,860"
+			},
+			"offsets": {
+				"from": 49800,
+				"to": 55860
+			},
+			"text": " Pero sí muchos puedo decir que no han logrado sus sueños"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,860",
+				"to": "00:00:58,140"
+			},
+			"offsets": {
+				"from": 55860,
+				"to": 58140
+			},
+			"text": " y que la están pasando de pronto difícil."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,660",
+				"to": "00:00:58,880"
+			},
+			"offsets": {
+				"from": 58660,
+				"to": 58880
+			},
+			"text": " ¿Ves?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,880",
+				"to": "00:01:05,220"
+			},
+			"offsets": {
+				"from": 59880,
+				"to": 65220
+			},
+			"text": " Entonces, cuando yo veo eso, yo lo que digo es,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,940",
+				"to": "00:01:11,140"
+			},
+			"offsets": {
+				"from": 66940,
+				"to": 71140
+			},
+			"text": " si yo me desconecto de este programa mental"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,140",
+				"to": "00:01:16,870"
+			},
+			"offsets": {
+				"from": 71140,
+				"to": 76870
+			},
+			"text": " y empiezo a dejar que la inercia y las fuerzas del éter sigan"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,870",
+				"to": "00:01:17,720"
+			},
+			"offsets": {
+				"from": 76870,
+				"to": 77720
+			},
+			"text": " su camino,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,720",
+				"to": "00:01:23,860"
+			},
+			"offsets": {
+				"from": 77720,
+				"to": 83860
+			},
+			"text": " hay un rumbo que culturalmente es donde va la mayoría."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,300",
+				"to": "00:01:26,100"
+			},
+			"offsets": {
+				"from": 85300,
+				"to": 86100
+			},
+			"text": " Así de serio es esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,920",
+				"to": "00:01:30,410"
+			},
+			"offsets": {
+				"from": 86920,
+				"to": 90410
+			},
+			"text": " O sea, no es, mira, millonario, multimillonario, el seminario"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,410",
+				"to": "00:01:31,200"
+			},
+			"offsets": {
+				"from": 90410,
+				"to": 91200
+			},
+			"text": " más famoso del mundo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,260",
+				"to": "00:01:34,500"
+			},
+			"offsets": {
+				"from": 91260,
+				"to": 94500
+			},
+			"text": " que entre otras le preguntas a la inteligencia artificial"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,500",
+				"to": "00:01:37,220"
+			},
+			"offsets": {
+				"from": 94500,
+				"to": 97220
+			},
+			"text": " que cuál es el seminario más grande del mundo en bolsa"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,220",
+				"to": "00:01:39,120"
+			},
+			"offsets": {
+				"from": 97220,
+				"to": 99120
+			},
+			"text": " o el de mayor crecimiento acá en los estadios es el mío."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,120",
+				"to": "00:01:42,560"
+			},
+			"offsets": {
+				"from": 100120,
+				"to": 102560
+			},
+			"text": " Pero entonces está de número uno."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,560",
+				"to": "00:01:43,200"
+			},
+			"offsets": {
+				"from": 102560,
+				"to": 103200
+			},
+			"text": " Yo tengo uno, un ejemplo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,200",
+				"to": "00:01:47,800"
+			},
+			"offsets": {
+				"from": 103200,
+				"to": 107800
+			},
+			"text": " El peor error que una persona que logra ser el número uno"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,800",
+				"to": "00:01:49,480"
+			},
+			"offsets": {
+				"from": 107800,
+				"to": 109480
+			},
+			"text": " es descuidarse."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,700",
+				"to": "00:01:50,660"
+			},
+			"offsets": {
+				"from": 109700,
+				"to": 110660
+			},
+			"text": " Eso te voy a preguntar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,300",
+				"to": "00:01:52,360"
+			},
+			"offsets": {
+				"from": 111300,
+				"to": 112360
+			},
+			"text": " ¿Cuál es el peor error?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,460",
+				"to": "00:01:53,620"
+			},
+			"offsets": {
+				"from": 112460,
+				"to": 113620
+			},
+			"text": " Alguien que está arriba, descuidarse."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,620",
+				"to": "00:01:54,260"
+			},
+			"offsets": {
+				"from": 113620,
+				"to": 114260
+			},
+			"text": " Sí, es descuidarse."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,740",
+				"to": "00:01:56,990"
+			},
+			"offsets": {
+				"from": 114740,
+				"to": 116990
+			},
+			"text": " Yo primero no estoy pensando en que soy el número uno ni"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,990",
+				"to": "00:01:58,220"
+			},
+			"offsets": {
+				"from": 116990,
+				"to": 118220
+			},
+			"text": " nada de estas cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,340",
+				"to": "00:02:02,480"
+			},
+			"offsets": {
+				"from": 118340,
+				"to": 122480
+			},
+			"text": " Yo lo que pienso es que me enfoco mucho en la gente."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,640",
+				"to": "00:02:07,990"
+			},
+			"offsets": {
+				"from": 123640,
+				"to": 127990
+			},
+			"text": " Yo quiero que esa persona entienda que esa es una habilidad"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,990",
+				"to": "00:02:11,560"
+			},
+			"offsets": {
+				"from": 127990,
+				"to": 131560
+			},
+			"text": " que he ido desarrollando de volverlo difícil, fácil."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,720",
+				"to": "00:02:11,900"
+			},
+			"offsets": {
+				"from": 131720,
+				"to": 131900
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,080",
+				"to": "00:02:16,720"
+			},
+			"offsets": {
+				"from": 133080,
+				"to": 136720
+			},
+			"text": " De mantenerme humilde, de darle toda la gloria a Dios."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,320",
+				"to": "00:02:19,950"
+			},
+			"offsets": {
+				"from": 137320,
+				"to": 139950
+			},
+			"text": " Yo te decía en el evento que hicimos, yo me tengo que arrodillar"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,950",
+				"to": "00:02:21,560"
+			},
+			"offsets": {
+				"from": 139950,
+				"to": 141560
+			},
+			"text": " aquí y lo hago ahora mismo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,220",
+				"to": "00:02:29,790"
+			},
+			"offsets": {
+				"from": 142220,
+				"to": 149790
+			},
+			"text": " Así es el respeto y lo importante que para mí es entender"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,790",
+				"to": "00:02:34,350"
+			},
+			"offsets": {
+				"from": 149790,
+				"to": 154350
+			},
+			"text": " que uno tiene que ser humilde y entender que él es el que"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,350",
+				"to": "00:02:35,680"
+			},
+			"offsets": {
+				"from": 154350,
+				"to": 155680
+			},
+			"text": " te da las herramientas."
+		}
+	]
+}

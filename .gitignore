@@ -1,0 +1,24 @@
+# copias descomprimidas de los .json.gz (las crea descomprimir.py)
+meta/2023_videos.json
+meta/2024_videos.json
+meta/js_2024_videos.json
+meta/js_2024_videos_norm.json
+meta/js_2a_videos.json
+meta/js_historial_reels.json
+meta/js_todo_norm.json
+meta/todo_norm.json
+
+.venv/
+__pycache__/
+.DS_Store
+*.log
+clipper/bin/personas
+clipper/pruebas/
+meta/panel/ax
+meta/panel/ventanas
+# videos y audios de trabajo
+*.mp4
+!clipper/activos/salida.mp4
+*.mov
+*.wav
+*.m4a

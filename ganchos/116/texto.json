@@ -1,0 +1,42 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 3.2,
+  "texto": "Si la gente dice Daniel, yo necesito, voy a inventar un número."
+ },
+ {
+  "ini": 3.2,
+  "fin": 3.7,
+  "texto": "Ok."
+ },
+ {
+  "ini": 3.7,
+  "fin": 5.4,
+  "texto": "Un millón de pesos para jubilarme."
+ },
+ {
+  "ini": 5.4,
+  "fin": 7.9,
+  "texto": "O sea, yo necesito un millón de pesos al año de vida."
+ },
+ {
+  "ini": 7.9,
+  "fin": 10.4,
+  "texto": "Y con eso me jubilo tranquilo."
+ },
+ {
+  "ini": 10.4,
+  "fin": 12.8,
+  "texto": "Necesitas 33 millones de pesos en el banco."
+ },
+ {
+  "ini": 12.8,
+  "fin": 14.1,
+  "texto": "O dinero invertible."
+ },
+ {
+  "ini": 14.1,
+  "fin": 15.1,
+  "texto": "No puede ser tu casa."
+ }
+]

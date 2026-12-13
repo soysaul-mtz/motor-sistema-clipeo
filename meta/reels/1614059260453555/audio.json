@@ -1,0 +1,681 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,450"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3450
+			},
+			"text": " Cuando dices, deja que YouTube trabaje por ti, yo no sé qué"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,450",
+				"to": "00:00:04,180"
+			},
+			"offsets": {
+				"from": 3450,
+				"to": 4180
+			},
+			"text": " es eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,080",
+				"to": "00:00:08,780"
+			},
+			"offsets": {
+				"from": 5080,
+				"to": 8780
+			},
+			"text": " Dejar a YouTube trabajar por ti es que tú le des las señales"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,780",
+				"to": "00:00:09,620"
+			},
+			"offsets": {
+				"from": 8780,
+				"to": 9620
+			},
+			"text": " a YouTube"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,620",
+				"to": "00:00:12,580"
+			},
+			"offsets": {
+				"from": 9620,
+				"to": 12580
+			},
+			"text": " para que YouTube te busque audiencias similares usando su"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,580",
+				"to": "00:00:13,420"
+			},
+			"offsets": {
+				"from": 12580,
+				"to": 13420
+			},
+			"text": " algoritmo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,580",
+				"to": "00:00:14,440"
+			},
+			"offsets": {
+				"from": 13580,
+				"to": 14440
+			},
+			"text": " Está en su interés."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,100",
+				"to": "00:00:17,760"
+			},
+			"offsets": {
+				"from": 15100,
+				"to": 17760
+			},
+			"text": " Oye, tengo un muy buen contenido que me trajo esta audiencia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,740",
+				"to": "00:00:21,760"
+			},
+			"offsets": {
+				"from": 18740,
+				"to": 21760
+			},
+			"text": " yo le voy a ir a buscar más audiencia a esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,980",
+				"to": "00:00:24,120"
+			},
+			"offsets": {
+				"from": 21980,
+				"to": 24120
+			},
+			"text": " Finalmente, ¿cómo trabaja el algoritmo de YouTube?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,560",
+				"to": "00:00:26,400"
+			},
+			"offsets": {
+				"from": 24560,
+				"to": 26400
+			},
+			"text": " Tiene una persona y la perfila."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,100",
+				"to": "00:00:28,960"
+			},
+			"offsets": {
+				"from": 27100,
+				"to": 28960
+			},
+			"text": " Y lo que está buscándole a esta persona,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,960",
+				"to": "00:00:30,820"
+			},
+			"offsets": {
+				"from": 28960,
+				"to": 30820
+			},
+			"text": " el centro de YouTube es la persona."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,400",
+				"to": "00:00:33,440"
+			},
+			"offsets": {
+				"from": 31400,
+				"to": 33440
+			},
+			"text": " Le va a buscar los videos que le gusten a ella."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,960",
+				"to": "00:00:38,080"
+			},
+			"offsets": {
+				"from": 33960,
+				"to": 38080
+			},
+			"text": " Entonces, en su interés está, oye, tengo un video que tiene"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,080",
+				"to": "00:00:39,380"
+			},
+			"offsets": {
+				"from": 38080,
+				"to": 39380
+			},
+			"text": " muy alta visibilidad,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,920",
+				"to": "00:00:43,120"
+			},
+			"offsets": {
+				"from": 39920,
+				"to": 43120
+			},
+			"text": " tengo altas señales de satisfacción y todo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,700",
+				"to": "00:00:46,530"
+			},
+			"offsets": {
+				"from": 43700,
+				"to": 46530
+			},
+			"text": " yo le voy a servir entregar este video y recomendar este"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,530",
+				"to": "00:00:46,980"
+			},
+			"offsets": {
+				"from": 46530,
+				"to": 46980
+			},
+			"text": " video"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,980",
+				"to": "00:00:48,700"
+			},
+			"offsets": {
+				"from": 46980,
+				"to": 48700
+			},
+			"text": " por varios sistemas de recomendación,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,800",
+				"to": "00:00:51,320"
+			},
+			"offsets": {
+				"from": 48800,
+				"to": 51320
+			},
+			"text": " cuando hay una búsqueda en el homepage de YouTube"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,320",
+				"to": "00:00:53,680"
+			},
+			"offsets": {
+				"from": 51320,
+				"to": 53680
+			},
+			"text": " o como videos sugeridos, que son las tres principales."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,780",
+				"to": "00:00:57,920"
+			},
+			"offsets": {
+				"from": 54780,
+				"to": 57920
+			},
+			"text": " Entonces, poner a trabajar a YouTube es dar un video"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,920",
+				"to": "00:01:01,840"
+			},
+			"offsets": {
+				"from": 57920,
+				"to": 61840
+			},
+			"text": " de alta satisfacción para este avatar, para este cliente"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,840",
+				"to": "00:01:02,360"
+			},
+			"offsets": {
+				"from": 61840,
+				"to": 62360
+			},
+			"text": " ideal."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,360",
+				"to": "00:01:10,220"
+			},
+			"offsets": {
+				"from": 62360,
+				"to": 70220
+			},
+			"text": " Como lo quieras llamar, si tú haces algo de mucho valor a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,220",
+				"to": "00:01:10,920"
+			},
+			"offsets": {
+				"from": 70220,
+				"to": 70920
+			},
+			"text": " este,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,420",
+				"to": "00:01:15,320"
+			},
+			"offsets": {
+				"from": 71420,
+				"to": 75320
+			},
+			"text": " está YouTube, se va a poner a buscarte gratuitamente eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,120",
+				"to": "00:01:19,220"
+			},
+			"offsets": {
+				"from": 76120,
+				"to": 79220
+			},
+			"text": " Dice Gary Vee que estamos en un tema de interest media."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,460",
+				"to": "00:01:23,160"
+			},
+			"offsets": {
+				"from": 79460,
+				"to": 83160
+			},
+			"text": " O sea, ahorita lo que hace son tan inteligentes las redes"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,160",
+				"to": "00:01:23,640"
+			},
+			"offsets": {
+				"from": 83160,
+				"to": 83640
+			},
+			"text": " sociales"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,640",
+				"to": "00:01:28,080"
+			},
+			"offsets": {
+				"from": 83640,
+				"to": 88080
+			},
+			"text": " que están buscando contenidos de interés para las personas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,080",
+				"to": "00:01:33,460"
+			},
+			"offsets": {
+				"from": 88080,
+				"to": 93460
+			},
+			"text": " ¿Qué pasó con este, ahora vamos con este lanzamiento?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,640",
+				"to": "00:01:39,460"
+			},
+			"offsets": {
+				"from": 93640,
+				"to": 99460
+			},
+			"text": " Este lanzamiento básicamente tenía una lista y tenía publicidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,240",
+				"to": "00:01:42,750"
+			},
+			"offsets": {
+				"from": 100240,
+				"to": 102750
+			},
+			"text": " Y el video normalmente lo escondían, le dije, no, vamos a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,750",
+				"to": "00:01:43,840"
+			},
+			"offsets": {
+				"from": 102750,
+				"to": 103840
+			},
+			"text": " dejarlo abierto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,520",
+				"to": "00:01:47,340"
+			},
+			"offsets": {
+				"from": 104520,
+				"to": 107340
+			},
+			"text": " Y vamos a dejarlo abierto, ellos seguían una fórmula que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,340",
+				"to": "00:01:48,780"
+			},
+			"offsets": {
+				"from": 107340,
+				"to": 108780
+			},
+			"text": " eran tres videos abiertos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,780",
+				"to": "00:01:50,220"
+			},
+			"offsets": {
+				"from": 108780,
+				"to": 110220
+			},
+			"text": " y en el cuarto vendían."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,220",
+				"to": "00:01:55,400"
+			},
+			"offsets": {
+				"from": 110220,
+				"to": 115400
+			},
+			"text": " El primer video vamos a dejarlo abierto y vamos a hacer una"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,400",
+				"to": "00:01:57,360"
+			},
+			"offsets": {
+				"from": 115400,
+				"to": 117360
+			},
+			"text": " cosa y tú déjame que lo hagamos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,800",
+				"to": "00:02:00,710"
+			},
+			"offsets": {
+				"from": 117800,
+				"to": 120710
+			},
+			"text": " Le van a poner que es un live, le van a poner y va a llegar"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,710",
+				"to": "00:02:01,800"
+			},
+			"offsets": {
+				"from": 120710,
+				"to": 121800
+			},
+			"text": " todo el tráfico."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,280",
+				"to": "00:02:04,720"
+			},
+			"offsets": {
+				"from": 122280,
+				"to": 124720
+			},
+			"text": " Y vamos a hacerlo como live stream para que la gente."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,300",
+				"to": "00:02:08,420"
+			},
+			"offsets": {
+				"from": 125300,
+				"to": 128420
+			},
+			"text": " Imagínate si tú haces un live stream, la gente se queda,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,420",
+				"to": "00:02:09,600"
+			},
+			"offsets": {
+				"from": 128420,
+				"to": 129600
+			},
+			"text": " está comentando."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,200",
+				"to": "00:02:12,220"
+			},
+			"offsets": {
+				"from": 130200,
+				"to": 132220
+			},
+			"text": " Dime qué señales son de satisfacción para YouTube."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,080",
+				"to": "00:02:16,040"
+			},
+			"offsets": {
+				"from": 133080,
+				"to": 136040
+			},
+			"text": " Alto watch time y la gente se queda hasta el final, comenta"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,040",
+				"to": "00:02:18,540"
+			},
+			"offsets": {
+				"from": 136040,
+				"to": 138540
+			},
+			"text": " mucho, le pone like, etc."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,140",
+				"to": "00:02:22,660"
+			},
+			"offsets": {
+				"from": 139140,
+				"to": 142660
+			},
+			"text": " Y más, le dije, pídele a la gente que lo vea en la televisión."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,780",
+				"to": "00:02:24,080"
+			},
+			"offsets": {
+				"from": 143780,
+				"to": 144080
+			},
+			"text": " ¿Por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,360",
+				"to": "00:02:27,440"
+			},
+			"offsets": {
+				"from": 144360,
+				"to": 147440
+			},
+			"text": " Porque en la televisión aumenta el watch time."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,040",
+				"to": "00:02:30,440"
+			},
+			"offsets": {
+				"from": 148040,
+				"to": 150440
+			},
+			"text": " Es muy diferente el consumo en un celular a watch time."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,780",
+				"to": "00:02:33,170"
+			},
+			"offsets": {
+				"from": 150780,
+				"to": 153170
+			},
+			"text": " Entonces vamos a hacer una estrategia de que le vamos a"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,170",
+				"to": "00:02:36,340"
+			},
+			"offsets": {
+				"from": 153170,
+				"to": 156340
+			},
+			"text": " poner a la gente que bajen un código QR,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,920",
+				"to": "00:02:38,400"
+			},
+			"offsets": {
+				"from": 156920,
+				"to": 158400
+			},
+			"text": " tengan un manual y te vean en la tele."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,640",
+				"to": "00:02:42,820"
+			},
+			"offsets": {
+				"from": 158640,
+				"to": 162820
+			},
+			"text": " Porque aparte en la tele, pues la tele la ves en familia."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,320",
+				"to": "00:02:45,340"
+			},
+			"offsets": {
+				"from": 163320,
+				"to": 165340
+			},
+			"text": " Pídele a la gente que lo vea en la televisión."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,360",
+				"to": "00:02:45,820"
+			},
+			"offsets": {
+				"from": 165360,
+				"to": 165820
+			},
+			"text": " ¡Claro!"
+		}
+	]
+}

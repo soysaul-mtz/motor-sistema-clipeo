@@ -1,0 +1,329 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,980"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 980
+			},
+			"text": " ¿Tu mamá sabe que la amas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,200",
+				"to": "00:00:03,820"
+			},
+			"offsets": {
+				"from": 1200,
+				"to": 3820
+			},
+			"text": " Supongo que sí. Me gustaría que lo supiera."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,960",
+				"to": "00:00:04,460"
+			},
+			"offsets": {
+				"from": 3960,
+				"to": 4460
+			},
+			"text": " ¿Se lo dices?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,760",
+				"to": "00:00:05,040"
+			},
+			"offsets": {
+				"from": 4760,
+				"to": 5040
+			},
+			"text": " No."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,260",
+				"to": "00:00:05,700"
+			},
+			"offsets": {
+				"from": 5260,
+				"to": 5700
+			},
+			"text": " ¿Por qué no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,420",
+				"to": "00:00:09,300"
+			},
+			"offsets": {
+				"from": 6420,
+				"to": 9300
+			},
+			"text": " Simplemente no supimos cómo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,040",
+				"to": "00:00:16,240"
+			},
+			"offsets": {
+				"from": 14040,
+				"to": 16240
+			},
+			"text": " Pero tienes vida. ¿Por qué no hacerlo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,080",
+				"to": "00:00:25,080"
+			},
+			"offsets": {
+				"from": 24080,
+				"to": 25080
+			},
+			"text": " No hay razón."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:34,320"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 34320
+			},
+			"text": " Y esa es otra cosa que me gustaría decirle a todos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,600",
+				"to": "00:00:46,800"
+			},
+			"offsets": {
+				"from": 36600,
+				"to": 46800
+			},
+			"text": " Hasta el momento, lo más difícil para mí es no poder abrazar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,420",
+				"to": "00:00:49,720"
+			},
+			"offsets": {
+				"from": 48420,
+				"to": 49720
+			},
+			"text": " Ya no puedo abrazar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,220",
+				"to": "00:00:54,460"
+			},
+			"offsets": {
+				"from": 52220,
+				"to": 54460
+			},
+			"text": " Ser abrazado es delicioso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,200",
+				"to": "00:00:57,540"
+			},
+			"offsets": {
+				"from": 55200,
+				"to": 57540
+			},
+			"text": " Pero abrazar, guau."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,540",
+				"to": "00:01:05,420"
+			},
+			"offsets": {
+				"from": 58540,
+				"to": 65420
+			},
+			"text": " Y no me había dado cuenta de lo mucho que me gustaba abrazar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,120",
+				"to": "00:01:16,600"
+			},
+			"offsets": {
+				"from": 68120,
+				"to": 76600
+			},
+			"text": " Por lo tanto, no te quedes con ningún abrazo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,940",
+				"to": "00:01:19,720"
+			},
+			"offsets": {
+				"from": 77940,
+				"to": 79720
+			},
+			"text": " Da todos los que puedas todo el tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,140",
+				"to": "00:01:25,480"
+			},
+			"offsets": {
+				"from": 80140,
+				"to": 85480
+			},
+			"text": " Un día que mi hermanito, el más pequeño, estaba jugando fútbol"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,480",
+				"to": "00:01:26,660"
+			},
+			"offsets": {
+				"from": 85480,
+				"to": 86660
+			},
+			"text": " americano."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,020",
+				"to": "00:01:29,620"
+			},
+			"offsets": {
+				"from": 88020,
+				"to": 89620
+			},
+			"text": " Yo jugué un tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,040",
+				"to": "00:01:34,000"
+			},
+			"offsets": {
+				"from": 91040,
+				"to": 94000
+			},
+			"text": " Entonces, en el medio tiempo de un partido,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,760",
+				"to": "00:01:38,140"
+			},
+			"offsets": {
+				"from": 96760,
+				"to": 98140
+			},
+			"text": " llegó a pedirme un consejo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,300",
+				"to": "00:01:40,520"
+			},
+			"offsets": {
+				"from": 99300,
+				"to": 100520
+			},
+			"text": " De una jugada y tal."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,000",
+				"to": "00:01:41,960"
+			},
+			"offsets": {
+				"from": 101000,
+				"to": 101960
+			},
+			"text": " Le dije qué hacer."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,140",
+				"to": "00:01:44,140"
+			},
+			"offsets": {
+				"from": 103140,
+				"to": 104140
+			},
+			"text": " Y le funcionó."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,600",
+				"to": "00:01:48,480"
+			},
+			"offsets": {
+				"from": 104600,
+				"to": 108480
+			},
+			"text": " Y cuando terminó el juego, salió corriendo a abrazarme."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,320",
+				"to": "00:01:50,540"
+			},
+			"offsets": {
+				"from": 109320,
+				"to": 110540
+			},
+			"text": " Y yo no lo pude abrazar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,580",
+				"to": "00:01:58,260"
+			},
+			"offsets": {
+				"from": 114580,
+				"to": 118260
+			},
+			"text": " CC por Antarctica Films Argentina"
+		}
+	]
+}

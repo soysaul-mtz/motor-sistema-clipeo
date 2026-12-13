@@ -1,0 +1,1374 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,760"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3760
+			},
+			"text": " Yo veo en 2026, pero que va a continuar en 2027,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,940",
+				"to": "00:00:08,060"
+			},
+			"offsets": {
+				"from": 3940,
+				"to": 8060
+			},
+			"text": " como la gran tendencia es el poder del live streaming."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,420",
+				"to": "00:00:11,180"
+			},
+			"offsets": {
+				"from": 8420,
+				"to": 11180
+			},
+			"text": " ¿Y por qué? Porque es una respuesta, Jorge, natural"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,180",
+				"to": "00:00:14,100"
+			},
+			"offsets": {
+				"from": 11180,
+				"to": 14100
+			},
+			"text": " ante la inteligencia artificial, donde la gente lea un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,100",
+				"to": "00:00:15,080"
+			},
+			"offsets": {
+				"from": 14100,
+				"to": 15080
+			},
+			"text": " script,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,520",
+				"to": "00:00:17,580"
+			},
+			"offsets": {
+				"from": 15520,
+				"to": 17580
+			},
+			"text": " todo es chat GPT, etc."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,500",
+				"to": "00:00:23,120"
+			},
+			"offsets": {
+				"from": 18500,
+				"to": 23120
+			},
+			"text": " Hemos visto, yo he medido contenido que hicimos live"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,120",
+				"to": "00:00:25,480"
+			},
+			"offsets": {
+				"from": 23120,
+				"to": 25480
+			},
+			"text": " o video blogging, que es mucho más nativo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,940",
+				"to": "00:00:28,100"
+			},
+			"offsets": {
+				"from": 25940,
+				"to": 28100
+			},
+			"text": " a video producido o con un script,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,100",
+				"to": "00:00:30,180"
+			},
+			"offsets": {
+				"from": 28100,
+				"to": 30180
+			},
+			"text": " este está rompiéndola."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,820",
+				"to": "00:00:33,300"
+			},
+			"offsets": {
+				"from": 30820,
+				"to": 33300
+			},
+			"text": " Y yo incluso he hecho live streams,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,100",
+				"to": "00:00:36,580"
+			},
+			"offsets": {
+				"from": 34100,
+				"to": 36580
+			},
+			"text": " que le meto dos entradas, la entrada del live stream,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,680",
+				"to": "00:00:39,160"
+			},
+			"offsets": {
+				"from": 36680,
+				"to": 39160
+			},
+			"text": " y hago una entrada como si fuera un video que va a quedar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,160",
+				"to": "00:00:39,500"
+			},
+			"offsets": {
+				"from": 39160,
+				"to": 39500
+			},
+			"text": " años,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,200",
+				"to": "00:00:43,020"
+			},
+			"offsets": {
+				"from": 40200,
+				"to": 43020
+			},
+			"text": " el video se queda y vende como,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,380",
+				"to": "00:00:45,980"
+			},
+			"offsets": {
+				"from": 43380,
+				"to": 45980
+			},
+			"text": " porque es natural, porque estoy dando clases,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,140",
+				"to": "00:00:47,400"
+			},
+			"offsets": {
+				"from": 46140,
+				"to": 47400
+			},
+			"text": " porque estoy respondiendo, etc."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,820",
+				"to": "00:00:49,980"
+			},
+			"offsets": {
+				"from": 47820,
+				"to": 49980
+			},
+			"text": " Entonces live streaming yo creo que va a continuar siendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,980",
+				"to": "00:00:50,520"
+			},
+			"offsets": {
+				"from": 49980,
+				"to": 50520
+			},
+			"text": " el,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,640",
+				"to": "00:00:54,340"
+			},
+			"offsets": {
+				"from": 51640,
+				"to": 54340
+			},
+			"text": " y lo dice mismo, y está YouTube sacando un montón"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,340",
+				"to": "00:00:58,580"
+			},
+			"offsets": {
+				"from": 54340,
+				"to": 58580
+			},
+			"text": " de nuevos productos sobre live streaming."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,740",
+				"to": "00:01:00,740"
+			},
+			"offsets": {
+				"from": 58740,
+				"to": 60740
+			},
+			"text": " Entonces la va a romper live streaming."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,000",
+				"to": "00:01:04,760"
+			},
+			"offsets": {
+				"from": 61000,
+				"to": 64760
+			},
+			"text": " La otra es una enorme tendencia al video cada vez más largo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,500",
+				"to": "00:01:10,040"
+			},
+			"offsets": {
+				"from": 65500,
+				"to": 70040
+			},
+			"text": " La gente pensaba que el ser humano va a ser cortito y cada"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,040",
+				"to": "00:01:11,160"
+			},
+			"offsets": {
+				"from": 70040,
+				"to": 71160
+			},
+			"text": " vez más corto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,380",
+				"to": "00:01:14,100"
+			},
+			"offsets": {
+				"from": 71380,
+				"to": 74100
+			},
+			"text": " Sí hay una tendencia a shorts cada vez más cortos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,160",
+				"to": "00:01:15,300"
+			},
+			"offsets": {
+				"from": 74160,
+				"to": 75300
+			},
+			"text": " o reels cada vez más cortos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,760",
+				"to": "00:01:18,980"
+			},
+			"offsets": {
+				"from": 75760,
+				"to": 78980
+			},
+			"text": " pero hay una contra tendencia a videos cada vez más largos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,760",
+				"to": "00:01:23,120"
+			},
+			"offsets": {
+				"from": 79760,
+				"to": 83120
+			},
+			"text": " Lo que antes eran 20 minutos, la gente se consume una hora,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,280",
+				"to": "00:01:24,680"
+			},
+			"offsets": {
+				"from": 83280,
+				"to": 84680
+			},
+			"text": " la gente se consume seis horas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,780",
+				"to": "00:01:27,000"
+			},
+			"offsets": {
+				"from": 84780,
+				"to": 87000
+			},
+			"text": " Por ejemplo paso con Caleb Ralston,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,580",
+				"to": "00:01:30,010"
+			},
+			"offsets": {
+				"from": 87580,
+				"to": 90010
+			},
+			"text": " que es este gran experto y la persona que está detrás de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,010",
+				"to": "00:01:30,680"
+			},
+			"offsets": {
+				"from": 90010,
+				"to": 90680
+			},
+			"text": " Gary Vee."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,240",
+				"to": "00:01:34,210"
+			},
+			"offsets": {
+				"from": 91240,
+				"to": 94210
+			},
+			"text": " Caleb Ralston acaba de hacer un video de seis horas que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,210",
+				"to": "00:01:35,260"
+			},
+			"offsets": {
+				"from": 94210,
+				"to": 95260
+			},
+			"text": " tiene un millón de vistas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,640",
+				"to": "00:01:39,900"
+			},
+			"offsets": {
+				"from": 95640,
+				"to": 99900
+			},
+			"text": " y lo que dice él es que vendió en ese video de seis horas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,900",
+				"to": "00:01:40,880"
+			},
+			"offsets": {
+				"from": 99900,
+				"to": 100880
+			},
+			"text": " lo que nadie,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,020",
+				"to": "00:01:42,380"
+			},
+			"offsets": {
+				"from": 101020,
+				"to": 102380
+			},
+			"text": " porque generó toda la confianza."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,420",
+				"to": "00:01:45,660"
+			},
+			"offsets": {
+				"from": 103420,
+				"to": 105660
+			},
+			"text": " Hay una regla que te va a encantar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,400",
+				"to": "00:01:48,610"
+			},
+			"offsets": {
+				"from": 106400,
+				"to": 108610
+			},
+			"text": " Dice que el ser humano que viene de estudios de Google"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,610",
+				"to": "00:01:50,440"
+			},
+			"offsets": {
+				"from": 108610,
+				"to": 110440
+			},
+			"text": " necesitamos 4, 7, 11."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,080",
+				"to": "00:01:53,340"
+			},
+			"offsets": {
+				"from": 111080,
+				"to": 113340
+			},
+			"text": " Necesito verte en cuatro lugares o cuatro formatos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,340",
+				"to": "00:01:54,080"
+			},
+			"offsets": {
+				"from": 113340,
+				"to": 114080
+			},
+			"text": " diferentes."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,260",
+				"to": "00:01:56,280"
+			},
+			"offsets": {
+				"from": 114260,
+				"to": 116280
+			},
+			"text": " Necesito verte en un short, en un podcast,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,580",
+				"to": "00:02:00,560"
+			},
+			"offsets": {
+				"from": 116580,
+				"to": 120560
+			},
+			"text": " quizá en un video largo, o en una plataforma, en TikTok y"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,560",
+				"to": "00:02:00,960"
+			},
+			"offsets": {
+				"from": 120560,
+				"to": 120960
+			},
+			"text": " todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,340",
+				"to": "00:02:01,600"
+			},
+			"offsets": {
+				"from": 121340,
+				"to": 121600
+			},
+			"text": " ¿Por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,680",
+				"to": "00:02:04,760"
+			},
+			"offsets": {
+				"from": 121680,
+				"to": 124760
+			},
+			"text": " Porque el ser humano, si yo te veo en un solo lugar, tiene"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,760",
+				"to": "00:02:05,580"
+			},
+			"offsets": {
+				"from": 124760,
+				"to": 125580
+			},
+			"text": " una autoridad,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,680",
+				"to": "00:02:08,020"
+			},
+			"offsets": {
+				"from": 125680,
+				"to": 128020
+			},
+			"text": " pero si yo te veo en varias plataformas o en varios formatos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,120",
+				"to": "00:02:09,100"
+			},
+			"offsets": {
+				"from": 128120,
+				"to": 129100
+			},
+			"text": " generas mayor autoridad."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,240",
+				"to": "00:02:09,400"
+			},
+			"offsets": {
+				"from": 129240,
+				"to": 129400
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,600",
+				"to": "00:02:09,860"
+			},
+			"offsets": {
+				"from": 129600,
+				"to": 129860
+			},
+			"text": " Cuatro."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,680",
+				"to": "00:02:13,400"
+			},
+			"offsets": {
+				"from": 130680,
+				"to": 133400
+			},
+			"text": " Siete horas de contenido para un ticket alto."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,560",
+				"to": "00:02:15,880"
+			},
+			"offsets": {
+				"from": 133560,
+				"to": 135880
+			},
+			"text": " Siete horas, dicen los estudios,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,880",
+				"to": "00:02:19,900"
+			},
+			"offsets": {
+				"from": 135880,
+				"to": 139900
+			},
+			"text": " y lo dice mucho alguien que es el mentor de Gary of a CEO,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,460",
+				"to": "00:02:25,940"
+			},
+			"offsets": {
+				"from": 140460,
+				"to": 145940
+			},
+			"text": " que siete horas es el número de horas que tengo que pasar"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,940",
+				"to": "00:02:27,620"
+			},
+			"offsets": {
+				"from": 145940,
+				"to": 147620
+			},
+			"text": " en ti para generar confianza."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,740",
+				"to": "00:02:29,950"
+			},
+			"offsets": {
+				"from": 147740,
+				"to": 149950
+			},
+			"text": " Por eso se venden tanto en los eventos, porque paso muchas"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,950",
+				"to": "00:02:30,340"
+			},
+			"offsets": {
+				"from": 149950,
+				"to": 150340
+			},
+			"text": " horas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,060",
+				"to": "00:02:32,620"
+			},
+			"offsets": {
+				"from": 151060,
+				"to": 152620
+			},
+			"text": " En once ocasiones."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,680",
+				"to": "00:02:37,920"
+			},
+			"offsets": {
+				"from": 153680,
+				"to": 157920
+			},
+			"text": " Y esa combinación genera que si tienes cuatro, siete, once,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,480",
+				"to": "00:02:41,670"
+			},
+			"offsets": {
+				"from": 158480,
+				"to": 161670
+			},
+			"text": " la posibilidad de compra de tickets de alto valor sea mucho"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,670",
+				"to": "00:02:42,660"
+			},
+			"offsets": {
+				"from": 161670,
+				"to": 162660
+			},
+			"text": " más grande."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,040",
+				"to": "00:02:44,060"
+			},
+			"offsets": {
+				"from": 163040,
+				"to": 164060
+			},
+			"text": " ¿Qué hace un canal de YouTube?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,700",
+				"to": "00:02:48,500"
+			},
+			"offsets": {
+				"from": 164700,
+				"to": 168500
+			},
+			"text": " Tienes videos que duran largo y una de las tendencias es"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:48,500",
+				"to": "00:02:50,360"
+			},
+			"offsets": {
+				"from": 168500,
+				"to": 170360
+			},
+			"text": " que yo necesito pasar tiempo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,360",
+				"to": "00:02:54,420"
+			},
+			"offsets": {
+				"from": 170360,
+				"to": 174420
+			},
+			"text": " porque hacer, y yo tengo dos modos, tengo cuatro modos de"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,420",
+				"to": "00:02:56,080"
+			},
+			"offsets": {
+				"from": 174420,
+				"to": 176080
+			},
+			"text": " consumir un canal de YouTube."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:56,680",
+				"to": "00:03:00,500"
+			},
+			"offsets": {
+				"from": 176680,
+				"to": 180500
+			},
+			"text": " Puedo consumirlo en el modo scrolling, con shorts, que es"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:00,500",
+				"to": "00:03:02,240"
+			},
+			"offsets": {
+				"from": 180500,
+				"to": 182240
+			},
+			"text": " el modo TikTok y el modo Instagram,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,400",
+				"to": "00:03:03,080"
+			},
+			"offsets": {
+				"from": 182400,
+				"to": 183080
+			},
+			"text": " que es hacer esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:04,040",
+				"to": "00:03:07,740"
+			},
+			"offsets": {
+				"from": 184040,
+				"to": 187740
+			},
+			"text": " Scrolling es una vista de atracción, es rápida, me sirve"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,740",
+				"to": "00:03:09,660"
+			},
+			"offsets": {
+				"from": 187740,
+				"to": 189660
+			},
+			"text": " para descubrimiento, es muy buena."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,320",
+				"to": "00:03:14,180"
+			},
+			"offsets": {
+				"from": 190320,
+				"to": 194180
+			},
+			"text": " Streaming es lo que veo largo rato, un podcast, la televisión."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:15,020",
+				"to": "00:03:16,600"
+			},
+			"offsets": {
+				"from": 195020,
+				"to": 196600
+			},
+			"text": " El siguiente es searching."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:17,540",
+				"to": "00:03:19,820"
+			},
+			"offsets": {
+				"from": 197540,
+				"to": 199820
+			},
+			"text": " YouTube es la segunda plataforma de búsqueda más importante"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:19,820",
+				"to": "00:03:20,600"
+			},
+			"offsets": {
+				"from": 199820,
+				"to": 200600
+			},
+			"text": " del mundo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:20,980",
+				"to": "00:03:22,060"
+			},
+			"offsets": {
+				"from": 200980,
+				"to": 202060
+			},
+			"text": " Tú vas a YouTube a aprender."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:22,780",
+				"to": "00:03:23,600"
+			},
+			"offsets": {
+				"from": 202780,
+				"to": 203600
+			},
+			"text": " Sí, correcto."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:23,940",
+				"to": "00:03:24,360"
+			},
+			"offsets": {
+				"from": 203940,
+				"to": 204360
+			},
+			"text": " Y a buscar."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:24,920",
+				"to": "00:03:25,140"
+			},
+			"offsets": {
+				"from": 204920,
+				"to": 205140
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:26,460",
+				"to": "00:03:28,650"
+			},
+			"offsets": {
+				"from": 206460,
+				"to": 208650
+			},
+			"text": " Por eso creo que YouTube es tan importante, porque"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:28,650",
+				"to": "00:03:30,500"
+			},
+			"offsets": {
+				"from": 208650,
+				"to": 210500
+			},
+			"text": " finalmente es una plataforma,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:30,580",
+				"to": "00:03:33,340"
+			},
+			"offsets": {
+				"from": 210580,
+				"to": 213340
+			},
+			"text": " es la segunda plataforma de búsqueda educativa, de búsqueda"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:33,340",
+				"to": "00:03:34,240"
+			},
+			"offsets": {
+				"from": 213340,
+				"to": 214240
+			},
+			"text": " más grande del mundo"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:34,240",
+				"to": "00:03:35,620"
+			},
+			"offsets": {
+				"from": 214240,
+				"to": 215620
+			},
+			"text": " y la número uno educativa."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:36,400",
+				"to": "00:03:40,920"
+			},
+			"offsets": {
+				"from": 216400,
+				"to": 220920
+			},
+			"text": " Yo, mi modo, yo me acerco a YouTube de una manera diferente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:41,240",
+				"to": "00:03:43,840"
+			},
+			"offsets": {
+				"from": 221240,
+				"to": 223840
+			},
+			"text": " que en búsqueda de contenido, y si tú me das el contenido,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,840",
+				"to": "00:03:44,760"
+			},
+			"offsets": {
+				"from": 223840,
+				"to": 224760
+			},
+			"text": " la conversión sube."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:45,020",
+				"to": "00:03:46,160"
+			},
+			"offsets": {
+				"from": 225020,
+				"to": 226160
+			},
+			"text": " Y el último es shopping."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:46,500",
+				"to": "00:03:50,480"
+			},
+			"offsets": {
+				"from": 226500,
+				"to": 230480
+			},
+			"text": " Entonces, como combina todo esto, y el video largo y la"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:50,480",
+				"to": "00:03:52,680"
+			},
+			"offsets": {
+				"from": 230480,
+				"to": 232680
+			},
+			"text": " combinación de formatos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:52,820",
+				"to": "00:03:53,060"
+			},
+			"offsets": {
+				"from": 232820,
+				"to": 233060
+			},
+			"text": " hace eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:53,200",
+				"to": "00:03:56,820"
+			},
+			"offsets": {
+				"from": 233200,
+				"to": 236820
+			},
+			"text": " Yo creo que cada vez, si entendemos más esto en 2027,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:57,280",
+				"to": "00:04:00,540"
+			},
+			"offsets": {
+				"from": 237280,
+				"to": 240540
+			},
+			"text": " de que hay cuatro formas de consumir, y yo en un canal lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:00,540",
+				"to": "00:04:01,620"
+			},
+			"offsets": {
+				"from": 240540,
+				"to": 241620
+			},
+			"text": " doy, creo."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:02,100",
+				"to": "00:04:05,640"
+			},
+			"offsets": {
+				"from": 242100,
+				"to": 245640
+			},
+			"text": " La otra cosa que es muy importante, y hay una ventana,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:06,380",
+				"to": "00:04:09,320"
+			},
+			"offsets": {
+				"from": 246380,
+				"to": 249320
+			},
+			"text": " y oye, lo está diciendo tu mentor Gary V todo el tiempo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:09,320",
+				"to": "00:04:14,480"
+			},
+			"offsets": {
+				"from": 249320,
+				"to": 254480
+			},
+			"text": " la plataforma más importante para entrenar la inteligencia"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:14,480",
+				"to": "00:04:16,980"
+			},
+			"offsets": {
+				"from": 254480,
+				"to": 256980
+			},
+			"text": " artificial son YouTube Shorts."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:17,200",
+				"to": "00:04:17,980"
+			},
+			"offsets": {
+				"from": 257200,
+				"to": 257980
+			},
+			"text": " Y también dice YouTube."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:18,400",
+				"to": "00:04:18,740"
+			},
+			"offsets": {
+				"from": 258400,
+				"to": 258740
+			},
+			"text": " ¿Por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:19,500",
+				"to": "00:04:23,480"
+			},
+			"offsets": {
+				"from": 259500,
+				"to": 263480
+			},
+			"text": " Porque el contenido de YouTube, YouTube Shorts, al ser de búsqueda"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:23,480",
+				"to": "00:04:24,400"
+			},
+			"offsets": {
+				"from": 263480,
+				"to": 264400
+			},
+			"text": " y demás,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:24,800",
+				"to": "00:04:28,540"
+			},
+			"offsets": {
+				"from": 264800,
+				"to": 268540
+			},
+			"text": " está alimentando a ChatGPT, a Gemini, a Cloud y demás."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:29,540",
+				"to": "00:04:32,710"
+			},
+			"offsets": {
+				"from": 269540,
+				"to": 272710
+			},
+			"text": " Lo que tú quieres es, estamos yo creo que, Jorge, en una"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:32,710",
+				"to": "00:04:34,500"
+			},
+			"offsets": {
+				"from": 272710,
+				"to": 274500
+			},
+			"text": " ventana de varios meses,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:34,880",
+				"to": "00:04:38,570"
+			},
+			"offsets": {
+				"from": 274880,
+				"to": 278570
+			},
+			"text": " todavía 2027, ahorita en 2026, pero en 2027, de que"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:38,570",
+				"to": "00:04:40,880"
+			},
+			"offsets": {
+				"from": 278570,
+				"to": 280880
+			},
+			"text": " nosotros nos volvamos el referente"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:40,880",
+				"to": "00:04:43,780"
+			},
+			"offsets": {
+				"from": 280880,
+				"to": 283780
+			},
+			"text": " número uno para entrenar a ChatGPT."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:43,860",
+				"to": "00:04:44,060"
+			},
+			"offsets": {
+				"from": 283860,
+				"to": 284060
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:44,260",
+				"to": "00:04:45,380"
+			},
+			"offsets": {
+				"from": 284260,
+				"to": 285380
+			},
+			"text": " Y nadie está hablando de eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:46,060",
+				"to": "00:04:47,000"
+			},
+			"offsets": {
+				"from": 286060,
+				"to": 287000
+			},
+			"text": " Y es importantísimo."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:47,120",
+				"to": "00:04:49,840"
+			},
+			"offsets": {
+				"from": 287120,
+				"to": 289840
+			},
+			"text": " Es como esa gran oportunidad de que antes aparecías en SEO,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:49,840",
+				"to": "00:04:51,560"
+			},
+			"offsets": {
+				"from": 289840,
+				"to": 291560
+			},
+			"text": " en búsquedas, en Google."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:52,280",
+				"to": "00:04:54,460"
+			},
+			"offsets": {
+				"from": 292280,
+				"to": 294460
+			},
+			"text": " Ahorita las búsquedas están migrando a la inteligencia"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:54,460",
+				"to": "00:04:55,240"
+			},
+			"offsets": {
+				"from": 294460,
+				"to": 295240
+			},
+			"text": " artificial."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:55,720",
+				"to": "00:04:57,880"
+			},
+			"offsets": {
+				"from": 295720,
+				"to": 297880
+			},
+			"text": " Lo que quieres es uno de los primeros."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:58,200",
+				"to": "00:05:02,370"
+			},
+			"offsets": {
+				"from": 298200,
+				"to": 302370
+			},
+			"text": " Yo creo que estás y el poder de usar correctamente la inteligencia"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:02,370",
+				"to": "00:05:03,280"
+			},
+			"offsets": {
+				"from": 302370,
+				"to": 303280
+			},
+			"text": " artificial"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:03,280",
+				"to": "00:05:06,680"
+			},
+			"offsets": {
+				"from": 303280,
+				"to": 306680
+			},
+			"text": " para la creación de contenido sin suplantar lo humano."
+		}
+	]
+}

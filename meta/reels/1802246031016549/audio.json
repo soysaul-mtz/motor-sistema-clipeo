@@ -1,0 +1,615 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,800"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2800
+			},
+			"text": " El 90% de la industria es prisionera del algoritmo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,280",
+				"to": "00:00:06,720"
+			},
+			"offsets": {
+				"from": 3280,
+				"to": 6720
+			},
+			"text": " Sube lo que va a dar clics, lo que va a dar clics,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,800",
+				"to": "00:00:09,720"
+			},
+			"offsets": {
+				"from": 6800,
+				"to": 9720
+			},
+			"text": " lo que va a dar vistas, porque es un gran modelo de monetización."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,380",
+				"to": "00:00:13,080"
+			},
+			"offsets": {
+				"from": 10380,
+				"to": 13080
+			},
+			"text": " Hoy nos hemos dado cuenta que si el cliente no es el cliente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,140",
+				"to": "00:00:15,580"
+			},
+			"offsets": {
+				"from": 13140,
+				"to": 15580
+			},
+			"text": " el producto no es la producto, la transformación no es la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,580",
+				"to": "00:00:16,160"
+			},
+			"offsets": {
+				"from": 15580,
+				"to": 16160
+			},
+			"text": " transformación."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,380",
+				"to": "00:00:17,520"
+			},
+			"offsets": {
+				"from": 16380,
+				"to": 17520
+			},
+			"text": " Entonces, eso quiero..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,520",
+				"to": "00:00:18,020"
+			},
+			"offsets": {
+				"from": 17520,
+				"to": 18020
+			},
+			"text": " Mira..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,020",
+				"to": "00:00:19,280"
+			},
+			"offsets": {
+				"from": 18020,
+				"to": 19280
+			},
+			"text": " Me tomó seis años entenderlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,440",
+				"to": "00:00:25,220"
+			},
+			"offsets": {
+				"from": 19440,
+				"to": 25220
+			},
+			"text": " Es que yo puedo ver métricas de vanidad o métricas de negocio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,160",
+				"to": "00:00:29,360"
+			},
+			"offsets": {
+				"from": 26160,
+				"to": 29360
+			},
+			"text": " Te voy a contar la historia de Alex Ormosi y hay un ejemplazo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,360",
+				"to": "00:00:29,500"
+			},
+			"offsets": {
+				"from": 29360,
+				"to": 29500
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:32,300"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 32300
+			},
+			"text": " Alex Ormosi decide crecer su marca personal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,300",
+				"to": "00:00:34,930"
+			},
+			"offsets": {
+				"from": 32300,
+				"to": 34930
+			},
+			"text": " Y no quiere decir que es su marca personal y ser viral y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,930",
+				"to": "00:00:35,800"
+			},
+			"offsets": {
+				"from": 34930,
+				"to": 35800
+			},
+			"text": " todo es malo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,900",
+				"to": "00:00:36,540"
+			},
+			"offsets": {
+				"from": 35900,
+				"to": 36540
+			},
+			"text": " Tiene su lugar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,240",
+				"to": "00:00:41,290"
+			},
+			"offsets": {
+				"from": 37240,
+				"to": 41290
+			},
+			"text": " Crece un canal de Alex Ormosi muchísimo y hace como un año"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,290",
+				"to": "00:00:41,860"
+			},
+			"offsets": {
+				"from": 41290,
+				"to": 41860
+			},
+			"text": " y medio"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,860",
+				"to": "00:00:45,340"
+			},
+			"offsets": {
+				"from": 41860,
+				"to": 45340
+			},
+			"text": " contrató una agencia de entretenimiento de YouTube que creciera"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,340",
+				"to": "00:00:46,220"
+			},
+			"offsets": {
+				"from": 45340,
+				"to": 46220
+			},
+			"text": " el canal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,940",
+				"to": "00:00:50,140"
+			},
+			"offsets": {
+				"from": 46940,
+				"to": 50140
+			},
+			"text": " Y el canal explotó en suscriptores y todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,400",
+				"to": "00:00:53,500"
+			},
+			"offsets": {
+				"from": 51400,
+				"to": 53500
+			},
+			"text": " Y la monetización se cayó."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,600",
+				"to": "00:00:57,830"
+			},
+			"offsets": {
+				"from": 53600,
+				"to": 57830
+			},
+			"text": " De la venta de cursos, el RPM, lo que YouTube te paga, se"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,830",
+				"to": "00:00:59,140"
+			},
+			"offsets": {
+				"from": 57830,
+				"to": 59140
+			},
+			"text": " fue en caída."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,360",
+				"to": "00:01:03,160"
+			},
+			"offsets": {
+				"from": 59360,
+				"to": 63160
+			},
+			"text": " Y Alex Ormosi, que mide todo, mide por UTM."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,560",
+				"to": "00:01:07,610"
+			},
+			"offsets": {
+				"from": 63560,
+				"to": 67610
+			},
+			"text": " Su canal, 60% de todas sus ventas vienen de su negocio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,610",
+				"to": "00:01:08,860"
+			},
+			"offsets": {
+				"from": 67610,
+				"to": 68860
+			},
+			"text": " vienen de YouTube."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,980",
+				"to": "00:01:09,600"
+			},
+			"offsets": {
+				"from": 68980,
+				"to": 69600
+			},
+			"text": " No sé si sabías."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,620",
+				"to": "00:01:14,100"
+			},
+			"offsets": {
+				"from": 70620,
+				"to": 74100
+			},
+			"text": " Y de Cody Sánchez, el 68% viene de su lista de mail y de su"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,100",
+				"to": "00:01:15,660"
+			},
+			"offsets": {
+				"from": 74100,
+				"to": 75660
+			},
+			"text": " canal de YouTube."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,960",
+				"to": "00:01:20,010"
+			},
+			"offsets": {
+				"from": 75960,
+				"to": 80010
+			},
+			"text": " O sea, los negocios más serios miden atribución de ventas a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,010",
+				"to": "00:01:21,600"
+			},
+			"offsets": {
+				"from": 80010,
+				"to": 81600
+			},
+			"text": " los canales, que hay que hacerlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,400",
+				"to": "00:01:23,980"
+			},
+			"offsets": {
+				"from": 82400,
+				"to": 83980
+			},
+			"text": " No sé si estoy hablando muy complicado."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,160",
+				"to": "00:01:24,720"
+			},
+			"offsets": {
+				"from": 84160,
+				"to": 84720
+			},
+			"text": " No, esto es muy bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,720",
+				"to": "00:01:26,340"
+			},
+			"offsets": {
+				"from": 84720,
+				"to": 86340
+			},
+			"text": " Es que yo tengo que saber de dónde viene el cliente."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,520",
+				"to": "00:01:29,850"
+			},
+			"offsets": {
+				"from": 86520,
+				"to": 89850
+			},
+			"text": " Y puedo tener un video que traiga vistas, pero no me traiga"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,850",
+				"to": "00:01:30,800"
+			},
+			"offsets": {
+				"from": 89850,
+				"to": 90800
+			},
+			"text": " a compradores."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,920",
+				"to": "00:01:32,930"
+			},
+			"offsets": {
+				"from": 90920,
+				"to": 92930
+			},
+			"text": " Y un video que me traiga pocas vistas, pero me traiga al"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,930",
+				"to": "00:01:34,460"
+			},
+			"offsets": {
+				"from": 92930,
+				"to": 94460
+			},
+			"text": " avatar ideal, al cliente ideal."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,720",
+				"to": "00:01:35,180"
+			},
+			"offsets": {
+				"from": 94720,
+				"to": 95180
+			},
+			"text": " ¿Qué quieres?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,120",
+				"to": "00:01:36,360"
+			},
+			"offsets": {
+				"from": 96120,
+				"to": 96360
+			},
+			"text": " ¿Vistas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,120",
+				"to": "00:01:40,320"
+			},
+			"offsets": {
+				"from": 97120,
+				"to": 100320
+			},
+			"text": " Donde YouTube te va a pagar 2 dólares por eso, o pocos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,320",
+				"to": "00:01:43,700"
+			},
+			"offsets": {
+				"from": 100320,
+				"to": 103700
+			},
+			"text": " clientes que te paguen 1,000, 3,000, 4,000 dólares."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,900",
+				"to": "00:01:44,540"
+			},
+			"offsets": {
+				"from": 103900,
+				"to": 104540
+			},
+			"text": " ¿Tú qué quieres?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,960",
+				"to": "00:01:50,420"
+			},
+			"offsets": {
+				"from": 104960,
+				"to": 110420
+			},
+			"text": " Mis clientes en el 95% vienen de meta."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,080",
+				"to": "00:01:53,160"
+			},
+			"offsets": {
+				"from": 111080,
+				"to": 113160
+			},
+			"text": " ¿Estamos de acuerdo yo con esa estadística de YouTube?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,420",
+				"to": "00:01:55,000"
+			},
+			"offsets": {
+				"from": 113420,
+				"to": 115000
+			},
+			"text": " Porque no puedes medir la atribución."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,360",
+				"to": "00:01:56,760"
+			},
+			"offsets": {
+				"from": 115360,
+				"to": 116760
+			},
+			"text": " Porque no tienes links de atribución."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,860",
+				"to": "00:01:57,520"
+			},
+			"offsets": {
+				"from": 116860,
+				"to": 117520
+			},
+			"text": " ¿Cómo vas a medir?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,820",
+				"to": "00:01:59,160"
+			},
+			"offsets": {
+				"from": 117820,
+				"to": 119160
+			},
+			"text": " Porque lo hacemos por pauta."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,820",
+				"to": "00:02:01,960"
+			},
+			"offsets": {
+				"from": 119820,
+				"to": 121960
+			},
+			"text": " Es que estamos hablando de cosas muy diferentes."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,160",
+				"to": "00:02:03,060"
+			},
+			"offsets": {
+				"from": 122160,
+				"to": 123060
+			},
+			"text": " ¿Puedo debatirte?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,200",
+				"to": "00:02:04,000"
+			},
+			"offsets": {
+				"from": 123200,
+				"to": 124000
+			},
+			"text": " Sí, claro, claro, claro."
+		}
+	]
+}

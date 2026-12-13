@@ -1,0 +1,142 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,220"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2220
+			},
+			"text": " ¿Qué harías si el dinero no fuera una excusa?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,320",
+				"to": "00:00:04,540"
+			},
+			"offsets": {
+				"from": 2320,
+				"to": 4540
+			},
+			"text": " ¿Qué harías si el dinero no fuera una excusa?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,700",
+				"to": "00:00:07,060"
+			},
+			"offsets": {
+				"from": 4700,
+				"to": 7060
+			},
+			"text": " Exacto. ¿Qué te da energía? ¿Qué te da alegría?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,840",
+				"to": "00:00:12,110"
+			},
+			"offsets": {
+				"from": 8840,
+				"to": 12110
+			},
+			"text": " Creo mucho en la alegría y que en el proceso de creación se"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,110",
+				"to": "00:00:12,740"
+			},
+			"offsets": {
+				"from": 12110,
+				"to": 12740
+			},
+			"text": " alegre."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,640",
+				"to": "00:00:15,100"
+			},
+			"offsets": {
+				"from": 13640,
+				"to": 15100
+			},
+			"text": " Y lo vamos a platicar más adelante,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,320",
+				"to": "00:00:17,680"
+			},
+			"offsets": {
+				"from": 15320,
+				"to": 17680
+			},
+			"text": " pero si el proceso de creación de un canal de YouTube te"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,680",
+				"to": "00:00:18,580"
+			},
+			"offsets": {
+				"from": 17680,
+				"to": 18580
+			},
+			"text": " pesa, no lo vas a hacer."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,940",
+				"to": "00:00:22,820"
+			},
+			"offsets": {
+				"from": 18940,
+				"to": 22820
+			},
+			"text": " En cambio, si encuentras tu misión, el camino, la monetización,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,820",
+				"to": "00:00:23,820"
+			},
+			"offsets": {
+				"from": 22820,
+				"to": 23820
+			},
+			"text": " te sigues."
+		}
+	]
+}

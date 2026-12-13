@@ -1,0 +1,263 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,570"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2570
+			},
+			"text": " Hay gente, adivina qué, Jorge, que tiene codificadas sus"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,570",
+				"to": "00:00:04,860"
+			},
+			"offsets": {
+				"from": 2570,
+				"to": 4860
+			},
+			"text": " rutas neuronales para el fracaso, para la carencia, para el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,860",
+				"to": "00:00:05,820"
+			},
+			"offsets": {
+				"from": 4860,
+				"to": 5820
+			},
+			"text": " dolor, para el sufrimiento."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,880",
+				"to": "00:00:08,170"
+			},
+			"offsets": {
+				"from": 5880,
+				"to": 8170
+			},
+			"text": " Y no importa lo que suceda en su vida, es más, no importa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,170",
+				"to": "00:00:11,560"
+			},
+			"offsets": {
+				"from": 8170,
+				"to": 11560
+			},
+			"text": " que sufrieron una pérdida hace 20 años, hoy tienen una ruta"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,560",
+				"to": "00:00:14,960"
+			},
+			"offsets": {
+				"from": 11560,
+				"to": 14960
+			},
+			"text": " para el dolor, una ruta neuronal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,280",
+				"to": "00:00:18,200"
+			},
+			"offsets": {
+				"from": 15280,
+				"to": 18200
+			},
+			"text": " Y eso se creó un código, una codificación."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,980",
+				"to": "00:00:20,930"
+			},
+			"offsets": {
+				"from": 18980,
+				"to": 20930
+			},
+			"text": " Cuando tú entras, entra un nuevo código, entra un nuevo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,930",
+				"to": "00:00:23,530"
+			},
+			"offsets": {
+				"from": 20930,
+				"to": 23530
+			},
+			"text": " programa, obligas a tu cerebro a generar nuevas rutas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,530",
+				"to": "00:00:24,420"
+			},
+			"offsets": {
+				"from": 23530,
+				"to": 24420
+			},
+			"text": " neuronales."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,420",
+				"to": "00:00:27,500"
+			},
+			"offsets": {
+				"from": 24420,
+				"to": 27500
+			},
+			"text": " O sea, que tu cerebro piense distinto. Es como cuando te"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,500",
+				"to": "00:00:30,860"
+			},
+			"offsets": {
+				"from": 27500,
+				"to": 30860
+			},
+			"text": " vas a vivir a Europa o Asia, tu mente dice, wow, existen"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,860",
+				"to": "00:00:32,380"
+			},
+			"offsets": {
+				"from": 30860,
+				"to": 32380
+			},
+			"text": " otras formas de hacer."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,920",
+				"to": "00:00:35,160"
+			},
+			"offsets": {
+				"from": 32920,
+				"to": 35160
+			},
+			"text": " Bueno, a través de los códigos yo acelero el proceso de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,160",
+				"to": "00:00:38,340"
+			},
+			"offsets": {
+				"from": 35160,
+				"to": 38340
+			},
+			"text": " aprendizaje de la gente, como ahorita lo vamos a explicar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,480",
+				"to": "00:00:40,800"
+			},
+			"offsets": {
+				"from": 38480,
+				"to": 40800
+			},
+			"text": " Y empiezan a entender cosas que nunca antes habían podido"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,800",
+				"to": "00:00:42,740"
+			},
+			"offsets": {
+				"from": 40800,
+				"to": 42740
+			},
+			"text": " entender, pero de manera súper fácil."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,480",
+				"to": "00:00:46,210"
+			},
+			"offsets": {
+				"from": 43480,
+				"to": 46210
+			},
+			"text": " Es como un celular, ¿no? Ahora te ayuda a hacer hiperconexiones"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,210",
+				"to": "00:00:48,900"
+			},
+			"offsets": {
+				"from": 46210,
+				"to": 48900
+			},
+			"text": " gracias a que codificamos la información ahí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,900",
+				"to": "00:00:52,020"
+			},
+			"offsets": {
+				"from": 48900,
+				"to": 52020
+			},
+			"text": " O sea, ahora la idea es enseñar y despertar de la conciencia"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,020",
+				"to": "00:00:55,480"
+			},
+			"offsets": {
+				"from": 52020,
+				"to": 55480
+			},
+			"text": " a través de métodos mucho más simples, pero más poderosos."
+		}
+	]
+}

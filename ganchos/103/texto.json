@@ -1,0 +1,32 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 3.0,
+  "texto": "Recuerdo que nadie se atrevió a decirme que mis hijos habían..."
+ },
+ {
+  "ini": 3.0,
+  "fin": 5.0,
+  "texto": "Aunque yo ya lo entubí."
+ },
+ {
+  "ini": 5.0,
+  "fin": 9.0,
+  "texto": "Me habla un teléfono que yo no conozco, cuando yo no era nada famosa,"
+ },
+ {
+  "ini": 9.0,
+  "fin": 11.0,
+  "texto": "y me dice, hola Ale, soy tu vecina."
+ },
+ {
+  "ini": 11.0,
+  "fin": 14.0,
+  "texto": "Cuando me dice, soy tu vecina, dije, Dios bendito."
+ },
+ {
+  "ini": 14.0,
+  "fin": 15.0,
+  "texto": "Me dijo, Ale, tienes..."
+ }
+]

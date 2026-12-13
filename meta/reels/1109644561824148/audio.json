@@ -1,0 +1,549 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,880"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3880
+			},
+			"text": " Todo depende, ¿no? Pero también yo creo que primero tienes"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,880",
+				"to": "00:00:06,860"
+			},
+			"offsets": {
+				"from": 3880,
+				"to": 6860
+			},
+			"text": " que tener la educación correcta, saber qué es lo que estás"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,860",
+				"to": "00:00:10,860"
+			},
+			"offsets": {
+				"from": 6860,
+				"to": 10860
+			},
+			"text": " haciendo y después de eso posiblemente hacer un flip con"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,860",
+				"to": "00:00:14,920"
+			},
+			"offsets": {
+				"from": 10860,
+				"to": 14920
+			},
+			"text": " las ganancias, comprar una, dos, tres propiedades que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,920",
+				"to": "00:00:18,040"
+			},
+			"offsets": {
+				"from": 14920,
+				"to": 18040
+			},
+			"text": " puedan dejarte una renta mensual, un cash flow."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,280",
+				"to": "00:00:22,170"
+			},
+			"offsets": {
+				"from": 18280,
+				"to": 22170
+			},
+			"text": " Y hay personas que pueden hacerlo. O sea, tengo estudiantes"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,170",
+				"to": "00:00:26,680"
+			},
+			"offsets": {
+				"from": 22170,
+				"to": 26680
+			},
+			"text": " que tienen 15, 20, 30 propiedades y que han comprado una,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,680",
+				"to": "00:00:31,120"
+			},
+			"offsets": {
+				"from": 26680,
+				"to": 31120
+			},
+			"text": " le han sacado 50 mil y con esos 50 mil han comprado dos más."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,120",
+				"to": "00:00:34,360"
+			},
+			"offsets": {
+				"from": 31120,
+				"to": 34360
+			},
+			"text": " Y así, o sea, ahora sí que la boda se va haciendo más"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,360",
+				"to": "00:00:36,720"
+			},
+			"offsets": {
+				"from": 34360,
+				"to": 36720
+			},
+			"text": " grande, ¿no? La boda de nieve."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,180",
+				"to": "00:00:42,610"
+			},
+			"offsets": {
+				"from": 38180,
+				"to": 42610
+			},
+			"text": " Y ahora solamente, por ejemplo, con 15 propiedades dándote,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,610",
+				"to": "00:00:47,490"
+			},
+			"offsets": {
+				"from": 42610,
+				"to": 47490
+			},
+			"text": " no sé, 250, 200 dólares al mes, ¿no? Ya estamos hablando de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,490",
+				"to": "00:00:50,160"
+			},
+			"offsets": {
+				"from": 47490,
+				"to": 50160
+			},
+			"text": " por lo menos, no sé, en 100 mil dólares."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,180",
+				"to": "00:00:53,450"
+			},
+			"offsets": {
+				"from": 51180,
+				"to": 53450
+			},
+			"text": " Yo creo que mucha gente puede vivir bien, ¿no? Con 7 mil"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,450",
+				"to": "00:00:56,680"
+			},
+			"offsets": {
+				"from": 53450,
+				"to": 56680
+			},
+			"text": " dólares, tanto en Estados Unidos como en otro lugar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,440",
+				"to": "00:01:04,140"
+			},
+			"offsets": {
+				"from": 57440,
+				"to": 64140
+			},
+			"text": " Y eso es eso. Y eso, y eso es posible. Y claro, hay que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,140",
+				"to": "00:01:07,950"
+			},
+			"offsets": {
+				"from": 64140,
+				"to": 67950
+			},
+			"text": " tener una estrategia para comprar propiedades, arreglarlas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,950",
+				"to": "00:01:11,630"
+			},
+			"offsets": {
+				"from": 67950,
+				"to": 71630
+			},
+			"text": " venderlas, o comprar propiedades para rentarlas, que es lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,630",
+				"to": "00:01:13,860"
+			},
+			"offsets": {
+				"from": 71630,
+				"to": 73860
+			},
+			"text": " que está, ¿no? Ya yo, pero hasta de ahí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,160",
+				"to": "00:01:17,360"
+			},
+			"offsets": {
+				"from": 74160,
+				"to": 77360
+			},
+			"text": " Ok. Complementando esa pregunta que te decía, ¿qué es lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,360",
+				"to": "00:01:20,860"
+			},
+			"offsets": {
+				"from": 77360,
+				"to": 80860
+			},
+			"text": " más difícil de alguien que está empezando a hacer flips, tu"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,860",
+				"to": "00:01:23,420"
+			},
+			"offsets": {
+				"from": 80860,
+				"to": 83420
+			},
+			"text": " primer flip, ¿qué es lo más complicado?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,180",
+				"to": "00:01:28,130"
+			},
+			"offsets": {
+				"from": 84180,
+				"to": 88130
+			},
+			"text": " Mira, yo creo que lo más complicado es entender el proceso,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,130",
+				"to": "00:01:32,680"
+			},
+			"offsets": {
+				"from": 88130,
+				"to": 92680
+			},
+			"text": " ¿no? Porque no es un proceso solamente de comprar propiedades,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,680",
+				"to": "00:01:37,140"
+			},
+			"offsets": {
+				"from": 92680,
+				"to": 97140
+			},
+			"text": " es un proceso de que primero tienes que saber las fórmulas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,140",
+				"to": "00:01:38,660"
+			},
+			"offsets": {
+				"from": 97140,
+				"to": 98660
+			},
+			"text": " tienes que entenderlo, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,660",
+				"to": "00:01:42,020"
+			},
+			"offsets": {
+				"from": 98660,
+				"to": 102020
+			},
+			"text": " Porque cuando te llevan a ver una propiedad y te dicen, le"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,020",
+				"to": "00:01:46,010"
+			},
+			"offsets": {
+				"from": 102020,
+				"to": 106010
+			},
+			"text": " vas a poner 50 mil dólares, tienes que llevar un contratista,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,010",
+				"to": "00:01:49,180"
+			},
+			"offsets": {
+				"from": 106010,
+				"to": 109180
+			},
+			"text": " o sea, tiene que haber una colaboración de varias personas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,180",
+				"to": "00:01:53,240"
+			},
+			"offsets": {
+				"from": 109180,
+				"to": 113240
+			},
+			"text": " para poder llegar a decir, ¿saben qué? Esto funciona."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,040",
+				"to": "00:01:57,990"
+			},
+			"offsets": {
+				"from": 114040,
+				"to": 117990
+			},
+			"text": " Claro, hay fórmulas, tienes una fórmula donde tú dices, me"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,990",
+				"to": "00:02:02,260"
+			},
+			"offsets": {
+				"from": 117990,
+				"to": 122260
+			},
+			"text": " voy a ganar un 25, un 30%, pero yo ya sé que el contratista"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,260",
+				"to": "00:02:05,920"
+			},
+			"offsets": {
+				"from": 122260,
+				"to": 125920
+			},
+			"text": " me dijo que va a ser como 60 mil dólares, yo ya sé que el"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,920",
+				"to": "00:02:10,220"
+			},
+			"offsets": {
+				"from": 125920,
+				"to": 130220
+			},
+			"text": " réctor o esa propiedad va a valer 300 mil y adecuado."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,220",
+				"to": "00:02:15,030"
+			},
+			"offsets": {
+				"from": 130220,
+				"to": 135030
+			},
+			"text": " O sea, todos esos números se confabulan para decir, ¿sabes"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,030",
+				"to": "00:02:20,490"
+			},
+			"offsets": {
+				"from": 135030,
+				"to": 140490
+			},
+			"text": " qué? Es posible, hay un margen de 25, 30% de ganancia y es"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,490",
+				"to": "00:02:25,220"
+			},
+			"offsets": {
+				"from": 140490,
+				"to": 145220
+			},
+			"text": " lo que básicamente, o sea, yo lo veo de esta manera donde"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,220",
+				"to": "00:02:30,590"
+			},
+			"offsets": {
+				"from": 145220,
+				"to": 150590
+			},
+			"text": " para mí es fácil decir, bueno, si la estoy comprando 100"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,590",
+				"to": "00:02:35,010"
+			},
+			"offsets": {
+				"from": 150590,
+				"to": 155010
+			},
+			"text": " mil y le meto 20 y va a valer 200, pues tengo 80 mil"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,010",
+				"to": "00:02:37,360"
+			},
+			"offsets": {
+				"from": 155010,
+				"to": 157360
+			},
+			"text": " dólares ahí para jugar, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,360",
+				"to": "00:02:42,240"
+			},
+			"offsets": {
+				"from": 157360,
+				"to": 162240
+			},
+			"text": " O sea, en el peor de los casos, yo digo, ¿sabes qué? No voy"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,240",
+				"to": "00:02:46,720"
+			},
+			"offsets": {
+				"from": 162240,
+				"to": 166720
+			},
+			"text": " a ganar maestra en, no sé, en 6 meses. Hay gente que no"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,720",
+				"to": "00:02:48,660"
+			},
+			"offsets": {
+				"from": 166720,
+				"to": 168660
+			},
+			"text": " hace 40 mil dólares en 6 meses."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,360",
+				"to": "00:02:53,840"
+			},
+			"offsets": {
+				"from": 169360,
+				"to": 173840
+			},
+			"text": " Imagínate tener un trabajo y extra 40 mil dólares, 5 mil"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,840",
+				"to": "00:02:58,590"
+			},
+			"offsets": {
+				"from": 173840,
+				"to": 178590
+			},
+			"text": " dólares en la diferencia en muchas familias, 10 mil, o sea,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,590",
+				"to": "00:03:03,000"
+			},
+			"offsets": {
+				"from": 178590,
+				"to": 183000
+			},
+			"text": " yo cuando empecé 5 mil, yo estaba contentísimo porque no lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:03,000",
+				"to": "00:03:07,220"
+			},
+			"offsets": {
+				"from": 183000,
+				"to": 187220
+			},
+			"text": " había hecho en mucho tiempo después de que perdí todo."
+		}
+	]
+}

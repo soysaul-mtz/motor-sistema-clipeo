@@ -1,0 +1,263 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,130"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2130
+			},
+			"text": " Pero te voy a comentar, cuando me metí al IPADEC, la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,130",
+				"to": "00:00:04,560"
+			},
+			"offsets": {
+				"from": 2130,
+				"to": 4560
+			},
+			"text": " escuela de negocios de la UP, que es una escuela muy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,560",
+				"to": "00:00:07,090"
+			},
+			"offsets": {
+				"from": 4560,
+				"to": 7090
+			},
+			"text": " importante, yo recuerdo que cuando entraba, traía miedo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,090",
+				"to": "00:00:09,770"
+			},
+			"offsets": {
+				"from": 7090,
+				"to": 9770
+			},
+			"text": " eso fue hace 10 años, ya me iba bien, pero yo sabía que no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,770",
+				"to": "00:00:12,320"
+			},
+			"offsets": {
+				"from": 9770,
+				"to": 12320
+			},
+			"text": " venía una familia de lana y nada y decía, pero iban hijos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,320",
+				"to": "00:00:16,400"
+			},
+			"offsets": {
+				"from": 12320,
+				"to": 16400
+			},
+			"text": " de tal familia y tal familia, y yo me sentía menos, y llegué,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,400",
+				"to": "00:00:20,320"
+			},
+			"offsets": {
+				"from": 16400,
+				"to": 20320
+			},
+			"text": " eso me sirvió mucho, el retarte, o sea, pude no haberme metido,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,320",
+				"to": "00:00:23,970"
+			},
+			"offsets": {
+				"from": 20320,
+				"to": 23970
+			},
+			"text": " y el retarme ahí me di cuenta y los vi, yo soy más capaz"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,970",
+				"to": "00:00:27,960"
+			},
+			"offsets": {
+				"from": 23970,
+				"to": 27960
+			},
+			"text": " que muchísimos de aquí, o sea, eso me rompió una barrera de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,960",
+				"to": "00:00:29,980"
+			},
+			"offsets": {
+				"from": 27960,
+				"to": 29980
+			},
+			"text": " sentirme menos y creer que esa gente tenía otra cosa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:33,180"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 33180
+			},
+			"text": " Otras capacidades, muy cañón, y al revés, conocí también,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,180",
+				"to": "00:00:35,940"
+			},
+			"offsets": {
+				"from": 33180,
+				"to": 35940
+			},
+			"text": " yo antes sí tenía mucho la contra de la gente que ya había"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,940",
+				"to": "00:00:38,880"
+			},
+			"offsets": {
+				"from": 35940,
+				"to": 38880
+			},
+			"text": " le dado lana, ¿sabes? Así como menos, no sé más el que lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,880",
+				"to": "00:00:41,700"
+			},
+			"offsets": {
+				"from": 38880,
+				"to": 41700
+			},
+			"text": " hizo desde cero, pues me di cuenta que no, que hay gente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,700",
+				"to": "00:00:44,860"
+			},
+			"offsets": {
+				"from": 41700,
+				"to": 44860
+			},
+			"text": " muy buena, muy educada de lana, ahí lo aprendí en el IPADEC,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,860",
+				"to": "00:00:47,700"
+			},
+			"offsets": {
+				"from": 44860,
+				"to": 47700
+			},
+			"text": " que ayuda mucho a la gente, estaba la hija de Marisa, que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,700",
+				"to": "00:00:50,770"
+			},
+			"offsets": {
+				"from": 47700,
+				"to": 50770
+			},
+			"text": " es buena amiga Inés, y vi que era toda madre, le iba bien,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,770",
+				"to": "00:00:53,700"
+			},
+			"offsets": {
+				"from": 50770,
+				"to": 53700
+			},
+			"text": " trabajador, y dije, no, hay gente que igual ya nacieron un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,700",
+				"to": "00:00:57,600"
+			},
+			"offsets": {
+				"from": 53700,
+				"to": 57600
+			},
+			"text": " poco mejor, con más posibilidades económicas, que son"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,600",
+				"to": "00:00:59,160"
+			},
+			"offsets": {
+				"from": 57600,
+				"to": 59160
+			},
+			"text": " buenos y que ayudan y que crecen,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,160",
+				"to": "00:01:01,360"
+			},
+			"offsets": {
+				"from": 59160,
+				"to": 61360
+			},
+			"text": " entonces me fui cambiando y rompí esa barrera."
+		}
+	]
+}

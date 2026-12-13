@@ -1,0 +1,725 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,800"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1800
+			},
+			"text": " y disciplina. Dios, dinero"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,800",
+				"to": "00:00:03,820"
+			},
+			"offsets": {
+				"from": 1800,
+				"to": 3820
+			},
+			"text": " y disciplina. Dios siempre"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,820",
+				"to": "00:00:05,880"
+			},
+			"offsets": {
+				"from": 3820,
+				"to": 5880
+			},
+			"text": " primero en la vida, o sea, tú no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,880",
+				"to": "00:00:07,760"
+			},
+			"offsets": {
+				"from": 5880,
+				"to": 7760
+			},
+			"text": " puedes esperar que Dios te tenga dentro de sus planes"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,760",
+				"to": "00:00:09,800"
+			},
+			"offsets": {
+				"from": 7760,
+				"to": 9800
+			},
+			"text": " si tú no lo tienes a él dentro de los tuyos, o sea,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,920",
+				"to": "00:00:11,340"
+			},
+			"offsets": {
+				"from": 9920,
+				"to": 11340
+			},
+			"text": " no esperes eso jamás en tu vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,040",
+				"to": "00:00:13,940"
+			},
+			"offsets": {
+				"from": 12040,
+				"to": 13940
+			},
+			"text": " La meta de Dios siempre es estar en comunicación"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,940",
+				"to": "00:00:15,880"
+			},
+			"offsets": {
+				"from": 13940,
+				"to": 15880
+			},
+			"text": " con nosotros constantemente. Tú que eres"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,880",
+				"to": "00:00:17,920"
+			},
+			"offsets": {
+				"from": 15880,
+				"to": 17920
+			},
+			"text": " padre, cuando tu hija sale, va a un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,920",
+				"to": "00:00:19,760"
+			},
+			"offsets": {
+				"from": 17920,
+				"to": 19760
+			},
+			"text": " evento o algo, tú no quieres estar donde"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,760",
+				"to": "00:00:21,080"
+			},
+			"offsets": {
+				"from": 19760,
+				"to": 21080
+			},
+			"text": " estará, no le tienes el GPS,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,880",
+				"to": "00:00:23,800"
+			},
+			"offsets": {
+				"from": 21880,
+				"to": 23800
+			},
+			"text": " será que me llama, cómo le va, que me"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,800",
+				"to": "00:00:25,720"
+			},
+			"offsets": {
+				"from": 23800,
+				"to": 25720
+			},
+			"text": " cuente qué hizo en el colegio, cómo va con"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,720",
+				"to": "00:00:27,760"
+			},
+			"offsets": {
+				"from": 25720,
+				"to": 27760
+			},
+			"text": " las amigas. Es la misma, es una"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,760",
+				"to": "00:00:29,720"
+			},
+			"offsets": {
+				"from": 27760,
+				"to": 29720
+			},
+			"text": " relación, no es la misma, pero es una relación muy similar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,720",
+				"to": "00:00:31,820"
+			},
+			"offsets": {
+				"from": 29720,
+				"to": 31820
+			},
+			"text": " con nuestro padre. Y él quiere"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,820",
+				"to": "00:00:33,800"
+			},
+			"offsets": {
+				"from": 31820,
+				"to": 33800
+			},
+			"text": " estar en constante comunicación con usted y si la única"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,800",
+				"to": "00:00:35,840"
+			},
+			"offsets": {
+				"from": 33800,
+				"to": 35840
+			},
+			"text": " forma de hacerlo es cuando usted está pasando por malas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,840",
+				"to": "00:00:37,740"
+			},
+			"offsets": {
+				"from": 35840,
+				"to": 37740
+			},
+			"text": " situaciones, adivine qué le va a llegar a su vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,620",
+				"to": "00:00:39,660"
+			},
+			"offsets": {
+				"from": 38620,
+				"to": 39660
+			},
+			"text": " Puras malas situaciones."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,300",
+				"to": "00:00:41,740"
+			},
+			"offsets": {
+				"from": 40300,
+				"to": 41740
+			},
+			"text": " Porque nunca has encontrado"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,740",
+				"to": "00:00:43,800"
+			},
+			"offsets": {
+				"from": 41740,
+				"to": 43800
+			},
+			"text": " tu ahá momento, tu momento de gloria"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,800",
+				"to": "00:00:45,800"
+			},
+			"offsets": {
+				"from": 43800,
+				"to": 45800
+			},
+			"text": " en el que tienes realmente esa conexión con Dios."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,140",
+				"to": "00:00:48,040"
+			},
+			"offsets": {
+				"from": 46140,
+				"to": 48040
+			},
+			"text": " Hasta que no lo tengas y lo reconozcas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,040",
+				"to": "00:00:49,420"
+			},
+			"offsets": {
+				"from": 48040,
+				"to": 49420
+			},
+			"text": " y lo busques cuando estás bien,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,640",
+				"to": "00:00:51,940"
+			},
+			"offsets": {
+				"from": 50640,
+				"to": 51940
+			},
+			"text": " no vas a seguir, a salir"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,940",
+				"to": "00:00:53,680"
+			},
+			"offsets": {
+				"from": 51940,
+				"to": 53680
+			},
+			"text": " de esa situación. Yo hago"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,680",
+				"to": "00:00:55,600"
+			},
+			"offsets": {
+				"from": 53680,
+				"to": 55600
+			},
+			"text": " un millón de dólares, gracias Dios."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,020",
+				"to": "00:00:57,680"
+			},
+			"offsets": {
+				"from": 56020,
+				"to": 57680
+			},
+			"text": " Perdí un millón de dólares, gracias"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,680",
+				"to": "00:00:59,700"
+			},
+			"offsets": {
+				"from": 57680,
+				"to": 59700
+			},
+			"text": " Dios. Estoy bien con mi esposo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,700",
+				"to": "00:01:01,540"
+			},
+			"offsets": {
+				"from": 59700,
+				"to": 61540
+			},
+			"text": " gracias Dios. No hay comida, gracias"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,540",
+				"to": "00:01:03,580"
+			},
+			"offsets": {
+				"from": 61540,
+				"to": 63580
+			},
+			"text": " Dios. Todo le doy gracias a Dios"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,580",
+				"to": "00:01:04,700"
+			},
+			"offsets": {
+				"from": 63580,
+				"to": 64700
+			},
+			"text": " y lo tengo en cuenta en mis planes."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,320",
+				"to": "00:01:07,780"
+			},
+			"offsets": {
+				"from": 65320,
+				"to": 67780
+			},
+			"text": " Dinero, una herramienta que hay que aprender a hacer,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,020",
+				"to": "00:01:09,960"
+			},
+			"offsets": {
+				"from": 68020,
+				"to": 69960
+			},
+			"text": " construir, multiplicar, administrar"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,960",
+				"to": "00:01:11,320"
+			},
+			"offsets": {
+				"from": 69960,
+				"to": 71320
+			},
+			"text": " para usted, para con su hogar"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,320",
+				"to": "00:01:12,940"
+			},
+			"offsets": {
+				"from": 71320,
+				"to": 72940
+			},
+			"text": " y disciplina."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,580",
+				"to": "00:01:15,640"
+			},
+			"offsets": {
+				"from": 74580,
+				"to": 75640
+			},
+			"text": " Disciplina, la disciplina es"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,640",
+				"to": "00:01:16,460"
+			},
+			"offsets": {
+				"from": 75640,
+				"to": 76460
+			},
+			"text": " muy importante."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,720",
+				"to": "00:01:17,760"
+			},
+			"offsets": {
+				"from": 76720,
+				"to": 77760
+			},
+			"text": " Claro, porque tú puedes creer"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,760",
+				"to": "00:01:19,420"
+			},
+			"offsets": {
+				"from": 77760,
+				"to": 79420
+			},
+			"text": " todo lo que tú quieras. Tú puedes, es más,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,660",
+				"to": "00:01:21,440"
+			},
+			"offsets": {
+				"from": 79660,
+				"to": 81440
+			},
+			"text": " y esto va a sonar muy fuerte, pero"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,440",
+				"to": "00:01:23,640"
+			},
+			"offsets": {
+				"from": 81440,
+				"to": 83640
+			},
+			"text": " tú puedes orar todos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,640",
+				"to": "00:01:25,120"
+			},
+			"offsets": {
+				"from": 83640,
+				"to": 85120
+			},
+			"text": " los días de tu vida si tú quieres."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,760",
+				"to": "00:01:27,460"
+			},
+			"offsets": {
+				"from": 85760,
+				"to": 87460
+			},
+			"text": " Pero ahí sentada, no te va a pasar nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,640",
+				"to": "00:01:31,600"
+			},
+			"offsets": {
+				"from": 89640,
+				"to": 91600
+			},
+			"text": " No te va a pasar absolutamente nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,860",
+				"to": "00:01:33,620"
+			},
+			"offsets": {
+				"from": 91860,
+				"to": 93620
+			},
+			"text": " Tienes que pararte, poner a trabajar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,120",
+				"to": "00:01:35,400"
+			},
+			"offsets": {
+				"from": 94120,
+				"to": 95400
+			},
+			"text": " poner a hacer lo que tienes que hacer."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,480",
+				"to": "00:01:37,480"
+			},
+			"offsets": {
+				"from": 95480,
+				"to": 97480
+			},
+			"text": " Si tienes un sueño, a perseguirlo, sin miedo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,080",
+				"to": "00:01:39,540"
+			},
+			"offsets": {
+				"from": 98080,
+				"to": 99540
+			},
+			"text": " Perdiste, vuelvo y me levanto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,600",
+				"to": "00:01:41,340"
+			},
+			"offsets": {
+				"from": 99600,
+				"to": 101340
+			},
+			"text": " y vuelvo e intento el nuevo, que sigue."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,680",
+				"to": "00:01:43,780"
+			},
+			"offsets": {
+				"from": 101680,
+				"to": 103780
+			},
+			"text": " Ay, no era la persona para ti, bienvenido,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,900",
+				"to": "00:01:45,280"
+			},
+			"offsets": {
+				"from": 103900,
+				"to": 105280
+			},
+			"text": " sigo trabajando en mí, de pronto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,680",
+				"to": "00:01:47,640"
+			},
+			"offsets": {
+				"from": 105680,
+				"to": 107640
+			},
+			"text": " ¿cuál es el área en el que tengo que reforzar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,120",
+				"to": "00:01:49,560"
+			},
+			"offsets": {
+				"from": 108120,
+				"to": 109560
+			},
+			"text": " O sea, seguir adelante, porque"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,560",
+				"to": "00:01:51,720"
+			},
+			"offsets": {
+				"from": 109560,
+				"to": 111720
+			},
+			"text": " aunque duela, yo permito"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,720",
+				"to": "00:01:53,500"
+			},
+			"offsets": {
+				"from": 111720,
+				"to": 113500
+			},
+			"text": " que eso me duela hasta cuando yo quiera."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,920",
+				"to": "00:01:55,680"
+			},
+			"offsets": {
+				"from": 113920,
+				"to": 115680
+			},
+			"text": " Y yo permito que ese dolor se convierta"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,680",
+				"to": "00:01:57,720"
+			},
+			"offsets": {
+				"from": 115680,
+				"to": 117720
+			},
+			"text": " en mi impulso y que se convierta"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,720",
+				"to": "00:01:59,620"
+			},
+			"offsets": {
+				"from": 117720,
+				"to": 119620
+			},
+			"text": " en el motivo por el cual soy quien soy"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,620",
+				"to": "00:02:01,700"
+			},
+			"offsets": {
+				"from": 119620,
+				"to": 121700
+			},
+			"text": " ahorita. Y las personas a veces"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,700",
+				"to": "00:02:03,420"
+			},
+			"offsets": {
+				"from": 121700,
+				"to": 123420
+			},
+			"text": " dejan que eso pase en un mes, a veces"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,420",
+				"to": "00:02:04,680"
+			},
+			"offsets": {
+				"from": 123420,
+				"to": 124680
+			},
+			"text": " dejan que eso pase en 10 años."
+		}
+	]
+}

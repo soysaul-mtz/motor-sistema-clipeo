@@ -1,0 +1,637 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,800"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2800
+			},
+			"text": " No, porque mi primera experiencia fue en una cárcel de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,800",
+				"to": "00:00:06,220"
+			},
+			"offsets": {
+				"from": 2800,
+				"to": 6220
+			},
+			"text": " mujeres y yo ni sabía lo que les iba a decir."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,360",
+				"to": "00:00:08,670"
+			},
+			"offsets": {
+				"from": 6360,
+				"to": 8670
+			},
+			"text": " Bueno, nunca sé lo que voy a decir, pero digo, no, en una"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,670",
+				"to": "00:00:10,240"
+			},
+			"offsets": {
+				"from": 8670,
+				"to": 10240
+			},
+			"text": " cárcel, mi primera experiencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,720",
+				"to": "00:00:14,410"
+			},
+			"offsets": {
+				"from": 10720,
+				"to": 14410
+			},
+			"text": " ¿Y sabes lo primero que salió, Jorge? Les digo, esto es un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,410",
+				"to": "00:00:16,480"
+			},
+			"offsets": {
+				"from": 14410,
+				"to": 16480
+			},
+			"text": " retiro espiritual."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,720",
+				"to": "00:00:20,230"
+			},
+			"offsets": {
+				"from": 16720,
+				"to": 20230
+			},
+			"text": " Digo, no tienen que ir al mercado, no tienen que cocinar, ¿qué"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,230",
+				"to": "00:00:21,680"
+			},
+			"offsets": {
+				"from": 20230,
+				"to": 21680
+			},
+			"text": " hacen con su tiempo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,040",
+				"to": "00:00:23,280"
+			},
+			"offsets": {
+				"from": 22040,
+				"to": 23280
+			},
+			"text": " Digo, esta es su oportunidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,120",
+				"to": "00:00:26,760"
+			},
+			"offsets": {
+				"from": 24120,
+				"to": 26760
+			},
+			"text": " Y no sería la primera vez que sale un libro de alguien que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,760",
+				"to": "00:00:28,120"
+			},
+			"offsets": {
+				"from": 26760,
+				"to": 28120
+			},
+			"text": " está en la cárcel."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,860",
+				"to": "00:00:29,980"
+			},
+			"offsets": {
+				"from": 28860,
+				"to": 29980
+			},
+			"text": " Digo, ¿ustedes de qué hablan?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,880",
+				"to": "00:00:34,300"
+			},
+			"offsets": {
+				"from": 30880,
+				"to": 34300
+			},
+			"text": " Sé que se cuentan y van al pasado y están."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,780",
+				"to": "00:00:37,210"
+			},
+			"offsets": {
+				"from": 34780,
+				"to": 37210
+			},
+			"text": " Digo, si ustedes están bien acá, afuera van a estar bien"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,210",
+				"to": "00:00:37,880"
+			},
+			"offsets": {
+				"from": 37210,
+				"to": 37880
+			},
+			"text": " también."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,600",
+				"to": "00:00:40,400"
+			},
+			"offsets": {
+				"from": 38600,
+				"to": 40400
+			},
+			"text": " ¿Qué significa decir lo siento?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,700",
+				"to": "00:00:45,880"
+			},
+			"offsets": {
+				"from": 41700,
+				"to": 45880
+			},
+			"text": " Bueno, te voy a aclarar, esto a mí me gusta mucho aclararlo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,020",
+				"to": "00:00:49,280"
+			},
+			"offsets": {
+				"from": 46020,
+				"to": 49280
+			},
+			"text": " porque el juego de Ponopono se hace famoso por lo siento,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,280",
+				"to": "00:00:51,380"
+			},
+			"offsets": {
+				"from": 49280,
+				"to": 51380
+			},
+			"text": " perdóname, gracias, te amo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,800",
+				"to": "00:00:55,410"
+			},
+			"offsets": {
+				"from": 51800,
+				"to": 55410
+			},
+			"text": " Pero la verdad, el juego de Ponopono es lo siento, perdóname"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,410",
+				"to": "00:00:57,520"
+			},
+			"offsets": {
+				"from": 55410,
+				"to": 57520
+			},
+			"text": " por aquello que está en mí que ha creado esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,720",
+				"to": "00:01:02,590"
+			},
+			"offsets": {
+				"from": 57720,
+				"to": 62590
+			},
+			"text": " Como si estuvieras mirando el monitor y aparece algo que no"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,590",
+				"to": "00:01:03,940"
+			},
+			"offsets": {
+				"from": 62590,
+				"to": 63940
+			},
+			"text": " te gusta o está mal,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,040",
+				"to": "00:01:08,860"
+			},
+			"offsets": {
+				"from": 64040,
+				"to": 68860
+			},
+			"text": " y tú dices, no sé cuál es el programa que está en mi subconsciente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,960",
+				"to": "00:01:11,940"
+			},
+			"offsets": {
+				"from": 68960,
+				"to": 71940
+			},
+			"text": " cual que está bajado, que aparece como esto en el monitor."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,660",
+				"to": "00:01:15,130"
+			},
+			"offsets": {
+				"from": 72660,
+				"to": 75130
+			},
+			"text": " Y hay dos posibilidades, o le hablas al monitor o apretas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,130",
+				"to": "00:01:16,480"
+			},
+			"offsets": {
+				"from": 75130,
+				"to": 76480
+			},
+			"text": " la tecla de borrar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,000",
+				"to": "00:01:18,820"
+			},
+			"offsets": {
+				"from": 77000,
+				"to": 78820
+			},
+			"text": " El juego de Ponopono es apretar la tecla de borrar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,940",
+				"to": "00:01:21,940"
+			},
+			"offsets": {
+				"from": 78940,
+				"to": 81940
+			},
+			"text": " Entonces, lo siento, perdóname, gracias, te amo, es apretar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,180",
+				"to": "00:01:23,660"
+			},
+			"offsets": {
+				"from": 82180,
+				"to": 83660
+			},
+			"text": " No es que tienes que entenderlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,980",
+				"to": "00:01:26,620"
+			},
+			"offsets": {
+				"from": 83980,
+				"to": 86620
+			},
+			"text": " Lo que tienes es que saber que estás tomando 100%"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,620",
+				"to": "00:01:30,040"
+			},
+			"offsets": {
+				"from": 86620,
+				"to": 90040
+			},
+			"text": " responsabilidad y que sabes que hay algo tuyo que lo atrajo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,480",
+				"to": "00:01:33,800"
+			},
+			"offsets": {
+				"from": 90480,
+				"to": 93800
+			},
+			"text": " Por eso no eres ni culpable, ni pecador, sino que es una"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,800",
+				"to": "00:01:35,820"
+			},
+			"offsets": {
+				"from": 93800,
+				"to": 95820
+			},
+			"text": " oportunidad para borrar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,800",
+				"to": "00:01:39,540"
+			},
+			"offsets": {
+				"from": 96800,
+				"to": 99540
+			},
+			"text": " Entonces, Hoponopono, la palabra quiere decir cómo corregir"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,540",
+				"to": "00:01:40,140"
+			},
+			"offsets": {
+				"from": 99540,
+				"to": 100140
+			},
+			"text": " un error."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,380",
+				"to": "00:01:44,040"
+			},
+			"offsets": {
+				"from": 100380,
+				"to": 104040
+			},
+			"text": " Como que todo en nuestra vida es el monitor y nos está mostrando,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,180",
+				"to": "00:01:46,310"
+			},
+			"offsets": {
+				"from": 104180,
+				"to": 106310
+			},
+			"text": " pues nosotros decimos que la mayoría de nuestros problemas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,310",
+				"to": "00:01:47,340"
+			},
+			"offsets": {
+				"from": 106310,
+				"to": 107340
+			},
+			"text": " vienen de otras vidas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,820",
+				"to": "00:01:51,510"
+			},
+			"offsets": {
+				"from": 107820,
+				"to": 111510
+			},
+			"text": " Que lo de esta vida es muy poquito, sino que ya venimos con"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,510",
+				"to": "00:01:53,660"
+			},
+			"offsets": {
+				"from": 111510,
+				"to": 113660
+			},
+			"text": " todo en nuestro subconsciente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,000",
+				"to": "00:01:56,500"
+			},
+			"offsets": {
+				"from": 114000,
+				"to": 116500
+			},
+			"text": " que antes de venir elegimos lo que queremos trabajar en"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,500",
+				"to": "00:01:57,200"
+			},
+			"offsets": {
+				"from": 116500,
+				"to": 117200
+			},
+			"text": " esta vida,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,660",
+				"to": "00:02:02,290"
+			},
+			"offsets": {
+				"from": 117660,
+				"to": 122290
+			},
+			"text": " lo que va a ser, no sé, lo que pensamos que vamos a poder,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,290",
+				"to": "00:02:02,820"
+			},
+			"offsets": {
+				"from": 122290,
+				"to": 122820
+			},
+			"text": " ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,880",
+				"to": "00:02:05,810"
+			},
+			"offsets": {
+				"from": 122880,
+				"to": 125810
+			},
+			"text": " Cuando sabemos quiénes somos, pero luego venimos y nos"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,810",
+				"to": "00:02:06,660"
+			},
+			"offsets": {
+				"from": 125810,
+				"to": 126660
+			},
+			"text": " olvidamos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,820",
+				"to": "00:02:11,060"
+			},
+			"offsets": {
+				"from": 126820,
+				"to": 131060
+			},
+			"text": " Entonces, en realidad, mi maestro un día vuelve de caminar"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,060",
+				"to": "00:02:11,880"
+			},
+			"offsets": {
+				"from": 131060,
+				"to": 131880
+			},
+			"text": " y me dice,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,880",
+				"to": "00:02:16,090"
+			},
+			"offsets": {
+				"from": 131880,
+				"to": 136090
+			},
+			"text": " ¿sabes? Escuché, la divinidad me dijo, vos decirles que digan"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,090",
+				"to": "00:02:18,080"
+			},
+			"offsets": {
+				"from": 136090,
+				"to": 138080
+			},
+			"text": " gracias, yo ya sé lo que quieren decir."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,600",
+				"to": "00:02:21,240"
+			},
+			"offsets": {
+				"from": 138600,
+				"to": 141240
+			},
+			"text": " Entonces, el gracias y el te amo se convirtieron en"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,240",
+				"to": "00:02:24,400"
+			},
+			"offsets": {
+				"from": 141240,
+				"to": 144400
+			},
+			"text": " herramientas de Hoponopono para reemplazar."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,060",
+				"to": "00:02:27,410"
+			},
+			"offsets": {
+				"from": 145060,
+				"to": 147410
+			},
+			"text": " Lo siento, perdóname, inclusive cuando yo lo aprendí era"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,410",
+				"to": "00:02:28,700"
+			},
+			"offsets": {
+				"from": 147410,
+				"to": 148700
+			},
+			"text": " todavía más difícil."
+		}
+	]
+}

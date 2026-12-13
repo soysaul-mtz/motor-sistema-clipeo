@@ -1,0 +1,879 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,840"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3840
+			},
+			"text": " ¿Qué hizo Alejandro Cardona por muchos años que te convirtió"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,840",
+				"to": "00:00:06,880"
+			},
+			"offsets": {
+				"from": 3840,
+				"to": 6880
+			},
+			"text": " hoy en millonario y en la persona que eres,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,080",
+				"to": "00:00:10,580"
+			},
+			"offsets": {
+				"from": 7080,
+				"to": 10580
+			},
+			"text": " que la mayoría de las personas no está dispuesto a hacer?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,000",
+				"to": "00:00:13,760"
+			},
+			"offsets": {
+				"from": 11000,
+				"to": 13760
+			},
+			"text": " Primero, pues he tenido una serie de actividades, digamos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,760",
+				"to": "00:00:15,880"
+			},
+			"offsets": {
+				"from": 13760,
+				"to": 15880
+			},
+			"text": " en la parte espiritual, básicamente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,500",
+				"to": "00:00:21,280"
+			},
+			"offsets": {
+				"from": 17500,
+				"to": 21280
+			},
+			"text": " en la parte emocional, en la parte física y en la parte"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,280",
+				"to": "00:00:24,600"
+			},
+			"offsets": {
+				"from": 21280,
+				"to": 24600
+			},
+			"text": " mental, que son ejercicios."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,600",
+				"to": "00:00:27,920"
+			},
+			"offsets": {
+				"from": 24600,
+				"to": 27920
+			},
+			"text": " Es como básicamente, como que tú entras a un gimnasio, ¿cierto?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,980",
+				"to": "00:00:31,480"
+			},
+			"offsets": {
+				"from": 27980,
+				"to": 31480
+			},
+			"text": " Entonces, ves unas personas que tienen un resultado, ves"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,480",
+				"to": "00:00:33,240"
+			},
+			"offsets": {
+				"from": 31480,
+				"to": 33240
+			},
+			"text": " otros que están en otro nivel,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,940",
+				"to": "00:00:39,470"
+			},
+			"offsets": {
+				"from": 33940,
+				"to": 39470
+			},
+			"text": " o en un deporte, o en cualquier actividad que tú, digamos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,470",
+				"to": "00:00:40,780"
+			},
+			"offsets": {
+				"from": 39470,
+				"to": 40780
+			},
+			"text": " escojas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,620",
+				"to": "00:00:43,680"
+			},
+			"offsets": {
+				"from": 41620,
+				"to": 43680
+			},
+			"text": " Hay personas que tienen un gran éxito, hay otros que tienen"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,680",
+				"to": "00:00:45,840"
+			},
+			"offsets": {
+				"from": 43680,
+				"to": 45840
+			},
+			"text": " menos y otros que no tienen, ¿cierto?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,940",
+				"to": "00:00:51,000"
+			},
+			"offsets": {
+				"from": 46940,
+				"to": 51000
+			},
+			"text": " Entonces, yo lo que he hecho, separando mis diferentes actividades,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,000",
+				"to": "00:00:52,100"
+			},
+			"offsets": {
+				"from": 51000,
+				"to": 52100
+			},
+			"text": " porque cada..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,100",
+				"to": "00:00:54,330"
+			},
+			"offsets": {
+				"from": 52100,
+				"to": 54330
+			},
+			"text": " Yo entiendo que mi cerebro no sabe si es un partido de tenis,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,330",
+				"to": "00:00:55,680"
+			},
+			"offsets": {
+				"from": 54330,
+				"to": 55680
+			},
+			"text": " si es un partido de basquetbol,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,680",
+				"to": "00:01:00,520"
+			},
+			"offsets": {
+				"from": 55680,
+				"to": 60520
+			},
+			"text": " si es un trade en la bolsa, si es la compra de una propiedad,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,520",
+				"to": "00:01:03,660"
+			},
+			"offsets": {
+				"from": 60520,
+				"to": 63660
+			},
+			"text": " o si es una alianza."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,700",
+				"to": "00:01:08,040"
+			},
+			"offsets": {
+				"from": 64700,
+				"to": 68040
+			},
+			"text": " Pero yo todo lo veo que tiene como esas cuatro áreas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,260",
+				"to": "00:01:12,500"
+			},
+			"offsets": {
+				"from": 68260,
+				"to": 72500
+			},
+			"text": " Entonces, lo más importante, pienso, en mi vida ha sido"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,500",
+				"to": "00:01:14,800"
+			},
+			"offsets": {
+				"from": 72500,
+				"to": 74800
+			},
+			"text": " sentir que Dios me bendijo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,580",
+				"to": "00:01:19,640"
+			},
+			"offsets": {
+				"from": 75580,
+				"to": 79640
+			},
+			"text": " Básicamente, o sea, que hubo un momento en mi vida, donde"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,640",
+				"to": "00:01:21,560"
+			},
+			"offsets": {
+				"from": 79640,
+				"to": 81560
+			},
+			"text": " era un antes y un después."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,940",
+				"to": "00:01:24,910"
+			},
+			"offsets": {
+				"from": 81940,
+				"to": 84910
+			},
+			"text": " Siempre he sentido que tenía un propósito y tenía algo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,910",
+				"to": "00:01:26,940"
+			},
+			"offsets": {
+				"from": 84910,
+				"to": 86940
+			},
+			"text": " pero no sabía qué era, básicamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,900",
+				"to": "00:01:29,840"
+			},
+			"offsets": {
+				"from": 87900,
+				"to": 89840
+			},
+			"text": " Y lo empecé a descubrir en el camino, básicamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,280",
+				"to": "00:01:35,620"
+			},
+			"offsets": {
+				"from": 91280,
+				"to": 95620
+			},
+			"text": " Pero el tener como esa bendición y buscarlo y servir por"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,620",
+				"to": "00:01:39,260"
+			},
+			"offsets": {
+				"from": 95620,
+				"to": 99260
+			},
+			"text": " muchos años y esto y, digamos, yo no es que sea el mejor"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,260",
+				"to": "00:01:41,200"
+			},
+			"offsets": {
+				"from": 99260,
+				"to": 101200
+			},
+			"text": " cristiano y nada de estas cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,260",
+				"to": "00:01:45,700"
+			},
+			"offsets": {
+				"from": 102260,
+				"to": 105700
+			},
+			"text": " Pero sí sentí un día en que dije, Dios me bendijo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,720",
+				"to": "00:01:48,140"
+			},
+			"offsets": {
+				"from": 106720,
+				"to": 108140
+			},
+			"text": " Y lo entendí así."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,140",
+				"to": "00:01:51,760"
+			},
+			"offsets": {
+				"from": 109140,
+				"to": 111760
+			},
+			"text": " Y esas son señales conectando eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,840",
+				"to": "00:01:55,290"
+			},
+			"offsets": {
+				"from": 111840,
+				"to": 115290
+			},
+			"text": " Porque es que es difícil, digamos, hablar de prosperidad si"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,290",
+				"to": "00:01:57,640"
+			},
+			"offsets": {
+				"from": 115290,
+				"to": 117640
+			},
+			"text": " uno no tiene ese tipo de experiencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,820",
+				"to": "00:02:01,280"
+			},
+			"offsets": {
+				"from": 117820,
+				"to": 121280
+			},
+			"text": " Entonces, en un punto, y a través de mucho ensayo y mucho"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,280",
+				"to": "00:02:06,200"
+			},
+			"offsets": {
+				"from": 121280,
+				"to": 126200
+			},
+			"text": " error y mucha persistencia, se me empezaron a abrir puertas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,200",
+				"to": "00:02:09,660"
+			},
+			"offsets": {
+				"from": 126200,
+				"to": 129660
+			},
+			"text": " Yo pienso que uno de los componentes de la parte espiritual"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,660",
+				"to": "00:02:12,340"
+			},
+			"offsets": {
+				"from": 129660,
+				"to": 132340
+			},
+			"text": " es persistir, básicamente persistir."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,380",
+				"to": "00:02:15,810"
+			},
+			"offsets": {
+				"from": 132380,
+				"to": 135810
+			},
+			"text": " A mí me tocó persistir con todas las personas que hoy en"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,810",
+				"to": "00:02:19,010"
+			},
+			"offsets": {
+				"from": 135810,
+				"to": 139010
+			},
+			"text": " día hacen parte o que me han abierto las puertas de alguna"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,010",
+				"to": "00:02:19,720"
+			},
+			"offsets": {
+				"from": 139010,
+				"to": 139720
+			},
+			"text": " forma."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,800",
+				"to": "00:02:25,070"
+			},
+			"offsets": {
+				"from": 140800,
+				"to": 145070
+			},
+			"text": " Hay que persistir, pero hay que persistir sin estrés, sin"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,070",
+				"to": "00:02:27,400"
+			},
+			"offsets": {
+				"from": 145070,
+				"to": 147400
+			},
+			"text": " afán, sin ansiedad."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,200",
+				"to": "00:02:29,970"
+			},
+			"offsets": {
+				"from": 148200,
+				"to": 149970
+			},
+			"text": " Porque llega un punto en que ya, y tú me has comentado de"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,970",
+				"to": "00:02:32,900"
+			},
+			"offsets": {
+				"from": 149970,
+				"to": 152900
+			},
+			"text": " personas que te han persistido y todo, pero ya se ve mal."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,900",
+				"to": "00:02:36,320"
+			},
+			"offsets": {
+				"from": 152900,
+				"to": 156320
+			},
+			"text": " O sea, ya como que tengan algo de dignidad, por favor."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,440",
+				"to": "00:02:37,260"
+			},
+			"offsets": {
+				"from": 156440,
+				"to": 157260
+			},
+			"text": " O sea, tampoco."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,460",
+				"to": "00:02:43,090"
+			},
+			"offsets": {
+				"from": 157460,
+				"to": 163090
+			},
+			"text": " Pero persistir es de una forma con sabiduría, con prudencia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,090",
+				"to": "00:02:45,880"
+			},
+			"offsets": {
+				"from": 163090,
+				"to": 165880
+			},
+			"text": " dándole el lado a la persona,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,160",
+				"to": "00:02:49,600"
+			},
+			"offsets": {
+				"from": 166160,
+				"to": 169600
+			},
+			"text": " entendiendo que uno, porque logras un éxito, no puedes"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,600",
+				"to": "00:02:52,450"
+			},
+			"offsets": {
+				"from": 169600,
+				"to": 172450
+			},
+			"text": " andar atropellando a todo el mundo y tratando mal a la"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,450",
+				"to": "00:02:52,820"
+			},
+			"offsets": {
+				"from": 172450,
+				"to": 172820
+			},
+			"text": " gente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,620",
+				"to": "00:02:55,460"
+			},
+			"offsets": {
+				"from": 173620,
+				"to": 175460
+			},
+			"text": " o siendo descortés o déspota."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,560",
+				"to": "00:02:56,780"
+			},
+			"offsets": {
+				"from": 175560,
+				"to": 176780
+			},
+			"text": " Eso te cierra las puertas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,200",
+				"to": "00:02:58,300"
+			},
+			"offsets": {
+				"from": 177200,
+				"to": 178300
+			},
+			"text": " Lo otro te abre las puertas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,300",
+				"to": "00:02:59,960"
+			},
+			"offsets": {
+				"from": 178300,
+				"to": 179960
+			},
+			"text": " Mira que yo no sabía el comentario que te había hecho tu"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,960",
+				"to": "00:03:00,400"
+			},
+			"offsets": {
+				"from": 179960,
+				"to": 180400
+			},
+			"text": " amigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,600",
+				"to": "00:03:05,100"
+			},
+			"offsets": {
+				"from": 181600,
+				"to": 185100
+			},
+			"text": " Y yo no fui, digamos, ahí como una persona lambiscona o"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:05,100",
+				"to": "00:03:05,940"
+			},
+			"offsets": {
+				"from": 185100,
+				"to": 185940
+			},
+			"text": " algo así."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,180",
+				"to": "00:03:07,080"
+			},
+			"offsets": {
+				"from": 186180,
+				"to": 187080
+			},
+			"text": " No, como soy yo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,240",
+				"to": "00:03:07,700"
+			},
+			"offsets": {
+				"from": 187240,
+				"to": 187700
+			},
+			"text": " ¿Sí me entiendes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,740",
+				"to": "00:03:10,020"
+			},
+			"offsets": {
+				"from": 187740,
+				"to": 190020
+			},
+			"text": " Y como dándole un tiempo a todo, porque yo no..."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,660",
+				"to": "00:03:12,080"
+			},
+			"offsets": {
+				"from": 190660,
+				"to": 192080
+			},
+			"text": " Las cosas se logran en el tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,340",
+				"to": "00:03:14,330"
+			},
+			"offsets": {
+				"from": 192340,
+				"to": 194330
+			},
+			"text": " O sea, la amistad o la relación que tenemos tú y yo no es"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:14,330",
+				"to": "00:03:16,540"
+			},
+			"offsets": {
+				"from": 194330,
+				"to": 196540
+			},
+			"text": " la misma que teníamos hace un año y medio, por ejemplo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:17,420",
+				"to": "00:03:18,700"
+			},
+			"offsets": {
+				"from": 197420,
+				"to": 198700
+			},
+			"text": " Entonces, todo tiene un tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:19,680",
+				"to": "00:03:23,980"
+			},
+			"offsets": {
+				"from": 199680,
+				"to": 203980
+			},
+			"text": " Así como cuando tú, digamos, conoces a una persona o con"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:23,980",
+				"to": "00:03:26,240"
+			},
+			"offsets": {
+				"from": 203980,
+				"to": 206240
+			},
+			"text": " las mismas mascotas."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:26,340",
+				"to": "00:03:30,040"
+			},
+			"offsets": {
+				"from": 206340,
+				"to": 210040
+			},
+			"text": " Todo toma un tiempo en que se va dando una confianza y una"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:30,040",
+				"to": "00:03:32,820"
+			},
+			"offsets": {
+				"from": 210040,
+				"to": 212820
+			},
+			"text": " relación y las cosas van creciendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:34,500",
+				"to": "00:03:35,970"
+			},
+			"offsets": {
+				"from": 214500,
+				"to": 215970
+			},
+			"text": " Y ahí es donde más cuidado tienes que tener, porque tú"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:35,970",
+				"to": "00:03:38,860"
+			},
+			"offsets": {
+				"from": 215970,
+				"to": 218860
+			},
+			"text": " puedes cultivar una relación por cinco años."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:39,120",
+				"to": "00:03:39,400"
+			},
+			"offsets": {
+				"from": 219120,
+				"to": 219400
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:39,640",
+				"to": "00:03:40,500"
+			},
+			"offsets": {
+				"from": 219640,
+				"to": 220500
+			},
+			"text": " Y dañarla en un día."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:40,500",
+				"to": "00:03:40,520"
+			},
+			"offsets": {
+				"from": 220500,
+				"to": 220520
+			},
+			"text": " Y dañarla en un día."
+		}
+	]
+}

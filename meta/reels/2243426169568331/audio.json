@@ -1,0 +1,802 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:05,040"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 5040
+			},
+			"text": " La mayor mentira que nos dicen en Bienes Raíces es únicamente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,040",
+				"to": "00:00:10,420"
+			},
+			"offsets": {
+				"from": 5040,
+				"to": 10420
+			},
+			"text": " cuando hay preventas donde no están fundamentadas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,080",
+				"to": "00:00:13,420"
+			},
+			"offsets": {
+				"from": 11080,
+				"to": 13420
+			},
+			"text": " donde no tienen un permiso de construcción."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,140",
+				"to": "00:00:17,240"
+			},
+			"offsets": {
+				"from": 14140,
+				"to": 17240
+			},
+			"text": " La gran mentira en las Bienes Raíces es que algunos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,240",
+				"to": "00:00:21,200"
+			},
+			"offsets": {
+				"from": 17240,
+				"to": 21200
+			},
+			"text": " desarrolladores prometen cosas que no cumplen,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,020",
+				"to": "00:00:25,920"
+			},
+			"offsets": {
+				"from": 22020,
+				"to": 25920
+			},
+			"text": " entonces hacen que nos afecten a los desarrolladores que sí"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,920",
+				"to": "00:00:26,940"
+			},
+			"offsets": {
+				"from": 25920,
+				"to": 26940
+			},
+			"text": " cumplimos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,840",
+				"to": "00:00:33,040"
+			},
+			"offsets": {
+				"from": 27840,
+				"to": 33040
+			},
+			"text": " Ahorita en el país, en los últimos dos años, vamos a llamarlo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,040",
+				"to": "00:00:37,600"
+			},
+			"offsets": {
+				"from": 33040,
+				"to": 37600
+			},
+			"text": " así, se han dado una serie de fraudes inmobiliarios muy fuertes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,160",
+				"to": "00:00:41,220"
+			},
+			"offsets": {
+				"from": 38160,
+				"to": 41220
+			},
+			"text": " Inclusive Nuevo León, que es de donde yo vengo, es la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,220",
+				"to": "00:00:44,200"
+			},
+			"offsets": {
+				"from": 41220,
+				"to": 44200
+			},
+			"text": " capital de los fraudes inmobiliarios."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,760",
+				"to": "00:00:48,320"
+			},
+			"offsets": {
+				"from": 44760,
+				"to": 48320
+			},
+			"text": " Pero no son fraudes planeados, son malos manejos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,320",
+				"to": "00:00:53,230"
+			},
+			"offsets": {
+				"from": 49320,
+				"to": 53230
+			},
+			"text": " Y mi teoría es que muchos se enfermaron por la crisis"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,230",
+				"to": "00:00:55,680"
+			},
+			"offsets": {
+				"from": 53230,
+				"to": 55680
+			},
+			"text": " económica de la pandemia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,680",
+				"to": "00:00:59,570"
+			},
+			"offsets": {
+				"from": 55680,
+				"to": 59570
+			},
+			"text": " Y entonces fueron aguantando y sobrellevando las cosas y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,570",
+				"to": "00:01:03,740"
+			},
+			"offsets": {
+				"from": 59570,
+				"to": 63740
+			},
+			"text": " con engaños, y están tronando ya actualmente."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,540",
+				"to": "00:01:08,580"
+			},
+			"offsets": {
+				"from": 64540,
+				"to": 68580
+			},
+			"text": " Pero fueron malos manejos, fueron crisis económicas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,280",
+				"to": "00:01:13,730"
+			},
+			"offsets": {
+				"from": 69280,
+				"to": 73730
+			},
+			"text": " Y entonces, sí hay engaños, obviamente, sí hay fraudes planeados,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,730",
+				"to": "00:01:16,780"
+			},
+			"offsets": {
+				"from": 73730,
+				"to": 76780
+			},
+			"text": " pero la mayor parte son malos manejos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,320",
+				"to": "00:01:22,480"
+			},
+			"offsets": {
+				"from": 77320,
+				"to": 82480
+			},
+			"text": " Entonces, contestando tu pregunta, la mayor mentira que nos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,480",
+				"to": "00:01:28,940"
+			},
+			"offsets": {
+				"from": 82480,
+				"to": 88940
+			},
+			"text": " dicen en Bienes Raíces es únicamente cuando hay preventas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,940",
+				"to": "00:01:31,700"
+			},
+			"offsets": {
+				"from": 88940,
+				"to": 91700
+			},
+			"text": " donde no están fundamentadas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,360",
+				"to": "00:01:36,260"
+			},
+			"offsets": {
+				"from": 92360,
+				"to": 96260
+			},
+			"text": " donde no tienen un permiso de construcción actualizado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,260",
+				"to": "00:01:38,740"
+			},
+			"offsets": {
+				"from": 96260,
+				"to": 98740
+			},
+			"text": " donde no tienen factibilidad de agua,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,180",
+				"to": "00:01:42,150"
+			},
+			"offsets": {
+				"from": 99180,
+				"to": 102150
+			},
+			"text": " que a veces es muy escasa en muchos estados, donde no"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,150",
+				"to": "00:01:44,240"
+			},
+			"offsets": {
+				"from": 102150,
+				"to": 104240
+			},
+			"text": " tienen una factibilidad de luz,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,880",
+				"to": "00:01:47,900"
+			},
+			"offsets": {
+				"from": 104880,
+				"to": 107900
+			},
+			"text": " que en nuestro país hay una escasez tremenda, viene una"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,900",
+				"to": "00:01:50,980"
+			},
+			"offsets": {
+				"from": 107900,
+				"to": 110980
+			},
+			"text": " crisis todavía mayor de la que estamos viviendo de luz."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,380",
+				"to": "00:01:54,710"
+			},
+			"offsets": {
+				"from": 111380,
+				"to": 114710
+			},
+			"text": " Entonces, si la gente quiere comprar en preventa, tiene que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,710",
+				"to": "00:01:57,690"
+			},
+			"offsets": {
+				"from": 114710,
+				"to": 117690
+			},
+			"text": " checar que haya todos los permisos y factibilidades en"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,690",
+				"to": "00:01:58,320"
+			},
+			"offsets": {
+				"from": 117690,
+				"to": 118320
+			},
+			"text": " orden."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,880",
+				"to": "00:02:01,920"
+			},
+			"offsets": {
+				"from": 118880,
+				"to": 121920
+			},
+			"text": " Porque hay desarrolladores que se le avientan, como dicen"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,920",
+				"to": "00:02:08,240"
+			},
+			"offsets": {
+				"from": 121920,
+				"to": 128240
+			},
+			"text": " vulgarmente, a la fuerza, las cosas, y a la mera hora se atoran."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,920",
+				"to": "00:02:11,990"
+			},
+			"offsets": {
+				"from": 128920,
+				"to": 131990
+			},
+			"text": " Y, ¿qué pasa? Es un efecto dominó que nos afecta a los"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,990",
+				"to": "00:02:15,290"
+			},
+			"offsets": {
+				"from": 131990,
+				"to": 135290
+			},
+			"text": " desarrolladores, como tú y como yo, que hacemos bien las"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,290",
+				"to": "00:02:16,020"
+			},
+			"offsets": {
+				"from": 135290,
+				"to": 136020
+			},
+			"text": " cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,720",
+				"to": "00:02:20,620"
+			},
+			"offsets": {
+				"from": 136720,
+				"to": 140620
+			},
+			"text": " Entonces, ese efecto dominó crea una desconfianza entre la"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,620",
+				"to": "00:02:21,220"
+			},
+			"offsets": {
+				"from": 140620,
+				"to": 141220
+			},
+			"text": " gente."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,200",
+				"to": "00:02:25,380"
+			},
+			"offsets": {
+				"from": 142200,
+				"to": 145380
+			},
+			"text": " Entonces, esa es la mayor mentira, si contesto de esa forma"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,380",
+				"to": "00:02:26,560"
+			},
+			"offsets": {
+				"from": 145380,
+				"to": 146560
+			},
+			"text": " tu pregunta."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,260",
+				"to": "00:02:29,530"
+			},
+			"offsets": {
+				"from": 147260,
+				"to": 149530
+			},
+			"text": " ¿Cuál es la señal o las señales que te das cuenta hoy con"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,530",
+				"to": "00:02:30,700"
+			},
+			"offsets": {
+				"from": 149530,
+				"to": 150700
+			},
+			"text": " tu experiencia?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,920",
+				"to": "00:02:36,550"
+			},
+			"offsets": {
+				"from": 151920,
+				"to": 156550
+			},
+			"text": " Que ese desarrollo va mal. ¿Qué señales hay que cuidar? ¿Qué"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,550",
+				"to": "00:02:37,600"
+			},
+			"offsets": {
+				"from": 156550,
+				"to": 157600
+			},
+			"text": " señales hay que ver?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,920",
+				"to": "00:02:45,400"
+			},
+			"offsets": {
+				"from": 158920,
+				"to": 165400
+			},
+			"text": " Hay varios factores que pudieran detectarse."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,640",
+				"to": "00:02:51,220"
+			},
+			"offsets": {
+				"from": 165640,
+				"to": 171220
+			},
+			"text": " Primero, si de verdad está teniendo ventas o no está teniendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:51,220",
+				"to": "00:02:53,720"
+			},
+			"offsets": {
+				"from": 171220,
+				"to": 173720
+			},
+			"text": " ventas ese desarrollo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,260",
+				"to": "00:02:57,880"
+			},
+			"offsets": {
+				"from": 174260,
+				"to": 177880
+			},
+			"text": " o simplemente está con un crédito bancario que le permite"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,880",
+				"to": "00:02:59,240"
+			},
+			"offsets": {
+				"from": 177880,
+				"to": 179240
+			},
+			"text": " avanzar en la obra,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:00,720",
+				"to": "00:03:03,590"
+			},
+			"offsets": {
+				"from": 180720,
+				"to": 183590
+			},
+			"text": " pero no tiene un sustento en las ventas para poder pagar"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:03,590",
+				"to": "00:03:04,880"
+			},
+			"offsets": {
+				"from": 183590,
+				"to": 184880
+			},
+			"text": " ese crédito."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:05,300",
+				"to": "00:03:08,190"
+			},
+			"offsets": {
+				"from": 185300,
+				"to": 188190
+			},
+			"text": " Entonces, si no paga ese crédito porque no tiene ventas, se"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:08,190",
+				"to": "00:03:10,180"
+			},
+			"offsets": {
+				"from": 188190,
+				"to": 190180
+			},
+			"text": " quedan con la propiedad que ya vendiste."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:11,160",
+				"to": "00:03:13,980"
+			},
+			"offsets": {
+				"from": 191160,
+				"to": 193980
+			},
+			"text": " Entonces, tienes que checar que de verdad tenga ventas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:14,520",
+				"to": "00:03:16,980"
+			},
+			"offsets": {
+				"from": 194520,
+				"to": 196980
+			},
+			"text": " que no seas tú de los únicos que están comprando."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:17,800",
+				"to": "00:03:20,160"
+			},
+			"offsets": {
+				"from": 197800,
+				"to": 200160
+			},
+			"text": " Eso es algo que puedes detectar."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:20,680",
+				"to": "00:03:24,260"
+			},
+			"offsets": {
+				"from": 200680,
+				"to": 204260
+			},
+			"text": " Segundo, tienes que ver el historial de ese desarrollador."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:24,800",
+				"to": "00:03:27,220"
+			},
+			"offsets": {
+				"from": 204800,
+				"to": 207220
+			},
+			"text": " Hoy en día, mucha gente se cree desarrollador,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:27,680",
+				"to": "00:03:30,070"
+			},
+			"offsets": {
+				"from": 207680,
+				"to": 210070
+			},
+			"text": " y simplemente porque le aportan un terreno o lo puede"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:30,070",
+				"to": "00:03:30,620"
+			},
+			"offsets": {
+				"from": 210070,
+				"to": 210620
+			},
+			"text": " comprar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:30,960",
+				"to": "00:03:33,940"
+			},
+			"offsets": {
+				"from": 210960,
+				"to": 213940
+			},
+			"text": " hace un edificio de departamentos o hace cualquier otro"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:33,940",
+				"to": "00:03:35,400"
+			},
+			"offsets": {
+				"from": 213940,
+				"to": 215400
+			},
+			"text": " tipo de desarrollos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:35,840",
+				"to": "00:03:40,760"
+			},
+			"offsets": {
+				"from": 215840,
+				"to": 220760
+			},
+			"text": " una placita abierta o algo que no tiene un verdadero sustento."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:40,900",
+				"to": "00:03:44,800"
+			},
+			"offsets": {
+				"from": 220900,
+				"to": 224800
+			},
+			"text": " Entonces, están improvisando y se basan en los créditos"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:44,800",
+				"to": "00:03:47,060"
+			},
+			"offsets": {
+				"from": 224800,
+				"to": 227060
+			},
+			"text": " bancarios o en las preventas."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:47,600",
+				"to": "00:03:52,860"
+			},
+			"offsets": {
+				"from": 227600,
+				"to": 232860
+			},
+			"text": " Y no hay un historial, no tienen proyectos exitosos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:53,420",
+				"to": "00:03:55,960"
+			},
+			"offsets": {
+				"from": 233420,
+				"to": 235960
+			},
+			"text": " que no haya una experiencia detrás de ellos."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:56,900",
+				"to": "00:03:58,640"
+			},
+			"offsets": {
+				"from": 236900,
+				"to": 238640
+			},
+			"text": " Eso es lo que tú tienes que revisar."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:59,060",
+				"to": "00:04:03,390"
+			},
+			"offsets": {
+				"from": 239060,
+				"to": 243390
+			},
+			"text": " Los permisos, factibilidades, historial y que tenga ventas"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:03,390",
+				"to": "00:04:05,200"
+			},
+			"offsets": {
+				"from": 243390,
+				"to": 245200
+			},
+			"text": " ese desarrollo."
+		}
+	]
+}

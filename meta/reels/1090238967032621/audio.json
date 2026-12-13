@@ -1,0 +1,549 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,700"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1700
+			},
+			"text": " A la mayoría de la gente no le gusta el riesgo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,700",
+				"to": "00:00:03,600"
+			},
+			"offsets": {
+				"from": 1700,
+				"to": 3600
+			},
+			"text": " porque nos cuesta mucho dinero ganar dinero"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,600",
+				"to": "00:00:06,000"
+			},
+			"offsets": {
+				"from": 3600,
+				"to": 6000
+			},
+			"text": " y no quiero entrar en algo que puedo perder dinero."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,180",
+				"to": "00:00:09,600"
+			},
+			"offsets": {
+				"from": 6180,
+				"to": 9600
+			},
+			"text": " Entonces, si no estás dispuesto a poder perder dinero,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,740",
+				"to": "00:00:11,280"
+			},
+			"offsets": {
+				"from": 9740,
+				"to": 11280
+			},
+			"text": " no te metas en cierto tipo de inversiones"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,280",
+				"to": "00:00:13,320"
+			},
+			"offsets": {
+				"from": 11280,
+				"to": 13320
+			},
+			"text": " que son más fluctuantes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,960",
+				"to": "00:00:15,700"
+			},
+			"offsets": {
+				"from": 13960,
+				"to": 15700
+			},
+			"text": " A ver, yo no me quiero meter en nada,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,760",
+				"to": "00:00:16,320"
+			},
+			"offsets": {
+				"from": 15760,
+				"to": 16320
+			},
+			"text": " no quiero hacer nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,420",
+				"to": "00:00:17,160"
+			},
+			"offsets": {
+				"from": 16420,
+				"to": 17160
+			},
+			"text": " Pues ahí están los CETES."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,740",
+				"to": "00:00:19,220"
+			},
+			"offsets": {
+				"from": 17740,
+				"to": 19220
+			},
+			"text": " Los CETES es lo más seguro."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,760",
+				"to": "00:00:23,260"
+			},
+			"offsets": {
+				"from": 19760,
+				"to": 23260
+			},
+			"text": " Los CETES de 11% al año fueron un poquito de tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,360",
+				"to": "00:00:25,060"
+			},
+			"offsets": {
+				"from": 23360,
+				"to": 25060
+			},
+			"text": " Lo normal es que te van a 6, 5."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,120",
+				"to": "00:00:25,680"
+			},
+			"offsets": {
+				"from": 25120,
+				"to": 25680
+			},
+			"text": " Qué chulada."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,280",
+				"to": "00:00:29,500"
+			},
+			"offsets": {
+				"from": 26280,
+				"to": 29500
+			},
+			"text": " Una distorsión por el tema pandemia, guerra."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,500",
+				"to": "00:00:31,000"
+			},
+			"offsets": {
+				"from": 29500,
+				"to": 31000
+			},
+			"text": " Te van a dar el 5, 6%."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,000",
+				"to": "00:00:33,680"
+			},
+			"offsets": {
+				"from": 31000,
+				"to": 33680
+			},
+			"text": " Antes de pandemia, los CETES estaban siempre el 3,5%,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,680",
+				"to": "00:00:35,800"
+			},
+			"offsets": {
+				"from": 33680,
+				"to": 35800
+			},
+			"text": " el 4%, 4,5%."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,800",
+				"to": "00:00:36,720"
+			},
+			"offsets": {
+				"from": 35800,
+				"to": 36720
+			},
+			"text": " Pero esto es muy seguro."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,980",
+				"to": "00:00:38,100"
+			},
+			"offsets": {
+				"from": 36980,
+				"to": 38100
+			},
+			"text": " Tendría que quebrar México."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,660",
+				"to": "00:00:39,760"
+			},
+			"offsets": {
+				"from": 38660,
+				"to": 39760
+			},
+			"text": " Le estás prestando tu dinero al país."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,200",
+				"to": "00:00:41,560"
+			},
+			"offsets": {
+				"from": 40200,
+				"to": 41560
+			},
+			"text": " Entonces, luego están bienes raíces."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,820",
+				"to": "00:00:43,740"
+			},
+			"offsets": {
+				"from": 41820,
+				"to": 43740
+			},
+			"text": " Ojo, bienes raíces, hay muchas formas de invertir."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,800",
+				"to": "00:00:47,140"
+			},
+			"offsets": {
+				"from": 43800,
+				"to": 47140
+			},
+			"text": " Pero en general, si compras a un buen desarrollador,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,240",
+				"to": "00:00:47,880"
+			},
+			"offsets": {
+				"from": 47240,
+				"to": 47880
+			},
+			"text": " lo voy a decir muy rápido,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,980",
+				"to": "00:00:49,600"
+			},
+			"offsets": {
+				"from": 47980,
+				"to": 49600
+			},
+			"text": " que tenga licencia de construcción,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,100",
+				"to": "00:00:51,940"
+			},
+			"offsets": {
+				"from": 50100,
+				"to": 51940
+			},
+			"text": " que viste que ha hecho muchos edificios y le fue bien"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,940",
+				"to": "00:00:54,600"
+			},
+			"offsets": {
+				"from": 51940,
+				"to": 54600
+			},
+			"text": " y que es responsable y que le hiciste tu chamba de investigarlo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,240",
+				"to": "00:00:56,320"
+			},
+			"offsets": {
+				"from": 55240,
+				"to": 56320
+			},
+			"text": " pues sigue siendo un riesgo bajo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,780",
+				"to": "00:00:57,500"
+			},
+			"offsets": {
+				"from": 56780,
+				"to": 57500
+			},
+			"text": " Hay riesgos, ¿eh?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,500",
+				"to": "00:00:59,060"
+			},
+			"offsets": {
+				"from": 57500,
+				"to": 59060
+			},
+			"text": " No quiero decir que es perfecto bienes raíces."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,060",
+				"to": "00:01:00,980"
+			},
+			"offsets": {
+				"from": 59060,
+				"to": 60980
+			},
+			"text": " Si un desarrollador igual no termina"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,980",
+				"to": "00:01:03,080"
+			},
+			"offsets": {
+				"from": 60980,
+				"to": 63080
+			},
+			"text": " o compraste un terreno en Mérida en la mitad de la nada"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,080",
+				"to": "00:01:04,260"
+			},
+			"offsets": {
+				"from": 63080,
+				"to": 64260
+			},
+			"text": " que no va a valer nada nunca,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,380",
+				"to": "00:01:06,180"
+			},
+			"offsets": {
+				"from": 64380,
+				"to": 66180
+			},
+			"text": " o sea, hay que también cuidar mucho, ¿ok?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,360",
+				"to": "00:01:06,880"
+			},
+			"offsets": {
+				"from": 66360,
+				"to": 66880
+			},
+			"text": " Estudiar bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,320",
+				"to": "00:01:08,440"
+			},
+			"offsets": {
+				"from": 67320,
+				"to": 68440
+			},
+			"text": " Si lo elegiste en una buena zona,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,800",
+				"to": "00:01:09,820"
+			},
+			"offsets": {
+				"from": 68800,
+				"to": 69820
+			},
+			"text": " que no es tan difícil,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,020",
+				"to": "00:01:12,200"
+			},
+			"offsets": {
+				"from": 70020,
+				"to": 72200
+			},
+			"text": " va a seguir creciendo año con año"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,200",
+				"to": "00:01:14,160"
+			},
+			"offsets": {
+				"from": 72200,
+				"to": 74160
+			},
+			"text": " y te va a dar tu buena renta, ¿ok?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,760",
+				"to": "00:01:16,940"
+			},
+			"offsets": {
+				"from": 74760,
+				"to": 76940
+			},
+			"text": " Y en bolsa en general puede ser riesgoso."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,060",
+				"to": "00:01:18,280"
+			},
+			"offsets": {
+				"from": 77060,
+				"to": 78280
+			},
+			"text": " O sea, si tú crees que vas a meterle en bolsa"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,280",
+				"to": "00:01:19,160"
+			},
+			"offsets": {
+				"from": 78280,
+				"to": 79160
+			},
+			"text": " y vas a meterle una acción,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,760",
+				"to": "00:01:21,060"
+			},
+			"offsets": {
+				"from": 79760,
+				"to": 81060
+			},
+			"text": " a los que le metieron a SpaceX"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,060",
+				"to": "00:01:23,200"
+			},
+			"offsets": {
+				"from": 81060,
+				"to": 83200
+			},
+			"text": " en la última etapa cuando salió,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,380",
+				"to": "00:01:24,680"
+			},
+			"offsets": {
+				"from": 83380,
+				"to": 84680
+			},
+			"text": " pues ya cayó 30%."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,680",
+				"to": "00:01:27,820"
+			},
+			"offsets": {
+				"from": 84680,
+				"to": 87820
+			},
+			"text": " Imagínate si pierdes 30% de golpe"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,820",
+				"to": "00:01:28,460"
+			},
+			"offsets": {
+				"from": 87820,
+				"to": 88460
+			},
+			"text": " y te hubiera gustado."
+		}
+	]
+}

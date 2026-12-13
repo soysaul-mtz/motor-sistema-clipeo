@@ -1,0 +1,945 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,820"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2820
+			},
+			"text": " ¿Cuál es el error número uno financiero que la mayoría de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,820",
+				"to": "00:00:05,320"
+			},
+			"offsets": {
+				"from": 2820,
+				"to": 5320
+			},
+			"text": " la gente comete y que por eso no le alcanza la lana?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,500",
+				"to": "00:00:06,840"
+			},
+			"offsets": {
+				"from": 5500,
+				"to": 6840
+			},
+			"text": " Querer una vida que no le corresponde."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,980",
+				"to": "00:00:09,580"
+			},
+			"offsets": {
+				"from": 6980,
+				"to": 9580
+			},
+			"text": " La regla número uno es vivir por debajo de tus ingresos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,740",
+				"to": "00:00:12,370"
+			},
+			"offsets": {
+				"from": 9740,
+				"to": 12370
+			},
+			"text": " Entonces el mayor error que puede cometer la gente es gastar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,370",
+				"to": "00:00:13,280"
+			},
+			"offsets": {
+				"from": 12370,
+				"to": 13280
+			},
+			"text": " lo que no tiene."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,660",
+				"to": "00:00:16,330"
+			},
+			"offsets": {
+				"from": 13660,
+				"to": 16330
+			},
+			"text": " Hace poco mencionaste en la entrevista, en esta conversación,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,330",
+				"to": "00:00:17,600"
+			},
+			"offsets": {
+				"from": 16330,
+				"to": 17600
+			},
+			"text": " orden financiero."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,720",
+				"to": "00:00:19,400"
+			},
+			"offsets": {
+				"from": 17720,
+				"to": 19400
+			},
+			"text": " ¿Qué es el orden financiero?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,420",
+				"to": "00:00:21,540"
+			},
+			"offsets": {
+				"from": 19420,
+				"to": 21540
+			},
+			"text": " Tener un orden financiero es tener todo por escrito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,840",
+				"to": "00:00:23,990"
+			},
+			"offsets": {
+				"from": 21840,
+				"to": 23990
+			},
+			"text": " De hecho, para muchas cosas, para los planes en tu vida no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,990",
+				"to": "00:00:26,240"
+			},
+			"offsets": {
+				"from": 23990,
+				"to": 26240
+			},
+			"text": " es lo mismo tenerlo en la cabeza que tenerlo por escrito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,380",
+				"to": "00:00:26,580"
+			},
+			"offsets": {
+				"from": 26380,
+				"to": 26580
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,720",
+				"to": "00:00:27,700"
+			},
+			"offsets": {
+				"from": 26720,
+				"to": 27700
+			},
+			"text": " Sobre todo tus finanzas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,700",
+				"to": "00:00:31,940"
+			},
+			"offsets": {
+				"from": 27700,
+				"to": 31940
+			},
+			"text": " Es escribir cada cosa que tú ganas lo que ganes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,100",
+				"to": "00:00:34,250"
+			},
+			"offsets": {
+				"from": 32100,
+				"to": 34250
+			},
+			"text": " Hay unas personas que dicen es que yo no puedo porque yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,250",
+				"to": "00:00:36,080"
+			},
+			"offsets": {
+				"from": 34250,
+				"to": 36080
+			},
+			"text": " nada más me gasto y de verdad no puedo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,240",
+				"to": "00:00:36,780"
+			},
+			"offsets": {
+				"from": 36240,
+				"to": 36780
+			},
+			"text": " Es que no puedo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,000",
+				"to": "00:00:37,860"
+			},
+			"offsets": {
+				"from": 37000,
+				"to": 37860
+			},
+			"text": " Les digo, ¿sabes por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,960",
+				"to": "00:00:38,980"
+			},
+			"offsets": {
+				"from": 37960,
+				"to": 38980
+			},
+			"text": " ¿Por qué nunca vas a poder?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,120",
+				"to": "00:00:41,980"
+			},
+			"offsets": {
+				"from": 39120,
+				"to": 41980
+			},
+			"text": " Porque sabes perfectamente que estás haciendo las cosas mal"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,980",
+				"to": "00:00:44,900"
+			},
+			"offsets": {
+				"from": 41980,
+				"to": 44900
+			},
+			"text": " porque sabes que ganas un montón de lana y no te la estás"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,900",
+				"to": "00:00:45,800"
+			},
+			"offsets": {
+				"from": 44900,
+				"to": 45800
+			},
+			"text": " quedando."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,940",
+				"to": "00:00:47,860"
+			},
+			"offsets": {
+				"from": 45940,
+				"to": 47860
+			},
+			"text": " Pero tu excusa es que no puedo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,000",
+				"to": "00:00:51,290"
+			},
+			"offsets": {
+				"from": 48000,
+				"to": 51290
+			},
+			"text": " El día que nos sentemos tú y yo y me pongas y te pongas conmigo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,290",
+				"to": "00:00:55,120"
+			},
+			"offsets": {
+				"from": 51290,
+				"to": 55120
+			},
+			"text": " a hacer la tarea de venir a identificar cuánto estás gastando."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,120",
+				"to": "00:00:57,980"
+			},
+			"offsets": {
+				"from": 55120,
+				"to": 57980
+			},
+			"text": " Ahí es donde vas a ir, neta, tú siempre vas a ganar más"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,980",
+				"to": "00:00:59,200"
+			},
+			"offsets": {
+				"from": 57980,
+				"to": 59200
+			},
+			"text": " para invertir más."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,640",
+				"to": "00:01:01,250"
+			},
+			"offsets": {
+				"from": 59640,
+				"to": 61250
+			},
+			"text": " A mí me gusta mucho decir una frase que es cada peso es un"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,250",
+				"to": "00:01:01,800"
+			},
+			"offsets": {
+				"from": 61250,
+				"to": 61800
+			},
+			"text": " soldado."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,880",
+				"to": "00:01:03,980"
+			},
+			"offsets": {
+				"from": 61880,
+				"to": 63980
+			},
+			"text": " Ya no le veas cara de gasto, vele cara de inversión."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,080",
+				"to": "00:01:05,580"
+			},
+			"offsets": {
+				"from": 64080,
+				"to": 65580
+			},
+			"text": " Quiero ganar más para seguir invirtiendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,120",
+				"to": "00:01:07,060"
+			},
+			"offsets": {
+				"from": 66120,
+				"to": 67060
+			},
+			"text": " Oye, pero qué obsesión."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,460",
+				"to": "00:01:09,380"
+			},
+			"offsets": {
+				"from": 67460,
+				"to": 69380
+			},
+			"text": " No, es que sigo creando mi patrimonio."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,500",
+				"to": "00:01:11,420"
+			},
+			"offsets": {
+				"from": 69500,
+				"to": 71420
+			},
+			"text": " Jorge, yo no soy la más multimillonaria del mundo, pero"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,420",
+				"to": "00:01:11,900"
+			},
+			"offsets": {
+				"from": 71420,
+				"to": 71900
+			},
+			"text": " para nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,100",
+				"to": "00:01:12,960"
+			},
+			"offsets": {
+				"from": 72100,
+				"to": 72960
+			},
+			"text": " Ni me interesa, ¿eh?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,020",
+				"to": "00:01:14,780"
+			},
+			"offsets": {
+				"from": 73020,
+				"to": 74780
+			},
+			"text": " Para mí la libertad financiera es un estado de paz."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,940",
+				"to": "00:01:17,300"
+			},
+			"offsets": {
+				"from": 74940,
+				"to": 77300
+			},
+			"text": " Ya lo demás es también como parte de seguir en el juego, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,320",
+				"to": "00:01:19,980"
+			},
+			"offsets": {
+				"from": 77320,
+				"to": 79980
+			},
+			"text": " Y siempre digo, no tengo un león en mi patio, pero financieramente"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,980",
+				"to": "00:01:21,000"
+			},
+			"offsets": {
+				"from": 79980,
+				"to": 81000
+			},
+			"text": " estoy en paz, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,200",
+				"to": "00:01:22,940"
+			},
+			"offsets": {
+				"from": 81200,
+				"to": 82940
+			},
+			"text": " Llegué a esa plenitud y la sigo aumentando."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,160",
+				"to": "00:01:25,960"
+			},
+			"offsets": {
+				"from": 83160,
+				"to": 85960
+			},
+			"text": " Lo que sí tienes que hacer es ir volteando el vaso del ingreso"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,960",
+				"to": "00:01:27,840"
+			},
+			"offsets": {
+				"from": 85960,
+				"to": 87840
+			},
+			"text": " activo contra el ingreso pasivo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,960",
+				"to": "00:01:30,480"
+			},
+			"offsets": {
+				"from": 87960,
+				"to": 90480
+			},
+			"text": " Si es cierto, te puedes dormir y ganar dinero a la vez."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,660",
+				"to": "00:01:31,240"
+			},
+			"offsets": {
+				"from": 90660,
+				"to": 91240
+			},
+			"text": " Y esa es la meta."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,380",
+				"to": "00:01:33,380"
+			},
+			"offsets": {
+				"from": 91380,
+				"to": 93380
+			},
+			"text": " Pero para llegar a eso, hay que trabajarle."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,540",
+				"to": "00:01:35,940"
+			},
+			"offsets": {
+				"from": 93540,
+				"to": 95940
+			},
+			"text": " Aquí no es magia, ni es de la noche a la mañana, ni es apretando"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,940",
+				"to": "00:01:37,340"
+			},
+			"offsets": {
+				"from": 95940,
+				"to": 97340
+			},
+			"text": " un botón para hacerte rico."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,520",
+				"to": "00:01:41,270"
+			},
+			"offsets": {
+				"from": 97520,
+				"to": 101270
+			},
+			"text": " Es trabajo, genero, pongo orden, diversifico y conforme va"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,270",
+				"to": "00:01:44,300"
+			},
+			"offsets": {
+				"from": 101270,
+				"to": 104300
+			},
+			"text": " pasando el tiempo y recibo ingresos pasivos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,540",
+				"to": "00:01:48,460"
+			},
+			"offsets": {
+				"from": 104540,
+				"to": 108460
+			},
+			"text": " entonces ya puedo decir, no necesito de mi ingreso activo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,160",
+				"to": "00:01:52,300"
+			},
+			"offsets": {
+				"from": 109160,
+				"to": 112300
+			},
+			"text": " Y ya es opcional si lo continúas, tu ingreso activo o no, ¿verdad?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,520",
+				"to": "00:01:53,100"
+			},
+			"offsets": {
+				"from": 112520,
+				"to": 113100
+			},
+			"text": " Ya es opcional."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,320",
+				"to": "00:01:54,860"
+			},
+			"offsets": {
+				"from": 113320,
+				"to": 114860
+			},
+			"text": " ¿Qué es para ti la deuda saludable?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,020",
+				"to": "00:01:56,920"
+			},
+			"offsets": {
+				"from": 115020,
+				"to": 116920
+			},
+			"text": " Me preocupan muchas cosas que hay ahí en las redes."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,920",
+				"to": "00:01:59,280"
+			},
+			"offsets": {
+				"from": 116920,
+				"to": 119280
+			},
+			"text": " Hay videos que dicen que si no ten deudas, entonces no"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,280",
+				"to": "00:02:00,280"
+			},
+			"offsets": {
+				"from": 119280,
+				"to": 120280
+			},
+			"text": " estás creciendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,480",
+				"to": "00:02:01,520"
+			},
+			"offsets": {
+				"from": 120480,
+				"to": 121520
+			},
+			"text": " Hay que entender la deuda."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,640",
+				"to": "00:02:03,260"
+			},
+			"offsets": {
+				"from": 121640,
+				"to": 123260
+			},
+			"text": " Tal cual como le dice Robert Kiyosaki."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,440",
+				"to": "00:02:05,680"
+			},
+			"offsets": {
+				"from": 123440,
+				"to": 125680
+			},
+			"text": " O sea, si hay deudas buenas, si hay deudas malas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,880",
+				"to": "00:02:09,580"
+			},
+			"offsets": {
+				"from": 125880,
+				"to": 129580
+			},
+			"text": " Las deudas buenas son las deudas que las pagan otros, no tú."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,080",
+				"to": "00:02:11,320"
+			},
+			"offsets": {
+				"from": 130080,
+				"to": 131320
+			},
+			"text": " Esa es una forma de verlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,400",
+				"to": "00:02:14,710"
+			},
+			"offsets": {
+				"from": 131400,
+				"to": 134710
+			},
+			"text": " Por ejemplo, si yo me compro una casa y pido un préstamo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,710",
+				"to": "00:02:15,760"
+			},
+			"offsets": {
+				"from": 134710,
+				"to": 135760
+			},
+			"text": " una hipoteca,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,940",
+				"to": "00:02:20,340"
+			},
+			"offsets": {
+				"from": 135940,
+				"to": 140340
+			},
+			"text": " pero con la renta logro pagar el capital, el interés,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,960",
+				"to": "00:02:23,440"
+			},
+			"offsets": {
+				"from": 140960,
+				"to": 143440
+			},
+			"text": " incluso si no gano ni un peso, se pague sola."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,600",
+				"to": "00:02:26,540"
+			},
+			"offsets": {
+				"from": 143600,
+				"to": 146540
+			},
+			"text": " Ahí es un error decir, no, mejor la pago para no tener deudas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,540",
+				"to": "00:02:28,000"
+			},
+			"offsets": {
+				"from": 146540,
+				"to": 148000
+			},
+			"text": " No, no, no, déjala, déjala."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,380",
+				"to": "00:02:30,440"
+			},
+			"offsets": {
+				"from": 148380,
+				"to": 150440
+			},
+			"text": " De hecho, al rato va a subir la renta y sí te va a tocar flujo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,540",
+				"to": "00:02:33,400"
+			},
+			"offsets": {
+				"from": 150540,
+				"to": 153400
+			},
+			"text": " Y la deuda mala es la deuda en la que trabajas tú."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,660",
+				"to": "00:02:34,840"
+			},
+			"offsets": {
+				"from": 153660,
+				"to": 154840
+			},
+			"text": " Ahora tengo que trabajar para pagar."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,000",
+				"to": "00:02:37,740"
+			},
+			"offsets": {
+				"from": 155000,
+				"to": 157740
+			},
+			"text": " Y luego dicen ahí en la calle o en internet,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,880",
+				"to": "00:02:39,470"
+			},
+			"offsets": {
+				"from": 157880,
+				"to": 159470
+			},
+			"text": " no, es que te tienes que endeudar porque si no te endeudas"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,470",
+				"to": "00:02:40,260"
+			},
+			"offsets": {
+				"from": 159470,
+				"to": 160260
+			},
+			"text": " no estás creciendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,380",
+				"to": "00:02:40,840"
+			},
+			"offsets": {
+				"from": 160380,
+				"to": 160840
+			},
+			"text": " No, espérame."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,040",
+				"to": "00:02:43,350"
+			},
+			"offsets": {
+				"from": 161040,
+				"to": 163350
+			},
+			"text": " No mandes a endeudar a una persona que no sabe hacer negocios"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,350",
+				"to": "00:02:44,360"
+			},
+			"offsets": {
+				"from": 163350,
+				"to": 164360
+			},
+			"text": " porque en la torre."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,540",
+				"to": "00:02:46,400"
+			},
+			"offsets": {
+				"from": 164540,
+				"to": 166400
+			},
+			"text": " Ahora, luego hablan de las deudas saludables."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,620",
+				"to": "00:02:50,860"
+			},
+			"offsets": {
+				"from": 166620,
+				"to": 170860
+			},
+			"text": " Con que no debas más de un 30% de tus ingresos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:51,180",
+				"to": "00:02:54,680"
+			},
+			"offsets": {
+				"from": 171180,
+				"to": 174680
+			},
+			"text": " Yo soy de la idea que es cero deuda."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,680",
+				"to": "00:02:57,200"
+			},
+			"offsets": {
+				"from": 174680,
+				"to": 177200
+			},
+			"text": " Los coches se compran en cash."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,340",
+				"to": "00:02:59,020"
+			},
+			"offsets": {
+				"from": 177340,
+				"to": 179020
+			},
+			"text": " Y las casas se compran en cash."
+		}
+	]
+}

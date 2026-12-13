@@ -1,0 +1,351 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,540"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2540
+			},
+			"text": " También el hecho de decirle gracias, pues estoy ocupada."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,540",
+				"to": "00:00:07,580"
+			},
+			"offsets": {
+				"from": 2540,
+				"to": 7580
+			},
+			"text": " Eso lo aprendí de una científica que ella tiene un derrame"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,580",
+				"to": "00:00:12,170"
+			},
+			"offsets": {
+				"from": 7580,
+				"to": 12170
+			},
+			"text": " cerebral en el hemisferio izquierdo, la operan, tiene que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,170",
+				"to": "00:00:15,540"
+			},
+			"offsets": {
+				"from": 12170,
+				"to": 15540
+			},
+			"text": " volver a aprender todo de nuevo, porque el hemisferio"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,540",
+				"to": "00:00:18,690"
+			},
+			"offsets": {
+				"from": 15540,
+				"to": 18690
+			},
+			"text": " izquierdo es el que maneja todo, el hablar, el caminar, el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,690",
+				"to": "00:00:20,140"
+			},
+			"offsets": {
+				"from": 18690,
+				"to": 20140
+			},
+			"text": " comer, bueno, todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,600",
+				"to": "00:00:24,660"
+			},
+			"offsets": {
+				"from": 20600,
+				"to": 24660
+			},
+			"text": " Pero ella se acuerda de todo y escribe un libro, un ataque"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,660",
+				"to": "00:00:28,820"
+			},
+			"offsets": {
+				"from": 24660,
+				"to": 28820
+			},
+			"text": " de lucidez, y ella dice que nuestro hemisferio izquierdo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,820",
+				"to": "00:00:33,220"
+			},
+			"offsets": {
+				"from": 28820,
+				"to": 33220
+			},
+			"text": " está siempre hablando, que no para, y que es cómico, porque"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,220",
+				"to": "00:00:35,500"
+			},
+			"offsets": {
+				"from": 33220,
+				"to": 35500
+			},
+			"text": " si no sabe algo lo inventa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,280",
+				"to": "00:00:39,130"
+			},
+			"offsets": {
+				"from": 36280,
+				"to": 39130
+			},
+			"text": " Entonces ella misma le dice a su hemisferio izquierdo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,130",
+				"to": "00:00:42,820"
+			},
+			"offsets": {
+				"from": 39130,
+				"to": 42820
+			},
+			"text": " gracias, pues tengo cosas importantes que hacer."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,820",
+				"to": "00:00:45,660"
+			},
+			"offsets": {
+				"from": 42820,
+				"to": 45660
+			},
+			"text": " ¿Qué es lo que te digo? Como yo le contesté al mío, de la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,660",
+				"to": "00:00:48,170"
+			},
+			"offsets": {
+				"from": 45660,
+				"to": 48170
+			},
+			"text": " lista de las cosas que no había hecho, y de repente ella no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,170",
+				"to": "00:00:49,460"
+			},
+			"offsets": {
+				"from": 48170,
+				"to": 49460
+			},
+			"text": " me hace más la lista."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,060",
+				"to": "00:00:53,020"
+			},
+			"offsets": {
+				"from": 50060,
+				"to": 53020
+			},
+			"text": " Es como si tú le hablaras a alguien, pues estás hablando y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,020",
+				"to": "00:00:56,490"
+			},
+			"offsets": {
+				"from": 53020,
+				"to": 56490
+			},
+			"text": " yo no te contesto, miro al techo, ya no me hablas más. Seguro"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,490",
+				"to": "00:00:57,840"
+			},
+			"offsets": {
+				"from": 56490,
+				"to": 57840
+			},
+			"text": " no me invitas más."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,500",
+				"to": "00:01:02,350"
+			},
+			"offsets": {
+				"from": 59500,
+				"to": 62350
+			},
+			"text": " Hay un autor que dice que tendríamos que invitar a nuestra"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,350",
+				"to": "00:01:06,080"
+			},
+			"offsets": {
+				"from": 62350,
+				"to": 66080
+			},
+			"text": " mente a sentarse en el living room con nosotros."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,640",
+				"to": "00:01:10,950"
+			},
+			"offsets": {
+				"from": 66640,
+				"to": 70950
+			},
+			"text": " Dice, hablen, hablen, inviten, y les aseguro que no le invitan"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,950",
+				"to": "00:01:11,840"
+			},
+			"offsets": {
+				"from": 70950,
+				"to": 71840
+			},
+			"text": " nunca más."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,520",
+				"to": "00:01:15,850"
+			},
+			"offsets": {
+				"from": 72520,
+				"to": 75850
+			},
+			"text": " Y nosotros convivimos con eso, Jorge, y no nos damos cuenta,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,850",
+				"to": "00:01:20,040"
+			},
+			"offsets": {
+				"from": 75850,
+				"to": 80040
+			},
+			"text": " estamos siempre en conversaciones que no nos llevan a nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,060",
+				"to": "00:01:24,010"
+			},
+			"offsets": {
+				"from": 80060,
+				"to": 84010
+			},
+			"text": " Que nos muestran lo negativo, que nos llevan al pasado, a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,010",
+				"to": "00:01:27,840"
+			},
+			"offsets": {
+				"from": 84010,
+				"to": 87840
+			},
+			"text": " lamentarnos, a que no voy a perdonar, cuando si no perdono"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,840",
+				"to": "00:01:29,140"
+			},
+			"offsets": {
+				"from": 87840,
+				"to": 89140
+			},
+			"text": " el daño me lo hago a mí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,640",
+				"to": "00:01:31,680"
+			},
+			"offsets": {
+				"from": 89640,
+				"to": 91680
+			},
+			"text": " Esa, por ejemplo, fue muy importante."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,180",
+				"to": "00:01:34,000"
+			},
+			"offsets": {
+				"from": 92180,
+				"to": 94000
+			},
+			"text": " Para mí fue importante, mira."
+		}
+	]
+}

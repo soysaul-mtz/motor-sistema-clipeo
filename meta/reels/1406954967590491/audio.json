@@ -1,0 +1,208 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,980"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2980
+			},
+			"text": " La gente que la saca del parque, hermano, en marca personal,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,980",
+				"to": "00:00:06,320"
+			},
+			"offsets": {
+				"from": 2980,
+				"to": 6320
+			},
+			"text": " de la que no le saca, es los que no tratan de entenderle."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,520",
+				"to": "00:00:09,070"
+			},
+			"offsets": {
+				"from": 6520,
+				"to": 9070
+			},
+			"text": " Si tratas de entenderle, yo quiero tener mi posicionamiento,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,070",
+				"to": "00:00:12,210"
+			},
+			"offsets": {
+				"from": 9070,
+				"to": 12210
+			},
+			"text": " quiero ir al público, quiero ver el avatar, el buyer person,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,210",
+				"to": "00:00:16,060"
+			},
+			"offsets": {
+				"from": 12210,
+				"to": 16060
+			},
+			"text": " la segmentación, no la vas a armar, hermano."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,060",
+				"to": "00:00:18,480"
+			},
+			"offsets": {
+				"from": 16060,
+				"to": 18480
+			},
+			"text": " ¿Ok? La gente, tú conoces un gran caso de éxito, yo sigo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,480",
+				"to": "00:00:21,160"
+			},
+			"offsets": {
+				"from": 18480,
+				"to": 21160
+			},
+			"text": " casos de éxito, lo cito en el libro Marketing con Melisa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,340",
+				"to": "00:00:24,390"
+			},
+			"offsets": {
+				"from": 21340,
+				"to": 24390
+			},
+			"text": " Una chavita que tiene una comunidad muy grande, tiene un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,390",
+				"to": "00:00:27,580"
+			},
+			"offsets": {
+				"from": 24390,
+				"to": 27580
+			},
+			"text": " poco recientemente, que la ha sacado del parque."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,660",
+				"to": "00:00:30,120"
+			},
+			"offsets": {
+				"from": 27660,
+				"to": 30120
+			},
+			"text": " No, trato de entenderla. Empezó a hacer contenido, y empezó"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,120",
+				"to": "00:00:32,160"
+			},
+			"offsets": {
+				"from": 30120,
+				"to": 32160
+			},
+			"text": " a hacer contenido, y empezó a hacer contenido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,400",
+				"to": "00:00:34,980"
+			},
+			"offsets": {
+				"from": 32400,
+				"to": 34980
+			},
+			"text": " Pero ya hizo la audiencia, hermano. O sea, no trates de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,980",
+				"to": "00:00:39,240"
+			},
+			"offsets": {
+				"from": 34980,
+				"to": 39240
+			},
+			"text": " entenderle. Confía en mí, o confía en las personas que han"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,240",
+				"to": "00:00:41,200"
+			},
+			"offsets": {
+				"from": 39240,
+				"to": 41200
+			},
+			"text": " tenido los resultados."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,160",
+				"to": "00:00:45,200"
+			},
+			"offsets": {
+				"from": 42160,
+				"to": 45200
+			},
+			"text": " Ese es el primer paso, hermano, de la marca personal. Es"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,200",
+				"to": "00:00:46,560"
+			},
+			"offsets": {
+				"from": 45200,
+				"to": 46560
+			},
+			"text": " empezar..."
+		}
+	]
+}

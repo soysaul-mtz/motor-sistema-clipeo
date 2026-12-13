@@ -1,0 +1,22 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 3.8,
+  "texto": "Hay estudios que señalan que una mujer para que esté lista por lo menos debes"
+ },
+ {
+  "ini": 3.8,
+  "fin": 7.9,
+  "texto": "de calentarla 20 minutos. ¿Y qué es lo que hace el hombre? El hombre es como un"
+ },
+ {
+  "ini": 7.9,
+  "fin": 12.1,
+  "texto": "triángulo se calienta rápido y se enfría rápido y la mujer al contrario"
+ },
+ {
+  "ini": 12.1,
+  "fin": 17.0,
+  "texto": "es como el agua se calienta lento y se enfría lento."
+ }
+]

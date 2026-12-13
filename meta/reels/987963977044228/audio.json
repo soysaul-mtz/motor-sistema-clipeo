@@ -1,0 +1,648 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,260"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3260
+			},
+			"text": " Hoy la gente que está empezando a invertir más, ¿en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,260",
+				"to": "00:00:05,060"
+			},
+			"offsets": {
+				"from": 3260,
+				"to": 5060
+			},
+			"text": " experiencias o en acumulamiento?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,240",
+				"to": "00:00:06,300"
+			},
+			"offsets": {
+				"from": 5240,
+				"to": 6300
+			},
+			"text": " Yo veo en experiencias."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,620",
+				"to": "00:00:09,660"
+			},
+			"offsets": {
+				"from": 6620,
+				"to": 9660
+			},
+			"text": " Claro, porque la experiencia me la llevo, un viaje deja"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,660",
+				"to": "00:00:10,200"
+			},
+			"offsets": {
+				"from": 9660,
+				"to": 10200
+			},
+			"text": " algo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,900",
+				"to": "00:00:13,680"
+			},
+			"offsets": {
+				"from": 10900,
+				"to": 13680
+			},
+			"text": " El acumulamiento me deja una motivación de dos días."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,960",
+				"to": "00:00:16,000"
+			},
+			"offsets": {
+				"from": 14960,
+				"to": 16000
+			},
+			"text": " La gente ya se dio cuenta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,940",
+				"to": "00:00:19,630"
+			},
+			"offsets": {
+				"from": 16940,
+				"to": 19630
+			},
+			"text": " Veo que la gente también, por ejemplo, tengo algunos amigos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,630",
+				"to": "00:00:21,620"
+			},
+			"offsets": {
+				"from": 19630,
+				"to": 21620
+			},
+			"text": " fuertes en la industria del tequila"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,620",
+				"to": "00:00:23,950"
+			},
+			"offsets": {
+				"from": 21620,
+				"to": 23950
+			},
+			"text": " y lo que han dado, la gente está tomando menos alcohol y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,950",
+				"to": "00:00:25,440"
+			},
+			"offsets": {
+				"from": 23950,
+				"to": 25440
+			},
+			"text": " está haciendo más ejercicio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,440",
+				"to": "00:00:30,300"
+			},
+			"offsets": {
+				"from": 25440,
+				"to": 30300
+			},
+			"text": " O sea, si yo alcanzo a ver que hay un cambio de conocencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,740",
+				"to": "00:00:33,340"
+			},
+			"offsets": {
+				"from": 30740,
+				"to": 33340
+			},
+			"text": " Y lo ves también en el valor de las empresas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,960",
+				"to": "00:00:37,660"
+			},
+			"offsets": {
+				"from": 34960,
+				"to": 37660
+			},
+			"text": " Cuervo, que es la empresa líder mexicana."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,160",
+				"to": "00:00:41,480"
+			},
+			"offsets": {
+				"from": 39160,
+				"to": 41480
+			},
+			"text": " ¿Sabes cuánto valía la acción hace dos años?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,920",
+				"to": "00:00:43,900"
+			},
+			"offsets": {
+				"from": 41920,
+				"to": 43900
+			},
+			"text": " 9 mil millones de dólares la empresa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,700",
+				"to": "00:00:45,740"
+			},
+			"offsets": {
+				"from": 44700,
+				"to": 45740
+			},
+			"text": " Hoy vale 3 mil 500."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,660",
+				"to": "00:00:50,360"
+			},
+			"offsets": {
+				"from": 46660,
+				"to": 50360
+			},
+			"text": " Es decir, una empresa que perdió 4 mil millones de dólares"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,360",
+				"to": "00:00:52,460"
+			},
+			"offsets": {
+				"from": 50360,
+				"to": 52460
+			},
+			"text": " porque se desaceleró del mercado"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,460",
+				"to": "00:00:54,740"
+			},
+			"offsets": {
+				"from": 52460,
+				"to": 54740
+			},
+			"text": " y porque no tuvo una narrativa diferente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,320",
+				"to": "00:00:55,980"
+			},
+			"offsets": {
+				"from": 55320,
+				"to": 55980
+			},
+			"text": " ¿Qué significa?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,120",
+				"to": "00:00:58,460"
+			},
+			"offsets": {
+				"from": 56120,
+				"to": 58460
+			},
+			"text": " Si tú ves que viene un cambio y que la gente va a cambiar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,460",
+				"to": "00:01:00,620"
+			},
+			"offsets": {
+				"from": 58460,
+				"to": 60620
+			},
+			"text": " pues hazle bebidas más ligeras."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,000",
+				"to": "00:01:03,540"
+			},
+			"offsets": {
+				"from": 62000,
+				"to": 63540
+			},
+			"text": " Fusiónate con algo que tenga."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,980",
+				"to": "00:01:04,820"
+			},
+			"offsets": {
+				"from": 63980,
+				"to": 64820
+			},
+			"text": " Es decir, haz algo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,200",
+				"to": "00:01:08,560"
+			},
+			"offsets": {
+				"from": 66200,
+				"to": 68560
+			},
+			"text": " Pero si tú al final te quedas pensando que eres dueño del"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,560",
+				"to": "00:01:10,380"
+			},
+			"offsets": {
+				"from": 68560,
+				"to": 70380
+			},
+			"text": " tequila, sí, eres dueño del tequila."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,540",
+				"to": "00:01:13,420"
+			},
+			"offsets": {
+				"from": 70540,
+				"to": 73420
+			},
+			"text": " Como Kodak sigue siendo dueño de los rollos de..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,420",
+				"to": "00:01:13,680"
+			},
+			"offsets": {
+				"from": 73420,
+				"to": 73680
+			},
+			"text": " ¿Eh?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,500",
+				"to": "00:01:14,900"
+			},
+			"offsets": {
+				"from": 74500,
+				"to": 74900
+			},
+			"text": " ¿Sí?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,100",
+				"to": "00:01:15,320"
+			},
+			"offsets": {
+				"from": 75100,
+				"to": 75320
+			},
+			"text": " ¿Sí?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,900",
+				"to": "00:01:18,840"
+			},
+			"offsets": {
+				"from": 75900,
+				"to": 78840
+			},
+			"text": " Pero por eso también las organizaciones tienen..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,840",
+				"to": "00:01:20,640"
+			},
+			"offsets": {
+				"from": 78840,
+				"to": 80640
+			},
+			"text": " No va a haber más que dos tipos de organizaciones."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,800",
+				"to": "00:01:22,620"
+			},
+			"offsets": {
+				"from": 80800,
+				"to": 82620
+			},
+			"text": " Las rápidas y las muertas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,760",
+				"to": "00:01:25,220"
+			},
+			"offsets": {
+				"from": 83760,
+				"to": 85220
+			},
+			"text": " Toma, pónganse su casco."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,220",
+				"to": "00:01:28,990"
+			},
+			"offsets": {
+				"from": 85220,
+				"to": 88990
+			},
+			"text": " No más que no te das cuenta porque vas debilitando las"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,990",
+				"to": "00:01:30,500"
+			},
+			"offsets": {
+				"from": 88990,
+				"to": 90500
+			},
+			"text": " organizaciones."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,720",
+				"to": "00:01:32,900"
+			},
+			"offsets": {
+				"from": 90720,
+				"to": 92900
+			},
+			"text": " Yo a veces le digo a la gente, oye, ¿cuánto vale tu empresa?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,360",
+				"to": "00:01:34,500"
+			},
+			"offsets": {
+				"from": 93360,
+				"to": 94500
+			},
+			"text": " No, pues es que no está en venta."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,920",
+				"to": "00:01:36,960"
+			},
+			"offsets": {
+				"from": 94920,
+				"to": 96960
+			},
+			"text": " ¿Cuánto vale tu empresa si la vendieras?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,580",
+				"to": "00:01:38,460"
+			},
+			"offsets": {
+				"from": 97580,
+				"to": 98460
+			},
+			"text": " Pues vale tanto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,580",
+				"to": "00:01:39,340"
+			},
+			"offsets": {
+				"from": 98580,
+				"to": 99340
+			},
+			"text": " No las preparamos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,640",
+				"to": "00:01:43,300"
+			},
+			"offsets": {
+				"from": 99640,
+				"to": 103300
+			},
+			"text": " Claro, pero muchas veces ese valor es menor que lo que está"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,300",
+				"to": "00:01:44,240"
+			},
+			"offsets": {
+				"from": 103300,
+				"to": 104240
+			},
+			"text": " en activos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,380",
+				"to": "00:01:47,290"
+			},
+			"offsets": {
+				"from": 104380,
+				"to": 107290
+			},
+			"text": " Entonces dices, oye, a ver, si tienes una empresa que tiene"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,290",
+				"to": "00:01:51,520"
+			},
+			"offsets": {
+				"from": 107290,
+				"to": 111520
+			},
+			"text": " activos de 100 y vale 80, pues no estás creando valor."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,260",
+				"to": "00:01:54,220"
+			},
+			"offsets": {
+				"from": 112260,
+				"to": 114220
+			},
+			"text": " Véndelo, desaparece de ella o haz algo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,220",
+				"to": "00:01:59,150"
+			},
+			"offsets": {
+				"from": 114220,
+				"to": 119150
+			},
+			"text": " Pero no queremos enfrentar la realidad de que el mundo está"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,150",
+				"to": "00:02:00,420"
+			},
+			"offsets": {
+				"from": 119150,
+				"to": 120420
+			},
+			"text": " cambiando."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,920",
+				"to": "00:02:04,800"
+			},
+			"offsets": {
+				"from": 120920,
+				"to": 124800
+			},
+			"text": " Y está cambiando por una sola cosa, porque el ciudadano, el"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,800",
+				"to": "00:02:08,720"
+			},
+			"offsets": {
+				"from": 124800,
+				"to": 128720
+			},
+			"text": " cliente, pues quiere cambiar su vida y no sabe ni por dónde."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,760",
+				"to": "00:02:13,140"
+			},
+			"offsets": {
+				"from": 129760,
+				"to": 133140
+			},
+			"text": " Y la pregunta fundamental, ahorita regresando al libro es,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,140",
+				"to": "00:02:17,510"
+			},
+			"offsets": {
+				"from": 133140,
+				"to": 137510
+			},
+			"text": " yo me di cuenta que muchos de los problemas que yo vivía en"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,510",
+				"to": "00:02:20,460"
+			},
+			"offsets": {
+				"from": 137510,
+				"to": 140460
+			},
+			"text": " PepsiCo, en las empresas, era falta de liderazgo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,460",
+				"to": "00:02:23,420"
+			},
+			"offsets": {
+				"from": 141460,
+				"to": 143420
+			},
+			"text": " Pero ¿sabes cuál fue el verdadero problema?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,840",
+				"to": "00:02:24,100"
+			},
+			"offsets": {
+				"from": 143840,
+				"to": 144100
+			},
+			"text": " ¿Cuál?"
+		}
+	]
+}

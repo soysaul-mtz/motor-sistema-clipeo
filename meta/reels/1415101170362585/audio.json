@@ -1,0 +1,1209 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,320"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1320
+			},
+			"text": " ¿Cómo reducir las deudas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,640",
+				"to": "00:00:03,740"
+			},
+			"offsets": {
+				"from": 1640,
+				"to": 3740
+			},
+			"text": " Ahorita tiene una mujer que tiene muchas deudas, un hombre,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,740",
+				"to": "00:00:04,520"
+			},
+			"offsets": {
+				"from": 3740,
+				"to": 4520
+			},
+			"text": " ¿qué tiene que hacer?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,120",
+				"to": "00:00:10,620"
+			},
+			"offsets": {
+				"from": 6120,
+				"to": 10620
+			},
+			"text": " Yo creé un método que es de cuatro pasos y me encanta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,040",
+				"to": "00:00:17,400"
+			},
+			"offsets": {
+				"from": 11040,
+				"to": 17400
+			},
+			"text": " Voy a sintetizar esos cuatro pasos, pero voy a empezar con"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,400",
+				"to": "00:00:19,140"
+			},
+			"offsets": {
+				"from": 17400,
+				"to": 19140
+			},
+			"text": " esta historia"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,140",
+				"to": "00:00:22,110"
+			},
+			"offsets": {
+				"from": 19140,
+				"to": 22110
+			},
+			"text": " para todas las personas que tienen deudas y que están estresadas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,110",
+				"to": "00:00:23,040"
+			},
+			"offsets": {
+				"from": 22110,
+				"to": 23040
+			},
+			"text": " con las deudas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,880",
+				"to": "00:00:28,870"
+			},
+			"offsets": {
+				"from": 23880,
+				"to": 28870
+			},
+			"text": " Tu esencia es de abundancia, tu esencia, tu derecho divino"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,870",
+				"to": "00:00:31,080"
+			},
+			"offsets": {
+				"from": 28870,
+				"to": 31080
+			},
+			"text": " de nacimiento es riqueza."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,940",
+				"to": "00:00:37,540"
+			},
+			"offsets": {
+				"from": 31940,
+				"to": 37540
+			},
+			"text": " Es como si hubieras nacido rico, nacido millonario."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,580",
+				"to": "00:00:43,050"
+			},
+			"offsets": {
+				"from": 38580,
+				"to": 43050
+			},
+			"text": " Entonces, bajo esa idea, requiere un montón de esfuerzo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,050",
+				"to": "00:00:44,620"
+			},
+			"offsets": {
+				"from": 43050,
+				"to": 44620
+			},
+			"text": " tener deudas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,280",
+				"to": "00:00:47,880"
+			},
+			"offsets": {
+				"from": 45280,
+				"to": 47880
+			},
+			"text": " requiere un montón de esfuerzo vivir en escasez."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,980",
+				"to": "00:00:49,600"
+			},
+			"offsets": {
+				"from": 47980,
+				"to": 49600
+			},
+			"text": " Entonces, lo primero que le quiero decir a todas las"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,600",
+				"to": "00:00:50,560"
+			},
+			"offsets": {
+				"from": 49600,
+				"to": 50560
+			},
+			"text": " personas que tienen deudas es,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,560",
+				"to": "00:00:55,780"
+			},
+			"offsets": {
+				"from": 50560,
+				"to": 55780
+			},
+			"text": " si tú tienes 50 mil dólares en deudas, eres un berraco."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,860",
+				"to": "00:00:56,780"
+			},
+			"offsets": {
+				"from": 55860,
+				"to": 56780
+			},
+			"text": " Eso lo decimos en Colombia, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,980",
+				"to": "00:01:00,650"
+			},
+			"offsets": {
+				"from": 56980,
+				"to": 60650
+			},
+			"text": " O sea, eres increíble y va a ser mucho más fácil y va a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,650",
+				"to": "00:01:03,060"
+			},
+			"offsets": {
+				"from": 60650,
+				"to": 63060
+			},
+			"text": " requerir mucho menos esfuerzo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,060",
+				"to": "00:01:05,980"
+			},
+			"offsets": {
+				"from": 63060,
+				"to": 65980
+			},
+			"text": " porque es la misma energía, solo que la movía a las deudas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,580",
+				"to": "00:01:09,700"
+			},
+			"offsets": {
+				"from": 66580,
+				"to": 69700
+			},
+			"text": " va a requerir mucho menos esfuerzo tener 50 mil dólares en"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,700",
+				"to": "00:01:10,520"
+			},
+			"offsets": {
+				"from": 69700,
+				"to": 70520
+			},
+			"text": " el banco."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,660",
+				"to": "00:01:11,720"
+			},
+			"offsets": {
+				"from": 70660,
+				"to": 71720
+			},
+			"text": " Pero vas a tener que cambiar la cabeza."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,520",
+				"to": "00:01:16,530"
+			},
+			"offsets": {
+				"from": 73520,
+				"to": 76530
+			},
+			"text": " Porque tú estás creyendo, si tienes deudas, que hacer"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,530",
+				"to": "00:01:18,740"
+			},
+			"offsets": {
+				"from": 76530,
+				"to": 78740
+			},
+			"text": " dinero es difícil, que no te alcanza,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,140",
+				"to": "00:01:21,700"
+			},
+			"offsets": {
+				"from": 79140,
+				"to": 81700
+			},
+			"text": " que la solución a pagar tus deudas es ganar más."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,900",
+				"to": "00:01:23,520"
+			},
+			"offsets": {
+				"from": 81900,
+				"to": 83520
+			},
+			"text": " Mito número de la cabeza, quítalo ya."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,520",
+				"to": "00:01:27,590"
+			},
+			"offsets": {
+				"from": 84520,
+				"to": 87590
+			},
+			"text": " Porque nunca, nunca, nunca la solución a ningún problema"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,590",
+				"to": "00:01:29,540"
+			},
+			"offsets": {
+				"from": 87590,
+				"to": 89540
+			},
+			"text": " financiero es ganar más."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,560",
+				"to": "00:01:32,950"
+			},
+			"offsets": {
+				"from": 90560,
+				"to": 92950
+			},
+			"text": " Entonces, yo le digo a las personas, primero quiero que sepas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,950",
+				"to": "00:01:33,660"
+			},
+			"offsets": {
+				"from": 92950,
+				"to": 93660
+			},
+			"text": " dónde estás."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,700",
+				"to": "00:01:36,460"
+			},
+			"offsets": {
+				"from": 94700,
+				"to": 96460
+			},
+			"text": " Ganando más no se solucionan los problemas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,460",
+				"to": "00:01:38,220"
+			},
+			"offsets": {
+				"from": 96460,
+				"to": 98220
+			},
+			"text": " Nada, nada se soluciona."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,320",
+				"to": "00:01:42,490"
+			},
+			"offsets": {
+				"from": 98320,
+				"to": 102490
+			},
+			"text": " Mira, yo fui mentora de finanzas uno a uno, además, cinco o"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,490",
+				"to": "00:01:44,820"
+			},
+			"offsets": {
+				"from": 102490,
+				"to": 104820
+			},
+			"text": " seis años, no sé,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,960",
+				"to": "00:01:47,160"
+			},
+			"offsets": {
+				"from": 104960,
+				"to": 107160
+			},
+			"text": " creé un método que se llama felicidad financiera."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,440",
+				"to": "00:01:53,430"
+			},
+			"offsets": {
+				"from": 108440,
+				"to": 113430
+			},
+			"text": " Y es súper lindo cuando, y de pronto a ti te pasa, como"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,430",
+				"to": "00:01:54,820"
+			},
+			"offsets": {
+				"from": 113430,
+				"to": 114820
+			},
+			"text": " cuando tú empiezas a explorar, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,820",
+				"to": "00:01:58,290"
+			},
+			"offsets": {
+				"from": 114820,
+				"to": 118290
+			},
+			"text": " Entonces tú lees en un libro teoría, pero después tienes el"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,290",
+				"to": "00:02:01,540"
+			},
+			"offsets": {
+				"from": 118290,
+				"to": 121540
+			},
+			"text": " regalo de verlo manifestado, ¿cierto?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,740",
+				"to": "00:02:01,940"
+			},
+			"offsets": {
+				"from": 121740,
+				"to": 121940
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,500",
+				"to": "00:02:05,090"
+			},
+			"offsets": {
+				"from": 122500,
+				"to": 125090
+			},
+			"text": " Entonces todos los libros dicen eso, o sea, esto no es mío,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,090",
+				"to": "00:02:06,580"
+			},
+			"offsets": {
+				"from": 125090,
+				"to": 126580
+			},
+			"text": " esto no es que Tatiana sea genio."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,680",
+				"to": "00:02:09,170"
+			},
+			"offsets": {
+				"from": 126680,
+				"to": 129170
+			},
+			"text": " No, no, no, es que todos los libros de finanzas dicen, hey,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,170",
+				"to": "00:02:10,560"
+			},
+			"offsets": {
+				"from": 129170,
+				"to": 130560
+			},
+			"text": " ojo con el mito número uno,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,000",
+				"to": "00:02:12,600"
+			},
+			"offsets": {
+				"from": 131000,
+				"to": 132600
+			},
+			"text": " ganar dinero no soluciona nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,760",
+				"to": "00:02:17,440"
+			},
+			"offsets": {
+				"from": 133760,
+				"to": 137440
+			},
+			"text": " Y con los años me di cuenta que una persona pedía un montón,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,440",
+				"to": "00:02:18,940"
+			},
+			"offsets": {
+				"from": 137440,
+				"to": 138940
+			},
+			"text": " necesito ganar más para salir de acá,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,080",
+				"to": "00:02:22,260"
+			},
+			"offsets": {
+				"from": 139080,
+				"to": 142260
+			},
+			"text": " necesito ganar más para salir de acá, lograba ganar más."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,400",
+				"to": "00:02:25,170"
+			},
+			"offsets": {
+				"from": 142400,
+				"to": 145170
+			},
+			"text": " Pero si no había un cambio interno, era solo cuestión de"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,170",
+				"to": "00:02:27,340"
+			},
+			"offsets": {
+				"from": 145170,
+				"to": 147340
+			},
+			"text": " tiempo que ya otra vez no le alcanzara,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,520",
+				"to": "00:02:32,120"
+			},
+			"offsets": {
+				"from": 148520,
+				"to": 152120
+			},
+			"text": " que ya otra vez, no sé, se hubiera vuelto a endeudar."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,360",
+				"to": "00:02:34,760"
+			},
+			"offsets": {
+				"from": 152360,
+				"to": 154760
+			},
+			"text": " Pero lo peor es que si yo gano, si yo antes ganaba mil y"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,760",
+				"to": "00:02:35,920"
+			},
+			"offsets": {
+				"from": 154760,
+				"to": 155920
+			},
+			"text": " ahorita gano dos mil,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,360",
+				"to": "00:02:38,950"
+			},
+			"offsets": {
+				"from": 156360,
+				"to": 158950
+			},
+			"text": " mis deudas de mil son muy diferentes a mis deudas cuando gano"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,950",
+				"to": "00:02:39,620"
+			},
+			"offsets": {
+				"from": 158950,
+				"to": 159620
+			},
+			"text": " dos mil."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,040",
+				"to": "00:02:42,600"
+			},
+			"offsets": {
+				"from": 160040,
+				"to": 162600
+			},
+			"text": " Y lo vi una y otra vez."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,740",
+				"to": "00:02:47,830"
+			},
+			"offsets": {
+				"from": 163740,
+				"to": 167830
+			},
+			"text": " Empezaban a ganar más, por unos meses, ni siquiera años, se"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,830",
+				"to": "00:02:48,880"
+			},
+			"offsets": {
+				"from": 167830,
+				"to": 168880
+			},
+			"text": " solucionaba el tema,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,440",
+				"to": "00:02:51,830"
+			},
+			"offsets": {
+				"from": 169440,
+				"to": 171830
+			},
+			"text": " y a los meses ya estaban otra vez igual o peor porque ya"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:51,830",
+				"to": "00:02:53,220"
+			},
+			"offsets": {
+				"from": 171830,
+				"to": 173220
+			},
+			"text": " tienen más acceso a cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,820",
+				"to": "00:02:56,500"
+			},
+			"offsets": {
+				"from": 173820,
+				"to": 176500
+			},
+			"text": " Entonces, no es por ello, ¿ok?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,400",
+				"to": "00:03:01,350"
+			},
+			"offsets": {
+				"from": 177400,
+				"to": 181350
+			},
+			"text": " Pagar deudas es mucho más un ejercicio mental y psicológico"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,350",
+				"to": "00:03:02,420"
+			},
+			"offsets": {
+				"from": 181350,
+				"to": 182420
+			},
+			"text": " que físico."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:03,380",
+				"to": "00:03:07,330"
+			},
+			"offsets": {
+				"from": 183380,
+				"to": 187330
+			},
+			"text": " Entonces, obviamente hay métodos, hay grandes expositores"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,330",
+				"to": "00:03:10,060"
+			},
+			"offsets": {
+				"from": 187330,
+				"to": 190060
+			},
+			"text": " de esto, Robert Kiyosaki, Dave Ramsey,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,580",
+				"to": "00:03:12,960"
+			},
+			"offsets": {
+				"from": 190580,
+				"to": 192960
+			},
+			"text": " donde hablan de métodos específicos."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,300",
+				"to": "00:03:15,390"
+			},
+			"offsets": {
+				"from": 193300,
+				"to": 195390
+			},
+			"text": " Y yo tengo por ahí videos gratis en YouTube que hablan de"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:15,390",
+				"to": "00:03:16,500"
+			},
+			"offsets": {
+				"from": 195390,
+				"to": 196500
+			},
+			"text": " cómo salir de deudas."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,880",
+				"to": "00:03:19,910"
+			},
+			"offsets": {
+				"from": 196880,
+				"to": 199910
+			},
+			"text": " Pero lo que más quiero decir acá es no tiene que ver con lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:19,910",
+				"to": "00:03:20,780"
+			},
+			"offsets": {
+				"from": 199910,
+				"to": 200780
+			},
+			"text": " que ganas."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:21,240",
+				"to": "00:03:21,740"
+			},
+			"offsets": {
+				"from": 201240,
+				"to": 201740
+			},
+			"text": " Ojo con eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:22,600",
+				"to": "00:03:23,680"
+			},
+			"offsets": {
+				"from": 202600,
+				"to": 203680
+			},
+			"text": " Es lo que la gente siempre creo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:23,800",
+				"to": "00:03:25,420"
+			},
+			"offsets": {
+				"from": 203800,
+				"to": 205420
+			},
+			"text": " Tengo deudas porque gano muy poco."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:25,680",
+				"to": "00:03:28,070"
+			},
+			"offsets": {
+				"from": 205680,
+				"to": 208070
+			},
+			"text": " No tienes deudas porque estás jugando el juego del dinero"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:28,070",
+				"to": "00:03:29,880"
+			},
+			"offsets": {
+				"from": 208070,
+				"to": 209880
+			},
+			"text": " para la escasez y no la abundancia."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:30,480",
+				"to": "00:03:30,820"
+			},
+			"offsets": {
+				"from": 210480,
+				"to": 210820
+			},
+			"text": " Punto."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:32,020",
+				"to": "00:03:32,600"
+			},
+			"offsets": {
+				"from": 212020,
+				"to": 212600
+			},
+			"text": " No más."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:33,680",
+				"to": "00:03:34,760"
+			},
+			"offsets": {
+				"from": 213680,
+				"to": 214760
+			},
+			"text": " No es porque ganes poco."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:35,100",
+				"to": "00:03:37,980"
+			},
+			"offsets": {
+				"from": 215100,
+				"to": 217980
+			},
+			"text": " Es más, esta teoría la podemos demostrar cientos de veces"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:37,980",
+				"to": "00:03:39,980"
+			},
+			"offsets": {
+				"from": 217980,
+				"to": 219980
+			},
+			"text": " con personas que se ganan el mínimo"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:39,980",
+				"to": "00:03:43,270"
+			},
+			"offsets": {
+				"from": 219980,
+				"to": 223270
+			},
+			"text": " y tienen patrimonios enormes porque supieron manejar lo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,270",
+				"to": "00:03:43,940"
+			},
+			"offsets": {
+				"from": 223270,
+				"to": 223940
+			},
+			"text": " tienen."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:44,380",
+				"to": "00:03:44,460"
+			},
+			"offsets": {
+				"from": 224380,
+				"to": 224460
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:45,120",
+				"to": "00:03:47,220"
+			},
+			"offsets": {
+				"from": 225120,
+				"to": 227220
+			},
+			"text": " Entonces, no es acerca de cuánto ganas."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:47,660",
+				"to": "00:03:49,660"
+			},
+			"offsets": {
+				"from": 227660,
+				"to": 229660
+			},
+			"text": " Entonces, yo digo, hay que primero saber en dónde estás."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:49,760",
+				"to": "00:03:50,760"
+			},
+			"offsets": {
+				"from": 229760,
+				"to": 230760
+			},
+			"text": " Es mi primer paso siempre."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:50,920",
+				"to": "00:03:51,480"
+			},
+			"offsets": {
+				"from": 230920,
+				"to": 231480
+			},
+			"text": " ¿En dónde estás?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:51,760",
+				"to": "00:03:52,760"
+			},
+			"offsets": {
+				"from": 231760,
+				"to": 232760
+			},
+			"text": " ¿Cuántos son tus deudas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:52,820",
+				"to": "00:03:54,700"
+			},
+			"offsets": {
+				"from": 232820,
+				"to": 234700
+			},
+			"text": " No, Tati, me da pavor saber en dónde estoy."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:54,700",
+				"to": "00:03:57,240"
+			},
+			"offsets": {
+				"from": 234700,
+				"to": 237240
+			},
+			"text": " Tienes que saber porque el primer paso del cambio es saber"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:57,240",
+				"to": "00:03:58,280"
+			},
+			"offsets": {
+				"from": 237240,
+				"to": 238280
+			},
+			"text": " en dónde estoy hoy."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:58,520",
+				"to": "00:03:58,800"
+			},
+			"offsets": {
+				"from": 238520,
+				"to": 238800
+			},
+			"text": " Listo."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:00,060",
+				"to": "00:04:04,750"
+			},
+			"offsets": {
+				"from": 240060,
+				"to": 244750
+			},
+			"text": " Sí hay que hacer un tema de mentalidad y hay que hacer un"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:04,750",
+				"to": "00:04:07,060"
+			},
+			"offsets": {
+				"from": 244750,
+				"to": 247060
+			},
+			"text": " tema que es muy famoso en finanzas"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:07,060",
+				"to": "00:04:08,320"
+			},
+			"offsets": {
+				"from": 247060,
+				"to": 248320
+			},
+			"text": " que se llama bola de nieve."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:08,480",
+				"to": "00:04:11,100"
+			},
+			"offsets": {
+				"from": 248480,
+				"to": 251100
+			},
+			"text": " Y ahí lo pueden buscar en internet, pero es uno de mis pasos."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:11,580",
+				"to": "00:04:15,170"
+			},
+			"offsets": {
+				"from": 251580,
+				"to": 255170
+			},
+			"text": " Y para mí lo más importante es cómo empiezo a cambiar mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:15,170",
+				"to": "00:04:17,520"
+			},
+			"offsets": {
+				"from": 255170,
+				"to": 257520
+			},
+			"text": " cabeza en este proceso de irme"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:17,520",
+				"to": "00:04:19,680"
+			},
+			"offsets": {
+				"from": 257520,
+				"to": 259680
+			},
+			"text": " moviendo de la escasez a la abundancia."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:19,980",
+				"to": "00:04:20,160"
+			},
+			"offsets": {
+				"from": 259980,
+				"to": 260160
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:20,960",
+				"to": "00:04:22,320"
+			},
+			"offsets": {
+				"from": 260960,
+				"to": 262320
+			},
+			"text": " Así saldría yo de deudas."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:23,040",
+				"to": "00:04:24,680"
+			},
+			"offsets": {
+				"from": 263040,
+				"to": 264680
+			},
+			"text": " Con exactamente lo que te ganas hoy."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:24,820",
+				"to": "00:04:27,020"
+			},
+			"offsets": {
+				"from": 264820,
+				"to": 267020
+			},
+			"text": " No te tienes que ganar un dólar más."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:27,240",
+				"to": "00:04:28,980"
+			},
+			"offsets": {
+				"from": 267240,
+				"to": 268980
+			},
+			"text": " Hoy mismo puedes salir de deudas."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:30,060",
+				"to": "00:04:33,540"
+			},
+			"offsets": {
+				"from": 270060,
+				"to": 273540
+			},
+			"text": " CC por Antarctica Films Argentina"
+		}
+	]
+}

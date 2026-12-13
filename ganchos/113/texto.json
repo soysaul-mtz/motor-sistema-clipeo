@@ -1,0 +1,32 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 4.2,
+  "texto": "Muchos jóvenes salen de la universidad con el título bajo el brazo y no saben vender."
+ },
+ {
+  "ini": 4.2,
+  "fin": 8.2,
+  "texto": "Son psicólogos, son dentistas, doctores, arquitectos, ingenieros, lo que sea."
+ },
+ {
+  "ini": 8.2,
+  "fin": 10.2,
+  "texto": "Pero ¿quién los va a enseñar a vender? ¿Los maestros?"
+ },
+ {
+  "ini": 10.2,
+  "fin": 12.0,
+  "texto": "Ellos no saben vender porque son empleados."
+ },
+ {
+  "ini": 12.0,
+  "fin": 13.2,
+  "texto": "¿Y quién los enseñó a ellos?"
+ },
+ {
+  "ini": 13.2,
+  "fin": 15.0,
+  "texto": "Pues otros empleados, otros maestros, señor."
+ }
+]

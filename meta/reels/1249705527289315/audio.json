@@ -1,0 +1,296 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:05,220"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 5220
+			},
+			"text": " En el 2022, yo fui víctima de difamación en redes sociales,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,620",
+				"to": "00:00:08,600"
+			},
+			"offsets": {
+				"from": 5620,
+				"to": 8600
+			},
+			"text": " donde me acusaban de un que yo no cometí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,300",
+				"to": "00:00:14,100"
+			},
+			"offsets": {
+				"from": 10300,
+				"to": 14100
+			},
+			"text": " Es por medio de la empresa de mi hermano,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,100",
+				"to": "00:00:19,910"
+			},
+			"offsets": {
+				"from": 14100,
+				"to": 19910
+			},
+			"text": " donde esa noche la joven que perdió la vida va y toca a la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,910",
+				"to": "00:00:21,600"
+			},
+			"offsets": {
+				"from": 19910,
+				"to": 21600
+			},
+			"text": " empresa de mi hermano"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,600",
+				"to": "00:00:25,170"
+			},
+			"offsets": {
+				"from": 21600,
+				"to": 25170
+			},
+			"text": " y en las redes sociales empiezan a especular que ella entró"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,170",
+				"to": "00:00:26,080"
+			},
+			"offsets": {
+				"from": 25170,
+				"to": 26080
+			},
+			"text": " a esa empresa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,080",
+				"to": "00:00:31,140"
+			},
+			"offsets": {
+				"from": 26080,
+				"to": 31140
+			},
+			"text": " y yo empecé a discutir con personas en redes sociales"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,140",
+				"to": "00:00:35,740"
+			},
+			"offsets": {
+				"from": 31140,
+				"to": 35740
+			},
+			"text": " porque a mi hermano le querían quemar su empresa, su patrimonio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,240",
+				"to": "00:00:41,160"
+			},
+			"offsets": {
+				"from": 36240,
+				"to": 41160
+			},
+			"text": " Yo por imponer a que yo tenía la razón al estar discutiendo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,440",
+				"to": "00:00:44,560"
+			},
+			"offsets": {
+				"from": 41440,
+				"to": 44560
+			},
+			"text": " una señora me dice, ¿y a ti qué te importa?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,980",
+				"to": "00:00:50,160"
+			},
+			"offsets": {
+				"from": 44980,
+				"to": 50160
+			},
+			"text": " Le digo, pues porque es mi familia, es mi hermano."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,940",
+				"to": "00:00:53,580"
+			},
+			"offsets": {
+				"from": 50940,
+				"to": 53580
+			},
+			"text": " Yo sí, o sea, como yo queriendo imponer que yo sí tenía"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,580",
+				"to": "00:00:55,100"
+			},
+			"offsets": {
+				"from": 53580,
+				"to": 55100
+			},
+			"text": " este derecho a opinar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,240",
+				"to": "00:00:56,360"
+			},
+			"offsets": {
+				"from": 55240,
+				"to": 56360
+			},
+			"text": " le digo, ¿y usted por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,100",
+				"to": "00:00:59,400"
+			},
+			"offsets": {
+				"from": 57100,
+				"to": 59400
+			},
+			"text": " ¿Usted nomás por el chisme?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,660",
+				"to": "00:01:01,200"
+			},
+			"offsets": {
+				"from": 59660,
+				"to": 61200
+			},
+			"text": " O sea, yo estaba discutiendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,200",
+				"to": "00:01:04,880"
+			},
+			"offsets": {
+				"from": 61200,
+				"to": 64880
+			},
+			"text": " y cuando yo me identifiqué como el hermano del dueño de esa"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,880",
+				"to": "00:01:05,520"
+			},
+			"offsets": {
+				"from": 64880,
+				"to": 65520
+			},
+			"text": " empresa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,640",
+				"to": "00:01:09,990"
+			},
+			"offsets": {
+				"from": 66640,
+				"to": 69990
+			},
+			"text": " la gente con la que yo estaba discutiendo se roba mis"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,990",
+				"to": "00:01:11,480"
+			},
+			"offsets": {
+				"from": 69990,
+				"to": 71480
+			},
+			"text": " fotografías"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,480",
+				"to": "00:01:14,760"
+			},
+			"offsets": {
+				"from": 71480,
+				"to": 74760
+			},
+			"text": " y hacen una conversación falsa de WhatsApp"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,760",
+				"to": "00:01:19,860"
+			},
+			"offsets": {
+				"from": 74760,
+				"to": 79860
+			},
+			"text": " donde pulsan mi fotografía con el pseudónimo o el apodo de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,860",
+				"to": "00:01:21,160"
+			},
+			"offsets": {
+				"from": 79860,
+				"to": 81160
+			},
+			"text": " El Jaguar."
+		}
+	]
+}

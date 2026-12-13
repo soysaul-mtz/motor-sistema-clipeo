@@ -1,0 +1,98 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,750"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2750
+			},
+			"text": " Lo que te quiero transmitir es que hábitos que te mantienen"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,750",
+				"to": "00:00:05,860"
+			},
+			"offsets": {
+				"from": 2750,
+				"to": 5860
+			},
+			"text": " pobre, güey, es gastar todo lo que tienes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,460",
+				"to": "00:00:09,420"
+			},
+			"offsets": {
+				"from": 6460,
+				"to": 9420
+			},
+			"text": " Y cómo quieres que ahorre, cómo quieres si gano el mínimo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,880",
+				"to": "00:00:12,260"
+			},
+			"offsets": {
+				"from": 9880,
+				"to": 12260
+			},
+			"text": " Siempre puedes encontrar la forma, güey."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,680",
+				"to": "00:00:15,270"
+			},
+			"offsets": {
+				"from": 12680,
+				"to": 15270
+			},
+			"text": " Si tienes disciplina financiera, güey, chiquito así,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,270",
+				"to": "00:00:17,840"
+			},
+			"offsets": {
+				"from": 15270,
+				"to": 17840
+			},
+			"text": " poquito, güey, para ahorrar algo, güey."
+		}
+	]
+}

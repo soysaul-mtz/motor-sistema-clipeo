@@ -1,0 +1,659 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,600"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2600
+			},
+			"text": " Al inicio, no te voy a mentir, fue un ambiente un poco raro"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,600",
+				"to": "00:00:03,960"
+			},
+			"offsets": {
+				"from": 2600,
+				"to": 3960
+			},
+			"text": " para mí, al final del día."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,240",
+				"to": "00:00:07,910"
+			},
+			"offsets": {
+				"from": 4240,
+				"to": 7910
+			},
+			"text": " Claro, ¿cómo no? Un poco raro hasta la madre de raro, puro"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,910",
+				"to": "00:00:09,320"
+			},
+			"offsets": {
+				"from": 7910,
+				"to": 9320
+			},
+			"text": " señoras y señoras."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,480",
+				"to": "00:00:13,030"
+			},
+			"offsets": {
+				"from": 9480,
+				"to": 13030
+			},
+			"text": " Yo vengo a juntarme con chavos de mi edad, etcétera, y me pones"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,030",
+				"to": "00:00:14,780"
+			},
+			"offsets": {
+				"from": 13030,
+				"to": 14780
+			},
+			"text": " con gente que no rozaba mi edad."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,960",
+				"to": "00:00:18,560"
+			},
+			"offsets": {
+				"from": 14960,
+				"to": 18560
+			},
+			"text": " Tenían 30 años, 40 años, todos tenían empresas, todos eran"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,560",
+				"to": "00:00:20,020"
+			},
+			"offsets": {
+				"from": 18560,
+				"to": 20020
+			},
+			"text": " exitosos, etcétera."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,400",
+				"to": "00:00:21,160"
+			},
+			"offsets": {
+				"from": 20400,
+				"to": 21160
+			},
+			"text": " Negocio esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,740",
+				"to": "00:00:24,370"
+			},
+			"offsets": {
+				"from": 21740,
+				"to": 24370
+			},
+			"text": " Exactamente, y yo sí me sentí como desentonado porque la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,370",
+				"to": "00:00:26,120"
+			},
+			"offsets": {
+				"from": 24370,
+				"to": 26120
+			},
+			"text": " gente llegaba a preguntarme,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,120",
+				"to": "00:00:28,170"
+			},
+			"offsets": {
+				"from": 26120,
+				"to": 28170
+			},
+			"text": " oye, ¿y tú quién eres? Pues yo me llamo Diego y tengo 17"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,170",
+				"to": "00:00:29,280"
+			},
+			"offsets": {
+				"from": 28170,
+				"to": 29280
+			},
+			"text": " años y me metió mi alma."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,560",
+				"to": "00:00:33,940"
+			},
+			"offsets": {
+				"from": 29560,
+				"to": 33940
+			},
+			"text": " ¿Qué pedo con eso? Exacto, ¿qué pedo con eso?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,000",
+				"to": "00:00:35,960"
+			},
+			"offsets": {
+				"from": 34000,
+				"to": 35960
+			},
+			"text": " Y ya les contaba, pues estoy empezando un negocio, tal, tal,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,960",
+				"to": "00:00:36,800"
+			},
+			"offsets": {
+				"from": 35960,
+				"to": 36800
+			},
+			"text": " tal, tal, tal, tal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,620",
+				"to": "00:00:40,380"
+			},
+			"offsets": {
+				"from": 37620,
+				"to": 40380
+			},
+			"text": " Y la realidad es que cuando yo empecé a hablar con la gente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,380",
+				"to": "00:00:41,500"
+			},
+			"offsets": {
+				"from": 40380,
+				"to": 41500
+			},
+			"text": " del Mastermind"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,500",
+				"to": "00:00:43,650"
+			},
+			"offsets": {
+				"from": 41500,
+				"to": 43650
+			},
+			"text": " y les contaba que me estaba empezando a dedicar, apenas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,650",
+				"to": "00:00:45,480"
+			},
+			"offsets": {
+				"from": 43650,
+				"to": 45480
+			},
+			"text": " estaba empezando mi negocio de inteligencia artificial."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,580",
+				"to": "00:00:48,460"
+			},
+			"offsets": {
+				"from": 46580,
+				"to": 48460
+			},
+			"text": " ¿Ya habías tomado la decisión de no entrar a la universidad?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,240",
+				"to": "00:00:49,880"
+			},
+			"offsets": {
+				"from": 49240,
+				"to": 49880
+			},
+			"text": " ¿O todavía no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,960",
+				"to": "00:00:52,470"
+			},
+			"offsets": {
+				"from": 49960,
+				"to": 52470
+			},
+			"text": " Yo personalmente sí, era una discusión que todavía tenía"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,470",
+				"to": "00:00:53,120"
+			},
+			"offsets": {
+				"from": 52470,
+				"to": 53120
+			},
+			"text": " con mi mamá,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,120",
+				"to": "00:00:55,260"
+			},
+			"offsets": {
+				"from": 53120,
+				"to": 55260
+			},
+			"text": " pero yo personalmente estaba completamente decidido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,380",
+				"to": "00:00:59,120"
+			},
+			"offsets": {
+				"from": 56380,
+				"to": 59120
+			},
+			"text": " Y en el Mastermind fue donde me di cuenta que a lo mejor"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,120",
+				"to": "00:01:02,760"
+			},
+			"offsets": {
+				"from": 59120,
+				"to": 62760
+			},
+			"text": " o sea, fue algo que reforzó la idea de que, ok, puedo vivir"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,760",
+				"to": "00:01:03,300"
+			},
+			"offsets": {
+				"from": 62760,
+				"to": 63300
+			},
+			"text": " de esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,960",
+				"to": "00:01:05,700"
+			},
+			"offsets": {
+				"from": 63960,
+				"to": 65700
+			},
+			"text": " ¿Por qué? Porque yo le comentaba a la gente la idea de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,700",
+				"to": "00:01:07,260"
+			},
+			"offsets": {
+				"from": 65700,
+				"to": 67260
+			},
+			"text": " inteligencia artificial que yo tenía,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,780",
+				"to": "00:01:11,070"
+			},
+			"offsets": {
+				"from": 67780,
+				"to": 71070
+			},
+			"text": " de mi negocio, y me decían, oye, me interesa, te paso mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,070",
+				"to": "00:01:11,440"
+			},
+			"offsets": {
+				"from": 71070,
+				"to": 71440
+			},
+			"text": " contacto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,640",
+				"to": "00:01:13,620"
+			},
+			"offsets": {
+				"from": 71640,
+				"to": 73620
+			},
+			"text": " Iba con otra persona, le comentaba, oye, me interesa, te"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,620",
+				"to": "00:01:14,400"
+			},
+			"offsets": {
+				"from": 73620,
+				"to": 74400
+			},
+			"text": " paso mi contacto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,040",
+				"to": "00:01:17,220"
+			},
+			"offsets": {
+				"from": 75040,
+				"to": 77220
+			},
+			"text": " Y algo que yo le tenía mucho tabú, que era la adquisición"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,220",
+				"to": "00:01:21,100"
+			},
+			"offsets": {
+				"from": 77220,
+				"to": 81100
+			},
+			"text": " de clientes en el Mastermind se hizo relativamente fácil."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,260",
+				"to": "00:01:23,950"
+			},
+			"offsets": {
+				"from": 81260,
+				"to": 83950
+			},
+			"text": " Y ahí fue algo que me abrió las puertas y me abrió la visión"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,950",
+				"to": "00:01:26,280"
+			},
+			"offsets": {
+				"from": 83950,
+				"to": 86280
+			},
+			"text": " de, ok, yo puedo hacer esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,540",
+				"to": "00:01:29,620"
+			},
+			"offsets": {
+				"from": 86540,
+				"to": 89620
+			},
+			"text": " Y si hay gente aquí exitosa que ha tenido éxito, si hay"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,620",
+				"to": "00:01:32,900"
+			},
+			"offsets": {
+				"from": 89620,
+				"to": 92900
+			},
+			"text": " gente aquí exitosa que lo ha podido hacer,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,020",
+				"to": "00:01:33,540"
+			},
+			"offsets": {
+				"from": 93020,
+				"to": 93540
+			},
+			"text": " ¿por qué yo no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,380",
+				"to": "00:01:37,000"
+			},
+			"offsets": {
+				"from": 94380,
+				"to": 97000
+			},
+			"text": " Eso es lo que más me regaló el Mastermind."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,560",
+				"to": "00:01:41,280"
+			},
+			"offsets": {
+				"from": 97560,
+				"to": 101280
+			},
+			"text": " ¿En qué momento te hizo clic y pasaste de estar raro, aburrido"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,280",
+				"to": "00:01:42,500"
+			},
+			"offsets": {
+				"from": 101280,
+				"to": 102500
+			},
+			"text": " o adaptarte?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,900",
+				"to": "00:01:44,240"
+			},
+			"offsets": {
+				"from": 102900,
+				"to": 104240
+			},
+			"text": " ¿Pasó algo en específico o no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,900",
+				"to": "00:01:48,960"
+			},
+			"offsets": {
+				"from": 104900,
+				"to": 108960
+			},
+			"text": " No sé si pasó algo en específico, o sea, yo cuando llegué"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,960",
+				"to": "00:01:50,460"
+			},
+			"offsets": {
+				"from": 108960,
+				"to": 110460
+			},
+			"text": " no hablé con nadie,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,580",
+				"to": "00:01:52,520"
+			},
+			"offsets": {
+				"from": 110580,
+				"to": 112520
+			},
+			"text": " o sea, era muy complicado para mí relacionarme."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,660",
+				"to": "00:01:55,550"
+			},
+			"offsets": {
+				"from": 112660,
+				"to": 115550
+			},
+			"text": " Yo creo que fue hasta las primeras cinco interacciones en"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,550",
+				"to": "00:01:57,940"
+			},
+			"offsets": {
+				"from": 115550,
+				"to": 117940
+			},
+			"text": " general que dije, ok,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,260",
+				"to": "00:02:00,600"
+			},
+			"offsets": {
+				"from": 118260,
+				"to": 120600
+			},
+			"text": " es hora de empezar a hablar con más gente, etcétera, etcétera."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,900",
+				"to": "00:02:04,460"
+			},
+			"offsets": {
+				"from": 120900,
+				"to": 124460
+			},
+			"text": " Decidí, no me voy a sentar ni con mi mamá ni con mi hermano,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,460",
+				"to": "00:02:06,300"
+			},
+			"offsets": {
+				"from": 124460,
+				"to": 126300
+			},
+			"text": " me quiero poner incómodo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,300",
+				"to": "00:02:09,300"
+			},
+			"offsets": {
+				"from": 126300,
+				"to": 129300
+			},
+			"text": " y voy a decidir sentarme en un lugar completamente aleatorio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,820",
+				"to": "00:02:11,970"
+			},
+			"offsets": {
+				"from": 129820,
+				"to": 131970
+			},
+			"text": " quien me toque a los lados, no me importa, voy a platicar"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,970",
+				"to": "00:02:12,600"
+			},
+			"offsets": {
+				"from": 131970,
+				"to": 132600
+			},
+			"text": " con ellos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,700",
+				"to": "00:02:15,600"
+			},
+			"offsets": {
+				"from": 133700,
+				"to": 135600
+			},
+			"text": " Y pues fue poco a poco."
+		}
+	]
+}

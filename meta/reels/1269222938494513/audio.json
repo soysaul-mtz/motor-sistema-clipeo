@@ -1,0 +1,758 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,080"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2080
+			},
+			"text": " ¿Es obligatorio dejar propinas a los meseros?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,640",
+				"to": "00:00:04,580"
+			},
+			"offsets": {
+				"from": 2640,
+				"to": 4580
+			},
+			"text": " No, no, evidentemente no es obligatorio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,680",
+				"to": "00:00:08,520"
+			},
+			"offsets": {
+				"from": 4680,
+				"to": 8520
+			},
+			"text": " La propina es una aportación voluntaria de un comensal"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,520",
+				"to": "00:00:12,360"
+			},
+			"offsets": {
+				"from": 8520,
+				"to": 12360
+			},
+			"text": " que se sintió realmente atendido con un servicio excedido"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,360",
+				"to": "00:00:15,540"
+			},
+			"offsets": {
+				"from": 12360,
+				"to": 15540
+			},
+			"text": " para hacer que el cliente pase una excelente experiencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,180",
+				"to": "00:00:21,540"
+			},
+			"offsets": {
+				"from": 16180,
+				"to": 21540
+			},
+			"text": " Sin embargo, hay una mala práctica en algunos negocios"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,540",
+				"to": "00:00:26,500"
+			},
+			"offsets": {
+				"from": 21540,
+				"to": 26500
+			},
+			"text": " y sobre todo en algunos estados en donde aplican prácticamente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,500",
+				"to": "00:00:31,200"
+			},
+			"offsets": {
+				"from": 26500,
+				"to": 31200
+			},
+			"text": " es que se vuelve como un grupo interno"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,200",
+				"to": "00:00:35,320"
+			},
+			"offsets": {
+				"from": 31200,
+				"to": 35320
+			},
+			"text": " en donde ya exigen al mismo personal ciertos porcentajes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,320",
+				"to": "00:00:38,170"
+			},
+			"offsets": {
+				"from": 35320,
+				"to": 38170
+			},
+			"text": " Oye, tanto para cocina, tanto para capitanes, tanto para"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,170",
+				"to": "00:00:38,500"
+			},
+			"offsets": {
+				"from": 38170,
+				"to": 38500
+			},
+			"text": " gerentes"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,500",
+				"to": "00:00:41,190"
+			},
+			"offsets": {
+				"from": 38500,
+				"to": 41190
+			},
+			"text": " y total que un mesero llega a trabajar y ya de entrada ya"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,190",
+				"to": "00:00:42,600"
+			},
+			"offsets": {
+				"from": 41190,
+				"to": 42600
+			},
+			"text": " trae menos el 15%."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,600",
+				"to": "00:00:48,120"
+			},
+			"offsets": {
+				"from": 42600,
+				"to": 48120
+			},
+			"text": " Entonces, esa es una situación en la que te obliga casi a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,120",
+				"to": "00:00:49,760"
+			},
+			"offsets": {
+				"from": 48120,
+				"to": 49760
+			},
+			"text": " los restaurantes"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,760",
+				"to": "00:00:52,080"
+			},
+			"offsets": {
+				"from": 49760,
+				"to": 52080
+			},
+			"text": " los que lo hacen, la verdad es que muy mal hecho porque no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,080",
+				"to": "00:00:52,760"
+			},
+			"offsets": {
+				"from": 52080,
+				"to": 52760
+			},
+			"text": " es obligatorio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,240",
+				"to": "00:00:58,600"
+			},
+			"offsets": {
+				"from": 53240,
+				"to": 58600
+			},
+			"text": " Pero internamente hay una como exigencia de buscar cómo sí"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,600",
+				"to": "00:00:59,360"
+			},
+			"offsets": {
+				"from": 58600,
+				"to": 59360
+			},
+			"text": " lograr"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,360",
+				"to": "00:01:02,960"
+			},
+			"offsets": {
+				"from": 59360,
+				"to": 62960
+			},
+			"text": " y el mesero con tal de no perder o poner de su dinero para"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,960",
+				"to": "00:01:04,820"
+			},
+			"offsets": {
+				"from": 62960,
+				"to": 64820
+			},
+			"text": " repartir el dinero que le corresponde"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,820",
+				"to": "00:01:12,080"
+			},
+			"offsets": {
+				"from": 64820,
+				"to": 72080
+			},
+			"text": " a veces sin autorización tachonea el voucher y se lo hace"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,080",
+				"to": "00:01:12,920"
+			},
+			"offsets": {
+				"from": 72080,
+				"to": 72920
+			},
+			"text": " llegar al cliente."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,060",
+				"to": "00:01:16,310"
+			},
+			"offsets": {
+				"from": 73060,
+				"to": 76310
+			},
+			"text": " Cuando la marca ni siquiera lo autorizó, pero son cosas que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,310",
+				"to": "00:01:17,120"
+			},
+			"offsets": {
+				"from": 76310,
+				"to": 77120
+			},
+			"text": " se detectan,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,200",
+				"to": "00:01:19,640"
+			},
+			"offsets": {
+				"from": 77200,
+				"to": 79640
+			},
+			"text": " se da de baja la persona, pero ya te ocasionó un problema"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,640",
+				"to": "00:01:20,320"
+			},
+			"offsets": {
+				"from": 79640,
+				"to": 80320
+			},
+			"text": " con Profeco,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,760",
+				"to": "00:01:23,020"
+			},
+			"offsets": {
+				"from": 80760,
+				"to": 83020
+			},
+			"text": " ya te ocasionó un problema en redes sociales,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,560",
+				"to": "00:01:26,860"
+			},
+			"offsets": {
+				"from": 83560,
+				"to": 86860
+			},
+			"text": " ya hizo todo un tema y dejó de ir la gente contigo por un"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,860",
+				"to": "00:01:27,560"
+			},
+			"offsets": {
+				"from": 86860,
+				"to": 87560
+			},
+			"text": " empleado"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,560",
+				"to": "00:01:30,800"
+			},
+			"offsets": {
+				"from": 87560,
+				"to": 90800
+			},
+			"text": " que tenía un mal día, que tomó una mala decisión"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,800",
+				"to": "00:01:35,390"
+			},
+			"offsets": {
+				"from": 90800,
+				"to": 95390
+			},
+			"text": " y quiere desprestigiar toda una estructura de operación de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,390",
+				"to": "00:01:36,480"
+			},
+			"offsets": {
+				"from": 95390,
+				"to": 96480
+			},
+			"text": " muchos años de un negocio."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,900",
+				"to": "00:01:39,750"
+			},
+			"offsets": {
+				"from": 96900,
+				"to": 99750
+			},
+			"text": " Entonces, yo creo que los restaurantes y las marcas no lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,750",
+				"to": "00:01:40,080"
+			},
+			"offsets": {
+				"from": 99750,
+				"to": 100080
+			},
+			"text": " hacen,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,260",
+				"to": "00:01:44,240"
+			},
+			"offsets": {
+				"from": 100260,
+				"to": 104240
+			},
+			"text": " más bien es una mala práctica interna que a veces se da,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,320",
+				"to": "00:01:46,400"
+			},
+			"offsets": {
+				"from": 104320,
+				"to": 106400
+			},
+			"text": " pero no es obligatorio, Jorge, no, no, para nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,620",
+				"to": "00:01:48,680"
+			},
+			"offsets": {
+				"from": 106620,
+				"to": 108680
+			},
+			"text": " ¿Qué es lo que más te ha funcionado a ti para retener"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,680",
+				"to": "00:01:49,920"
+			},
+			"offsets": {
+				"from": 108680,
+				"to": 109920
+			},
+			"text": " talento en estos años?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,180",
+				"to": "00:01:51,900"
+			},
+			"offsets": {
+				"from": 110180,
+				"to": 111900
+			},
+			"text": " Muchas veces uno cree que es el dinero,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,360",
+				"to": "00:01:57,060"
+			},
+			"offsets": {
+				"from": 112360,
+				"to": 117060
+			},
+			"text": " pero siento que a veces el reconocimiento puede hacer que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,060",
+				"to": "00:01:59,280"
+			},
+			"offsets": {
+				"from": 117060,
+				"to": 119280
+			},
+			"text": " el talento siga contigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,520",
+				"to": "00:02:03,730"
+			},
+			"offsets": {
+				"from": 119520,
+				"to": 123730
+			},
+			"text": " Y creo que la falta de reconocimiento a tu gente es un tema"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,730",
+				"to": "00:02:04,740"
+			},
+			"offsets": {
+				"from": 123730,
+				"to": 124740
+			},
+			"text": " en el cual"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,740",
+				"to": "00:02:09,410"
+			},
+			"offsets": {
+				"from": 124740,
+				"to": 129410
+			},
+			"text": " no se siente reconocido, no se siente valorado, no se siente"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,410",
+				"to": "00:02:10,200"
+			},
+			"offsets": {
+				"from": 129410,
+				"to": 130200
+			},
+			"text": " apoyado"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,200",
+				"to": "00:02:13,050"
+			},
+			"offsets": {
+				"from": 130200,
+				"to": 133050
+			},
+			"text": " y es por eso que muchas veces, aunque no le toquen la"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,050",
+				"to": "00:02:13,380"
+			},
+			"offsets": {
+				"from": 133050,
+				"to": 133380
+			},
+			"text": " puerta,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,580",
+				"to": "00:02:16,600"
+			},
+			"offsets": {
+				"from": 133580,
+				"to": 136600
+			},
+			"text": " él va a salir a buscarla, porque busca el reconocimiento."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,180",
+				"to": "00:02:21,760"
+			},
+			"offsets": {
+				"from": 137180,
+				"to": 141760
+			},
+			"text": " Entonces, como líder, si no estás atento a esas situaciones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,760",
+				"to": "00:02:24,800"
+			},
+			"offsets": {
+				"from": 141760,
+				"to": 144800
+			},
+			"text": " a esas personas, o no estás involucrado en tu negocio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,060",
+				"to": "00:02:26,800"
+			},
+			"offsets": {
+				"from": 145060,
+				"to": 146800
+			},
+			"text": " cuando menos te ves, ¿y por qué se me fue?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,020",
+				"to": "00:02:29,960"
+			},
+			"offsets": {
+				"from": 147020,
+				"to": 149960
+			},
+			"text": " Porque alguien más tuvo la capacidad de ver el talento de"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,960",
+				"to": "00:02:30,780"
+			},
+			"offsets": {
+				"from": 149960,
+				"to": 150780
+			},
+			"text": " esa persona,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,000",
+				"to": "00:02:34,820"
+			},
+			"offsets": {
+				"from": 151000,
+				"to": 154820
+			},
+			"text": " de ver el esfuerzo que hace, y alguien más lo reconoció, y"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,820",
+				"to": "00:02:35,580"
+			},
+			"offsets": {
+				"from": 154820,
+				"to": 155580
+			},
+			"text": " no tú."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,040",
+				"to": "00:02:38,960"
+			},
+			"offsets": {
+				"from": 156040,
+				"to": 158960
+			},
+			"text": " Entonces ahí es donde dices, ching, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,000",
+				"to": "00:02:41,640"
+			},
+			"offsets": {
+				"from": 159000,
+				"to": 161640
+			},
+			"text": " Entonces después andas volviendo a hablar para que regrese,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,000",
+				"to": "00:02:45,640"
+			},
+			"offsets": {
+				"from": 162000,
+				"to": 165640
+			},
+			"text": " porque en su momento no tuviste la oportunidad de valorarlo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,960",
+				"to": "00:02:50,440"
+			},
+			"offsets": {
+				"from": 165960,
+				"to": 170440
+			},
+			"text": " de reconocerlo, y de hacerlo, pues, parte importante, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,440",
+				"to": "00:02:51,220"
+			},
+			"offsets": {
+				"from": 170440,
+				"to": 171220
+			},
+			"text": " Hacerlo sentir parte."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:51,220",
+				"to": "00:02:54,840"
+			},
+			"offsets": {
+				"from": 171220,
+				"to": 174840
+			},
+			"text": " Creo que el reconocimiento del día a día, tal vez no tuyo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,180",
+				"to": "00:02:56,980"
+			},
+			"offsets": {
+				"from": 175180,
+				"to": 176980
+			},
+			"text": " pero de los líderes que están adentro,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,640",
+				"to": "00:03:01,480"
+			},
+			"offsets": {
+				"from": 177640,
+				"to": 181480
+			},
+			"text": " puede hacer que la gente se sienta mucho más valorada,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,800",
+				"to": "00:03:03,760"
+			},
+			"offsets": {
+				"from": 181800,
+				"to": 183760
+			},
+			"text": " y eso puede hacer más que el dinero,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:04,620",
+				"to": "00:03:06,600"
+			},
+			"offsets": {
+				"from": 184620,
+				"to": 186600
+			},
+			"text": " que la persona decida quedarse contigo."
+		}
+	]
+}

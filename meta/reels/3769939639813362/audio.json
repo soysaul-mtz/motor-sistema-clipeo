@@ -1,0 +1,1561 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,580"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2580
+			},
+			"text": " Hay un libro que se llama El almanaque de Naval Ravikant."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,200",
+				"to": "00:00:03,640"
+			},
+			"offsets": {
+				"from": 3200,
+				"to": 3640
+			},
+			"text": " No lo ubico."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,700",
+				"to": "00:00:04,380"
+			},
+			"offsets": {
+				"from": 3700,
+				"to": 4380
+			},
+			"text": " Súper buen libro."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,520",
+				"to": "00:00:08,700"
+			},
+			"offsets": {
+				"from": 4520,
+				"to": 8700
+			},
+			"text": " Yo lo escuché por primera vez por Javier Martínez Morodo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,120",
+				"to": "00:00:10,820"
+			},
+			"offsets": {
+				"from": 9120,
+				"to": 10820
+			},
+			"text": " Un tiempo lo mencionaba mucho en sus redes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,340",
+				"to": "00:00:13,940"
+			},
+			"offsets": {
+				"from": 11340,
+				"to": 13940
+			},
+			"text": " Lo pedí, lo leí, me encantó."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,060",
+				"to": "00:00:14,680"
+			},
+			"offsets": {
+				"from": 14060,
+				"to": 14680
+			},
+			"text": " Y el almanaque."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,940",
+				"to": "00:00:16,340"
+			},
+			"offsets": {
+				"from": 14940,
+				"to": 16340
+			},
+			"text": " Y te hablaba como de..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,340",
+				"to": "00:00:18,740"
+			},
+			"offsets": {
+				"from": 16340,
+				"to": 18740
+			},
+			"text": " Me acuerdo muy bien que te hablaba de tres palancas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,480",
+				"to": "00:00:19,660"
+			},
+			"offsets": {
+				"from": 19480,
+				"to": 19660
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,320",
+				"to": "00:00:22,120"
+			},
+			"offsets": {
+				"from": 20320,
+				"to": 22120
+			},
+			"text": " Una palanca es la gente, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,260",
+				"to": "00:00:23,560"
+			},
+			"offsets": {
+				"from": 22260,
+				"to": 23560
+			},
+			"text": " Es muy antiguo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,640",
+				"to": "00:00:25,600"
+			},
+			"offsets": {
+				"from": 23640,
+				"to": 25600
+			},
+			"text": " O sea, la gente te sirve para..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,600",
+				"to": "00:00:26,960"
+			},
+			"offsets": {
+				"from": 25600,
+				"to": 26960
+			},
+			"text": " Tú, por más que seas muy fregón, Jorge,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,040",
+				"to": "00:00:28,820"
+			},
+			"offsets": {
+				"from": 27040,
+				"to": 28820
+			},
+			"text": " pues tienes un horario y tiempo limitados, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,820",
+				"to": "00:00:29,040"
+			},
+			"offsets": {
+				"from": 28820,
+				"to": 29040
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,220",
+				"to": "00:00:30,440"
+			},
+			"offsets": {
+				"from": 29220,
+				"to": 30440
+			},
+			"text": " Tú solo no vas a poder hacer mucho."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,500",
+				"to": "00:00:31,340"
+			},
+			"offsets": {
+				"from": 30500,
+				"to": 31340
+			},
+			"text": " Es como un autoempleado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,340",
+				"to": "00:00:33,680"
+			},
+			"offsets": {
+				"from": 32340,
+				"to": 33680
+			},
+			"text": " Puede ganar mucha lana y ser más exitoso,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,800",
+				"to": "00:00:34,600"
+			},
+			"offsets": {
+				"from": 33800,
+				"to": 34600
+			},
+			"text": " pero va a estar limitado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,680",
+				"to": "00:00:35,880"
+			},
+			"offsets": {
+				"from": 34680,
+				"to": 35880
+			},
+			"text": " Nunca va a tener un crecimiento exponencial"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,880",
+				"to": "00:00:37,260"
+			},
+			"offsets": {
+				"from": 35880,
+				"to": 37260
+			},
+			"text": " porque tiene la mitad antes del tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,380",
+				"to": "00:00:41,180"
+			},
+			"offsets": {
+				"from": 37380,
+				"to": 41180
+			},
+			"text": " A través de gente que te ayude a construir algo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,300",
+				"to": "00:00:43,140"
+			},
+			"offsets": {
+				"from": 41300,
+				"to": 43140
+			},
+			"text": " pues puedes hacer muchas más cosas, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,140",
+				"to": "00:00:44,300"
+			},
+			"offsets": {
+				"from": 43140,
+				"to": 44300
+			},
+			"text": " Es una primera palanca en la gente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,120",
+				"to": "00:00:46,920"
+			},
+			"offsets": {
+				"from": 45120,
+				"to": 46920
+			},
+			"text": " Otra palanca importante es la lana, el dinero."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,120",
+				"to": "00:00:49,920"
+			},
+			"offsets": {
+				"from": 48120,
+				"to": 49920
+			},
+			"text": " Se habla mucho del apalancamiento financiero,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,980",
+				"to": "00:00:50,420"
+			},
+			"offsets": {
+				"from": 49980,
+				"to": 50420
+			},
+			"text": " luego le tira,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,500",
+				"to": "00:00:52,380"
+			},
+			"offsets": {
+				"from": 50500,
+				"to": 52380
+			},
+			"text": " pero pues es una palanca de las más poderosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,280",
+				"to": "00:00:55,560"
+			},
+			"offsets": {
+				"from": 53280,
+				"to": 55560
+			},
+			"text": " Que yo la utilizo mucho en todo mi tema inmobiliario, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,560",
+				"to": "00:00:56,740"
+			},
+			"offsets": {
+				"from": 55560,
+				"to": 56740
+			},
+			"text": " Yo cuando hago un edificio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,820",
+				"to": "00:00:59,080"
+			},
+			"offsets": {
+				"from": 56820,
+				"to": 59080
+			},
+			"text": " pues claramente no tengo todo el dinero para hacer el edificio."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,000",
+				"to": "00:01:01,040"
+			},
+			"offsets": {
+				"from": 60000,
+				"to": 61040
+			},
+			"text": " Alguien me pone el terreno,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,800",
+				"to": "00:01:02,940"
+			},
+			"offsets": {
+				"from": 61800,
+				"to": 62940
+			},
+			"text": " prevendo y tengo lana,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,140",
+				"to": "00:01:03,640"
+			},
+			"offsets": {
+				"from": 63140,
+				"to": 63640
+			},
+			"text": " pido un crédito,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,720",
+				"to": "00:01:05,200"
+			},
+			"offsets": {
+				"from": 63720,
+				"to": 65200
+			},
+			"text": " entonces me apalanco financieramente, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,200",
+				"to": "00:01:06,720"
+			},
+			"offsets": {
+				"from": 65200,
+				"to": 66720
+			},
+			"text": " Y eso sirve en todos los negocios."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,840",
+				"to": "00:01:07,620"
+			},
+			"offsets": {
+				"from": 66840,
+				"to": 67620
+			},
+			"text": " Si tienes una cafetería,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,100",
+				"to": "00:01:08,880"
+			},
+			"offsets": {
+				"from": 68100,
+				"to": 68880
+			},
+			"text": " igual tú no tienes dinero,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,000",
+				"to": "00:01:10,800"
+			},
+			"offsets": {
+				"from": 69000,
+				"to": 70800
+			},
+			"text": " pero tu compadre sí tiene,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,280",
+				"to": "00:01:12,560"
+			},
+			"offsets": {
+				"from": 71280,
+				"to": 72560
+			},
+			"text": " tú lo operas y él pone la lana,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,700",
+				"to": "00:01:15,120"
+			},
+			"offsets": {
+				"from": 72700,
+				"to": 75120
+			},
+			"text": " y casi todo el mundo se apalanca sin saber a través de la lana."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,240",
+				"to": "00:01:15,380"
+			},
+			"offsets": {
+				"from": 75240,
+				"to": 75380
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,680",
+				"to": "00:01:16,580"
+			},
+			"offsets": {
+				"from": 75680,
+				"to": 76580
+			},
+			"text": " Entre más lo domines,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,780",
+				"to": "00:01:18,720"
+			},
+			"offsets": {
+				"from": 77780,
+				"to": 78720
+			},
+			"text": " sí es exponencial."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,880",
+				"to": "00:01:19,000"
+			},
+			"offsets": {
+				"from": 78880,
+				"to": 79000
+			},
+			"text": " O sea,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,140",
+				"to": "00:01:19,760"
+			},
+			"offsets": {
+				"from": 79140,
+				"to": 79760
+			},
+			"text": " es uno de los,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,960",
+				"to": "00:01:21,540"
+			},
+			"offsets": {
+				"from": 79960,
+				"to": 81540
+			},
+			"text": " te respondo también a una anterior pregunta,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,860",
+				"to": "00:01:24,940"
+			},
+			"offsets": {
+				"from": 82860,
+				"to": 84940
+			},
+			"text": " el aprender a mover la lana de terceros,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,420",
+				"to": "00:01:26,580"
+			},
+			"offsets": {
+				"from": 85420,
+				"to": 86580
+			},
+			"text": " responsablemente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,640",
+				"to": "00:01:27,720"
+			},
+			"offsets": {
+				"from": 86640,
+				"to": 87720
+			},
+			"text": " con un buen modelo de negocio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,580",
+				"to": "00:01:29,580"
+			},
+			"offsets": {
+				"from": 88580,
+				"to": 89580
+			},
+			"text": " pues es lo que hace que puedas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,040",
+				"to": "00:01:30,480"
+			},
+			"offsets": {
+				"from": 90040,
+				"to": 90480
+			},
+			"text": " eso a mí me,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,200",
+				"to": "00:01:33,600"
+			},
+			"offsets": {
+				"from": 91200,
+				"to": 93600
+			},
+			"text": " si yo tenía que haber hecho un edificio en 30 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,980",
+				"to": "00:01:34,240"
+			},
+			"offsets": {
+				"from": 93980,
+				"to": 94240
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,440",
+				"to": "00:01:37,260"
+			},
+			"offsets": {
+				"from": 94440,
+				"to": 97260
+			},
+			"text": " Pues por eso lo hice en 25 años antes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,420",
+				"to": "00:01:38,560"
+			},
+			"offsets": {
+				"from": 97420,
+				"to": 98560
+			},
+			"text": " por el apalancamiento financiero."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,940",
+				"to": "00:01:39,840"
+			},
+			"offsets": {
+				"from": 98940,
+				"to": 99840
+			},
+			"text": " Pero la tercera,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,060",
+				"to": "00:01:43,040"
+			},
+			"offsets": {
+				"from": 101060,
+				"to": 103040
+			},
+			"text": " y puede ser que sea la más poderosa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,220",
+				"to": "00:01:44,880"
+			},
+			"offsets": {
+				"from": 103220,
+				"to": 104880
+			},
+			"text": " y que la gente todavía no acaba de entender,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,100",
+				"to": "00:01:47,080"
+			},
+			"offsets": {
+				"from": 105100,
+				"to": 107080
+			},
+			"text": " es la apalanca en temas digitales."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,380",
+				"to": "00:01:47,640"
+			},
+			"offsets": {
+				"from": 107380,
+				"to": 107640
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,800",
+				"to": "00:01:48,840"
+			},
+			"offsets": {
+				"from": 107800,
+				"to": 108840
+			},
+			"text": " Por eso sí le doy un 30,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,960",
+				"to": "00:01:51,180"
+			},
+			"offsets": {
+				"from": 108960,
+				"to": 111180
+			},
+			"text": " porque realmente para Crecer Brada sí fue el tema digital."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,880",
+				"to": "00:01:52,880"
+			},
+			"offsets": {
+				"from": 111880,
+				"to": 112880
+			},
+			"text": " Y lo hablamos la vez pasada,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,980",
+				"to": "00:01:53,080"
+			},
+			"offsets": {
+				"from": 112980,
+				"to": 113080
+			},
+			"text": " o sea,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,180",
+				"to": "00:01:53,640"
+			},
+			"offsets": {
+				"from": 113180,
+				"to": 113640
+			},
+			"text": " mucha gente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,720",
+				"to": "00:01:54,620"
+			},
+			"offsets": {
+				"from": 113720,
+				"to": 114620
+			},
+			"text": " mi empresa ha crecido mucho,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,720",
+				"to": "00:01:54,820"
+			},
+			"offsets": {
+				"from": 114720,
+				"to": 114820
+			},
+			"text": " sí,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,000",
+				"to": "00:01:56,300"
+			},
+			"offsets": {
+				"from": 115000,
+				"to": 116300
+			},
+			"text": " muchísimo en los últimos dos años,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,840",
+				"to": "00:01:58,660"
+			},
+			"offsets": {
+				"from": 116840,
+				"to": 118660
+			},
+			"text": " pero sigue habiendo empresas mucho más grandes que yo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,320",
+				"to": "00:02:00,780"
+			},
+			"offsets": {
+				"from": 119320,
+				"to": 120780
+			},
+			"text": " Pero miles y miles de personas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,980",
+				"to": "00:02:02,980"
+			},
+			"offsets": {
+				"from": 121980,
+				"to": 122980
+			},
+			"text": " por percepción de redes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,060",
+				"to": "00:02:04,040"
+			},
+			"offsets": {
+				"from": 123060,
+				"to": 124040
+			},
+			"text": " creen que yo soy mucho más grande."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,580",
+				"to": "00:02:04,860"
+			},
+			"offsets": {
+				"from": 124580,
+				"to": 124860
+			},
+			"text": " Ojo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,960",
+				"to": "00:02:07,020"
+			},
+			"offsets": {
+				"from": 124960,
+				"to": 127020
+			},
+			"text": " me ven en mis redes y confían en mí por mi familia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,120",
+				"to": "00:02:07,860"
+			},
+			"offsets": {
+				"from": 127120,
+				"to": 127860
+			},
+			"text": " por mi forma de ser."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,940",
+				"to": "00:02:09,710"
+			},
+			"offsets": {
+				"from": 127940,
+				"to": 129710
+			},
+			"text": " Entonces yo tengo un posicionamiento digital mucho más"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,710",
+				"to": "00:02:10,200"
+			},
+			"offsets": {
+				"from": 129710,
+				"to": 130200
+			},
+			"text": " importante,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,280",
+				"to": "00:02:11,080"
+			},
+			"offsets": {
+				"from": 130280,
+				"to": 131080
+			},
+			"text": " y eso hace que la gente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,740",
+				"to": "00:02:12,560"
+			},
+			"offsets": {
+				"from": 131740,
+				"to": 132560
+			},
+			"text": " pues prefiere ir conmigo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,220",
+				"to": "00:02:13,880"
+			},
+			"offsets": {
+				"from": 133220,
+				"to": 133880
+			},
+			"text": " Entonces la palanca,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,980",
+				"to": "00:02:16,420"
+			},
+			"offsets": {
+				"from": 133980,
+				"to": 136420
+			},
+			"text": " y la palanca digital en temas también de cursos o de"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,420",
+				"to": "00:02:17,020"
+			},
+			"offsets": {
+				"from": 136420,
+				"to": 137020
+			},
+			"text": " programación,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,120",
+				"to": "00:02:20,370"
+			},
+			"offsets": {
+				"from": 137120,
+				"to": 140370
+			},
+			"text": " pues también tu esfuerzo de uno lo puedes vender 10 mil"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,370",
+				"to": "00:02:20,880"
+			},
+			"offsets": {
+				"from": 140370,
+				"to": 140880
+			},
+			"text": " veces o 100,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,960",
+				"to": "00:02:24,140"
+			},
+			"offsets": {
+				"from": 140960,
+				"to": 144140
+			},
+			"text": " y tu costo es casi el mismo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,260",
+				"to": "00:02:24,620"
+			},
+			"offsets": {
+				"from": 144260,
+				"to": 144620
+			},
+			"text": " ¿sí me explico?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,000",
+				"to": "00:02:28,060"
+			},
+			"offsets": {
+				"from": 145000,
+				"to": 148060
+			},
+			"text": " Entonces esa palanca es enorme,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,280",
+				"to": "00:02:28,420"
+			},
+			"offsets": {
+				"from": 148280,
+				"to": 148420
+			},
+			"text": " o sea,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,500",
+				"to": "00:02:30,060"
+			},
+			"offsets": {
+				"from": 148500,
+				"to": 150060
+			},
+			"text": " el alcance de esto es enorme,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,240",
+				"to": "00:02:31,220"
+			},
+			"offsets": {
+				"from": 150240,
+				"to": 151220
+			},
+			"text": " y puede ser hasta ilimitado."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,840",
+				"to": "00:02:31,960"
+			},
+			"offsets": {
+				"from": 151840,
+				"to": 151960
+			},
+			"text": " O sea,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,020",
+				"to": "00:02:34,180"
+			},
+			"offsets": {
+				"from": 152020,
+				"to": 154180
+			},
+			"text": " a través de una plataforma que crees,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,800",
+				"to": "00:02:34,940"
+			},
+			"offsets": {
+				"from": 154800,
+				"to": 154940
+			},
+			"text": " mira,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,960",
+				"to": "00:02:35,360"
+			},
+			"offsets": {
+				"from": 154960,
+				"to": 155360
+			},
+			"text": " tengo un curso,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,480",
+				"to": "00:02:37,260"
+			},
+			"offsets": {
+				"from": 155480,
+				"to": 157260
+			},
+			"text": " voy a hablar de un curso que es lo más básico y sencillo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,320",
+				"to": "00:02:38,780"
+			},
+			"offsets": {
+				"from": 157320,
+				"to": 158780
+			},
+			"text": " pues tú ya te gastaste,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,860",
+				"to": "00:02:39,680"
+			},
+			"offsets": {
+				"from": 158860,
+				"to": 159680
+			},
+			"text": " lo grabaste,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,960",
+				"to": "00:02:40,480"
+			},
+			"offsets": {
+				"from": 159960,
+				"to": 160480
+			},
+			"text": " lo hiciste,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,600",
+				"to": "00:02:40,980"
+			},
+			"offsets": {
+				"from": 160600,
+				"to": 160980
+			},
+			"text": " todo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,420",
+				"to": "00:02:42,000"
+			},
+			"offsets": {
+				"from": 161420,
+				"to": 162000
+			},
+			"text": " y ahí lo tienes."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,180",
+				"to": "00:02:45,200"
+			},
+			"offsets": {
+				"from": 163180,
+				"to": 165200
+			},
+			"text": " Después ya lo montas en una plataforma,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,200",
+				"to": "00:02:46,660"
+			},
+			"offsets": {
+				"from": 165200,
+				"to": 166660
+			},
+			"text": " y si le metes publicidad,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,940",
+				"to": "00:02:50,190"
+			},
+			"offsets": {
+				"from": 166940,
+				"to": 170190
+			},
+			"text": " pero con la marca personal venderlo uno o mil o diez mil o"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,190",
+				"to": "00:02:50,860"
+			},
+			"offsets": {
+				"from": 170190,
+				"to": 170860
+			},
+			"text": " un millón,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,280",
+				"to": "00:02:54,500"
+			},
+			"offsets": {
+				"from": 172280,
+				"to": 174500
+			},
+			"text": " pues ya no es como que hay una diferencia tan abismal en"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,500",
+				"to": "00:02:57,480"
+			},
+			"offsets": {
+				"from": 174500,
+				"to": 177480
+			},
+			"text": " los costos operativos o tus costos básicos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,540",
+				"to": "00:02:58,760"
+			},
+			"offsets": {
+				"from": 177540,
+				"to": 178760
+			},
+			"text": " si tengo una cafetería,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,840",
+				"to": "00:02:59,300"
+			},
+			"offsets": {
+				"from": 178840,
+				"to": 179300
+			},
+			"text": " no es lo mismo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,380",
+				"to": "00:03:02,240"
+			},
+			"offsets": {
+				"from": 179380,
+				"to": 182240
+			},
+			"text": " y si mi gasto de abrir una cafetería es una a la nota y"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,240",
+				"to": "00:03:03,080"
+			},
+			"offsets": {
+				"from": 182240,
+				"to": 183080
+			},
+			"text": " otra y otra,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:04,680",
+				"to": "00:03:05,780"
+			},
+			"offsets": {
+				"from": 184680,
+				"to": 185780
+			},
+			"text": " siguen creciendo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,300",
+				"to": "00:03:07,340"
+			},
+			"offsets": {
+				"from": 186300,
+				"to": 187340
+			},
+			"text": " con lo digital no,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:08,300",
+				"to": "00:03:11,280"
+			},
+			"offsets": {
+				"from": 188300,
+				"to": 191280
+			},
+			"text": " y yo he aprendido como tuve la gran fortuna,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:11,360",
+				"to": "00:03:12,280"
+			},
+			"offsets": {
+				"from": 191360,
+				"to": 192280
+			},
+			"text": " suerte,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,500",
+				"to": "00:03:13,580"
+			},
+			"offsets": {
+				"from": 192500,
+				"to": 193580
+			},
+			"text": " 100% suerte,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,640",
+				"to": "00:03:15,560"
+			},
+			"offsets": {
+				"from": 193640,
+				"to": 195560
+			},
+			"text": " porque ni soy el mejor creador,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,060",
+				"to": "00:03:16,600"
+			},
+			"offsets": {
+				"from": 196060,
+				"to": 196600
+			},
+			"text": " ni soy el,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,720",
+				"to": "00:03:18,520"
+			},
+			"offsets": {
+				"from": 196720,
+				"to": 198520
+			},
+			"text": " tuve la suerte de haber empezado antes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:18,780",
+				"to": "00:03:19,260"
+			},
+			"offsets": {
+				"from": 198780,
+				"to": 199260
+			},
+			"text": " hay que reconocerlo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:19,260",
+				"to": "00:03:19,880"
+			},
+			"offsets": {
+				"from": 199260,
+				"to": 199880
+			},
+			"text": " hay que reconocerlo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:20,520",
+				"to": "00:03:21,380"
+			},
+			"offsets": {
+				"from": 200520,
+				"to": 201380
+			},
+			"text": " si yo entrara ahorita,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:21,900",
+				"to": "00:03:22,300"
+			},
+			"offsets": {
+				"from": 201900,
+				"to": 202300
+			},
+			"text": " híjole,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:22,660",
+				"to": "00:03:24,020"
+			},
+			"offsets": {
+				"from": 202660,
+				"to": 204020
+			},
+			"text": " no sé si lo armaría,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:24,120",
+				"to": "00:03:24,500"
+			},
+			"offsets": {
+				"from": 204120,
+				"to": 204500
+			},
+			"text": " la verdad,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:25,820",
+				"to": "00:03:26,700"
+			},
+			"offsets": {
+				"from": 205820,
+				"to": 206700
+			},
+			"text": " es distinta la época,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:26,840",
+				"to": "00:03:27,240"
+			},
+			"offsets": {
+				"from": 206840,
+				"to": 207240
+			},
+			"text": " correcto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:27,260",
+				"to": "00:03:28,200"
+			},
+			"offsets": {
+				"from": 207260,
+				"to": 208200
+			},
+			"text": " porque no depende de que,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:28,200",
+				"to": "00:03:29,280"
+			},
+			"offsets": {
+				"from": 208200,
+				"to": 209280
+			},
+			"text": " de que seas un buen empresario,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:29,440",
+				"to": "00:03:31,420"
+			},
+			"offsets": {
+				"from": 209440,
+				"to": 211420
+			},
+			"text": " yo conozco magníficos empresarios,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:32,040",
+				"to": "00:03:33,240"
+			},
+			"offsets": {
+				"from": 212040,
+				"to": 213240
+			},
+			"text": " con mucha lana,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:34,340",
+				"to": "00:03:34,680"
+			},
+			"offsets": {
+				"from": 214340,
+				"to": 214680
+			},
+			"text": " que no,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:34,820",
+				"to": "00:03:35,960"
+			},
+			"offsets": {
+				"from": 214820,
+				"to": 215960
+			},
+			"text": " que no saben hacer redes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:36,160",
+				"to": "00:03:36,840"
+			},
+			"offsets": {
+				"from": 216160,
+				"to": 216840
+			},
+			"text": " y no van a crecer,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:36,920",
+				"to": "00:03:37,540"
+			},
+			"offsets": {
+				"from": 216920,
+				"to": 217540
+			},
+			"text": " porque es difícil,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:37,640",
+				"to": "00:03:38,220"
+			},
+			"offsets": {
+				"from": 217640,
+				"to": 218220
+			},
+			"text": " es otro mundo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:39,080",
+				"to": "00:03:40,870"
+			},
+			"offsets": {
+				"from": 219080,
+				"to": 220870
+			},
+			"text": " entonces no sé si mi video también tuve la fortuna de"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:40,870",
+				"to": "00:03:41,680"
+			},
+			"offsets": {
+				"from": 220870,
+				"to": 221680
+			},
+			"text": " empezar hace 6 años."
+		}
+	]
+}

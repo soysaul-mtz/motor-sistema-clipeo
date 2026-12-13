@@ -1,0 +1,725 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,020"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3020
+			},
+			"text": " ¿Cómo puedo hacerles saber a mis hijas ese espacio seguro"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,020",
+				"to": "00:00:03,940"
+			},
+			"offsets": {
+				"from": 3020,
+				"to": 3940
+			},
+			"text": " que estoy ahí?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,260",
+				"to": "00:00:04,860"
+			},
+			"offsets": {
+				"from": 4260,
+				"to": 4860
+			},
+			"text": " ¿Cómo se hace?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,020",
+				"to": "00:00:07,060"
+			},
+			"offsets": {
+				"from": 5020,
+				"to": 7060
+			},
+			"text": " Estando. No nada más diciéndolo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,200",
+				"to": "00:00:07,340"
+			},
+			"offsets": {
+				"from": 7200,
+				"to": 7340
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,440",
+				"to": "00:00:07,840"
+			},
+			"offsets": {
+				"from": 7440,
+				"to": 7840
+			},
+			"text": " Estando."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,620",
+				"to": "00:00:10,540"
+			},
+			"offsets": {
+				"from": 8620,
+				"to": 10540
+			},
+			"text": " Estando cuando te necesiten."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,720",
+				"to": "00:00:11,000"
+			},
+			"offsets": {
+				"from": 10720,
+				"to": 11000
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,480",
+				"to": "00:00:13,420"
+			},
+			"offsets": {
+				"from": 11480,
+				"to": 13420
+			},
+			"text": " Sabiendo que no siempre que te necesiten vas a estar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,580",
+				"to": "00:00:13,840"
+			},
+			"offsets": {
+				"from": 13580,
+				"to": 13840
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,200",
+				"to": "00:00:15,140"
+			},
+			"offsets": {
+				"from": 14200,
+				"to": 15140
+			},
+			"text": " Pero estando disponible."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,680",
+				"to": "00:00:19,220"
+			},
+			"offsets": {
+				"from": 15680,
+				"to": 19220
+			},
+			"text": " Nunca cerrándoles la puerta de no, pues tú le dijiste eso,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,220",
+				"to": "00:00:20,440"
+			},
+			"offsets": {
+				"from": 19220,
+				"to": 20440
+			},
+			"text": " pues tú decide."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,740",
+				"to": "00:00:22,460"
+			},
+			"offsets": {
+				"from": 20740,
+				"to": 22460
+			},
+			"text": " Ni tampoco se trata de resolverles la vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,520",
+				"to": "00:00:25,680"
+			},
+			"offsets": {
+				"from": 23520,
+				"to": 25680
+			},
+			"text": " Se trata de escuchar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,420",
+				"to": "00:00:27,920"
+			},
+			"offsets": {
+				"from": 26420,
+				"to": 27920
+			},
+			"text": " Yo siempre he dicho, a ver, con los hijos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,180",
+				"to": "00:00:31,540"
+			},
+			"offsets": {
+				"from": 29180,
+				"to": 31540
+			},
+			"text": " Habla de manera que ellos te quieran seguir escuchando."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,060",
+				"to": "00:00:34,120"
+			},
+			"offsets": {
+				"from": 32060,
+				"to": 34120
+			},
+			"text": " Y escucha de manera que ellos te quieran seguir hablando."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,100",
+				"to": "00:00:38,820"
+			},
+			"offsets": {
+				"from": 35100,
+				"to": 38820
+			},
+			"text": " Si uno escucha para dar consejos, no está escuchando."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,520",
+				"to": "00:00:42,000"
+			},
+			"offsets": {
+				"from": 40520,
+				"to": 42000
+			},
+			"text": " Uno escucha para conocer."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,860",
+				"to": "00:00:47,020"
+			},
+			"offsets": {
+				"from": 42860,
+				"to": 47020
+			},
+			"text": " Uno escucha para compartir el sentimiento."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,980",
+				"to": "00:00:50,220"
+			},
+			"offsets": {
+				"from": 48980,
+				"to": 50220
+			},
+			"text": " Y después uno habla."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,200",
+				"to": "00:00:52,240"
+			},
+			"offsets": {
+				"from": 51200,
+				"to": 52240
+			},
+			"text": " Pero uno escucha."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,420",
+				"to": "00:00:55,880"
+			},
+			"offsets": {
+				"from": 53420,
+				"to": 55880
+			},
+			"text": " Porque si mientras escucho, estoy distraído."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,360",
+				"to": "00:00:59,320"
+			},
+			"offsets": {
+				"from": 56360,
+				"to": 59320
+			},
+			"text": " Si mientras escucho, estoy dando te consejos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,640",
+				"to": "00:01:01,260"
+			},
+			"offsets": {
+				"from": 59640,
+				"to": 61260
+			},
+			"text": " Si mientras escucho, te estoy criticando."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,940",
+				"to": "00:01:04,200"
+			},
+			"offsets": {
+				"from": 62940,
+				"to": 64200
+			},
+			"text": " Ya no tengo ganas de contarte."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,320",
+				"to": "00:01:04,460"
+			},
+			"offsets": {
+				"from": 64320,
+				"to": 64460
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,040",
+				"to": "00:01:05,160"
+			},
+			"offsets": {
+				"from": 65040,
+				"to": 65160
+			},
+			"text": " No."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,320",
+				"to": "00:01:06,480"
+			},
+			"offsets": {
+				"from": 65320,
+				"to": 66480
+			},
+			"text": " Ah, ¿cómo se va a poner mi papá?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,540",
+				"to": "00:01:07,520"
+			},
+			"offsets": {
+				"from": 66540,
+				"to": 67520
+			},
+			"text": " No, mejor ni le digo nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,640",
+				"to": "00:01:08,460"
+			},
+			"offsets": {
+				"from": 67640,
+				"to": 68460
+			},
+			"text": " No, ya ves cómo se pone."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,820",
+				"to": "00:01:09,760"
+			},
+			"offsets": {
+				"from": 68820,
+				"to": 69760
+			},
+			"text": " Me va a sacar un sermón."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,240",
+				"to": "00:01:11,260"
+			},
+			"offsets": {
+				"from": 70240,
+				"to": 71260
+			},
+			"text": " Me va a sacar una historia."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,940",
+				"to": "00:01:12,080"
+			},
+			"offsets": {
+				"from": 71940,
+				"to": 72080
+			},
+			"text": " ¿No?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,200",
+				"to": "00:01:14,380"
+			},
+			"offsets": {
+				"from": 72200,
+				"to": 74380
+			},
+			"text": " A veces, a veces, aún queriendo hacer el bien, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,620",
+				"to": "00:01:17,910"
+			},
+			"offsets": {
+				"from": 74620,
+				"to": 77910
+			},
+			"text": " No, me va a salir ahorita con la historia del Dalai Lama y"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,910",
+				"to": "00:01:19,100"
+			},
+			"offsets": {
+				"from": 77910,
+				"to": 79100
+			},
+			"text": " de, ay, no, ya no quiero."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,520",
+				"to": "00:01:21,380"
+			},
+			"offsets": {
+				"from": 79520,
+				"to": 81380
+			},
+			"text": " No, yo lo que quiero es que todos queremos ser escuchados."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,940",
+				"to": "00:01:23,580"
+			},
+			"offsets": {
+				"from": 81940,
+				"to": 83580
+			},
+			"text": " Entonces, escuchar, estar ahí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,280",
+				"to": "00:01:25,480"
+			},
+			"offsets": {
+				"from": 84280,
+				"to": 85480
+			},
+			"text": " Estar ahí de manera incondicional."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,940",
+				"to": "00:01:28,580"
+			},
+			"offsets": {
+				"from": 85940,
+				"to": 88580
+			},
+			"text": " Cuando me necesites, y dime qué necesitas de mí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,220",
+				"to": "00:01:29,980"
+			},
+			"offsets": {
+				"from": 89220,
+				"to": 89980
+			},
+			"text": " ¿Quieres un consejo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,080",
+				"to": "00:01:30,840"
+			},
+			"offsets": {
+				"from": 90080,
+				"to": 90840
+			},
+			"text": " ¿Quieres que te escuche?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,920",
+				"to": "00:01:31,800"
+			},
+			"offsets": {
+				"from": 90920,
+				"to": 91800
+			},
+			"text": " ¿Te quieres desahogar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,460",
+				"to": "00:01:34,900"
+			},
+			"offsets": {
+				"from": 92460,
+				"to": 94900
+			},
+			"text": " Y también dime cosas de mí, porque no está fácil."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,720",
+				"to": "00:01:38,060"
+			},
+			"offsets": {
+				"from": 95720,
+				"to": 98060
+			},
+			"text": " Yo sí que, me acuerdo ahorita que dijiste eso, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,060",
+				"to": "00:01:39,340"
+			},
+			"offsets": {
+				"from": 98060,
+				"to": 99340
+			},
+			"text": " Me da miedo no hacerlo bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,740",
+				"to": "00:01:41,720"
+			},
+			"offsets": {
+				"from": 99740,
+				"to": 101720
+			},
+			"text": " Tenía un paciente que iba a terapia por otra cosa, una"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,720",
+				"to": "00:01:43,200"
+			},
+			"offsets": {
+				"from": 101720,
+				"to": 103200
+			},
+			"text": " cuestión, cualquier cosa."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,880",
+				"to": "00:01:45,540"
+			},
+			"offsets": {
+				"from": 103880,
+				"to": 105540
+			},
+			"text": " Entonces, un día alguien me dice, Mario, es que vengo muy"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,540",
+				"to": "00:01:47,620"
+			},
+			"offsets": {
+				"from": 105540,
+				"to": 107620
+			},
+			"text": " contento porque creo que voy a ser papá por primera vez."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,760",
+				"to": "00:01:49,380"
+			},
+			"offsets": {
+				"from": 107760,
+				"to": 109380
+			},
+			"text": " Ah, pues, ¿cómo estás con eso, no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,440",
+				"to": "00:01:50,060"
+			},
+			"offsets": {
+				"from": 109440,
+				"to": 110060
+			},
+			"text": " Pues, muy contento."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,100",
+				"to": "00:01:50,680"
+			},
+			"offsets": {
+				"from": 110100,
+				"to": 110680
+			},
+			"text": " Pues, felicidades."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,280",
+				"to": "00:01:52,360"
+			},
+			"offsets": {
+				"from": 111280,
+				"to": 112360
+			},
+			"text": " Oye, Mario, pero tengo mucho miedo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,620",
+				"to": "00:01:53,140"
+			},
+			"offsets": {
+				"from": 112620,
+				"to": 113140
+			},
+			"text": " ¿Qué tienes miedo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,780",
+				"to": "00:01:54,860"
+			},
+			"offsets": {
+				"from": 113780,
+				"to": 114860
+			},
+			"text": " Tengo miedo de no hacerlo bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,600",
+				"to": "00:01:57,080"
+			},
+			"offsets": {
+				"from": 115600,
+				"to": 117080
+			},
+			"text": " Le dije, ah, no te preocupes, no lo vas a hacer bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,480",
+				"to": "00:02:00,520"
+			},
+			"offsets": {
+				"from": 119480,
+				"to": 120520
+			},
+			"text": " ¡Qué buena está eso!"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,640",
+				"to": "00:02:02,960"
+			},
+			"offsets": {
+				"from": 120640,
+				"to": 122960
+			},
+			"text": " Nada más trata de no hacerlo tan mal, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,500",
+				"to": "00:02:06,730"
+			},
+			"offsets": {
+				"from": 123500,
+				"to": 126730
+			},
+			"text": " Y trata de decirles, de dejarles la semilla de que cuando"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,730",
+				"to": "00:02:09,100"
+			},
+			"offsets": {
+				"from": 126730,
+				"to": 129100
+			},
+			"text": " no puedas, busca ayuda también."
+		}
+	]
+}

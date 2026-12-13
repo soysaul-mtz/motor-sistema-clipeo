@@ -1,0 +1,417 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,010"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3010
+			},
+			"text": " ¿Qué es el mejor alimento que debemos de consumir para"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,010",
+				"to": "00:00:06,960"
+			},
+			"offsets": {
+				"from": 3010,
+				"to": 6960
+			},
+			"text": " evitar colitis, gastritis y todo esto que nos da en el estómago"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,960",
+				"to": "00:00:09,000"
+			},
+			"offsets": {
+				"from": 6960,
+				"to": 9000
+			},
+			"text": " por emociones, por saltos?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,280",
+				"to": "00:00:10,580"
+			},
+			"offsets": {
+				"from": 9280,
+				"to": 10580
+			},
+			"text": " ¿Cuál es tu mejor recomendación?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,860",
+				"to": "00:00:14,080"
+			},
+			"offsets": {
+				"from": 11860,
+				"to": 14080
+			},
+			"text": " Sería todo este combo que te decía."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,280",
+				"to": "00:00:16,570"
+			},
+			"offsets": {
+				"from": 14280,
+				"to": 16570
+			},
+			"text": " ¿Qué es lo que va a ayudar a que tus intestinos funcionen"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,570",
+				"to": "00:00:17,200"
+			},
+			"offsets": {
+				"from": 16570,
+				"to": 17200
+			},
+			"text": " muy bien?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,320",
+				"to": "00:00:20,920"
+			},
+			"offsets": {
+				"from": 17320,
+				"to": 20920
+			},
+			"text": " Ayudes a prevenir la inflamación, las diarreas, el estreñimiento."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,080",
+				"to": "00:00:23,520"
+			},
+			"offsets": {
+				"from": 21080,
+				"to": 23520
+			},
+			"text": " Es una combinación de diversos alimentos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,080",
+				"to": "00:00:27,360"
+			},
+			"offsets": {
+				"from": 24080,
+				"to": 27360
+			},
+			"text": " Entre ellos, los alimentos fermentados le encantan a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,360",
+				"to": "00:00:28,780"
+			},
+			"offsets": {
+				"from": 27360,
+				"to": 28780
+			},
+			"text": " nuestro intestino."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,780",
+				"to": "00:00:31,880"
+			},
+			"offsets": {
+				"from": 28780,
+				"to": 31880
+			},
+			"text": " Y entonces, el consumir la sopa miso, pocas personas saben"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,880",
+				"to": "00:00:34,280"
+			},
+			"offsets": {
+				"from": 31880,
+				"to": 34280
+			},
+			"text": " que la sopa miso es un alimento fermentado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,360",
+				"to": "00:00:36,420"
+			},
+			"offsets": {
+				"from": 34360,
+				"to": 36420
+			},
+			"text": " pero es un alimento fermentado muy bueno para los intestinos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,900",
+				"to": "00:00:37,960"
+			},
+			"offsets": {
+				"from": 36900,
+				"to": 37960
+			},
+			"text": " Obviamente, el kefir."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,340",
+				"to": "00:00:41,900"
+			},
+			"offsets": {
+				"from": 38340,
+				"to": 41900
+			},
+			"text": " El kefir ayuda muchísimo porque tiene diferentes cepas de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,900",
+				"to": "00:00:44,720"
+			},
+			"offsets": {
+				"from": 41900,
+				"to": 44720
+			},
+			"text": " microorganismos que van a ir ayudando,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,900",
+				"to": "00:00:47,530"
+			},
+			"offsets": {
+				"from": 44900,
+				"to": 47530
+			},
+			"text": " incluso desde la boca a lo largo de todo el tracto digestivo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,530",
+				"to": "00:00:50,680"
+			},
+			"offsets": {
+				"from": 47530,
+				"to": 50680
+			},
+			"text": " a poblar muy bien tus intestinos y a ayudarte a una mejor"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,680",
+				"to": "00:00:51,280"
+			},
+			"offsets": {
+				"from": 50680,
+				"to": 51280
+			},
+			"text": " digestión."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,600",
+				"to": "00:00:56,050"
+			},
+			"offsets": {
+				"from": 51600,
+				"to": 56050
+			},
+			"text": " Obviamente, la kombucha, que no es otra cosa más que fruta"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,050",
+				"to": "00:00:58,800"
+			},
+			"offsets": {
+				"from": 56050,
+				"to": 58800
+			},
+			"text": " fermentada y convertida en agua."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,000",
+				"to": "00:00:59,660"
+			},
+			"offsets": {
+				"from": 59000,
+				"to": 59660
+			},
+			"text": " Y la fibra."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,660",
+				"to": "00:01:02,560"
+			},
+			"offsets": {
+				"from": 60660,
+				"to": 62560
+			},
+			"text": " Por favor, consuman fibra."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,260",
+				"to": "00:01:04,240"
+			},
+			"offsets": {
+				"from": 63260,
+				"to": 64240
+			},
+			"text": " Porque esta..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,240",
+				"to": "00:01:04,940"
+			},
+			"offsets": {
+				"from": 64240,
+				"to": 64940
+			},
+			"text": " Define la fibra."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,080",
+				"to": "00:01:08,150"
+			},
+			"offsets": {
+				"from": 65080,
+				"to": 68150
+			},
+			"text": " A ver, la fibra la encontramos en la cáscara de todas las"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,150",
+				"to": "00:01:10,480"
+			},
+			"offsets": {
+				"from": 68150,
+				"to": 70480
+			},
+			"text": " frutas que se pueden comer con cáscara,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,560",
+				"to": "00:01:12,960"
+			},
+			"offsets": {
+				"from": 70560,
+				"to": 72960
+			},
+			"text": " evidentemente, como la manzana, como la pera."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,260",
+				"to": "00:01:15,260"
+			},
+			"offsets": {
+				"from": 73260,
+				"to": 75260
+			},
+			"text": " Pero también la vamos a encontrar, por ejemplo, el kiwi."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,360",
+				"to": "00:01:17,140"
+			},
+			"offsets": {
+				"from": 75360,
+				"to": 77140
+			},
+			"text": " Es un alimento sumamente rico."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,260",
+				"to": "00:01:19,680"
+			},
+			"offsets": {
+				"from": 77260,
+				"to": 79680
+			},
+			"text": " Además, el que tiene altísimos niveles de vitamina C, tiene"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,680",
+				"to": "00:01:20,680"
+			},
+			"offsets": {
+				"from": 79680,
+				"to": 80680
+			},
+			"text": " también muchísima fibra."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,020",
+				"to": "00:01:24,030"
+			},
+			"offsets": {
+				"from": 81020,
+				"to": 84030
+			},
+			"text": " Las propias semillas del kiwi, las propias semillas de la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,030",
+				"to": "00:01:25,800"
+			},
+			"offsets": {
+				"from": 84030,
+				"to": 85800
+			},
+			"text": " fresa, nos va a ayudar."
+		}
+	]
+}

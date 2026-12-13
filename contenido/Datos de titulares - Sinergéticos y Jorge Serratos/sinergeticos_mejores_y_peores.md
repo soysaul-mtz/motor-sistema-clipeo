@@ -1,0 +1,1212 @@
+# Sinergéticos 1+1=3: titulares que más y que menos rindieron
+
+Cada línea: veces la mediana de su mes · vistas · fecha · tipo y duración · tema · titular.
+
+
+## Reels: los 200 titulares que más rindieron contra su mes
+
+- 637× · 10,444,350 · 2026-02-27 · reel 17 s · Otro · Disfruta el éxito de los demás mientras el tuyo llega. 🌟
+- 586× · 7,506,462 · 2026-03-17 · reel 29 s · Otro · A esto nos dedicamos ✨
+- 559× · 4,239,155 · 2023-08-01 · reel 86 s · Dinero/Pobreza · Más dinero no pagas las deudas
+- 548× · 5,307,073 · 2023-10-10 · reel 73 s · Otro · Ser psicologo no es nada fácil
+- 491× · 8,563,943 · 2025-10-18 · reel 51 s · Dinero/Pobreza · Invertir en ti no es ego.
+- 481× · 2,312,195 · 2026-11-12 · reel 469 s · Otro · Así se llega al infierno
+- 402× · 2,685,403 · 2024-02-21 · reel 35 s · Otro · Cómo saber cuadno no confiar en alguien
+- 379× · 8,555,157 · 2023-06-05 · reel 59 s · Otro · No salgas de fiesta en la madrugada
+- 372× · 2,543,477 · 2023-11-16 · reel 53 s · Hijos/Crianza · No dejes a tus hijos en casa de alguien más
+- 341× · 2,945,166 · 2026-06-21 · reel 8 s · Salud/Cuerpo · Muchos pasamos años culpando a nuestros padres por lo que recibimos.
+- 340× · 1,635,408 · 2026-11-19 · reel 514 s · Salud/Cuerpo · La técnica para ver sin usar tus ojos
+- 301× · 3,855,305 · 2026-03-11 · reel 11 s · Otro · El problema no es que te señalen… es quién te quiere definir por tu caída.
+- 271× · 3,467,346 · 2026-03-05 · reel 12 s · Otro · ¿A qué le tienes miedo? 🤍
+- 270× · 1,296,835 · 2026-11-16 · reel 221 s · Otro · Quieren apagar la luz del planeta
+- 253× · 1,690,267 · 2024-02-21 · reel 44 s · Dinero/Pobreza · Compré un jet privado para ahorrar en vuelos
+- 240× · 1,771,522 · 2023-12-08 · reel 25 s · Otro · Cómo saber cuando ya perdonaste
+- 240× · 2,946,490 · 2026-04-18 · reel 19 s · Otro · La vida que hoy tienes puede ser la oración que alguien más no alcanzó a ver cumplida. 🙏
+- 220× · 2,701,628 · 2026-04-17 · reel 12 s · Otro · Amar de verdad no es solo estar en los días bonitos… es quedarse también en los días rotos. 🤍
+- 210× · 1,008,393 · 2026-11-12 · reel 352 s · Espiritual/Místico · Si Jesús no es Dios, ¿Entonces qué es?
+- 205× · 1,385,256 · 2023-09-27 · reel 35 s · Otro · Comprar o rentar una casa? 😨
+- 201× · 2,443,847 · 2026-07-02 · reel 12 s · Otro · No siempre te falta fuerza… a veces te falta llenarte por dentro.
+- 200× · 960,581 · 2026-11-12 · reel 363 s · Otro · El agnóstico es un ateo cobarde
+- 197× · 3,230,718 · 2026-02-05 · reel 7 s · Otro · Si ya hicimos lo más difícil, que fue encontrarnos entre millones de personas, ahora hagamos lo fácil: cuidarnos, amarnos y no perdernos nunca. 💫
+- 184× · 1,226,543 · 2024-02-20 · reel 42 s · Otro · Cómo te ven te tratan
+- 174× · 390,988 · 2026-09-14 · reel 203 s · Dinero/Pobreza · La lectura me convirtió en una gran empresaria
+- 168× · 1,275,624 · 2023-08-10 · reel 49 s · Dinero/Pobreza · Conoce el hambre para salir de pobre
+- 161× · 2,806,957 · 2025-10-28 · reel 29 s · Otro · 🔥 ¿Y si te dijera que perder también vende?
+- 158× · 2,094,065 · 2024-03-28 · reel 35 s · Dinero/Pobreza · Eres pobre porque quieres aparentar
+- 158× · 2,082,883 · 2024-03-23 · reel 32 s · Salud/Cuerpo · Debemos comer 2 veces al día
+- 157× · 804,737 · 2024-01-06 · reel 38 s · Dinero/Pobreza · El consejo que me dió Carlos Bremer: “Que importa hacer tanto dinero si no lo utilizas para ayudar a los demás”
+- 154× · 1,655,687 · 2026-01-16 · reel 15 s · Otro · La verdadera sinergia no es brillar siempre juntos…
+- 151× · 2,476,841 · 2026-02-18 · reel 59 s · Hijos/Crianza · Mi mamá tuvo c*ncer fase tres y la desahuciaron. 💔
+- 149× · 1,099,858 · 2023-12-27 · reel 48 s · Dinero/Pobreza · Cuánto se gana siendo sacerdote o por trabajar en la iglesia?
+- 148× · 990,379 · 2024-02-25 · reel 33 s · Pareja/Infidelidad · Mi ex me tenía miedo y me engañó
+- 147× · 1,804,053 · 2026-04-19 · reel 13 s · Otro · Que alguien diga “no se puede” no significa que sea verdad… a veces solo habla desde sus propios límites. 🐝
+- 146× · 1,413,419 · 2023-10-02 · reel 41 s · Pareja/Infidelidad · La mujer queda en silencio
+- 144× · 1,059,632 · 2023-12-08 · reel 44 s · Hijos/Crianza · Cómo evitar que mis hijos sean adictos
+- 144× · 1,747,787 · 2026-07-03 · reel 12 s · Pareja/Infidelidad · Nadie te lo dice: antes de prosperar como pareja, van a enfrentar pruebas que pueden unirlos o romperlos. 💔🙏🏻
+- 142× · 945,988 · 2024-02-27 · reel 43 s · Otro · Ser madre soltera en México está de la ch1ng4d4
+- 140× · 1,063,114 · 2023-08-01 · reel 86 s · Dinero/Pobreza · Las deudas no se pagan con más dinero
+- 136× · 910,735 · 2024-02-16 · reel 50 s · Historia de vida · Fui a un concierto de Vicente Fernández y me subí a cantar con él
+- 136× · 2,231,273 · 2026-02-03 · reel 79 s · Pareja/Infidelidad · ¿Te molesta que tu pareja te ponga límites? Entonces no estás listo para amar. 🧠💔
+- 136× · 1,031,862 · 2023-08-06 · reel 90 s · Otro · Todos somos capaces de lograr cosas
+- 130× · 2,944,503 · 2023-06-14 · reel 40 s · Adicciones/Crimen · Si quieres celebrar, no bebas alcohol
+- 129× · 620,758 · 2026-11-12 · reel 419 s · Otro · La ciencia inventó a la Iglesia
+- 129× · 881,859 · 2023-11-09 · reel 80 s · Hijos/Crianza · Sólo mi papa se atrevió a decir la verdad
+- 128× · 322,098 · 2025-08-16 · reel 50 s · Pareja/Infidelidad · 9 años de casado y 3 claves que me han funcionado 💍:
+- 128× · 872,455 · 2023-11-01 · reel 37 s · Dinero/Pobreza · ¿Es bueno trabajar más de 8 horas?
+- 127× · 866,755 · 2023-11-09 · reel 37 s · Otro · Tenía todo y lo perdí en una noche
+- 126× · 2,066,953 · 2026-02-27 · reel 11 s · Otro · Deja de confundir “amor” con migajas. 👀
+- 124× · 830,838 · 2024-02-24 · reel 75 s · Hijos/Crianza · Mi hija no valoraba el dinero hasta este momento
+- 124× · 1,636,326 · 2024-03-09 · reel 59 s · Hijos/Crianza · Mi mamá tuvo una enfermedad y ya no la contaba
+- 122× · 2,130,176 · 2025-10-21 · reel 25 s · Otro · Si sabes lo que tienes que hacer, ¿por qué sigues postergándolo?
+- 119× · 1,467,017 · 2026-04-05 · reel 9 s · Otro · Dicen que el amor bonito solo dura un tiempo…
+- 119× · 1,025,128 · 2026-06-19 · reel 28 s · Pareja/Infidelidad · Preguntas para volver a enamorarte de tu pareja ❤️✨
+- 117× · 297,089 · 2024-09-10 · reel 24 s · Otro · En tus caderas están tus traumas
+- 116× · 1,003,686 · 2026-06-28 · reel 15 s · Salud/Cuerpo · Te están mintiendo si crees que dormir más siempre significa descansar mejor… 😴🔥
+- 116× · 1,002,234 · 2026-06-30 · reel 16 s · Hijos/Crianza · Podrás tener muchos amigos, pero nadie te apoyará como tu mamá. ❤️
+- 115× · 870,452 · 2023-08-17 · reel 15 s · Otro · Juntate con gente más inteligente
+- 113× · 858,412 · 2023-08-11 · reel 64 s · Pareja/Infidelidad · Como obsesionar a tu pareja
+- 112× · 2,349,646 · 2023-07-02 · reel 75 s · Dinero/Pobreza · Trabajar 8 horas es de pobres
+- 110× · 947,530 · 2026-06-23 · reel 30 s · Espiritual/Místico · Muchos verán fútbol… pero pocos notarán lo que Dios puede hacer en medio de millones. ⚽🙏
+- 107× · 1,030,614 · 2023-10-23 · reel 56 s · Dinero/Pobreza · Ganar más no te va a sacar de las deudas
+- 103× · 1,000,502 · 2023-10-26 · reel 42 s · Otro · No tener intimidad
+- 103× · 2,165,334 · 2023-07-19 · reel 77 s · Pareja/Infidelidad · No pude despedirme de mi novio
+- 103× · 703,974 · 2023-11-28 · reel 47 s · Otro · Como sentir si una persona es mala o no
+- 102× · 776,632 · 2023-08-08 · reel 71 s · Pareja/Infidelidad · Los más celosos son los más infieles
+- 102× · 1,673,712 · 2026-02-28 · reel 8 s · Pareja/Infidelidad · Deja de estar mirando “plata”… cuando ya tienes un diamante contigo. 💎
+- 102× · 987,381 · 2023-10-12 · reel 20 s · Salud/Cuerpo · Mi exposa me dijo que ya no aguantaba
+- 100× · 965,267 · 2023-10-25 · reel 45 s · Pareja/Infidelidad · Mi novio se dio cuenta que no era virgen
+- 100× · 733,442 · 2023-12-26 · reel 56 s · Dinero/Pobreza · Piensa que eres rico 🤑
+- 95× · 1,167,920 · 2026-04-04 · reel 12 s · Salud/Cuerpo · Dicen que con los años se apaga el amor…
+- 93× · 826,431 · 2024-04-04 · reel 48 s · Salud/Cuerpo · La cura para la diabetes
+- 92× · 1,014,838 · 2025-09-01 · reel 30 s · Pareja/Infidelidad · Elige bien a tu pareja, porque una mala elección puede retrasarte 10 o 15 años de tu vida. La vida es mucho más fácil y simple cuando aprendes a compartir y ayu
+- 91× · 1,499,271 · 2026-02-25 · reel 137 s · Pareja/Infidelidad · Que preguntas hacerle a tu pareja antes de casarte
+- 91× · 788,495 · 2026-06-05 · reel 6 s · Espiritual/Místico · Tú cuidarás de mí ❤️, yo de ti 🤝, y Dios de nosotros 🙏.
+- 89× · 606,051 · 2023-11-13 · reel 41 s · Salud/Cuerpo · Es malo ver el celuar antes de dormir
+- 88× · 1,067,900 · 2026-07-12 · reel 14 s · Otro · Sentir enojo no te hace una mala persona… usarlo para herir, sí.
+- 88× · 664,556 · 2023-08-13 · reel 80 s · Otro · Yo no soy celoso pero me engañó
+- 88× · 233,634 · 2024-07-22 · reel 42 s · Otro · El mejor aceite para cocinar
+- 86× · 1,939,316 · 2023-06-09 · reel 56 s · Salud/Cuerpo · Si quieres vivir más no debes cenar
+- 84× · 568,530 · 2023-09-20 · reel 62 s · Pareja/Infidelidad · El s3x0 en el matrimonio
+- 84× · 1,018,731 · 2026-07-22 · reel 12 s · Espiritual/Místico · Qué fácil es buscar a Dios en la necesidad… y olvidarlo cuando llega la bendición.
+- 83× · 1,360,250 · 2026-02-10 · reel 28 s · Otro · Esto va a molestar a muchos…
+- 82× · 1,345,535 · 2026-02-21 · reel 43 s · Adicciones/Crimen · El alcohol no te trae nada bueno en la vida. 🍺
+- 81× · 390,749 · 2026-11-12 · reel 370 s · Otro · ¿Por qué existen los ateos?
+- 81× · 611,577 · 2023-08-31 · reel 33 s · Pareja/Infidelidad · Como ENAMORAR a un hombre
+- 81× · 980,034 · 2026-07-14 · reel 15 s · Pareja/Infidelidad · Hay algo que creo que más hombres deberíamos hacer: conocer el ciclo menstrual de nuestra pareja. 👩🏼‍❤️‍💋‍👨🏻
+- 80× · 1,025,073 · 2026-03-15 · reel 38 s · Pareja/Infidelidad · Matrimonio duradero 💍
+- 79× · 767,750 · 2023-10-16 · reel 30 s · Otro · Hasa los 40 deje de responder rapido
+- 79× · 761,464 · 2023-10-09 · reel 41 s · Otro · Cuando redonde un precio
+- 78× · 961,197 · 2026-04-22 · reel 12 s · Pareja/Infidelidad · Mi esposo: "¿Quieres viaje o bolsa?" ✈️👜
+- 77× · 1,017,661 · 2024-03-07 · reel 50 s · Dinero/Pobreza · ¿Por qué la gente no hace dinero?
+- 76× · 563,079 · 2023-12-08 · reel 27 s · Otro · El perdón es para ti no para los demás
+- 75× · 1,581,530 · 2023-07-31 · reel 52 s · Salud/Cuerpo · Debes casarte en los primeros 2 años
+- 73× · 940,734 · 2026-03-21 · reel 13 s · Espiritual/Místico · Lo que el mundo llama “salida rápida”, muchas veces no toca la raíz… pero Dios sí. 🙏🔥
+- 73× · 539,487 · 2023-12-08 · reel 26 s · Otro · El perdón es para ti no es para los demás
+- 72× · 1,182,100 · 2026-02-11 · reel 18 s · Dinero/Pobreza · Esto no se compra con dinero…
+- 72× · 344,591 · 2026-11-02 · reel 146 s · Otro · La mayor mentira de bienes raíces
+- 70× · 378,528 · 2026-10-27 · reel 159 s · Otro · Nunca mires algo que no quieres que te pase
+- 69× · 464,061 · 2024-02-27 · reel 45 s · Pareja/Infidelidad · Cuando la mujer paga por primera vez
+- 68× · 1,539,529 · 2023-06-15 · reel 60 s · Dinero/Pobreza · Si no tienes dinero empieza un negocio
+- 66× · 317,679 · 2026-11-12 · reel 523 s · Espiritual/Místico · No se puede ser feliz y no creer en Dios
+- 65× · 633,324 · 2023-10-17 · reel 54 s · Dinero/Pobreza · Para salvar mi empresa tomé medidas extremas
+- 64× · 1,446,492 · 2023-06-23 · reel 73 s · Adicciones/Crimen · Nací siendo rica y caí en el alcoholismo
+- 64× · 1,041,440 · 2026-02-20 · reel 30 s · Psicología/Felicidad · Cuida tu mente. 🧠
+- 63× · 169,446 · 2024-07-19 · reel 42 s · Otro · ¿Cuál es el mejor aceite para cocinar?
+- 63× · 770,442 · 2026-07-01 · reel 19 s · Otro · Josimar Dias:
+- 62× · 1,405,645 · 2023-06-13 · reel 37 s · Historia de vida · Mi padrastro me emborrachaba para abusar de mi
+- 61× · 754,256 · 2026-04-03 · reel 22 s · Dinero/Pobreza · Nos hicieron creer que el lujo era tener más…
+- 61× · 591,864 · 2023-10-14 · reel 31 s · Otro · No le tienes que pedir permiso a nadie
+- 61× · 656,165 · 2026-01-31 · reel 257 s · Dinero/Pobreza · En la biblia encontré la clave para ser millonario. 📖
+- 61× · 804,037 · 2024-03-31 · reel 53 s · Otro · Los árbitros nunca ayudan a el America
+- 60× · 518,638 · 2026-06-30 · reel 24 s · Otro · Dicen que fue “solo un despeje”… pero terminó siendo historia. 🇲🇽🔥
+- 58× · 504,164 · 2026-06-12 · reel 7 s · Psicología/Felicidad · Una relación sana no se construye con amor solamente…
+- 58× · 389,929 · 2023-09-16 · reel 29 s · Salud/Cuerpo · El azúcar enferma
+- 57× · 1,288,920 · 2023-06-06 · reel 59 s · Salud/Cuerpo · La avena no es para bajar de peso
+- 57× · 729,460 · 2026-03-19 · reel 113 s · Dinero/Pobreza · Los lbros que me hicieron abundante 📚🤩
+- 57× · 379,361 · 2024-02-29 · reel 36 s · Salud/Cuerpo · Tu eliges la vida que te tocó vivir
+- 56× · 480,197 · 2026-06-09 · reel 7 s · Otro · El amor también puede volverse peligroso… cuando entregas todo. 💔
+- 56× · 409,327 · 2023-12-15 · reel 49 s · Otro · ¿Qué son los mantras?
+- 55× · 366,916 · 2024-02-28 · reel 28 s · Dinero/Pobreza · Si eres una persona ocupada eres pobre
+- 54× · 1,129,420 · 2023-07-26 · reel 80 s · Otro · Las becas que se "gastaban" en cervezas
+- 54× · 124,726 · 2024-08-05 · reel 35 s · Otro · Lo malo que te sucede nunca es personal
+- 53× · 1,203,240 · 2023-06-23 · reel 52 s · Salud/Cuerpo · Tengo 22 hermanos
+- 53× · 619,934 · 2026-05-30 · reel 10 s · Espiritual/Místico · A veces Dios no tarda… solo prepara el regalo. 🙏🏻
+- 53× · 644,978 · 2026-07-11 · reel 7 s · Otro · No quiero algo perfecto… te quiero a ti, incluso en los días difíciles. ❤️
+- 53× · 2,463,000 · 2025-11-28 · reel 29 s · Espiritual/Místico · Deja de gastar tu energía intentando agradar, compararte o competir con todos.
+- 52× · 642,011 · 2026-04-20 · reel 11 s · Dinero/Pobreza · Muchos le piden a Dios un negocio exitoso… pero pocos quieren convertirse en la persona capaz de sostenerlo. 🔥
+- 52× · 907,193 · 2025-10-29 · reel 10 s · Dinero/Pobreza · Deja de solo trabajar duro.
+- 51× · 387,707 · 2023-08-08 · reel 47 s · Adicciones/Crimen · No celebres con alcohol
+- 51× · 1,149,493 · 2023-06-11 · reel 34 s · Otro · ¿Cuánto gana un sacerdote?
+- 51× · 385,622 · 2023-08-10 · reel 55 s · Dinero/Pobreza · Trabaja para ti mismo
+- 50× · 484,075 · 2023-10-07 · reel 60 s · Dinero/Pobreza · El rico es el que tiene Infonavit
+- 50× · 1,039,235 · 2023-07-27 · reel 67 s · Espiritual/Místico · No cuestiones los planes de Dios
+- 50× · 608,485 · 2026-04-22 · reel 9 s · Otro · 🌸 10 reglas para cuidar una relación cuando se pasan las mariposas 🦋
+- 49× · 237,614 · 2026-11-12 · reel 66 s · Pareja/Infidelidad · Mi esposa es mi camino al cielo
+- 49× · 527,332 · 2026-01-28 · reel 30 s · Hijos/Crianza · Las palabras que usamos con los niños tienen un poder inmenso. Desde pequeños, ellos creen todo lo que les decimos: si les hablamos de cuentos mágicos, los hará
+- 47× · 2,216,568 · 2025-11-30 · reel 54 s · Dinero/Pobreza · Se necesitan 13 generaciones para ser millonarios.
+- 47× · 358,178 · 2023-08-05 · reel 29 s · Psicología/Felicidad · Cuida tu mente
+- 46× · 221,940 · 2026-11-16 · reel 165 s · Otro · Los celulares van a desaparecer
+- 45× · 528,764 · 2026-05-09 · reel 15 s · Otro · El amor eterno no se encuentra… se construye. ❤️
+- 45× · 942,895 · 2023-07-10 · reel 69 s · Otro · Como cerrar una venta
+- 45× · 337,859 · 2023-08-02 · reel 87 s · Dinero/Pobreza · Comprar una casa es de pobres
+- 44× · 988,461 · 2023-06-23 · reel 43 s · Hijos/Crianza · Le pedí a mi papá que me axexara
+- 43× · 571,208 · 2024-03-03 · reel 33 s · Pareja/Infidelidad · Los hombres no valoran a su reyna
+- 43× · 327,049 · 2023-08-22 · reel 62 s · Salud/Cuerpo · El mejor sueldo para vivir tranquilamente
+- 43× · 114,613 · 2024-07-22 · reel 19 s · Otro · Paola Herrera - Sinergéticos Podcast
+- 41× · 494,100 · 2026-07-16 · reel 23 s · Otro · Dar demasiado también agota 😓
+- 41× · 519,188 · 2026-03-05 · reel 96 s · Pareja/Infidelidad · Tu matrimonio no se rompe de golpe… se rompe en silencios 💔
+- 40× · 839,325 · 2023-07-09 · reel 89 s · Otro · Nadie sabe que es el occipusio
+- 40× · 488,454 · 2026-04-18 · reel 15 s · Otro · El amor verdadero no promete un camino fácil… promete no soltarte aun cuando el camino se ponga duro. 🤍
+- 39× · 878,837 · 2023-06-02 · reel 60 s · Otro · Tus pensamiento te traicionan
+- 38× · 259,681 · 2023-11-11 · reel 46 s · Psicología/Felicidad · Me difamaron injustamente
+- 38× · 279,861 · 2023-12-27 · reel 60 s · Otro · Cambia tus pensamientos y cambia tu vida por completo
+- 37× · 773,281 · 2023-07-12 · reel 42 s · Pareja/Infidelidad · Como saber si un hombre es infiel
+- 37× · 472,393 · 2026-03-09 · reel 106 s · Pareja/Infidelidad · Fortalece tu matrimonio ✨💪🏼
+- 37× · 93,937 · 2024-09-08 · reel 36 s · Hijos/Crianza · Mi mamá tuvo c*nc3r fase 3 y la deshauciaron
+- 37× · 198,033 · 2026-10-27 · reel 129 s · Otro · Cómo visualizar de forma correcta
+- 37× · 825,531 · 2023-06-05 · reel 54 s · Otro · Ser victima es una comodidad
+- 36× · 274,549 · 2023-08-08 · reel 60 s · Pareja/Infidelidad · Un hombre solo tiene 3 amores en su vida
+- 36× · 270,415 · 2023-08-19 · reel 52 s · Otro · Nada es para siempre
+- 36× · 269,933 · 2023-08-06 · reel 77 s · Otro · Deja la mentalidad de victima
+- 36× · 269,366 · 2023-08-21 · reel 70 s · Salud/Cuerpo · No pueders ser el mejor doctor sin tener tacto
+- 35× · 801,361 · 2023-06-06 · reel 22 s · Otro · Ojo de loca, nunca se equivoca
+- 35× · 791,244 · 2023-06-12 · reel 23 s · Otro · Levantarse temprano es de gente rica
+- 35× · 731,665 · 2023-07-08 · reel 85 s · Otro · Estado de hipnosis con tu respiración
+- 34× · 251,304 · 2023-12-30 · reel 37 s · Salud/Cuerpo · El azucar te da c***er
+- 33× · 583,606 · 2025-10-28 · reel 6 s · Otro · Soñar no te hace libre… actuar sí.
+- 32× · 81,674 · 2025-08-30 · reel 53 s · Dinero/Pobreza · Cómo saber si alguien te está mintiendo en la vida o los negocios: lo que haces en un área, lo haces en todas. Si una persona no es organizada en su vida person
+- 32× · 74,846 · 2024-08-27 · reel 31 s · Dinero/Pobreza · Nacer pobre es un privilegio.
+- 31× · 337,628 · 2026-01-24 · reel 31 s · Otro · Cuando te quieren se nota y, cuando no, MÁS. 😱
+- 31× · 234,099 · 2023-08-03 · reel 89 s · Dinero/Pobreza · Endeudarse con un carro es de pobres
+- 31× · 205,838 · 2024-02-27 · reel 53 s · Salud/Cuerpo · El trabajo te elimina cualquier dolor
+- 30× · 497,185 · 2026-02-05 · reel 16 s · Pareja/Infidelidad · Cuando invitamos a Dios a nuestro matrimonio, aprendemos a escuchar antes de reaccionar. El amor divino nos enseña a ser más pacientes, a comprendernos mejor y 
+- 30× · 1,354,466 · 2025-12-22 · reel 91 s · Otro · Serví en el altar y encontré mi propósito. 🙏
+- 30× · 486,325 · 2026-02-17 · reel 50 s · Otro · Si hay algo que puede romper una relación más que una infidelidad, es la falta de comunicación. 😮
+- 29× · 223,694 · 2023-08-12 · reel 85 s · Pareja/Infidelidad · Ser infiel es ser inmaduro
+- 29× · 218,920 · 2023-08-27 · reel 41 s · Pareja/Infidelidad · Como salver un matrimoniio de la separación
+- 29× · 648,958 · 2023-06-14 · reel 55 s · Salud/Cuerpo · Era mojado en EUA, pero mi color de piel me salvó
+- 29× · 646,132 · 2023-06-30 · reel 57 s · Salud/Cuerpo · Esto debes hacer según tu salud
+- 29× · 153,730 · 2026-10-17 · reel 67 s · Salud/Cuerpo · No veo tele desde hace 15 años
+- 28× · 206,100 · 2023-12-04 · reel 7 s · Dinero/Pobreza · El dinero te va a llegar si eres digno de él
+- 27× · 570,511 · 2023-07-18 · reel 56 s · Hijos/Crianza · Quiero que mis hijas aprendan de mis errores
+- 27× · 206,381 · 2023-08-26 · reel 36 s · Dinero/Pobreza · Las personas codas fueron pobres
+- 26× · 595,959 · 2023-06-18 · reel 75 s · Otro · Lo unico seguro es que todos nos iremos de está vida
+- 26× · 225,786 · 2026-06-23 · reel 10 s · Otro · La vida es limitada…
+- 26× · 139,674 · 2026-10-17 · reel 215 s · Otro · Por esto no atraes lo que quieres
+- 26× · 543,955 · 2023-07-03 · reel 56 s · Dinero/Pobreza · Piensa que eres rico y después lo serás
+- 26× · 450,400 · 2025-10-27 · reel 8 s · Otro · ¿Y si te dijera que 1+1 puede ser 3? 🤯
+- 25× · 272,674 · 2026-01-28 · reel 24 s · Otro · A veces creemos que las cicatrices del pasado desaparecen con el tiempo, pero la verdad es que solo se repiten en silencio, una y otra vez. 🕰️💭 Crecemos pensand
+- 25× · 307,163 · 2026-04-25 · reel 7 s · Espiritual/Místico · "Valiente es aquel que, incluso con dudas y miedo, decide intentarlo. Porque no nos ha dado Dios un espíritu de cobardía." – 2 Timoteo 1:7-9 ✨
+- 25× · 328,382 · 2024-03-08 · reel 33 s · Pareja/Infidelidad · Tipos de hombres con los que no debes salir
+- 24× · 512,844 · 2023-07-11 · reel 36 s · Otro · Un mal vendedor habla mucho
+- 24× · 233,789 · 2023-10-26 · reel 43 s · Otro · No quería estar conmigo
+- 24× · 126,945 · 2026-10-15 · reel 232 s · Otro · Esto es lo que te no te dicen sobre monetizar
+- 23× · 522,844 · 2023-06-08 · reel 56 s · Salud/Cuerpo · Comer 3 veces al día es peligroso
+- 23× · 170,542 · 2023-12-13 · reel 56 s · Salud/Cuerpo · Comer tres veces al día es peligroso
+- 23× · 269,597 · 2026-05-07 · reel 9 s · Otro · Hay personas que no llegan por casualidad… llegan como respuesta. ❤️
+- 23× · 521,462 · 2023-06-03 · reel 45 s · Dinero/Pobreza · La pobreza es 100% mental
+
+## Videos normales: los 200 titulares que más rindieron contra su mes
+
+- 2318× · 13,379,544 · 2024-03-27 · clip 117 s · Dinero/Pobreza · Utiliza tarjeta de crédito
+- 1699× · 3,474,592 · 2024-08-02 · clip 163 s · Salud/Cuerpo · La vitamina puede curar la demencia
+- 1528× · 8,822,120 · 2024-03-11 · clip 285 s · Pareja/Infidelidad · Aléjate de estos 3 tipos de hombres
+- 1509× · 6,621,979 · 2024-02-26 · clip 131 s · Pareja/Infidelidad · El problema de los hombres es no conocer a su Reyna
+- 1389× · 3,976,037 · 2024-01-23 · clip 171 s · Pareja/Infidelidad · Así me di cuenta que debía dejar a mi esposo
+- 1148× · 6,624,760 · 2024-03-05 · clip 59 s · Dinero/Pobreza · ¿TARJETA DE CRÉDITO O DÉBITO?
+- 1101× · 3,151,661 · 2024-01-08 · clip 154 s · Salud/Cuerpo · Porque antes no había tantas enfermedades
+- 1096× · 4,808,145 · 2024-02-24 · clip 178 s · Pareja/Infidelidad · Traicionó 40 años de matrimonio
+- 1006× · 2,878,630 · 2024-01-23 · clip 124 s · Otro · Por esto es que no eres zurdo
+- 940× · 12,046,636 · 2023-06-29 · clip 193 s · Dinero/Pobreza · Levantarse a las 8AM es de pobres
+- 877× · 4,914,491 · 2023-08-04 · clip 143 s · Dinero/Pobreza · TRABAJAR 8 HORAS
+- 802× · 3,516,596 · 2024-02-22 · clip 181 s · Otro · ¿Cómo obtuve el protagónico?
+- 801× · 3,513,258 · 2024-02-15 · clip 169 s · Hijos/Crianza · No dejes que tus hijos vayan a pijamadas
+- 674× · 3,780,034 · 2023-08-08 · clip 279 s · Otro · En la vida solo tendrás 3 amores
+- 655× · 4,647,640 · 2023-09-25 · clip 319 s · Otro · En la escuela no nos enseñaron cosas útiles
+- 652× · 3,766,141 · 2024-03-01 · clip 122 s · Pareja/Infidelidad · La gente es pobre porque tiene una mala pareja
+- 606× · 2,660,407 · 2024-02-25 · clip 176 s · Dinero/Pobreza · Si te juntas con 5 millonarios as a ser el siguiente
+- 556× · 3,206,765 · 2024-03-27 · clip 199 s · Dinero/Pobreza · El peor error que puedes cometer con tu dinero
+- 522× · 2,926,528 · 2023-08-27 · clip 243 s · Salud/Cuerpo · No se puede confiar ni en los doctores
+- 499× · 2,799,174 · 2023-08-17 · clip 174 s · Salud/Cuerpo · LAS CANCIONES DE PESO PLUMA
+- 491× · 1,238,034 · 2024-09-10 · clip 148 s · Salud/Cuerpo · Hacer ejercicio evita el C4*er
+- 485× · 2,801,537 · 2024-03-25 · clip 184 s · Dinero/Pobreza · Levantarse a las 8:00am es de pobres
+- 472× · 1,349,938 · 2024-01-05 · clip 173 s · Hijos/Crianza · Tus hijos no te aman tanto como tú a ellos
+- 456× · 2,746,689 · 2023-10-23 · clip 135 s · Dinero/Pobreza · Las carreras que más dinero te van a dejar
+- 440× · 1,931,366 · 2024-02-26 · clip 133 s · Pareja/Infidelidad · Cuando una mujer puede pagarse sus cosas
+- 387× · 1,699,388 · 2024-02-05 · clip 129 s · Pareja/Infidelidad · Ponte feliz si te fueron infiel
+- 374× · 2,254,845 · 2023-10-18 · clip 257 s · Salud/Cuerpo · ME ABUSARON DESDE QUE TENÍA 5 AÑOS
+- 363× · 2,097,113 · 2024-03-15 · clip 130 s · Dinero/Pobreza · Eres pobre porque esperas que otros te resuelvan la vida
+- 361× · 2,387,582 · 2024-04-01 · clip 212 s · Salud/Cuerpo · Lo que calla tu boca lo expresa tu cuerpo con enfermedad
+- 350× · 2,212,234 · 2023-12-08 · clip 67 s · Psicología/Felicidad · ¿Qué toma la gente feliz?
+- 340× · 1,491,592 · 2024-02-01 · clip 163 s · Otro · En la vida solo tendrás tres amores
+- 339× · 1,487,538 · 2024-02-01 · clip 123 s · Salud/Cuerpo · Desenterré un cuerpo y sentí que me hablaba
+- 326× · 1,884,460 · 2024-03-27 · clip 265 s · Otro · Haz esto cada que te llegue la quincena
+- 316× · 1,386,303 · 2024-02-20 · clip 144 s · Otro · Eres el amor de mi vida, pero no podemos estar juntos
+- 308× · 1,941,815 · 2023-12-11 · clip 274 s · Dinero/Pobreza · Sal de deudas hoy con un salario mínimo
+- 296× · 1,660,387 · 2023-08-08 · clip 277 s · Otro · La falta de tacto del personal médico
+- 289× · 2,341,268 · 2023-11-10 · clip 193 s · Dinero/Pobreza · Levantarse a las 8:00 AM es de pobres
+- 289× · 1,619,409 · 2023-08-04 · clip 112 s · Dinero/Pobreza · GANAR MÁS NO TE VA A SACAR DE POBRE
+- 283× · 3,633,817 · 2023-06-14 · clip 141 s · Dinero/Pobreza · El que aprende a vender jamás tiene hambre
+- 283× · 810,562 · 2024-01-05 · clip 67 s · Psicología/Felicidad · ¿Qué toma la gente feliz?
+- 282× · 1,998,012 · 2023-09-04 · clip 166 s · Dinero/Pobreza · Vendí mi empresa en 753 millones de dólares y terminé quebrado
+- 270× · 1,629,667 · 2023-10-13 · clip 132 s · Dinero/Pobreza · Todos tenemos que trabajar la humildad
+- 269× · 3,443,576 · 2023-06-09 · clip 161 s · Otro · Solo tienes hasta los 40 para hacer tu vida
+- 268× · 2,167,979 · 2023-11-25 · clip 168 s · Psicología/Felicidad · Si controlas tu mente puedes controlar tu destino
+- 265× · 1,161,970 · 2024-02-05 · clip 167 s · Salud/Cuerpo · A mis 27 años supe que iba a estar enferma de por vida
+- 257× · 1,701,608 · 2024-04-11 · clip 163 s · Pareja/Infidelidad · Eres pobre porque tienes a la pareja equivocada
+- 251× · 1,451,254 · 2024-03-15 · clip 146 s · Otro · Cuando sabes usar esto, nadie te engaña
+- 249× · 1,438,430 · 2024-03-11 · clip 171 s · Pareja/Infidelidad · Así me di cuenta que debía dejar a mi esposo
+- 246× · 1,078,137 · 2024-02-15 · clip 171 s · Pareja/Infidelidad · Así me di cuenta que debería dejar a mi esposo
+- 240× · 1,383,264 · 2024-03-19 · clip 205 s · Salud/Cuerpo · Comer tres veces al día te puedo provocar c4nc3r
+- 239× · 1,938,589 · 2023-11-07 · clip 129 s · Dinero/Pobreza · No tener dinero ni para enterrar a tu familiar
+- 237× · 485,355 · 2024-08-05 · clip 155 s · Otro · Lo peor que puedes hacer es cenar pesado
+- 237× · 1,918,243 · 2023-11-15 · clip 170 s · Hijos/Crianza · EL AMOR QUE LES DAS A TUS HIJOS NO ES UN PREMIO PARA ELLOS
+- 233× · 667,222 · 2024-01-29 · clip 152 s · Otro · Detrás de una persona difícil hay una historia difícil
+- 230× · 658,214 · 2024-01-25 · clip 171 s · Salud/Cuerpo · No es fácil ver a un familiar desahuciado por 18 años
+- 229× · 1,444,229 · 2023-12-21 · clip 156 s · Otro · Esta historia me hizo romper en llanto
+- 226× · 1,425,332 · 2023-12-01 · clip 126 s · Espiritual/Místico · Hacer yoga te aleja de dios
+- 224× · 1,590,841 · 2023-09-17 · clip 143 s · Dinero/Pobreza · Trabajar y gastar tu dinero es lo que te mantiene pobre
+- 224× · 640,562 · 2024-01-05 · clip 155 s · Dinero/Pobreza · Si te juntas con 5 pobres vas a ser el siguiente
+- 223× · 1,250,633 · 2023-08-31 · clip 178 s · Otro · Cómo aprender a confiar en un empleado
+- 221× · 1,241,697 · 2023-08-04 · clip 273 s · Dinero/Pobreza · El trabajo duro me llevó a ser rico
+- 216× · 618,283 · 2024-01-29 · clip 139 s · Dinero/Pobreza · El dinero te va a llegar si eres digno de él
+- 213× · 932,619 · 2024-02-16 · clip 171 s · Salud/Cuerpo · Así se curan todas las enfermedades
+- 210× · 919,689 · 2024-02-05 · clip 129 s · Pareja/Infidelidad · Los infieles no tiene remordimiento
+- 210× · 1,486,494 · 2023-09-06 · clip 373 s · Salud/Cuerpo · LA FORMA DE TU CUERPO TE DICE COMO ES UNA PERSONA
+- 209× · 1,378,597 · 2024-04-03 · clip 259 s · Otro · Manejaba tomada y no me importaba nada
+- 204× · 1,650,152 · 2023-11-10 · clip 155 s · Otro · El amor real dura para toda la vida
+- 203× · 889,871 · 2024-02-08 · clip 162 s · Otro · La mejor forma de responder a un gracias
+- 201× · 1,270,258 · 2023-12-08 · clip 188 s · Otro · El enojo es el castigo que tú te das por los errores de otro
+- 195× · 1,126,933 · 2024-03-15 · clip 184 s · Hijos/Crianza · Cómo hacer para que tus hijos no tomen
+- 191× · 1,202,995 · 2023-12-18 · clip 143 s · Pareja/Infidelidad · No seas este tipo de esposa
+- 188× · 1,184,969 · 2023-12-08 · clip 86 s · Dinero/Pobreza · Deja de ser mediocre, valora tu trabajo
+- 187× · 1,178,448 · 2023-12-01 · clip 136 s · Otro · El secreto para no ser calenturientx
+- 186× · 532,021 · 2024-01-05 · clip 135 s · Dinero/Pobreza · Tu filosofía te vuelve pobre
+- 183× · 1,027,588 · 2023-08-21 · clip 142 s · Otro · Haz que te extrañe sin parecer desesperada
+- 183× · 802,420 · 2024-02-08 · clip 188 s · Hijos/Crianza · Antes de morirme quiero saber que paso con mi hijo
+- 182× · 1,051,491 · 2024-03-19 · clip 224 s · Salud/Cuerpo · Seis hábitos que evitan todas las enfermedades
+- 182× · 519,921 · 2024-01-25 · clip 136 s · Hijos/Crianza · Le pedí a dios que mi hijo descansara en paz y lo cumplió
+- 181× · 1,089,753 · 2023-10-26 · clip 274 s · Dinero/Pobreza · APRENDE A SALIR DE DEUDAS CON ESTE METODO
+- 180× · 1,134,475 · 2023-12-31 · clip 148 s · Salud/Cuerpo · Hacer ejercicio evita el c***er
+- 177× · 1,433,046 · 2023-11-25 · clip 196 s · Dinero/Pobreza · Un celular te puede hacer millonario
+- 175× · 1,155,646 · 2024-04-01 · clip 192 s · Hijos/Crianza · Le pago a mi hija por leer
+- 174× · 1,002,477 · 2024-03-27 · clip 174 s · Hijos/Crianza · Perdí 5 hijos antes de que nacieran
+- 174× · 1,002,462 · 2024-03-11 · clip 178 s · Pareja/Infidelidad · Traicionó 40 años de matrimonio
+- 173× · 998,346 · 2024-03-01 · clip 112 s · Dinero/Pobreza · Endeudarme es una de las mejores cosas que me pasó
+- 173× · 1,041,274 · 2023-10-18 · clip 149 s · Pareja/Infidelidad · NO LE DEBES OCULTAR NADA A TU ESPOSA+
+- 172× · 1,088,056 · 2023-12-12 · clip 121 s · Hijos/Crianza · Así las mamás arruinan la vida de sus hijos
+- 172× · 1,087,375 · 2023-12-05 · clip 138 s · Dinero/Pobreza · Como tener energía para el dinero
+- 170× · 485,692 · 2024-01-30 · clip 155 s · Pareja/Infidelidad · No tener pareja no significa no tener amor
+- 161× · 904,963 · 2023-08-17 · clip 195 s · Pareja/Infidelidad · Si te fueron infiel tú saliste ganando
+- 160× · 2,133,106 · 2023-07-06 · clip 245 s · Otro · Viven bien los sacerdotes
+- 159× · 956,806 · 2023-10-18 · clip 192 s · Salud/Cuerpo · Si quieres vivir más no debes cenar
+- 157× · 1,116,992 · 2023-09-15 · clip 122 s · Salud/Cuerpo · ESTO PASA SI NO DEJAS DE COMER AZÚCAR HOY
+- 157× · 903,678 · 2024-03-05 · clip 118 s · Psicología/Felicidad · 'La forma más fácil de DESTRUIR TU MENTE'
+- 155× · 1,982,481 · 2023-06-26 · clip 401 s · Hijos/Crianza · Tuve que ser mamá y papá por mis hijos
+- 153× · 436,922 · 2024-01-24 · clip 192 s · Otro · No hables mal de otros
+- 152× · 436,387 · 2024-01-25 · clip 149 s · Otro · En cuánto tiempo se puede superar una infidelidad
+- 152× · 876,176 · 2024-03-11 · clip 129 s · Pareja/Infidelidad · Los infieles no tienen remordimiento
+- 151× · 1,069,239 · 2023-09-21 · clip 165 s · Historia de vida · Mi bisexualidad nunca me causo conflicto
+- 146× · 922,911 · 2023-12-11 · clip 165 s · Dinero/Pobreza · Habilidades que hacen ricos a los jóvenes
+- 146× · 1,946,501 · 2023-07-04 · clip 132 s · Dinero/Pobreza · Levantarse tarde es de pobres
+- 142× · 793,374 · 2023-08-24 · clip 162 s · Pareja/Infidelidad · Como saber que mujer es correcta para ti
+- 141× · 404,223 · 2024-01-05 · clip 121 s · Hijos/Crianza · Así las mamás arruinan las vidas de sus hijos
+- 141× · 1,142,854 · 2023-11-25 · clip 164 s · Dinero/Pobreza · Hacer dinero es fácil
+- 138× · 604,943 · 2024-02-05 · clip 188 s · Espiritual/Místico · Le pido a Dios solo una cosa
+- 136× · 858,844 · 2023-12-18 · clip 129 s · Otro · Hacer daño a veces es un acto de amor
+- 136× · 1,101,507 · 2023-11-25 · clip 155 s · Dinero/Pobreza · si te juntas con 5 pobres vas a ser el siguente
+- 135× · 816,543 · 2023-10-01 · clip 140 s · Pareja/Infidelidad · Si eres infiel, te irá mal en tus negocios
+- 135× · 591,093 · 2024-02-26 · clip 355 s · Pareja/Infidelidad · Tener muchas mujeres no da la felicidad
+- 135× · 849,593 · 2023-12-05 · clip 127 s · Hijos/Crianza · Ten mucho cuidado si tu hijo es tímido
+- 134× · 1,785,559 · 2023-07-31 · clip 189 s · Dinero/Pobreza · Tus vacas te mantienen pobre
+- 131× · 757,052 · 2024-03-05 · clip 82 s · Dinero/Pobreza · ¿La DEUDA es buena o mala?
+- 131× · 1,681,108 · 2023-06-21 · clip 318 s · Dinero/Pobreza · Como salir de la pobreza
+- 130× · 748,880 · 2024-03-04 · clip 149 s · Otro · Siempre gano, porque cuando pierdo, aprendo
+- 129× · 1,729,402 · 2023-07-06 · clip 251 s · Salud/Cuerpo · Heredamos enfermedades desde que estamos en el vientre
+- 129× · 368,699 · 2024-01-11 · clip 161 s · Salud/Cuerpo · Gané 10 mil dólares con 16 años vendiendo esto
+- 127× · 734,419 · 2024-03-11 · clip 101 s · Dinero/Pobreza · Solo los pobres compran casas
+- 126× · 798,536 · 2023-12-08 · clip 152 s · Otro · Detrás de una persona difícil hay una historia difícil
+- 125× · 721,668 · 2024-03-11 · clip 110 s · Otro · M4sturb4s3 es de perdedores
+- 125× · 699,262 · 2023-08-16 · clip 248 s · Dinero/Pobreza · Todos deberíamos trabajar la humildad
+- 124× · 1,591,263 · 2023-06-29 · clip 174 s · Dinero/Pobreza · Si eres empleado seguirás siendo pobre
+- 123× · 188,013 · 2024-07-31 · clip 155 s · Dinero/Pobreza · El dinero llega si te sientes digno de él
+- 121× · 248,407 · 2024-08-02 · clip 195 s · Pareja/Infidelidad · Si te fueron infiel tú saliste ganando
+- 121× · 528,885 · 2024-02-24 · clip 167 s · Dinero/Pobreza · Detras del miedo esta el dinero
+- 120× · 675,143 · 2023-08-07 · clip 149 s · Dinero/Pobreza · Hay millonarios que lo único que tienen es dinero
+- 120× · 853,011 · 2023-09-29 · clip 154 s · Otro · El poder de las nalgas
+- 119× · 845,897 · 2023-09-25 · clip 372 s · Salud/Cuerpo · Consumir azúcar te mantiene pobre
+- 118× · 1,584,114 · 2023-07-04 · clip 132 s · Psicología/Felicidad · Solo en México se dan bonos de puntualidad
+- 118× · 680,363 · 2024-03-22 · clip 191 s · Otro · Por qué las bonitas se sienten feas
+- 118× · 660,019 · 2023-08-04 · clip 199 s · Otro · Prepárate siempre para cualquier tipo de escenario
+- 118× · 742,600 · 2023-12-24 · clip 147 s · Otro · No tienes que darle gusto a la gente
+- 117× · 654,048 · 2023-08-06 · clip 137 s · Hijos/Crianza · Mi papá predijo que no llegaría a mis XV
+- 116× · 823,883 · 2023-09-23 · clip 257 s · Otro · No está contigo porque no quiere estar
+- 115× · 817,199 · 2023-09-06 · clip 219 s · Otro · LA GENTE REDONDA ES MÁS AMIGABLE
+- 115× · 664,070 · 2024-03-22 · clip 202 s · Pareja/Infidelidad · Llenaba mi vacío con autos y mujeres
+- 114× · 720,487 · 2023-12-14 · clip 174 s · Dinero/Pobreza · Invierte en esto para ser millonario
+- 113× · 496,591 · 2024-02-05 · clip 163 s · Otro · Los tres amores de la vida
+- 113× · 323,500 · 2024-01-08 · clip 127 s · Dinero/Pobreza · El dinero nunca te hará feliz
+- 112× · 489,187 · 2024-02-27 · clip 171 s · Hijos/Crianza · Siempre habla la verdad a tus hijos
+- 110× · 696,856 · 2023-12-18 · clip 172 s · Salud/Cuerpo · No todos tienen el gran corazón que tengo yo
+- 110× · 1,467,478 · 2023-07-06 · clip 270 s · Espiritual/Místico · No juegues con Dios y siempre da gracias
+- 108× · 608,085 · 2023-08-24 · clip 180 s · Pareja/Infidelidad · Me divorcie con 3 hijos y nisiquiera tenía trabajo
+- 108× · 605,867 · 2023-08-27 · clip 203 s · Psicología/Felicidad · Cuida Tu Mente
+- 107× · 1,377,721 · 2023-06-10 · clip 149 s · Otro · En china no puedes tener una casa
+- 107× · 645,296 · 2023-10-22 · clip 164 s · Dinero/Pobreza · 💰🚀 El Camino de los Jóvenes al Éxito: Descubre Cómo se Hacen Ricos Hoy en Día. En colaboración con: Manuel de León
+- 107× · 865,563 · 2023-11-25 · clip 153 s · Dinero/Pobreza · La mejor herencia no es el dinero
+- 106× · 671,621 · 2023-12-21 · clip 198 s · Pareja/Infidelidad · Esto debe existir en una pareja para que funcione
+- 106× · 754,011 · 2023-09-22 · clip 156 s · Pareja/Infidelidad · Las parejas se separan por falta de tiempo
+- 106× · 268,086 · 2024-09-02 · clip 169 s · Salud/Cuerpo · Si quieres vivir 100 años, tienes que hacer esto
+- 103× · 650,538 · 2023-12-07 · clip 86 s · Otro · Por esta razón nunca debes de guardarte las cosas
+- 102× · 574,524 · 2023-08-04 · clip 292 s · Otro · La triste realidad de nacer en cuba
+- 102× · 446,512 · 2024-02-22 · clip 270 s · Dinero/Pobreza · ¿Cómo salir de deudas en 3 sencillos pasos?
+- 100× · 579,238 · 2024-03-22 · clip 139 s · Psicología/Felicidad · La vida son problemas, hay que ser feliz con ellos
+- 99× · 626,616 · 2023-12-28 · clip 142 s · Hijos/Crianza · Darle amor a un niño que se portó mal es premiarlo
+- 97× · 545,311 · 2023-08-07 · clip 149 s · Dinero/Pobreza · Hay gente tan pobre que lo único que tiene es dinero
+- 97× · 544,751 · 2023-08-07 · clip 182 s · Dinero/Pobreza · Encontré en la biblia la clave para ser millonario
+- 97× · 1,293,963 · 2023-07-11 · clip 208 s · Hijos/Crianza · NO TIRES LAS COSAS VIEJAS DE TU MAMÁ
+- 96× · 420,322 · 2024-02-09 · clip 223 s · Otro · ¿Está bien perdonar una infidelidad?
+- 95× · 674,377 · 2023-09-27 · clip 113 s · Dinero/Pobreza · Los problemas de dinero no se solucionan con más dinero
+- 95× · 769,305 · 2023-11-15 · clip 170 s · Hijos/Crianza · COMO EVITAR QUE TUS HIJOS PELEEN
+- 95× · 1,215,537 · 2023-06-26 · clip 404 s · Hijos/Crianza · Mi hijo se enojó con Dios por llevarse a su papá
+- 95× · 415,686 · 2024-02-28 · clip 144 s · Otro · Cómo perdonar de verdad y estar tranquilo
+- 93× · 662,953 · 2023-09-02 · clip 220 s · Dinero/Pobreza · Es más fácil volverse billonario que millonario
+- 93× · 1,241,999 · 2023-07-26 · clip 162 s · Otro · Como reparar una relación toxica
+- 92× · 402,657 · 2024-02-24 · clip 164 s · Dinero/Pobreza · Me volví millonario porque no había dinero en mi casa
+- 91× · 737,909 · 2023-11-07 · clip 135 s · Dinero/Pobreza · TU FILOSOFÍA TE VUELVE POBRE
+- 90× · 503,635 · 2023-08-24 · clip 146 s · Otro · No siguas a falsos gurus
+- 90× · 725,743 · 2023-11-25 · clip 142 s · Otro · No te juntes con familiares que son pesimistas
+- 88× · 532,490 · 2023-10-18 · clip 204 s · Psicología/Felicidad · Cuida tu mente
+- 88× · 491,550 · 2023-08-10 · clip 130 s · Pareja/Infidelidad · La infidelidad es insultar a tu pareja
+- 87× · 549,907 · 2023-12-08 · clip 162 s · Otro · Las palabras tienen poder
+- 86× · 519,892 · 2023-10-26 · clip 274 s · Dinero/Pobreza · SAL DE DEUDAS HOY CON UN SALARIO MÍNIMO
+- 86× · 497,243 · 2024-03-22 · clip 181 s · Salud/Cuerpo · Si quieres ser millonario debes enseñarle a tu cerebro a serlo
+- 86× · 542,486 · 2023-12-18 · clip 146 s · Salud/Cuerpo · ¿Por qué vamos al GYM?
+- 85× · 605,955 · 2023-09-20 · clip 161 s · Otro · Tú eres tu mejor activo, invierte en ti
+- 85× · 510,852 · 2023-10-27 · clip 312 s · Dinero/Pobreza · SI CAMBIAS TU MENTALIDAD HACER DINERO ES FÁCIL
+- 84× · 473,343 · 2023-08-04 · clip 143 s · Dinero/Pobreza · TRABAJAR Y GASTAR TU DINERO
+- 84× · 485,044 · 2024-03-27 · clip 150 s · Dinero/Pobreza · Ganar más dinero no te va a sacar de deudas
+- 83× · 365,195 · 2024-02-24 · clip 129 s · Otro · Cómo ser el mejor en lo que sea
+- 83× · 1,109,267 · 2023-07-06 · clip 272 s · Salud/Cuerpo · Evita la diabetes y el cáncer con esta información
+- 82× · 472,524 · 2024-03-27 · clip 199 s · Dinero/Pobreza · Esto te mantendrá pobre toda tu vida
+- 81× · 465,409 · 2024-03-19 · clip 206 s · Otro · Conciencia vs consciencia
+- 78× · 489,916 · 2023-12-01 · clip 154 s · Otro · El poder de las n4lgas
+- 77× · 488,145 · 2023-12-11 · clip 170 s · Dinero/Pobreza · El ego te mantiene pobre
+- 77× · 336,741 · 2024-02-22 · clip 318 s · Dinero/Pobreza · ¿Cómo salir de la pobreza?
+- 77× · 462,065 · 2023-10-18 · clip 373 s · Salud/Cuerpo · La forma de su cuerpo te dice como es una persona
+- 76× · 332,697 · 2024-02-21 · clip 154 s · Dinero/Pobreza · Trabajar 8 horas no te va a sacar de pobre
+- 75× · 532,047 · 2023-09-21 · clip 201 s · Hijos/Crianza · PASA TIEMPO CON TUS HIJOS
+- 75× · 419,955 · 2023-08-04 · clip 112 s · Dinero/Pobreza · LOS PROBLEMAS DE DINERO
+- 74× · 468,589 · 2023-12-27 · clip 131 s · Hijos/Crianza · Mis padres tuvieron 26 hijos y fui de los pocos sanos
+- 73× · 320,055 · 2024-02-24 · clip 121 s · Otro · No puedes ayudar a que tu familia sea rica
+- 73× · 439,641 · 2023-10-26 · clip 274 s · Dinero/Pobreza · TU YA ERES RICO SOLO ESTAS JUGANDO EL JUEGO DE LA ESCASEZ
+- 73× · 460,056 · 2023-12-08 · clip 158 s · Otro · Deja de preocuparte por lo que aún no pasa
+- 73× · 111,311 · 2024-07-15 · clip 180 s · Pareja/Infidelidad · Me divorcie con 3 hijos y ni siquiera tenía trabajo
+- 73× · 418,619 · 2024-03-04 · clip 65 s · Otro · la persona habla sobre sus deseos y expectativas en una relación.
+- 72× · 433,783 · 2023-10-30 · clip 282 s · Dinero/Pobreza · Eres más feliz siendo empleado que siendo emprendedor
+- 71× · 504,552 · 2023-09-27 · clip 163 s · Pareja/Infidelidad · Escucha estos consejos para saber qué mujer no es la correcta para ti
+- 71× · 909,164 · 2023-06-13 · clip 255 s · Otro · Los maestros no tienen la culpa de la mala educación
+- 71× · 396,810 · 2023-08-10 · clip 130 s · Pareja/Infidelidad · Agradece que te fueron infiel
+- 71× · 904,371 · 2023-06-12 · clip 245 s · Salud/Cuerpo · El mejor ejercicio para bajar de peso
+
+## Los 150 con más vistas en total (cualquier tipo)
+
+- 2318× · 13,379,544 · 2024-03-27 · clip 117 s · Dinero/Pobreza · Utiliza tarjeta de crédito
+- 940× · 12,046,636 · 2023-06-29 · clip 193 s · Dinero/Pobreza · Levantarse a las 8AM es de pobres
+- 637× · 10,444,350 · 2026-02-27 · reel 17 s · Otro · Disfruta el éxito de los demás mientras el tuyo llega. 🌟
+- 1528× · 8,822,120 · 2024-03-11 · clip 285 s · Pareja/Infidelidad · Aléjate de estos 3 tipos de hombres
+- 491× · 8,563,943 · 2025-10-18 · reel 51 s · Dinero/Pobreza · Invertir en ti no es ego.
+- 379× · 8,555,157 · 2023-06-05 · reel 59 s · Otro · No salgas de fiesta en la madrugada
+- 586× · 7,506,462 · 2026-03-17 · reel 29 s · Otro · A esto nos dedicamos ✨
+- 1148× · 6,624,760 · 2024-03-05 · clip 59 s · Dinero/Pobreza · ¿TARJETA DE CRÉDITO O DÉBITO?
+- 1509× · 6,621,979 · 2024-02-26 · clip 131 s · Pareja/Infidelidad · El problema de los hombres es no conocer a su Reyna
+- 548× · 5,307,073 · 2023-10-10 · reel 73 s · Otro · Ser psicologo no es nada fácil
+- 877× · 4,914,491 · 2023-08-04 · clip 143 s · Dinero/Pobreza · TRABAJAR 8 HORAS
+- 1096× · 4,808,145 · 2024-02-24 · clip 178 s · Pareja/Infidelidad · Traicionó 40 años de matrimonio
+- 655× · 4,647,640 · 2023-09-25 · clip 319 s · Otro · En la escuela no nos enseñaron cosas útiles
+- 559× · 4,239,155 · 2023-08-01 · reel 86 s · Dinero/Pobreza · Más dinero no pagas las deudas
+- 1389× · 3,976,037 · 2024-01-23 · clip 171 s · Pareja/Infidelidad · Así me di cuenta que debía dejar a mi esposo
+- 301× · 3,855,305 · 2026-03-11 · reel 11 s · Otro · El problema no es que te señalen… es quién te quiere definir por tu caída.
+- 674× · 3,780,034 · 2023-08-08 · clip 279 s · Otro · En la vida solo tendrás 3 amores
+- 652× · 3,766,141 · 2024-03-01 · clip 122 s · Pareja/Infidelidad · La gente es pobre porque tiene una mala pareja
+- 283× · 3,633,817 · 2023-06-14 · clip 141 s · Dinero/Pobreza · El que aprende a vender jamás tiene hambre
+- 802× · 3,516,596 · 2024-02-22 · clip 181 s · Otro · ¿Cómo obtuve el protagónico?
+- 801× · 3,513,258 · 2024-02-15 · clip 169 s · Hijos/Crianza · No dejes que tus hijos vayan a pijamadas
+- 1699× · 3,474,592 · 2024-08-02 · clip 163 s · Salud/Cuerpo · La vitamina puede curar la demencia
+- 271× · 3,467,346 · 2026-03-05 · reel 12 s · Otro · ¿A qué le tienes miedo? 🤍
+- 269× · 3,443,576 · 2023-06-09 · clip 161 s · Otro · Solo tienes hasta los 40 para hacer tu vida
+- 197× · 3,230,718 · 2026-02-05 · reel 7 s · Otro · Si ya hicimos lo más difícil, que fue encontrarnos entre millones de personas, ahora hagamos lo fácil: cuidarnos, amarnos y no perdernos nunca. 💫
+- 556× · 3,206,765 · 2024-03-27 · clip 199 s · Dinero/Pobreza · El peor error que puedes cometer con tu dinero
+- 1101× · 3,151,661 · 2024-01-08 · clip 154 s · Salud/Cuerpo · Porque antes no había tantas enfermedades
+- 240× · 2,946,490 · 2026-04-18 · reel 19 s · Otro · La vida que hoy tienes puede ser la oración que alguien más no alcanzó a ver cumplida. 🙏
+- 341× · 2,945,166 · 2026-06-21 · reel 8 s · Salud/Cuerpo · Muchos pasamos años culpando a nuestros padres por lo que recibimos.
+- 130× · 2,944,503 · 2023-06-14 · reel 40 s · Adicciones/Crimen · Si quieres celebrar, no bebas alcohol
+- 522× · 2,926,528 · 2023-08-27 · clip 243 s · Salud/Cuerpo · No se puede confiar ni en los doctores
+- 1006× · 2,878,630 · 2024-01-23 · clip 124 s · Otro · Por esto es que no eres zurdo
+- 161× · 2,806,957 · 2025-10-28 · reel 29 s · Otro · 🔥 ¿Y si te dijera que perder también vende?
+- 485× · 2,801,537 · 2024-03-25 · clip 184 s · Dinero/Pobreza · Levantarse a las 8:00am es de pobres
+- 499× · 2,799,174 · 2023-08-17 · clip 174 s · Salud/Cuerpo · LAS CANCIONES DE PESO PLUMA
+- 456× · 2,746,689 · 2023-10-23 · clip 135 s · Dinero/Pobreza · Las carreras que más dinero te van a dejar
+- 220× · 2,701,628 · 2026-04-17 · reel 12 s · Otro · Amar de verdad no es solo estar en los días bonitos… es quedarse también en los días rotos. 🤍
+- 402× · 2,685,403 · 2024-02-21 · reel 35 s · Otro · Cómo saber cuadno no confiar en alguien
+- 606× · 2,660,407 · 2024-02-25 · clip 176 s · Dinero/Pobreza · Si te juntas con 5 millonarios as a ser el siguiente
+- 372× · 2,543,477 · 2023-11-16 · reel 53 s · Hijos/Crianza · No dejes a tus hijos en casa de alguien más
+- 151× · 2,476,841 · 2026-02-18 · reel 59 s · Hijos/Crianza · Mi mamá tuvo c*ncer fase tres y la desahuciaron. 💔
+- 53× · 2,463,000 · 2025-11-28 · reel 29 s · Espiritual/Místico · Deja de gastar tu energía intentando agradar, compararte o competir con todos.
+- 201× · 2,443,847 · 2026-07-02 · reel 12 s · Otro · No siempre te falta fuerza… a veces te falta llenarte por dentro.
+- 361× · 2,387,582 · 2024-04-01 · clip 212 s · Salud/Cuerpo · Lo que calla tu boca lo expresa tu cuerpo con enfermedad
+- 112× · 2,349,646 · 2023-07-02 · reel 75 s · Dinero/Pobreza · Trabajar 8 horas es de pobres
+- 289× · 2,341,268 · 2023-11-10 · clip 193 s · Dinero/Pobreza · Levantarse a las 8:00 AM es de pobres
+- 481× · 2,312,195 · 2026-11-12 · reel 469 s · Otro · Así se llega al infierno
+- 374× · 2,254,845 · 2023-10-18 · clip 257 s · Salud/Cuerpo · ME ABUSARON DESDE QUE TENÍA 5 AÑOS
+- 136× · 2,231,273 · 2026-02-03 · reel 79 s · Pareja/Infidelidad · ¿Te molesta que tu pareja te ponga límites? Entonces no estás listo para amar. 🧠💔
+- 47× · 2,216,568 · 2025-11-30 · reel 54 s · Dinero/Pobreza · Se necesitan 13 generaciones para ser millonarios.
+- 350× · 2,212,234 · 2023-12-08 · clip 67 s · Psicología/Felicidad · ¿Qué toma la gente feliz?
+- 268× · 2,167,979 · 2023-11-25 · clip 168 s · Psicología/Felicidad · Si controlas tu mente puedes controlar tu destino
+- 103× · 2,165,334 · 2023-07-19 · reel 77 s · Pareja/Infidelidad · No pude despedirme de mi novio
+- 160× · 2,133,106 · 2023-07-06 · clip 245 s · Otro · Viven bien los sacerdotes
+- 122× · 2,130,176 · 2025-10-21 · reel 25 s · Otro · Si sabes lo que tienes que hacer, ¿por qué sigues postergándolo?
+- 363× · 2,097,113 · 2024-03-15 · clip 130 s · Dinero/Pobreza · Eres pobre porque esperas que otros te resuelvan la vida
+- 158× · 2,094,065 · 2024-03-28 · reel 35 s · Dinero/Pobreza · Eres pobre porque quieres aparentar
+- 158× · 2,082,883 · 2024-03-23 · reel 32 s · Salud/Cuerpo · Debemos comer 2 veces al día
+- 126× · 2,066,953 · 2026-02-27 · reel 11 s · Otro · Deja de confundir “amor” con migajas. 👀
+- 282× · 1,998,012 · 2023-09-04 · clip 166 s · Dinero/Pobreza · Vendí mi empresa en 753 millones de dólares y terminé quebrado
+- 155× · 1,982,481 · 2023-06-26 · clip 401 s · Hijos/Crianza · Tuve que ser mamá y papá por mis hijos
+- 146× · 1,946,501 · 2023-07-04 · clip 132 s · Dinero/Pobreza · Levantarse tarde es de pobres
+- 308× · 1,941,815 · 2023-12-11 · clip 274 s · Dinero/Pobreza · Sal de deudas hoy con un salario mínimo
+- 86× · 1,939,316 · 2023-06-09 · reel 56 s · Salud/Cuerpo · Si quieres vivir más no debes cenar
+- 239× · 1,938,589 · 2023-11-07 · clip 129 s · Dinero/Pobreza · No tener dinero ni para enterrar a tu familiar
+- 440× · 1,931,366 · 2024-02-26 · clip 133 s · Pareja/Infidelidad · Cuando una mujer puede pagarse sus cosas
+- 237× · 1,918,243 · 2023-11-15 · clip 170 s · Hijos/Crianza · EL AMOR QUE LES DAS A TUS HIJOS NO ES UN PREMIO PARA ELLOS
+- 326× · 1,884,460 · 2024-03-27 · clip 265 s · Otro · Haz esto cada que te llegue la quincena
+- 147× · 1,804,053 · 2026-04-19 · reel 13 s · Otro · Que alguien diga “no se puede” no significa que sea verdad… a veces solo habla desde sus propios límites. 🐝
+- 134× · 1,785,559 · 2023-07-31 · clip 189 s · Dinero/Pobreza · Tus vacas te mantienen pobre
+- 240× · 1,771,522 · 2023-12-08 · reel 25 s · Otro · Cómo saber cuando ya perdonaste
+- 144× · 1,747,787 · 2026-07-03 · reel 12 s · Pareja/Infidelidad · Nadie te lo dice: antes de prosperar como pareja, van a enfrentar pruebas que pueden unirlos o romperlos. 💔🙏🏻
+- 129× · 1,729,402 · 2023-07-06 · clip 251 s · Salud/Cuerpo · Heredamos enfermedades desde que estamos en el vientre
+- 257× · 1,701,608 · 2024-04-11 · clip 163 s · Pareja/Infidelidad · Eres pobre porque tienes a la pareja equivocada
+- 387× · 1,699,388 · 2024-02-05 · clip 129 s · Pareja/Infidelidad · Ponte feliz si te fueron infiel
+- 253× · 1,690,267 · 2024-02-21 · reel 44 s · Dinero/Pobreza · Compré un jet privado para ahorrar en vuelos
+- 131× · 1,681,108 · 2023-06-21 · clip 318 s · Dinero/Pobreza · Como salir de la pobreza
+- 102× · 1,673,712 · 2026-02-28 · reel 8 s · Pareja/Infidelidad · Deja de estar mirando “plata”… cuando ya tienes un diamante contigo. 💎
+- 296× · 1,660,387 · 2023-08-08 · clip 277 s · Otro · La falta de tacto del personal médico
+- 154× · 1,655,687 · 2026-01-16 · reel 15 s · Otro · La verdadera sinergia no es brillar siempre juntos…
+- 204× · 1,650,152 · 2023-11-10 · clip 155 s · Otro · El amor real dura para toda la vida
+- 124× · 1,636,326 · 2024-03-09 · reel 59 s · Hijos/Crianza · Mi mamá tuvo una enfermedad y ya no la contaba
+- 340× · 1,635,408 · 2026-11-19 · reel 514 s · Salud/Cuerpo · La técnica para ver sin usar tus ojos
+- 270× · 1,629,667 · 2023-10-13 · clip 132 s · Dinero/Pobreza · Todos tenemos que trabajar la humildad
+- 289× · 1,619,409 · 2023-08-04 · clip 112 s · Dinero/Pobreza · GANAR MÁS NO TE VA A SACAR DE POBRE
+- 124× · 1,591,263 · 2023-06-29 · clip 174 s · Dinero/Pobreza · Si eres empleado seguirás siendo pobre
+- 224× · 1,590,841 · 2023-09-17 · clip 143 s · Dinero/Pobreza · Trabajar y gastar tu dinero es lo que te mantiene pobre
+- 118× · 1,584,114 · 2023-07-04 · clip 132 s · Psicología/Felicidad · Solo en México se dan bonos de puntualidad
+- 75× · 1,581,530 · 2023-07-31 · reel 52 s · Salud/Cuerpo · Debes casarte en los primeros 2 años
+- 68× · 1,539,529 · 2023-06-15 · reel 60 s · Dinero/Pobreza · Si no tienes dinero empieza un negocio
+- 91× · 1,499,271 · 2026-02-25 · reel 137 s · Pareja/Infidelidad · Que preguntas hacerle a tu pareja antes de casarte
+- 340× · 1,491,592 · 2024-02-01 · clip 163 s · Otro · En la vida solo tendrás tres amores
+- 339× · 1,487,538 · 2024-02-01 · clip 123 s · Salud/Cuerpo · Desenterré un cuerpo y sentí que me hablaba
+- 210× · 1,486,494 · 2023-09-06 · clip 373 s · Salud/Cuerpo · LA FORMA DE TU CUERPO TE DICE COMO ES UNA PERSONA
+- 110× · 1,467,478 · 2023-07-06 · clip 270 s · Espiritual/Místico · No juegues con Dios y siempre da gracias
+- 119× · 1,467,017 · 2026-04-05 · reel 9 s · Otro · Dicen que el amor bonito solo dura un tiempo…
+- 251× · 1,451,254 · 2024-03-15 · clip 146 s · Otro · Cuando sabes usar esto, nadie te engaña
+- 64× · 1,446,492 · 2023-06-23 · reel 73 s · Adicciones/Crimen · Nací siendo rica y caí en el alcoholismo
+- 229× · 1,444,229 · 2023-12-21 · clip 156 s · Otro · Esta historia me hizo romper en llanto
+- 249× · 1,438,430 · 2024-03-11 · clip 171 s · Pareja/Infidelidad · Así me di cuenta que debía dejar a mi esposo
+- 177× · 1,433,046 · 2023-11-25 · clip 196 s · Dinero/Pobreza · Un celular te puede hacer millonario
+- 226× · 1,425,332 · 2023-12-01 · clip 126 s · Espiritual/Místico · Hacer yoga te aleja de dios
+- 146× · 1,413,419 · 2023-10-02 · reel 41 s · Pareja/Infidelidad · La mujer queda en silencio
+- 62× · 1,405,645 · 2023-06-13 · reel 37 s · Historia de vida · Mi padrastro me emborrachaba para abusar de mi
+- 316× · 1,386,303 · 2024-02-20 · clip 144 s · Otro · Eres el amor de mi vida, pero no podemos estar juntos
+- 205× · 1,385,256 · 2023-09-27 · reel 35 s · Otro · Comprar o rentar una casa? 😨
+- 240× · 1,383,264 · 2024-03-19 · clip 205 s · Salud/Cuerpo · Comer tres veces al día te puedo provocar c4nc3r
+- 209× · 1,378,597 · 2024-04-03 · clip 259 s · Otro · Manejaba tomada y no me importaba nada
+- 107× · 1,377,721 · 2023-06-10 · clip 149 s · Otro · En china no puedes tener una casa
+- 83× · 1,360,250 · 2026-02-10 · reel 28 s · Otro · Esto va a molestar a muchos…
+- 30× · 1,354,466 · 2025-12-22 · reel 91 s · Otro · Serví en el altar y encontré mi propósito. 🙏
+- 472× · 1,349,938 · 2024-01-05 · clip 173 s · Hijos/Crianza · Tus hijos no te aman tanto como tú a ellos
+- 82× · 1,345,535 · 2026-02-21 · reel 43 s · Adicciones/Crimen · El alcohol no te trae nada bueno en la vida. 🍺
+- 270× · 1,296,835 · 2026-11-16 · reel 221 s · Otro · Quieren apagar la luz del planeta
+- 97× · 1,293,963 · 2023-07-11 · clip 208 s · Hijos/Crianza · NO TIRES LAS COSAS VIEJAS DE TU MAMÁ
+- 57× · 1,288,920 · 2023-06-06 · reel 59 s · Salud/Cuerpo · La avena no es para bajar de peso
+- 168× · 1,275,624 · 2023-08-10 · reel 49 s · Dinero/Pobreza · Conoce el hambre para salir de pobre
+- 201× · 1,270,258 · 2023-12-08 · clip 188 s · Otro · El enojo es el castigo que tú te das por los errores de otro
+- 223× · 1,250,633 · 2023-08-31 · clip 178 s · Otro · Cómo aprender a confiar en un empleado
+- 93× · 1,241,999 · 2023-07-26 · clip 162 s · Otro · Como reparar una relación toxica
+- 221× · 1,241,697 · 2023-08-04 · clip 273 s · Dinero/Pobreza · El trabajo duro me llevó a ser rico
+- 491× · 1,238,034 · 2024-09-10 · clip 148 s · Salud/Cuerpo · Hacer ejercicio evita el C4*er
+- 184× · 1,226,543 · 2024-02-20 · reel 42 s · Otro · Cómo te ven te tratan
+- 95× · 1,215,537 · 2023-06-26 · clip 404 s · Hijos/Crianza · Mi hijo se enojó con Dios por llevarse a su papá
+- 53× · 1,203,240 · 2023-06-23 · reel 52 s · Salud/Cuerpo · Tengo 22 hermanos
+- 191× · 1,202,995 · 2023-12-18 · clip 143 s · Pareja/Infidelidad · No seas este tipo de esposa
+- 188× · 1,184,969 · 2023-12-08 · clip 86 s · Dinero/Pobreza · Deja de ser mediocre, valora tu trabajo
+- 72× · 1,182,100 · 2026-02-11 · reel 18 s · Dinero/Pobreza · Esto no se compra con dinero…
+- 187× · 1,178,448 · 2023-12-01 · clip 136 s · Otro · El secreto para no ser calenturientx
+- 95× · 1,167,920 · 2026-04-04 · reel 12 s · Salud/Cuerpo · Dicen que con los años se apaga el amor…
+- 265× · 1,161,970 · 2024-02-05 · clip 167 s · Salud/Cuerpo · A mis 27 años supe que iba a estar enferma de por vida
+- 175× · 1,155,646 · 2024-04-01 · clip 192 s · Hijos/Crianza · Le pago a mi hija por leer
+- 51× · 1,149,493 · 2023-06-11 · reel 34 s · Otro · ¿Cuánto gana un sacerdote?
+- 141× · 1,142,854 · 2023-11-25 · clip 164 s · Dinero/Pobreza · Hacer dinero es fácil
+- 180× · 1,134,475 · 2023-12-31 · clip 148 s · Salud/Cuerpo · Hacer ejercicio evita el c***er
+- 54× · 1,129,420 · 2023-07-26 · reel 80 s · Otro · Las becas que se "gastaban" en cervezas
+- 195× · 1,126,933 · 2024-03-15 · clip 184 s · Hijos/Crianza · Cómo hacer para que tus hijos no tomen
+- 157× · 1,116,992 · 2023-09-15 · clip 122 s · Salud/Cuerpo · ESTO PASA SI NO DEJAS DE COMER AZÚCAR HOY
+- 83× · 1,109,267 · 2023-07-06 · clip 272 s · Salud/Cuerpo · Evita la diabetes y el cáncer con esta información
+- 136× · 1,101,507 · 2023-11-25 · clip 155 s · Dinero/Pobreza · si te juntas con 5 pobres vas a ser el siguente
+- 149× · 1,099,858 · 2023-12-27 · reel 48 s · Dinero/Pobreza · Cuánto se gana siendo sacerdote o por trabajar en la iglesia?
+- 181× · 1,089,753 · 2023-10-26 · clip 274 s · Dinero/Pobreza · APRENDE A SALIR DE DEUDAS CON ESTE METODO
+- 172× · 1,088,056 · 2023-12-12 · clip 121 s · Hijos/Crianza · Así las mamás arruinan la vida de sus hijos
+- 172× · 1,087,375 · 2023-12-05 · clip 138 s · Dinero/Pobreza · Como tener energía para el dinero
+- 246× · 1,078,137 · 2024-02-15 · clip 171 s · Pareja/Infidelidad · Así me di cuenta que debería dejar a mi esposo
+- 151× · 1,069,239 · 2023-09-21 · clip 165 s · Historia de vida · Mi bisexualidad nunca me causo conflicto
+- 88× · 1,067,900 · 2026-07-12 · reel 14 s · Otro · Sentir enojo no te hace una mala persona… usarlo para herir, sí.
+- 140× · 1,063,114 · 2023-08-01 · reel 86 s · Dinero/Pobreza · Las deudas no se pagan con más dinero
+- 144× · 1,059,632 · 2023-12-08 · reel 44 s · Hijos/Crianza · Cómo evitar que mis hijos sean adictos
+- 182× · 1,051,491 · 2024-03-19 · clip 224 s · Salud/Cuerpo · Seis hábitos que evitan todas las enfermedades
+
+## Los 100 mejores de 2026
+
+- 637× · 10,444,350 · 2026-02-27 · reel 17 s · Otro · Disfruta el éxito de los demás mientras el tuyo llega. 🌟
+- 586× · 7,506,462 · 2026-03-17 · reel 29 s · Otro · A esto nos dedicamos ✨
+- 481× · 2,312,195 · 2026-11-12 · reel 469 s · Otro · Así se llega al infierno
+- 341× · 2,945,166 · 2026-06-21 · reel 8 s · Salud/Cuerpo · Muchos pasamos años culpando a nuestros padres por lo que recibimos.
+- 340× · 1,635,408 · 2026-11-19 · reel 514 s · Salud/Cuerpo · La técnica para ver sin usar tus ojos
+- 301× · 3,855,305 · 2026-03-11 · reel 11 s · Otro · El problema no es que te señalen… es quién te quiere definir por tu caída.
+- 271× · 3,467,346 · 2026-03-05 · reel 12 s · Otro · ¿A qué le tienes miedo? 🤍
+- 270× · 1,296,835 · 2026-11-16 · reel 221 s · Otro · Quieren apagar la luz del planeta
+- 240× · 2,946,490 · 2026-04-18 · reel 19 s · Otro · La vida que hoy tienes puede ser la oración que alguien más no alcanzó a ver cumplida. 🙏
+- 220× · 2,701,628 · 2026-04-17 · reel 12 s · Otro · Amar de verdad no es solo estar en los días bonitos… es quedarse también en los días rotos. 🤍
+- 210× · 1,008,393 · 2026-11-12 · reel 352 s · Espiritual/Místico · Si Jesús no es Dios, ¿Entonces qué es?
+- 201× · 2,443,847 · 2026-07-02 · reel 12 s · Otro · No siempre te falta fuerza… a veces te falta llenarte por dentro.
+- 200× · 960,581 · 2026-11-12 · reel 363 s · Otro · El agnóstico es un ateo cobarde
+- 197× · 3,230,718 · 2026-02-05 · reel 7 s · Otro · Si ya hicimos lo más difícil, que fue encontrarnos entre millones de personas, ahora hagamos lo fácil: cuidarnos, amarnos y no perdernos nunca. 💫
+- 174× · 390,988 · 2026-09-14 · reel 203 s · Dinero/Pobreza · La lectura me convirtió en una gran empresaria
+- 154× · 1,655,687 · 2026-01-16 · reel 15 s · Otro · La verdadera sinergia no es brillar siempre juntos…
+- 151× · 2,476,841 · 2026-02-18 · reel 59 s · Hijos/Crianza · Mi mamá tuvo c*ncer fase tres y la desahuciaron. 💔
+- 147× · 1,804,053 · 2026-04-19 · reel 13 s · Otro · Que alguien diga “no se puede” no significa que sea verdad… a veces solo habla desde sus propios límites. 🐝
+- 144× · 1,747,787 · 2026-07-03 · reel 12 s · Pareja/Infidelidad · Nadie te lo dice: antes de prosperar como pareja, van a enfrentar pruebas que pueden unirlos o romperlos. 💔🙏🏻
+- 136× · 2,231,273 · 2026-02-03 · reel 79 s · Pareja/Infidelidad · ¿Te molesta que tu pareja te ponga límites? Entonces no estás listo para amar. 🧠💔
+- 129× · 620,758 · 2026-11-12 · reel 419 s · Otro · La ciencia inventó a la Iglesia
+- 126× · 2,066,953 · 2026-02-27 · reel 11 s · Otro · Deja de confundir “amor” con migajas. 👀
+- 119× · 1,467,017 · 2026-04-05 · reel 9 s · Otro · Dicen que el amor bonito solo dura un tiempo…
+- 119× · 1,025,128 · 2026-06-19 · reel 28 s · Pareja/Infidelidad · Preguntas para volver a enamorarte de tu pareja ❤️✨
+- 116× · 1,003,686 · 2026-06-28 · reel 15 s · Salud/Cuerpo · Te están mintiendo si crees que dormir más siempre significa descansar mejor… 😴🔥
+- 116× · 1,002,234 · 2026-06-30 · reel 16 s · Hijos/Crianza · Podrás tener muchos amigos, pero nadie te apoyará como tu mamá. ❤️
+- 110× · 947,530 · 2026-06-23 · reel 30 s · Espiritual/Místico · Muchos verán fútbol… pero pocos notarán lo que Dios puede hacer en medio de millones. ⚽🙏
+- 102× · 1,673,712 · 2026-02-28 · reel 8 s · Pareja/Infidelidad · Deja de estar mirando “plata”… cuando ya tienes un diamante contigo. 💎
+- 95× · 1,167,920 · 2026-04-04 · reel 12 s · Salud/Cuerpo · Dicen que con los años se apaga el amor…
+- 91× · 1,499,271 · 2026-02-25 · reel 137 s · Pareja/Infidelidad · Que preguntas hacerle a tu pareja antes de casarte
+- 91× · 788,495 · 2026-06-05 · reel 6 s · Espiritual/Místico · Tú cuidarás de mí ❤️, yo de ti 🤝, y Dios de nosotros 🙏.
+- 88× · 1,067,900 · 2026-07-12 · reel 14 s · Otro · Sentir enojo no te hace una mala persona… usarlo para herir, sí.
+- 84× · 1,018,731 · 2026-07-22 · reel 12 s · Espiritual/Místico · Qué fácil es buscar a Dios en la necesidad… y olvidarlo cuando llega la bendición.
+- 83× · 1,360,250 · 2026-02-10 · reel 28 s · Otro · Esto va a molestar a muchos…
+- 82× · 1,345,535 · 2026-02-21 · reel 43 s · Adicciones/Crimen · El alcohol no te trae nada bueno en la vida. 🍺
+- 81× · 390,749 · 2026-11-12 · reel 370 s · Otro · ¿Por qué existen los ateos?
+- 81× · 980,034 · 2026-07-14 · reel 15 s · Pareja/Infidelidad · Hay algo que creo que más hombres deberíamos hacer: conocer el ciclo menstrual de nuestra pareja. 👩🏼‍❤️‍💋‍👨🏻
+- 80× · 1,025,073 · 2026-03-15 · reel 38 s · Pareja/Infidelidad · Matrimonio duradero 💍
+- 78× · 961,197 · 2026-04-22 · reel 12 s · Pareja/Infidelidad · Mi esposo: "¿Quieres viaje o bolsa?" ✈️👜
+- 73× · 940,734 · 2026-03-21 · reel 13 s · Espiritual/Místico · Lo que el mundo llama “salida rápida”, muchas veces no toca la raíz… pero Dios sí. 🙏🔥
+- 72× · 1,182,100 · 2026-02-11 · reel 18 s · Dinero/Pobreza · Esto no se compra con dinero…
+- 72× · 344,591 · 2026-11-02 · reel 146 s · Otro · La mayor mentira de bienes raíces
+- 70× · 378,528 · 2026-10-27 · reel 159 s · Otro · Nunca mires algo que no quieres que te pase
+- 66× · 317,679 · 2026-11-12 · reel 523 s · Espiritual/Místico · No se puede ser feliz y no creer en Dios
+- 64× · 1,041,440 · 2026-02-20 · reel 30 s · Psicología/Felicidad · Cuida tu mente. 🧠
+- 63× · 770,442 · 2026-07-01 · reel 19 s · Otro · Josimar Dias:
+- 61× · 754,256 · 2026-04-03 · reel 22 s · Dinero/Pobreza · Nos hicieron creer que el lujo era tener más…
+- 61× · 656,165 · 2026-01-31 · reel 257 s · Dinero/Pobreza · En la biblia encontré la clave para ser millonario. 📖
+- 60× · 518,638 · 2026-06-30 · reel 24 s · Otro · Dicen que fue “solo un despeje”… pero terminó siendo historia. 🇲🇽🔥
+- 58× · 504,164 · 2026-06-12 · reel 7 s · Psicología/Felicidad · Una relación sana no se construye con amor solamente…
+- 57× · 729,460 · 2026-03-19 · reel 113 s · Dinero/Pobreza · Los lbros que me hicieron abundante 📚🤩
+- 56× · 480,197 · 2026-06-09 · reel 7 s · Otro · El amor también puede volverse peligroso… cuando entregas todo. 💔
+- 53× · 619,934 · 2026-05-30 · reel 10 s · Espiritual/Místico · A veces Dios no tarda… solo prepara el regalo. 🙏🏻
+- 53× · 644,978 · 2026-07-11 · reel 7 s · Otro · No quiero algo perfecto… te quiero a ti, incluso en los días difíciles. ❤️
+- 52× · 642,011 · 2026-04-20 · reel 11 s · Dinero/Pobreza · Muchos le piden a Dios un negocio exitoso… pero pocos quieren convertirse en la persona capaz de sostenerlo. 🔥
+- 50× · 608,485 · 2026-04-22 · reel 9 s · Otro · 🌸 10 reglas para cuidar una relación cuando se pasan las mariposas 🦋
+- 49× · 237,614 · 2026-11-12 · reel 66 s · Pareja/Infidelidad · Mi esposa es mi camino al cielo
+- 49× · 527,332 · 2026-01-28 · reel 30 s · Hijos/Crianza · Las palabras que usamos con los niños tienen un poder inmenso. Desde pequeños, ellos creen todo lo que les decimos: si les hablamos de cuentos mágicos, los hará
+- 46× · 221,940 · 2026-11-16 · reel 165 s · Otro · Los celulares van a desaparecer
+- 45× · 528,764 · 2026-05-09 · reel 15 s · Otro · El amor eterno no se encuentra… se construye. ❤️
+- 41× · 494,100 · 2026-07-16 · reel 23 s · Otro · Dar demasiado también agota 😓
+- 41× · 519,188 · 2026-03-05 · reel 96 s · Pareja/Infidelidad · Tu matrimonio no se rompe de golpe… se rompe en silencios 💔
+- 40× · 488,454 · 2026-04-18 · reel 15 s · Otro · El amor verdadero no promete un camino fácil… promete no soltarte aun cuando el camino se ponga duro. 🤍
+- 37× · 472,393 · 2026-03-09 · reel 106 s · Pareja/Infidelidad · Fortalece tu matrimonio ✨💪🏼
+- 37× · 198,033 · 2026-10-27 · reel 129 s · Otro · Cómo visualizar de forma correcta
+- 31× · 337,628 · 2026-01-24 · reel 31 s · Otro · Cuando te quieren se nota y, cuando no, MÁS. 😱
+- 30× · 497,185 · 2026-02-05 · reel 16 s · Pareja/Infidelidad · Cuando invitamos a Dios a nuestro matrimonio, aprendemos a escuchar antes de reaccionar. El amor divino nos enseña a ser más pacientes, a comprendernos mejor y 
+- 30× · 486,325 · 2026-02-17 · reel 50 s · Otro · Si hay algo que puede romper una relación más que una infidelidad, es la falta de comunicación. 😮
+- 29× · 153,730 · 2026-10-17 · reel 67 s · Salud/Cuerpo · No veo tele desde hace 15 años
+- 26× · 225,786 · 2026-06-23 · reel 10 s · Otro · La vida es limitada…
+- 26× · 139,674 · 2026-10-17 · reel 215 s · Otro · Por esto no atraes lo que quieres
+- 25× · 272,674 · 2026-01-28 · reel 24 s · Otro · A veces creemos que las cicatrices del pasado desaparecen con el tiempo, pero la verdad es que solo se repiten en silencio, una y otra vez. 🕰️💭 Crecemos pensand
+- 25× · 307,163 · 2026-04-25 · reel 7 s · Espiritual/Místico · "Valiente es aquel que, incluso con dudas y miedo, decide intentarlo. Porque no nos ha dado Dios un espíritu de cobardía." – 2 Timoteo 1:7-9 ✨
+- 24× · 126,945 · 2026-10-15 · reel 232 s · Otro · Esto es lo que te no te dicen sobre monetizar
+- 23× · 269,597 · 2026-05-07 · reel 9 s · Otro · Hay personas que no llegan por casualidad… llegan como respuesta. ❤️
+- 23× · 275,892 · 2026-07-21 · reel 11 s · Otro · Detrás de cada “locura” que decidí perseguir, hubo alguien que nunca me hizo sentir que soñaba demasiado. 🤍
+- 21× · 113,337 · 2026-10-27 · reel 134 s · Espiritual/Místico · La IA no tiene a Dios en la ecuación
+- 21× · 100,813 · 2026-11-23 · reel 196 s · Otro · Fracasé a los 50 y empecé de cero en redes
+- 20× · 238,856 · 2026-05-29 · reel 15 s · Psicología/Felicidad · Ver feliz a alguien que amas… también te hace feliz a ti. ❤️
+- 20× · 258,883 · 2026-03-25 · reel 31 s · Historia de vida · Mi top de libros buenos, excelentes y extraordinarios 📚🤩
+- 20× · 45,466 · 2026-09-07 · reel 30 s · Espiritual/Místico · Dios es la respuesta a todos tus problemas
+- 20× · 327,355 · 2026-02-25 · reel 15 s · Otro · Deja de decir “estoy esperando mi bendición”… si sigues actuando como si te faltara todo. 🙅‍♂️
+- 20× · 251,501 · 2026-03-13 · reel 355 s · Pareja/Infidelidad · Tener muchas mujeres no da felicidad
+- 19× · 102,573 · 2026-10-27 · reel 235 s · Psicología/Felicidad · Así programo mi mente para ganar
+- 19× · 243,617 · 2026-03-02 · reel 13 s · Otro · No necesitas otra copa 🍻
+- 19× · 201,037 · 2026-01-25 · reel 27 s · Otro · Los ganadores se enfocan en la meta. 🏅
+- 18× · 225,950 · 2026-03-26 · reel 50 s · Otro · Preguntasn para conectar 🤝🏻
+- 17× · 276,484 · 2026-02-26 · reel 35 s · Otro · El enemigo no te ataca por casualidad… te ataca porque ya vio lo que vas a lograr. 👀
+- 17× · 271,030 · 2026-02-06 · reel 207 s · Otro · ¿CÓMO DETECTAR A UN MENTIROSO? 😱
+- 16× · 138,798 · 2026-06-10 · reel 15 s · Otro · Prometer amor cuando todo está bien es fácil…
+- 16× · 203,080 · 2026-03-19 · reel 81 s · Pareja/Infidelidad · Cuando los hijos se van, lo que queda es la pareja… y muchos se dan cuenta demasiado tarde. 💔
+- 15× · 82,066 · 2026-10-17 · reel 37 s · Otro · Tu vida no cambia si no te desafías
+- 15× · 163,754 · 2026-01-29 · reel 41 s · Espiritual/Místico · Cuando perdemos nuestra conexión espiritual, empezamos a buscar respuestas en todas partes, excepto en el lugar correcto. 💭🔥 Sin una base sólida, nos dejamos ll
+- 15× · 247,958 · 2026-02-03 · reel 11 s · Espiritual/Místico · A veces, pedimos algo con tanto fervor, pero olvidamos que el primer paso es poner a Dios en el centro de nuestras vidas. 🙏
+- 15× · 78,990 · 2026-10-17 · reel 208 s · Psicología/Felicidad · Alinea tu mente, atrae tu destino
+- 14× · 68,613 · 2026-11-19 · reel 236 s · Otro · ¿Qué le pasó a Jacobo Grinberg?
+- 12× · 106,366 · 2026-06-26 · reel 31 s · Otro · Te están mintiendo si crees que lo que dices no tiene poder… 🎙️🔥
+- 12× · 157,859 · 2026-03-13 · reel 90 s · Pareja/Infidelidad · Errores comunes en el matrimonio ❌
+- 12× · 66,033 · 2026-10-08 · reel 69 s · Pareja/Infidelidad · Las mujeres se están alejando de Dios Maria Prieto - Mujeres Con Poder
+- 11× · 53,414 · 2026-11-06 · reel 174 s · Otro · La técnica india para tener una mejor vida
+
+## Los 100 mejores de 2025
+
+- 491× · 8,563,943 · 2025-10-18 · reel 51 s · Dinero/Pobreza · Invertir en ti no es ego.
+- 161× · 2,806,957 · 2025-10-28 · reel 29 s · Otro · 🔥 ¿Y si te dijera que perder también vende?
+- 128× · 322,098 · 2025-08-16 · reel 50 s · Pareja/Infidelidad · 9 años de casado y 3 claves que me han funcionado 💍:
+- 122× · 2,130,176 · 2025-10-21 · reel 25 s · Otro · Si sabes lo que tienes que hacer, ¿por qué sigues postergándolo?
+- 92× · 1,014,838 · 2025-09-01 · reel 30 s · Pareja/Infidelidad · Elige bien a tu pareja, porque una mala elección puede retrasarte 10 o 15 años de tu vida. La vida es mucho más fácil y simple cuando aprendes a compartir y ayu
+- 63× · 655,933 · 2025-09-07 · clip 26 s · Salud/Cuerpo · La mayor mentira que te dicen a los 16, 17 o 18 años es que solo debes divertirte. ¡No! Esa es la mejor edad para trabajar con pasión, soñar en grande y constru
+- 61× · 635,462 · 2025-09-04 · clip 17 s · Dinero/Pobreza · El dinero tiene reglas. La primera es que no debes mostrarlo a todos, ni siquiera a tu familia, porque muchas veces, sin querer, intentarán quitarte lo que tien
+- 57× · 599,377 · 2025-09-22 · clip 30 s · Pareja/Infidelidad · Hay tres momentos para saber si quieres pedir matrimonio: en la alegría extrema, en medio de una pelea, o en un día común y tranquilo. Si en todos ellos quieres
+- 53× · 2,463,000 · 2025-11-28 · reel 29 s · Espiritual/Místico · Deja de gastar tu energía intentando agradar, compararte o competir con todos.
+- 52× · 907,193 · 2025-10-29 · reel 10 s · Dinero/Pobreza · Deja de solo trabajar duro.
+- 47× · 2,216,568 · 2025-11-30 · reel 54 s · Dinero/Pobreza · Se necesitan 13 generaciones para ser millonarios.
+- 43× · 449,652 · 2025-09-02 · clip 44 s · Pareja/Infidelidad · ¿Quién tiene mejor intuición, hombres o mujeres? Las mujeres. Confía en tu intuición, escucha tu corazón y no dejes que el ego, la vanidad o la arrogancia te gu
+- 43× · 447,365 · 2025-09-04 · clip 45 s · Salud/Cuerpo · Rechazar tu destino es doloroso, especialmente cuando no tienes apoyo. El cambio comienza cuando decides seguir tu propio camino. 💡💪
+- 38× · 393,138 · 2025-09-30 · clip 34 s · Otro · La clave del amor duradero es la gratitud.
+- 37× · 382,528 · 2025-09-02 · clip 19 s · Otro · El que hace las cosas bien se separa de quien las hace mal. Pero el que las hace con excelencia, supera incluso a quien solo las hace bien. La excelencia está e
+- 36× · 52,077 · 2025-08-28 · clip 28 s · Salud/Cuerpo · El verdadero éxito no se mide solo por el dinero, sino por tu paz, salud y amor. 💡 Si estás creciendo pero descuidando estos aspectos, pregúntate: ¿realmente es
+- 33× · 583,606 · 2025-10-28 · reel 6 s · Otro · Soñar no te hace libre… actuar sí.
+- 32× · 81,674 · 2025-08-30 · reel 53 s · Dinero/Pobreza · Cómo saber si alguien te está mintiendo en la vida o los negocios: lo que haces en un área, lo haces en todas. Si una persona no es organizada en su vida person
+- 30× · 1,354,466 · 2025-12-22 · reel 91 s · Otro · Serví en el altar y encontré mi propósito. 🙏
+- 26× · 276,405 · 2025-09-23 · clip 31 s · Dinero/Pobreza · Nacer pobre es un privilegio: enseña hermandad, conexiones y a soltar rápido. Quien nace en la riqueza enfrenta otros desafíos; los pobres que se vuelven ricos 
+- 26× · 450,400 · 2025-10-27 · reel 8 s · Otro · ¿Y si te dijera que 1+1 puede ser 3? 🤯
+- 19× · 202,643 · 2025-09-30 · clip 59 s · Hijos/Crianza · Mi mamá trabajó 16 horas al día para sobrevivir.
+- 17× · 43,651 · 2025-08-31 · reel 54 s · Salud/Cuerpo · El éxito para mí ya no es solo tener dinero, sino vivir a mi manera, disfrutar del presente y estar con los que amo. Todo lo que tengo hoy es gracias a quienes 
+- 16× · 163,324 · 2025-09-08 · clip 37 s · Hijos/Crianza · Dos niños caminaban junto al mar. Uno lanzó una estrella al agua y el otro le dijo que no hacía la diferencia. Él respondió: "Para esa estrella, hice la diferen
+- 15× · 38,243 · 2025-08-29 · reel 36 s · Hijos/Crianza · La gente afuera no te alimenta. Lo que importa es aprender a usar las herramientas que te ayudarán a ganar más dinero y mejorar tu vida. Hazlo por tu familia, p
+- 15× · 158,373 · 2025-09-07 · clip 34 s · Otro · Se burlaban por lo que comía, pero era todo lo que podía permitirme. A veces, lo más importante no es lo que tienes, sino lo que estás dispuesto a hacer para ll
+- 15× · 256,092 · 2025-10-09 · reel 49 s · Otro · No pierdas tiempo comparándote.
+- 15× · 152,665 · 2025-09-03 · clip 49 s · Salud/Cuerpo · Rechazar tu destino puede ser doloroso, especialmente cuando quienes más amas no te apoyan. Pero a veces, debes seguir tu camino, incluso cuando nadie más lo en
+- 13× · 19,096 · 2025-08-31 · clip 16 s · Dinero/Pobreza · El que siembra poco, cosecha poco. El que siembra con generosidad, cosecha generosamente. Nadie te dará nada; si quieres lo mejor en la vida, cosecharás lo que 
+- 13× · 18,673 · 2025-08-26 · clip 37 s · Otro · Las 4 claves del éxito:
+- 11× · 82,545 · 2025-04-02 · clip 43 s · Otro · Las pequeñas acciones hacen grandes cambios
+- 11× · 188,974 · 2025-10-06 · reel 84 s · Hijos/Crianza · 📚 5 libros que recomendaría a mis hijas:
+- 9.1× · 413,281 · 2025-12-17 · reel 66 s · Hijos/Crianza · Mi niñez tuvo cicatrices... 🥲
+- 8.2× · 385,485 · 2025-11-23 · reel 37 s · Otro · Gary me dijo en una mentoría: "Sube 100 videos al día." Hoy subimos 250. 📹
+- 8.2× · 85,404 · 2025-09-14 · clip 60 s · Otro · La terapia no es un remedio rápido. Al principio parece que no mejora, pero con el tiempo el proceso tiene un impacto profundo.
+- 7.4× · 128,709 · 2025-10-19 · reel 45 s · Otro · ❌ No, no es mala suerte...
+- 7.3× · 53,648 · 2025-04-07 · clip 134 s · Dinero/Pobreza · Vender en la calle te sacará de pobre
+- 6.2× · 108,843 · 2025-10-03 · reel 63 s · Dinero/Pobreza · 💖 El verdadero éxito no se mide en dinero.
+- 6.2× · 282,960 · 2025-12-29 · reel 30 s · Salud/Cuerpo · El secreto de una relación fuerte y saludable...🫰🏼
+- 6.2× · 289,675 · 2025-11-06 · reel 65 s · Otro · La vida me enseñó que el perdón no te debilita, te libera. 🙏
+- 5.9× · 268,733 · 2025-12-22 · reel 81 s · Historia de vida · Fui joven problema para mi familia y esto cambio mi vida 🤍
+- 5.3× · 93,047 · 2025-10-16 · reel 63 s · Otro · Perdonar es un regalo que te das a ti mismo: quien no perdona carga odio que solo le hace daño. Liberarte del rencor alivia tu vida y te permite avanzar ligero.
+- 5.3× · 13,315 · 2025-08-11 · reel 28 s · Otro · La perseverancia es tu súper poder
+- 5.3× · 247,724 · 2025-11-02 · reel 88 s · Psicología/Felicidad · Crecí entre promesas rotas y miedos, pero también entre lecciones que la vida me enseñó a fuego lento. Lo que parecía una carga, se convirtió en mi fuerza. 🔥💪
+- 4.5× · 33,017 · 2025-04-07 · clip 148 s · Otro · No tengo piernas y mi vida es más difícil
+- 4.4× · 77,212 · 2025-10-03 · reel 60 s · Otro · 💔 La vida puede ser dura desde temprano. En el internado, entre abusos y violencia, aprendí que las adversidades no definen tu futuro. Lo que importa es cómo te
+- 4.4× · 11,147 · 2025-08-11 · reel 48 s · Otro · No sirve de nada tener un récord guinness
+- 4.0× · 10,194 · 2025-08-31 · reel 32 s · Psicología/Felicidad · ¿Sabes si estás rodeado de las personas adecuadas? Si la gente a tu alrededor hace que tu llama interior crezca, estás en el camino correcto. Si no, es momento 
+- 3.9× · 41,183 · 2025-09-26 · clip 22 s · Otro · Creía que la tecnología era solo para jóvenes, pero entendí que no importa la edad: lo que cuenta es cómo la usas y con quién te conectas. La experiencia y la e
+- 3.8× · 172,051 · 2025-12-14 · reel 32 s · Dinero/Pobreza · Mientras otros compraban lujos,
+- 3.6× · 38,079 · 2025-09-12 · clip 26 s · Hijos/Crianza · ¿Qué pasaría si todos decidiéramos ayudar a los niños? Mi sueño es ver a esos niños sin posibilidades convertirse en grandes científicos que encuentren la cura 
+- 3.6× · 38,015 · 2025-09-14 · clip 32 s · Salud/Cuerpo · Empecé con miedo y solo un proyecto. Hoy somos más de 120 personas. La clave: 4 videos al día, durante 10 años.
+- 3.4× · 35,231 · 2025-09-25 · clip 29 s · Dinero/Pobreza · Muchos dueños de negocios no llegan a ser CEOs por cultura: aprendimos a ‘mejor solo que mal acompañado’. Empezar solo limita la visión; aprender a rodearte bie
+- 3.2× · 144,301 · 2025-12-24 · reel 67 s · Otro · Estar jodido me hizo pensar...🤑
+- 3.1× · 147,259 · 2025-11-23 · reel 51 s · Otro · La clave está en avanzar un día a la vez. 📆
+- 3.0× · 52,988 · 2025-10-29 · reel 19 s · Otro · 💖 La importancia de ser amable.
+- 3.0× · 31,450 · 2025-09-06 · clip 41 s · Otro · Solo el 15-20 % de los latinos tiene un mentor, mientras que en la comunidad americana es casi el 100 %. Tener un mentor acelera tu aprendizaje y tu éxito. 💡🚀
+- 2.9× · 134,350 · 2025-11-05 · reel 110 s · Otro · A veces un pequeño acto de fe puede abrir puertas que cambian tu vida. 🙏
+- 2.8× · 31,419 · 2025-09-25 · reel 60 s · Otro · La alegría de un gran momento puede despertar viejas heridas. A veces, los recuerdos que creías olvidados regresan con fuerza y nos enfrentan a nuestras emocion
+- 2.8× · 7,125 · 2025-08-16 · reel 33 s · Dinero/Pobreza · "El peor error con tu dinero es gastar lo que aún no has ganado 💸⚠️"
+- 2.7× · 19,692 · 2025-04-10 · clip 135 s · Salud/Cuerpo · Trabajo todo el día y gano 6 mil pesos al mes
+- 2.6× · 46,079 · 2025-10-13 · reel 60 s · Otro · A veces, tomamos decisiones que parecen correctas…
+- 2.6× · 6,502 · 2025-08-26 · reel 33 s · Psicología/Felicidad · Enfócate en una sola cosa. 🔑 Deja lo que te dispersa y dedica tu tiempo a lo que realmente importa. Comunicación: 1‑1, 1‑muchos, 1‑millones. Tu atención define 
+- 2.5× · 18,495 · 2025-04-10 · clip 122 s · Dinero/Pobreza · La gente es pobre porque quiere
+- 2.5× · 3,601 · 2025-08-17 · clip 24 s · Otro · "No puedes exigirle a quien no está dispuesto a mejorar ⚡"
+- 2.4× · 68,591 · 2025-03-15 · reel 21 s · Dinero/Pobreza · Tu POBREZA no es material, es pobreza MENTAL
+- 2.4× · 17,774 · 2025-04-10 · clip 145 s · Dinero/Pobreza · Me fui de México y me volví millonario
+- 2.4× · 3,499 · 2025-08-24 · clip 53 s · Psicología/Felicidad · ¿Sabías que Eisenhower pidió descuento en Tiffany's? 😱 Tiffany's no solo vende joyas, sino exclusividad. Recuerda: la reputación y credibilidad de tu marca siem
+- 2.4× · 110,918 · 2025-11-25 · reel 29 s · Otro · Dejar de quejarme fue el primer paso para cambiarlo todo. ❤️‍🩹
+- 2.3× · 25,279 · 2025-05-05 · clip 215 s · Dinero/Pobreza · Gano mucho dinero vendiendo en la calle
+- 2.3× · 5,778 · 2025-08-29 · reel 34 s · Dinero/Pobreza · Los negocios son un juego de personas. Si entiendes a las personas, entiendes el negocio. Delegar no es solo asignar tareas, es enseñar y conectar. Si quieres q
+- 2.3× · 16,654 · 2025-04-10 · clip 136 s · Salud/Cuerpo · Vendo dulces en la calle para sobrevivir
+- 2.2× · 16,473 · 2025-04-07 · clip 130 s · Salud/Cuerpo · Gano 30 mil pesos trabajando 4 horas
+- 2.1× · 15,733 · 2025-04-03 · clip 196 s · Salud/Cuerpo · Pinto con los pies para sobrevivir
+- 2.1× · 95,642 · 2025-12-04 · reel 96 s · Otro · “Estoy orgullosa de ti”...
+- 2.1× · 22,684 · 2025-05-05 · clip 215 s · Hijos/Crianza · Tengo 8 hijos y trabajo vendiendo en la calle
+- 2.1× · 22,551 · 2025-05-25 · clip 154 s · Salud/Cuerpo · Ganar 8 mil pesos no te hará menos pobre
+- 2.1× · 21,670 · 2025-09-04 · clip 59 s · Otro · Tu repetición construye tu reputación. Transformé un 6.0 en excelencia con disciplina, esfuerzo diario y atención a los detalles. Cada día mejor que ayer, paso 
+- 2.0× · 95,312 · 2025-11-04 · reel 66 s · Otro · A veces, un simple acto de fe puede cambiar todo. Durante meses pedí por la Madre Lodia sin saberlo, buscando algo más que aceptación. 🙏✨
+- 2.0× · 14,865 · 2025-04-07 · clip 145 s · Otro · El amor no siempre es correspondido
+- 2.0× · 92,386 · 2025-11-08 · reel 105 s · Otro · A veces los planes que otros trazan para ti no son el camino, pero cada paso —incluso los que no elegiste— te prepara para encontrar tu propósito. 🙏✨
+- 1.9× · 33,743 · 2025-10-08 · reel 53 s · Otro · Duro, pero real… 💭
+- 1.9× · 10,947 · 2025-01-11 · reel 37 s · Otro · La forma de comprar una casa en USA
+- 1.9× · 20,713 · 2025-05-05 · clip 151 s · Dinero/Pobreza · Estudiar te volverá millonario
+- 1.9× · 32,740 · 2025-10-22 · reel 57 s · Dinero/Pobreza · El verdadero éxito no se hereda con dinero…
+- 1.9× · 84,490 · 2025-12-19 · reel 79 s · Otro · A veces, las pequeñas cosas hablan más que las grandes palabras. 🥰
+- 1.9× · 84,257 · 2025-12-07 · reel 61 s · Otro · Sanar no es olvidar.
+- 1.8× · 19,239 · 2025-09-13 · clip 53 s · Otro · A veces la inspiración llega a través de mentores. Cuando les dije que quería ser abogado, todos se rieron, pero eso solo me impulsó más.
+- 1.8× · 19,001 · 2025-09-23 · clip 60 s · Dinero/Pobreza · La sinergia nace de compartir y ayudar. Cambia el ego por cooperación y trabajo en equipo; todos tenemos algo que aportar.
+- 1.8× · 2,641 · 2025-08-22 · clip 33 s · Hijos/Crianza · Nadie llega solo a ningún lado. Todos necesitamos de alguien que nos ayude. Mi hábito: ayudar y compartir, porque ¡compartir es bueno! 🤝✨
+- 1.8× · 2,635 · 2025-08-18 · clip 45 s · Pareja/Infidelidad · "Escoger pareja incorrecta puede arruinar tus finanzas 💔💸"
+- 1.8× · 83,963 · 2025-11-20 · reel 101 s · Otro · En la vida no importa la partida que te dieron, sino cómo la juegas. 🐝
+- 1.8× · 18,381 · 2025-09-15 · clip 61 s · Psicología/Felicidad · El juego de la vida es aprender constantemente. No importa cuántos títulos tengas, siempre hay nuevas preguntas que responder. Por eso me apasiona la psicología
+- 1.7× · 12,870 · 2025-04-03 · clip 133 s · Otro · Las nuevas generaciones ya no se quieren casar
+- 1.7× · 30,339 · 2025-10-23 · reel 37 s · Otro · 🚫 No estás estancado por falta de esfuerzo… sino por falta de método.
+- 1.7× · 18,767 · 2025-05-25 · clip 146 s · Otro · Las personas sin iniciativa no logran el éxito
+- 1.7× · 12,155 · 2025-04-02 · clip 148 s · Dinero/Pobreza · Estudiar y trabajar en México es complicado
+- 1.7× · 12,145 · 2025-04-10 · clip 152 s · Dinero/Pobreza · Regalando dinero a la gente en la calle
+- 1.6× · 2,404 · 2025-08-31 · clip 31 s · Otro · Aquí tienes un copy breve en español basado en este texto:
+- 1.6× · 17,126 · 2025-09-18 · clip 49 s · Otro · Superar las barreras mentales toma tiempo, pero lo logré al tomar conciencia y buscar ayuda profesional.
+
+## Titulares probados varias veces (el mismo texto publicado 3 veces o más: 239)
+
+Sirven para separar el titular de la suerte: si rinde cada vez que se publica, el mérito es del titular. Cada línea: mediana de veces la mediana · veces publicado · cuántas pasaron 3× · titular.
+
+### Los 150 que rinden casi siempre
+
+- 202.4× · 3 veces · 3 pasaron 3× · Otro · Eres el amor de mi vida, pero no podemos estar juntos
+- 119.8× · 3 veces · 2 pasaron 3× · Dinero/Pobreza · APRENDE A SALIR DE DEUDAS CON ESTE METODO
+- 114.4× · 4 veces · 3 pasaron 3× · Dinero/Pobreza · Un celular te puede hacer millonario
+- 106.6× · 4 veces · 3 pasaron 3× · Pareja/Infidelidad · No seas este tipo de esposa
+- 100.2× · 3 veces · 2 pasaron 3× · Salud/Cuerpo · Si quieres vivir más no debes cenar
+- 99.5× · 3 veces · 2 pasaron 3× · Salud/Cuerpo · Desenterré un cuerpo y sentí que me hablaba
+- 97.2× · 3 veces · 3 pasaron 3× · Dinero/Pobreza · Encontré en la biblia la clave para ser millonario
+- 86.2× · 5 veces · 4 pasaron 3× · Dinero/Pobreza · SAL DE DEUDAS HOY CON UN SALARIO MÍNIMO
+- 82.1× · 3 veces · 2 pasaron 3× · Adicciones/Crimen · Si quieres celebrar, no bebas alcohol
+- 76.8× · 3 veces · 3 pasaron 3× · Dinero/Pobreza · ¿Cómo salir de la pobreza?
+- 68.3× · 8 veces · 5 pasaron 3× · Dinero/Pobreza · Tus vacas te mantienen pobre
+- 68.3× · 3 veces · 3 pasaron 3× · Pareja/Infidelidad · Escucha estos consejos para saber qué mujer no es la correcta para ti
+- 65.0× · 3 veces · 3 pasaron 3× · Dinero/Pobreza · Si eres empleado seguirás siendo pobre
+- 64.6× · 5 veces · 4 pasaron 3× · Dinero/Pobreza · Eres pobre porque te gastas todo
+- 60.8× · 6 veces · 5 pasaron 3× · Otro · Si te jorobas ve a gimnasio
+- 59.8× · 3 veces · 3 pasaron 3× · Otro · Como reparar una relación toxica
+- 57.1× · 3 veces · 3 pasaron 3× · Salud/Cuerpo · Debes casarte en los primeros 2 años
+- 52.7× · 4 veces · 3 pasaron 3× · Dinero/Pobreza · La mejor herencia no es el dinero
+- 52.2× · 3 veces · 3 pasaron 3× · Dinero/Pobreza · Trabajar y gastar tu dinero es lo que te mantiene pobre
+- 51.9× · 4 veces · 4 pasaron 3× · Hijos/Crianza · NO TIRES LAS COSAS VIEJAS DE TU MAMÁ
+- 51.7× · 3 veces · 3 pasaron 3× · Hijos/Crianza · Darle amor a un niño que se portó mal es premiarlo
+- 50.0× · 5 veces · 4 pasaron 3× · Pareja/Infidelidad · Esto debe existir en una pareja para que funcione
+- 46.9× · 4 veces · 4 pasaron 3× · Otro · No te juntes con familiares que son pesimistas
+- 45.6× · 4 veces · 2 pasaron 3× · Pareja/Infidelidad · Si eres infiel, te irá mal en tus negocios
+- 43.3× · 3 veces · 3 pasaron 3× · Hijos/Crianza · Así las mamás arruinan las vidas de sus hijos
+- 42.9× · 7 veces · 4 pasaron 3× · Dinero/Pobreza · Las carreras que más dinero te van a dejar
+- 38.2× · 4 veces · 2 pasaron 3× · Hijos/Crianza · PASA TIEMPO CON TUS HIJOS
+- 35.6× · 3 veces · 3 pasaron 3× · Dinero/Pobreza · Es bueno trabajar más de 8 horas al día
+- 34.6× · 3 veces · 2 pasaron 3× · Dinero/Pobreza · Hay gente tan pobre que lo único que tiene es dinero
+- 32.5× · 7 veces · 6 pasaron 3× · Dinero/Pobreza · Levantarse a las 8AM es de pobres
+- 27.5× · 3 veces · 2 pasaron 3× · Hijos/Crianza · No dejes a tus hijos en casa de alguien más
+- 25.3× · 4 veces · 3 pasaron 3× · Espiritual/Místico · Perdí 100 millones y Dios me ayudo
+- 23.6× · 3 veces · 2 pasaron 3× · Pareja/Infidelidad · No pude despedirme de mi novio
+- 23.2× · 4 veces · 4 pasaron 3× · Hijos/Crianza · Ten mucho cuidado si tu hijo es tímido
+- 21.3× · 3 veces · 2 pasaron 3× · Dinero/Pobreza · Las carreras que más dinero te van a dejar
+- 20.6× · 5 veces · 5 pasaron 3× · Espiritual/Místico · Hacer yoga te aleja de dios
+- 17.5× · 9 veces · 5 pasaron 3× · Dinero/Pobreza · Trabajar 8 horas es de pobres
+- 16.6× · 3 veces · 2 pasaron 3× · Salud/Cuerpo · Si no quieres enfermarte tienes que decir lo que sientes
+- 15.9× · 4 veces · 2 pasaron 3× · Otro · El amor es dar sin esperar nada a cambio
+- 15.6× · 4 veces · 3 pasaron 3× · Dinero/Pobreza · Aprende a salir de tus deudas con este método
+- 15.0× · 3 veces · 2 pasaron 3× · Dinero/Pobreza · Ser positivo te libra de deudas
+- 13.7× · 4 veces · 3 pasaron 3× · Dinero/Pobreza · Soy millonaria y me volví alcohólica
+- 13.7× · 7 veces · 5 pasaron 3× · Otro · En la vida solo tendrás 3 amores
+- 13.5× · 3 veces · 3 pasaron 3× · Dinero/Pobreza · Tener dinero es importante
+- 13.0× · 6 veces · 3 pasaron 3× · Pareja/Infidelidad · El matrimonio si es para toda la vida
+- 12.6× · 4 veces · 2 pasaron 3× · Psicología/Felicidad · No es malo que se te suba el ego
+- 12.2× · 5 veces · 4 pasaron 3× · Otro · Esta historia me hizo romper en llanto
+- 11.3× · 3 veces · 2 pasaron 3× · Psicología/Felicidad · La mente se programa de dos maneras
+- 10.7× · 3 veces · 2 pasaron 3× · Dinero/Pobreza · SI CAMBIAS TU MENTALIDAD HACER DINERO ES FÁCIL
+- 10.4× · 4 veces · 3 pasaron 3× · Dinero/Pobreza · Solo estudié la primaria y ahora soy millonario
+- 10.4× · 3 veces · 3 pasaron 3× · Pareja/Infidelidad · Las mujeres bonitas alejan a los hombres
+- 10.2× · 3 veces · 3 pasaron 3× · Hijos/Crianza · No dejes que tus hijos vayan a pijamadas
+- 10.0× · 5 veces · 4 pasaron 3× · Dinero/Pobreza · Levantarse a las 8:00 AM es de pobres
+- 9.7× · 5 veces · 3 pasaron 3× · Salud/Cuerpo · Las frutas y el pan son malas para la salud
+- 9.2× · 5 veces · 3 pasaron 3× · Hijos/Crianza · Mis hijos me abandonaron
+- 8.8× · 5 veces · 4 pasaron 3× · Otro · Como te ven te tratan
+- 8.7× · 6 veces · 4 pasaron 3× · Otro · Las personas más cercanas son las que más daño hacen
+- 8.6× · 5 veces · 3 pasaron 3× · Otro · Como dejar de trabarte al hablar
+- 8.6× · 9 veces · 7 pasaron 3× · Psicología/Felicidad · La mejor respuesta a un TE AMO
+- 8.4× · 3 veces · 2 pasaron 3× · Otro · La diferencia entre mi madre, mi hermano y yo
+- 8.3× · 7 veces · 4 pasaron 3× · Hijos/Crianza · ABRAZA A TUS HIJOS
+- 7.8× · 5 veces · 3 pasaron 3× · Dinero/Pobreza · El ego no te deja ahorrar
+- 7.6× · 3 veces · 3 pasaron 3× · Dinero/Pobreza · Hay millonarios tan pobres que lo único que tienen es dinero
+- 7.6× · 26 veces · 16 pasaron 3× · Otro · Solo tienes hasta los 40 para hacer tu vida
+- 7.5× · 6 veces · 4 pasaron 3× · Dinero/Pobreza · Como salir de la pobreza
+- 7.5× · 4 veces · 3 pasaron 3× · Espiritual/Místico · Dios reparte la suerte a las 4am
+- 7.3× · 3 veces · 2 pasaron 3× · Hijos/Crianza · Ten cuidado si tu hijo juega roblox
+- 7.0× · 3 veces · 2 pasaron 3× · Dinero/Pobreza · Como tener energía para el dinero
+- 6.8× · 3 veces · 3 pasaron 3× · Dinero/Pobreza · MÁS DINERO NO PAGA LAS DEUDAS
+- 6.8× · 4 veces · 3 pasaron 3× · Dinero/Pobreza · Los problemas de dinero no se solucionan con más dinero
+- 6.7× · 3 veces · 2 pasaron 3× · Psicología/Felicidad · ¿Qué toma la gente feliz?
+- 6.6× · 3 veces · 2 pasaron 3× · Pareja/Infidelidad · Escucha estos consejos para saber qué mujer no es la correcta para ti
+- 6.6× · 6 veces · 5 pasaron 3× · Dinero/Pobreza · Deja de ser mediocre, valora tu trabajo
+- 6.5× · 3 veces · 3 pasaron 3× · Espiritual/Místico · No juegues con Dios y siempre di gracias
+- 6.4× · 3 veces · 3 pasaron 3× · Otro · Te casas con quien te conviene 👰‍♀️🤵‍♂️
+- 5.9× · 3 veces · 3 pasaron 3× · Otro · Por esto es que no eres zurdo
+- 5.7× · 3 veces · 2 pasaron 3× · Salud/Cuerpo · Porque antes no había tantas enfermedades
+- 5.4× · 4 veces · 3 pasaron 3× · Dinero/Pobreza · Crea negocios con dios
+- 5.0× · 4 veces · 2 pasaron 3× · Hijos/Crianza · Mis padres tuvieron 26 hijos y fui de los pocos sanos
+- 5.0× · 4 veces · 3 pasaron 3× · Psicología/Felicidad · Si controlas tu mente puedes controlar tu destino
+- 4.9× · 5 veces · 3 pasaron 3× · Dinero/Pobreza · El dinero se consigue cuando no se necesita
+- 4.8× · 3 veces · 3 pasaron 3× · Pareja/Infidelidad · Tipos de hombres con los que no debes salir
+- 4.6× · 3 veces · 3 pasaron 3× · Dinero/Pobreza · El trabajo duro me llevó a ser rico
+- 4.5× · 4 veces · 2 pasaron 3× · Otro · Cuando te llaman y te dicen: Tienes que ser fuerte
+- 4.4× · 3 veces · 2 pasaron 3× · Salud/Cuerpo · La cura para la diabetes
+- 4.2× · 3 veces · 3 pasaron 3× · Otro · Haz que te extrañe sin parecer desesperado
+- 4.2× · 4 veces · 3 pasaron 3× · Otro · LA GENTE REDONDA ES MÁS AMIGABLE
+- 4.1× · 3 veces · 2 pasaron 3× · Otro · Las palabras tienen poder
+- 3.9× · 3 veces · 2 pasaron 3× · Psicología/Felicidad · Una persona con ego nunca le va bien
+- 3.9× · 7 veces · 4 pasaron 3× · Otro · El amor real dura para toda la vida
+- 3.7× · 3 veces · 2 pasaron 3× · Dinero/Pobreza · El ego no te permite volverte millonario
+- 3.6× · 3 veces · 2 pasaron 3× · Dinero/Pobreza · Eres más feliz siendo empleado que siendo emprendedor
+- 3.5× · 5 veces · 3 pasaron 3× · Dinero/Pobreza · Los lujos se pagan de contado
+- 3.5× · 3 veces · 2 pasaron 3× · Salud/Cuerpo · ESTO PASA SI NO DEJAS DE COMER AZÚCAR HOY
+- 3.4× · 7 veces · 4 pasaron 3× · Dinero/Pobreza · Todos tenemos que trabajar la humildad
+- 3.2× · 5 veces · 4 pasaron 3× · Pareja/Infidelidad · Aléjate de estos 3 tipos de hombres
+- 3.1× · 7 veces · 4 pasaron 3× · Otro · No es obligatorio darle propina a los meseros
+- 3.0× · 5 veces · 2 pasaron 3× · Otro · No ignoremos a las personas de la calle
+- 2.9× · 3 veces · 1 pasaron 3× · Hijos/Crianza · Todo lo que le digas a un niño siempre lo va a creer
+- 2.9× · 6 veces · 2 pasaron 3× · Otro · En china no puedes tener una casa
+- 2.9× · 3 veces · 1 pasaron 3× · Otro · Si no tienes éxito es culpa tuya
+- 2.7× · 4 veces · 2 pasaron 3× · Otro · Los peores momentos nos hacen mejor persona
+- 2.7× · 4 veces · 2 pasaron 3× · Hijos/Crianza · El amor que le das a tus hijos no es un premio para ellos
+- 2.7× · 6 veces · 3 pasaron 3× · Otro · La infidelidad no es un simple error
+- 2.6× · 3 veces · 1 pasaron 3× · Otro · Rogar por amor te denigra como persona
+- 2.5× · 3 veces · 1 pasaron 3× · Dinero/Pobreza · Tu filosofía te vuelve pobre
+- 2.4× · 3 veces · 1 pasaron 3× · Otro · Detrás de una persona difícil hay una historia difícil
+- 2.4× · 3 veces · 1 pasaron 3× · Otro · El perdón es para ti no para los demás
+- 2.4× · 8 veces · 3 pasaron 3× · Pareja/Infidelidad · El matrimonio es para toda la vida
+- 2.3× · 5 veces · 2 pasaron 3× · Dinero/Pobreza · Como eres con el dinero eres en la vida
+- 2.3× · 8 veces · 4 pasaron 3× · Dinero/Pobreza · La tarjeta de crédito no es para gastar
+- 2.3× · 3 veces · 1 pasaron 3× · Psicología/Felicidad · No tener problemas no te va a hacer más feliz
+- 2.2× · 3 veces · 1 pasaron 3× · Dinero/Pobreza · El pobre no es pobre porque quiere
+- 2.2× · 3 veces · 1 pasaron 3× · Salud/Cuerpo · Comer 3 veces al día es peligroso
+- 2.2× · 4 veces · 1 pasaron 3× · Dinero/Pobreza · ¿Por qué la gente no hace dinero?
+- 2.2× · 7 veces · 3 pasaron 3× · Salud/Cuerpo · No se puede confiar ni en los doctores
+- 2.1× · 5 veces · 2 pasaron 3× · Salud/Cuerpo · La forma de su cuerpo te dice como es una persona
+- 2.1× · 3 veces · 0 pasaron 3× · Psicología/Felicidad · La mente te sabotea sin darte cuenta
+- 2.1× · 3 veces · 1 pasaron 3× · Dinero/Pobreza · Levantarse a las 8 AM es de pobres
+- 2.1× · 3 veces · 1 pasaron 3× · Dinero/Pobreza · Los peros te mantienen pobre
+- 2.1× · 8 veces · 3 pasaron 3× · Dinero/Pobreza · Si no tiendes tu cama no puedes ser empresario
+- 2.0× · 8 veces · 3 pasaron 3× · Otro · Como saber cuando te debes de casar
+- 2.0× · 3 veces · 1 pasaron 3× · Hijos/Crianza · Tus hijos no te aman tanto como tú a ellos
+- 2.0× · 3 veces · 0 pasaron 3× · Dinero/Pobreza · Invertir es una estafa
+- 2.0× · 3 veces · 1 pasaron 3× · Otro · Estos son los pilares de una relación funcional
+- 2.0× · 5 veces · 2 pasaron 3× · Otro · No te tomes lo que no es tuyo
+- 2.0× · 3 veces · 1 pasaron 3× · Dinero/Pobreza · Piensa que eres rico y después lo serás
+- 1.9× · 6 veces · 2 pasaron 3× · Pareja/Infidelidad · NO LE DEBES OCULTAR NADA A TU ESPOSA+
+- 1.9× · 5 veces · 2 pasaron 3× · Otro · No está contigo porque no quiere estar
+- 1.9× · 5 veces · 2 pasaron 3× · Otro · Los clientes tratan muy mal a los empleados
+- 1.9× · 3 veces · 1 pasaron 3× · Salud/Cuerpo · No desayunar cura enfermedades
+- 1.9× · 5 veces · 1 pasaron 3× · Dinero/Pobreza · Lo mejor que puedes decir en una entrevista de trabajo
+- 1.8× · 7 veces · 2 pasaron 3× · Pareja/Infidelidad · La enfermedad que provoca divorcios
+- 1.8× · 5 veces · 2 pasaron 3× · Salud/Cuerpo · El mejor ejercicio para bajar de peso
+- 1.8× · 5 veces · 2 pasaron 3× · Dinero/Pobreza · Todos deberíamos trabajar la humildad
+- 1.8× · 5 veces · 2 pasaron 3× · Pareja/Infidelidad · Conocí a mi esposa porque no limpié mis zapatos
+- 1.8× · 3 veces · 0 pasaron 3× · Hijos/Crianza · Mis papás no me dejan ver a mi hermana
+- 1.7× · 3 veces · 0 pasaron 3× · Pareja/Infidelidad · Por esto no les duran las parejas a los hombres
+- 1.7× · 3 veces · 1 pasaron 3× · Otro · Cómo perdonar de verdad y estar tranquilo
+- 1.7× · 5 veces · 2 pasaron 3× · Otro · No esperes nada de nadie
+- 1.7× · 3 veces · 1 pasaron 3× · Salud/Cuerpo · La gente no sabe dormir
+- 1.6× · 3 veces · 1 pasaron 3× · Salud/Cuerpo · Tuvimos que enterrar de nuevo un cuerpo y le prometí volver
+- 1.6× · 3 veces · 1 pasaron 3× · Dinero/Pobreza · TU YA ERES RICO SOLO ESTAS JUGANDO EL JUEGO DE LA ESCASEZ
+- 1.6× · 3 veces · 1 pasaron 3× · Dinero/Pobreza · Al dinero se le respeta, no se le ama
+- 1.5× · 3 veces · 1 pasaron 3× · Salud/Cuerpo · Comer tres veces al día te puedo provocar c4nc3r
+- 1.5× · 3 veces · 1 pasaron 3× · Otro · Franco Escamilla es el mejor comediante de México
+- 1.4× · 3 veces · 0 pasaron 3× · Otro · No compres cosas para callar bocas
+- 1.4× · 10 veces · 4 pasaron 3× · Dinero/Pobreza · El peor error que puedes cometer con tu dinero
+- 1.4× · 3 veces · 0 pasaron 3× · Otro · El destino existe
+- 1.4× · 3 veces · 1 pasaron 3× · Salud/Cuerpo · A los 27 años supe que iba a estar enferma de por vida
+
+### Los 80 que menos rinden
+
+- 1.3× · 3 veces · 0 pasaron 3× · Otro · Por estas razones uno crece como persona
+- 1.3× · 3 veces · 1 pasaron 3× · Dinero/Pobreza · Los negocios son como el amor
+- 1.3× · 3 veces · 1 pasaron 3× · Salud/Cuerpo · Las canciones de peso pluma hacen que los jóvenes quieran consumir sustancias
+- 1.3× · 3 veces · 0 pasaron 3× · Otro · Si no sabes la respuesta, improvisa
+- 1.3× · 3 veces · 0 pasaron 3× · Otro · Tus abuelos son los culpables de que no seas exitoso
+- 1.3× · 3 veces · 1 pasaron 3× · Otro · El odio no quiere que tengas una larga vida
+- 1.3× · 4 veces · 0 pasaron 3× · Dinero/Pobreza · Se puede dejar de ser pobre
+- 1.2× · 3 veces · 0 pasaron 3× · Dinero/Pobreza · Impulsa a las personas que trabajan contigo 🚀
+- 1.2× · 4 veces · 1 pasaron 3× · Otro · Podemos cambiar nuestro destino
+- 1.2× · 4 veces · 1 pasaron 3× · Otro · El enojo es el castigo que tú te das por los errores de otro
+- 1.2× · 5 veces · 2 pasaron 3× · Dinero/Pobreza · Si te juntas con 5 pobres vas a ser el siguiente
+- 1.2× · 3 veces · 1 pasaron 3× · Hijos/Crianza · Mi mamá me corrió
+- 1.1× · 3 veces · 1 pasaron 3× · Dinero/Pobreza · Mentalidad correcta para invertir
+- 1.1× · 4 veces · 1 pasaron 3× · Pareja/Infidelidad · Si te fueron infiel tú saliste ganando
+- 1.1× · 3 veces · 1 pasaron 3× · Otro · Cuando un jugador se lesionaba era un carnaval
+- 1.1× · 3 veces · 0 pasaron 3× · Otro · Queremos que las novelas sean como Game of Thrones
+- 1.1× · 3 veces · 1 pasaron 3× · Otro · El peor error que puedes cometer
+- 1.1× · 3 veces · 0 pasaron 3× · Otro · Toda la vida vamos a tener jefes
+- 1.0× · 4 veces · 1 pasaron 3× · Dinero/Pobreza · El dinero te va a llegar si eres digno de él
+- 1.0× · 3 veces · 0 pasaron 3× · Otro · Somos quienes somos porque nacemos programados
+- 1.0× · 3 veces · 0 pasaron 3× · Hijos/Crianza · Por no beber vino no era aceptado
+- 1.0× · 3 veces · 0 pasaron 3× · Otro · Por esta razón no vas a encontrar tu propósito
+- 1.0× · 5 veces · 1 pasaron 3× · Hijos/Crianza · Mi papá no quería que naciera
+- 0.9× · 3 veces · 1 pasaron 3× · Salud/Cuerpo · Doctor revela secreto para evitar enfermedades terminales
+- 0.9× · 3 veces · 0 pasaron 3× · Otro · Un jefe malo no hace una compañía mala
+- 0.9× · 3 veces · 0 pasaron 3× · Salud/Cuerpo · Vivir sin brillo en los ojos… no es vivir. ✨
+- 0.9× · 4 veces · 0 pasaron 3× · Otro · Estamos programados para tomar malas decisiones
+- 0.9× · 3 veces · 0 pasaron 3× · Historia de vida · Me levanto a las 5am para que me rinda el día
+- 0.9× · 3 veces · 0 pasaron 3× · Salud/Cuerpo · El dinero no puede comprar la salud
+- 0.8× · 5 veces · 1 pasaron 3× · Pareja/Infidelidad · Las parejas se separan por falta de tiempo
+- 0.8× · 4 veces · 0 pasaron 3× · Otro · Nacemos programados para fracasar
+- 0.8× · 4 veces · 0 pasaron 3× · Dinero/Pobreza · Un emprendedor se preocupa
+- 0.8× · 4 veces · 0 pasaron 3× · Otro · Esto es un gran jefe
+- 0.8× · 4 veces · 0 pasaron 3× · Dinero/Pobreza · ⚠️Bootcamp de aceleración de emprendimiento
+- 0.8× · 6 veces · 0 pasaron 3× · Otro · Eres el promedio de las 5 personas que te rodean
+- 0.7× · 3 veces · 0 pasaron 3× · Otro · En que invierten las personas mas ricas del mundo
+- 0.7× · 3 veces · 0 pasaron 3× · Historia de vida · Me volví exitoso sin figura paterna
+- 0.7× · 3 veces · 0 pasaron 3× · Otro · La gran importancia de la leche materna
+- 0.7× · 3 veces · 0 pasaron 3× · Otro · Vamos a darnos un tiempo
+- 0.7× · 3 veces · 0 pasaron 3× · Otro · Por esto no cumples tus metas
+- 0.7× · 3 veces · 0 pasaron 3× · Salud/Cuerpo · Lo que tienes que hacer para cuidar tu salud mental
+- 0.6× · 3 veces · 0 pasaron 3× · Otro · La falta de tacto del personal médico
+- 0.6× · 3 veces · 0 pasaron 3× · Otro · La gente no cambia porque no les va mal
+- 0.6× · 5 veces · 0 pasaron 3× · Otro · Podcast Completo en Youtube
+- 0.6× · 7 veces · 1 pasaron 3× · Espiritual/Místico · Me dio un infarto y dios me dio una segunda oportunidad
+- 0.6× · 3 veces · 0 pasaron 3× · Otro · Las películas romantizan las relaciones tóxicas
+- 0.6× · 3 veces · 0 pasaron 3× · Psicología/Felicidad · No es fácil disfrutar lo que haces realmente
+- 0.6× · 3 veces · 0 pasaron 3× · Otro · 🎉 ¡Familia, primero que todo, ¡gracias, gracias a todos los que nos escuchan y nos comparten! ✨
+- 0.6× · 3 veces · 0 pasaron 3× · Dinero/Pobreza · Los emprendedores están mal valorados
+- 0.6× · 3 veces · 0 pasaron 3× · Dinero/Pobreza · No recomiendo invertir en criptomonedas
+- 0.6× · 3 veces · 0 pasaron 3× · Psicología/Felicidad · ¿Qué es el amor propio?
+- 0.6× · 3 veces · 0 pasaron 3× · Psicología/Felicidad · La medicina para el estrés
+- 0.6× · 3 veces · 0 pasaron 3× · Otro · No tener metas arruina tu vida
+- 0.5× · 3 veces · 0 pasaron 3× · Otro · ¿Enojarse es malo?
+- 0.5× · 3 veces · 0 pasaron 3× · Hijos/Crianza · Como evitar que tu hijo se meta en pandillas
+- 0.5× · 3 veces · 0 pasaron 3× · Otro · Nunca realices compras de pánico
+- 0.5× · 3 veces · 0 pasaron 3× · Otro · Mantente seguro
+- 0.5× · 3 veces · 0 pasaron 3× · Salud/Cuerpo · La gente puede mejorar su salud
+- 0.5× · 3 veces · 0 pasaron 3× · Otro · La fe no es una religión
+- 0.5× · 3 veces · 0 pasaron 3× · Otro · Te ves mejor de lo que te sientes
+- 0.5× · 3 veces · 0 pasaron 3× · Otro · Vivimos en el mundo de la comparación
+- 0.5× · 5 veces · 1 pasaron 3× · Otro · La triste realidad de nacer en cuba
+- 0.4× · 4 veces · 0 pasaron 3× · Otro · Cómo aprender a confiar en un empleado
+- 0.4× · 3 veces · 0 pasaron 3× · Dinero/Pobreza · Gano mucho más dinero vendiendo papitas que estando en una oficina
+- 0.4× · 6 veces · 1 pasaron 3× · Otro · Los maestros no tienen la culpa de la mala educación
+- 0.4× · 3 veces · 0 pasaron 3× · Salud/Cuerpo · Puedes mejorar en salud solo ten fe
+- 0.4× · 3 veces · 0 pasaron 3× · Otro · Tu futuro solo depende de ti
+- 0.4× · 3 veces · 0 pasaron 3× · Otro · Lucho por mi vida una vez más
+- 0.4× · 3 veces · 0 pasaron 3× · Otro · Por estos pensamientos tu vida no mejora
+- 0.3× · 3 veces · 0 pasaron 3× · Otro · El karate me dio seguridad en mi mismo
+- 0.3× · 3 veces · 0 pasaron 3× · Adicciones/Crimen · Entrar a Alcohólicos Anónimos no ayuda por completo
+- 0.3× · 3 veces · 0 pasaron 3× · Dinero/Pobreza · No necesitas mucho dinero para invertir
+- 0.3× · 3 veces · 0 pasaron 3× · Otro · Creemos que el amor es sufrimiento
+- 0.3× · 3 veces · 0 pasaron 3× · Hijos/Crianza · Para sanar habla con tu niño interior
+- 0.3× · 3 veces · 0 pasaron 3× · Dinero/Pobreza · Invertir en la bolsa de valores es muy fácil
+- 0.3× · 3 veces · 0 pasaron 3× · Otro · ¿Tu familia te hace enojar?
+- 0.2× · 3 veces · 0 pasaron 3× · Otro · Hay millones que invierten pero a pocos les funciona
+- 0.2× · 3 veces · 0 pasaron 3× · Otro · Si quieres cumplir tus propósitos de año nuevo haz esto
+- 0.2× · 3 veces · 0 pasaron 3× · Dinero/Pobreza · No puedes invertir con un horario
+- 0.2× · 3 veces · 0 pasaron 3× · Otro · Episodio completo en YouTube: Sinergéticos
+
+## Muestra de 200 titulares que quedaron en un tercio o menos de lo normal (382 en total desde 2024; se dejaron fuera los de menos de 300 vistas, que casi siempre son videos ocultos o borrados y no un titular malo)
+
+- 0.07× · 485 · 2024-04-23 · clip 153 s · Otro · Paso a paso se consigue el éxito
+- 0.08× · 490 · 2024-03-11 · clip 79 s · Otro · ¿Todo el mundo puede hacerlo?
+- 0.09× · 589 · 2024-04-15 · clip 135 s · Otro · El karate me dio seguridad en mi mismo
+- 0.09× · 607 · 2024-04-15 · clip 148 s · Adicciones/Crimen · ¿Cómo se hace una persona psicópata?
+- 0.10× · 654 · 2024-04-18 · clip 124 s · Otro · En la liga mexicana cualquiera puede ser campeón
+- 0.10× · 669 · 2024-04-16 · clip 121 s · Otro · La vulnerabilidad no es un defecto, es una oportunidad
+- 0.11× · 698 · 2024-04-15 · clip 149 s · Otro · ¿Cómo aprender a lidiar con nuestros miedos?
+- 0.11× · 471 · 2024-02-01 · clip 137 s · Otro · El presidente debería de proteger más a los jóvenes
+- 0.11× · 628 · 2024-03-11 · clip 79 s · Otro · Todo se puede
+- 0.11× · 734 · 2024-04-25 · clip 145 s · Otro · El problema no es la publicidad sino la mala publicidad
+- 0.11× · 641 · 2024-03-11 · clip 73 s · Dinero/Pobreza · Dejar la pobreza
+- 0.11× · 495 · 2024-02-05 · clip 137 s · Otro · Los jóvenes no están a salvo de la delincuencia
+- 0.11× · 755 · 2024-04-18 · clip 129 s · Otro · Somos una sociedad de premios o castigos
+- 0.12× · 847 · 2025-04-10 · clip 154 s · Dinero/Pobreza · Si gastas más dinero de lo que tienes, te volverás pobre
+- 0.12× · 330 · 2024-01-23 · clip 141 s · Otro · Las ONG'S existen por culpa del gobierno
+- 0.12× · 513 · 2024-02-01 · clip 136 s · Hijos/Crianza · Si quería encontrar a mi hijo, tenía que buscarlo por mí misma
+- 0.12× · 517 · 2024-02-01 · clip 136 s · Otro · Entendí que las autoridades no iban a ayudarme
+- 0.13× · 724 · 2024-03-11 · clip 71 s · Dinero/Pobreza · ¿Quieres ser millonario?
+- 0.13× · 610 · 2026-11-24 · reel 70 s · Dinero/Pobreza · Tu trabajo no es resolver problemas
+- 0.13× · 557 · 2024-02-01 · clip 145 s · Otro · La vez que encaré al presidente
+- 0.13× · 877 · 2024-04-15 · clip 135 s · Historia de vida · Me obsesioné con el karate
+- 0.13× · 771 · 2024-03-10 · clip 125 s · Otro · Todos podemos hacer un mejor México
+- 0.13× · 773 · 2024-03-20 · clip 311 s · Salud/Cuerpo · Rompiendo mitos del colesterol
+- 0.14× · 794 · 2024-03-11 · clip 90 s · Otro · La autenticidad conecta sí o sí
+- 0.14× · 1,446 · 2025-09-10 · clip 37 s · Dinero/Pobreza · Estoy creando un movimiento para cambiar la mentalidad: de “yo” a “nosotros”, de individualismo a trabajo en equipo. Todos conocemos frases que refuerzan lo con
+- 0.14× · 920 · 2024-04-18 · clip 121 s · Otro · Ser vulnerables no nos vuelve ingenuos
+- 0.14× · 807 · 2024-03-11 · clip 97 s · Dinero/Pobreza · ¿Cómo atraer dinero?
+- 0.14× · 1,509 · 2025-09-01 · clip 19 s · Salud/Cuerpo · Los proyectos bien planeados dan mejores resultados. Dedica tu corazón, esfuerzo y recursos, y cosecharás lo que realmente merece tu trabajo. 🌱💡
+- 0.15× · 1,540 · 2025-09-08 · clip 44 s · Psicología/Felicidad · En un equipo, no todos se quedan. De 10, tal vez 1 realmente vale. Encontrar talento toma tiempo y paciencia… pero cuando lo haces, todo cambia. 🚀
+- 0.15× · 989 · 2024-04-23 · clip 168 s · Otro · Bájale al drama y vive mas la realidad
+- 0.15× · 677 · 2024-02-16 · clip 54 s · Otro · Comienza siendo tu propio líder
+- 0.16× · 685 · 2024-02-01 · clip 141 s · Otro · Hay mas desaparecidos de los que dice el gobierno
+- 0.16× · 1,034 · 2024-04-16 · clip 135 s · Otro · Todo en exceso es malo
+- 0.16× · 1,044 · 2024-04-22 · clip 176 s · Otro · Ser arbitro afectaba a mi familia
+- 0.16× · 1,045 · 2024-04-02 · clip 189 s · Otro · La magia es una ciencia
+- 0.16× · 938 · 2024-03-22 · clip 166 s · Espiritual/Místico · Cómo influye la energía materna en ti
+- 0.16× · 1,084 · 2024-04-15 · clip 182 s · Espiritual/Místico · Casi todos somos almas perdidas en automático
+- 0.17× · 477 · 2024-01-18 · clip 146 s · Historia de vida · Me tocó presenciar un at3nt4d0 en mi escuela
+- 0.17× · 733 · 2024-02-16 · clip 163 s · Otro · Conócete para que seas creativo
+- 0.17× · 1,107 · 2024-04-16 · clip 149 s · Otro · La clave para lidiar con nuestros miedos
+- 0.17× · 343 · 2024-08-22 · clip 159 s · Otro · Hay que aceptar nuestros miedos
+- 0.17× · 489 · 2024-01-22 · clip 150 s · Otro · Recibí apoyo médico siendo indocumentada gracias a esto
+- 0.17× · 989 · 2024-03-05 · clip 73 s · Otro · ¿COMPARTIR MIS SUEÑOS es bueno o malo?
+- 0.17× · 1,144 · 2024-04-23 · clip 124 s · Otro · A nadie nos gusta que nos comparen
+- 0.18× · 444 · 2024-09-12 · clip 150 s · Psicología/Felicidad · Las redes sociales generan felicidad
+- 0.18× · 773 · 2024-02-20 · clip 124 s · Otro · Hablar del amor, da alegría
+- 0.18× · 1,031 · 2024-03-06 · clip 125 s · Psicología/Felicidad · El que no sabe a donde va ya llegó
+- 0.18× · 1,045 · 2024-03-11 · clip 143 s · Otro · Queremos que las novelas sean como Game of Thrones
+- 0.18× · 1,053 · 2024-03-01 · clip 223 s · Otro · A los 16 estuve en prisión por una equivocación
+- 0.18× · 1,062 · 2024-03-11 · clip 61 s · Otro · Tres cosas poderosas
+- 0.18× · 1,221 · 2024-04-22 · clip 185 s · Otro · Lo que ocasione con la expulsión de Zidane
+- 0.18× · 378 · 2024-08-20 · clip 24 s · Otro · El éxito no es para cualquiera
+- 0.18× · 529 · 2024-01-18 · clip 190 s · Historia de vida · Mi historia siendo indocumentada en EU
+- 0.19× · 1,939 · 2025-09-05 · clip 34 s · Dinero/Pobreza · Tener carrera no garantiza dinero. La clave está en encontrar el valor alto: hoy, lo digital es lo más rápido, escalable y exponencial. 💡🚀
+- 0.19× · 469 · 2024-09-14 · clip 150 s · Otro · Un Like hace felices a las personas
+- 0.19× · 819 · 2024-02-22 · clip 156 s · Otro · Amlo es un gran ejemplo de la comunicación
+- 0.19× · 383 · 2024-08-12 · clip 134 s · Psicología/Felicidad · La felicidad es inspirar a los demás
+- 0.19× · 1,242 · 2024-04-15 · clip 138 s · Salud/Cuerpo · Dime tus enfermedades y te diré tus traumas
+- 0.19× · 830 · 2024-02-08 · clip 141 s · Salud/Cuerpo · Esta enfermedad se vive en México y no se habla
+- 0.19× · 1,256 · 2024-04-23 · clip 442 s · Otro · No hay nada que no puedas superar con este método
+- 0.19× · 1,264 · 2024-04-25 · clip 145 s · Otro · Cuanto sabe Facebook de ti
+- 0.19× · 1,266 · 2024-04-22 · clip 133 s · Salud/Cuerpo · Después de los 30, envejeces más rápido
+- 0.19× · 841 · 2024-02-07 · clip 154 s · Hijos/Crianza · No perdonaría a los que se llevaron a mi hijo
+- 0.19× · 549 · 2024-01-05 · clip 130 s · Otro · La gran importancia de la leche materna
+- 0.19× · 1,289 · 2024-04-23 · clip 198 s · Otro · Quieres estar sano pero no lees las etiquetas
+- 0.20× · 1,298 · 2024-04-18 · clip 188 s · Otro · Renuncié al camino que tenía destinado
+- 0.20× · 1,143 · 2024-03-11 · clip 60 s · Hijos/Crianza · Lo que te dicen tus papás
+- 0.20× · 1,144 · 2024-03-11 · clip 132 s · Otro · Deja de hacerte la víctima y haz un mejor México
+- 0.20× · 1,313 · 2024-04-12 · clip 115 s · Otro · ¿Qué significa ser auténtico?
+- 0.20× · 2,087 · 2025-09-01 · clip 28 s · Historia de vida · Mi único arrepentimiento: no haber empezado antes. El mejor momento para comenzar es hoy. 🚀💡
+- 0.20× · 1,347 · 2024-04-18 · clip 149 s · Salud/Cuerpo · Qué se considera, dormir bien
+- 0.21× · 422 · 2024-08-20 · clip 39 s · Otro · El miedo es una luz amarilla
+- 0.21× · 591 · 2024-01-25 · clip 144 s · Otro · No me considero una víctima
+- 0.21× · 1,367 · 2024-04-15 · clip 178 s · Salud/Cuerpo · Los recursos humanos de mi empresa se manejan diferente
+- 0.21× · 921 · 2024-02-16 · clip 117 s · Hijos/Crianza · ¿Por qué se enferman los niños?
+- 0.22× · 330 · 2024-07-04 · clip 139 s · Otro · Los comediantes improvisan sus shows
+- 0.22× · 1,427 · 2024-04-23 · clip 141 s · Otro · Esta bien si no quieres perdonar, tómate tu tiempo
+- 0.22× · 619 · 2024-01-18 · clip 101 s · Otro · La pregunta del millón
+- 0.22× · 1,262 · 2024-03-11 · clip 135 s · Dinero/Pobreza · El dinero es importante pero no te hace feliz
+- 0.22× · 1,269 · 2024-03-19 · clip 149 s · Espiritual/Místico · Tu ser es una cosa y tu alma algo diferente
+- 0.22× · 1,269 · 2024-03-06 · clip 163 s · Otro · Si quieres cambiar tu realidad debes cambiar tú
+- 0.22× · 968 · 2024-02-01 · clip 135 s · Pareja/Infidelidad · De aquí proviene el miedo de las mujeres por manejar
+- 0.22× · 971 · 2024-02-05 · clip 125 s · Otro · Siempre cree en tu familia
+- 0.22× · 1,471 · 2024-04-15 · clip 188 s · Salud/Cuerpo · Si sanas tus emociones, sanas tus enfermedades
+- 0.22× · 488 · 2024-06-25 · clip 145 s · Salud/Cuerpo · Tomar medicamentos te hace daño
+- 0.22× · 1,473 · 2024-04-23 · clip 178 s · Otro · Quien no se esfuerza por sus sueños solo es un soñador
+- 0.22× · 982 · 2024-02-13 · clip 199 s · Historia de vida · Mi camino para bajar 40 kilos
+- 0.23× · 526 · 2024-08-13 · reel 49 s · Psicología/Felicidad · Ayudar a los demás te hará feliz
+- 0.23× · 1,496 · 2024-04-25 · clip 146 s · Hijos/Crianza · En Facebook las empresas compiten con las fotos de tus hijos
+- 0.23× · 1,496 · 2024-04-11 · clip 156 s · Otro · ¿Cómo saber si soy una persona narcisista?
+- 0.23× · 1,667 · 2025-04-10 · clip 136 s · Historia de vida · Me visto de personajes para mantener a mi familia
+- 0.23× · 453 · 2024-05-23 · clip 118 s · Otro · Ser optimista no es fácil
+- 0.23× · 659 · 2024-01-25 · clip 150 s · Otro · En Washington les dan seguro médico a las embarazadas
+- 0.23× · 1,339 · 2024-03-04 · clip 173 s · Otro · El accidente que cambió mi vida
+- 0.23× · 1,024 · 2024-02-20 · clip 142 s · Hijos/Crianza · Mi mamá siempre apoyó mi sueño
+- 0.23× · 591 · 2024-09-11 · clip 237 s · Dinero/Pobreza · ¿Conviene más invertir en arte que en una empresa?
+- 0.23× · 1,030 · 2024-02-07 · clip 88 s · Otro · Así hackean tu whatsapp
+- 0.24× · 1,732 · 2025-04-10 · clip 160 s · Dinero/Pobreza · Los jóvenes ya no quieren trabajar
+- 0.24× · 634 · 2024-07-04 · reel 62 s · Otro · Todos podemos mejorar nuestra vida
+- 0.24× · 523 · 2024-06-10 · clip 167 s · Otro · No normalices la violencia en casa
+- 0.24× · 1,388 · 2024-03-20 · clip 130 s · Salud/Cuerpo · La depresión se puede curar con disciplina
+- 0.24× · 1,772 · 2025-04-10 · clip 232 s · Hijos/Crianza · Perder un hijo es la peor sensación del mundo
+- 0.24× · 1,319 · 2024-11-28 · reel 23 s · Otro · Los Hackers son detectives
+- 0.24× · 694 · 2024-01-30 · clip 136 s · Hijos/Crianza · Cuando mi hijo desaparece, nadie me dijo donde ir
+- 0.24× · 1,210 · 2024-05-22 · reel 13 s · Salud/Cuerpo · Esta enfermedad la puedes tener y no saberlo
+- 0.25× · 654 · 2024-07-26 · reel 34 s · Dinero/Pobreza · Siempre tienes que trabajar la mentalidad
+- 0.25× · 1,422 · 2024-03-11 · clip 48 s · Salud/Cuerpo · El cuerpo es el templo
+- 0.25× · 4,302 · 2025-10-27 · reel 63 s · Otro · Hay algo místico que pasa cuando entiendes de verdad qué hay detrás de este movimiento...
+- 0.25× · 708 · 2024-01-18 · clip 102 s · Otro · Hay personas con discapacidad que eran la vergüenza de su familia
+- 0.25× · 2,584 · 2025-09-05 · clip 156 s · Dinero/Pobreza · Eres pobre porque no lees
+- 0.25× · 492 · 2024-05-20 · clip 149 s · Otro · Disfruta la versión en la que estas
+- 0.25× · 1,650 · 2024-04-23 · clip 127 s · Dinero/Pobreza · Las excusas son para mantenerte pobre
+- 0.25× · 1,452 · 2024-03-11 · clip 77 s · Otro · Querer y necesitar
+- 0.25× · 1,372 · 2026-10-01 · reel 125 s · Otro · No tenía nada y ahora soy exitoso
+- 0.26× · 1,122 · 2024-02-01 · clip 156 s · Psicología/Felicidad · Cuestiónate diariamente y prográmate
+- 0.26× · 733 · 2024-01-25 · clip 155 s · Otro · Normalizamos la violencia desde nuestra familia
+- 0.26× · 1,696 · 2024-04-18 · clip 180 s · Psicología/Felicidad · ¿Cómo nació el pollo feliz?
+- 0.26× · 525 · 2024-08-27 · clip 131 s · Adicciones/Crimen · Entrar a Alcohólicos Anónimos no ayuda por completo
+- 0.26× · 1,487 · 2024-03-11 · clip 44 s · Hijos/Crianza · Condenar a tu hijo
+- 0.26× · 603 · 2024-08-13 · reel 37 s · Otro · Los libros se disfrutan dependiendo de tu humor
+- 0.26× · 586 · 2026-09-14 · reel 274 s · Otro · Lo que nadie te dice de ser director técnico
+- 0.26× · 535 · 2024-08-26 · clip 131 s · Otro · No entres a rehabilitación sin querer cambiar
+- 0.26× · 1,511 · 2024-03-06 · clip 140 s · Dinero/Pobreza · Todo mundo quiere ganar dinero y nadie lo hace por pasión
+- 0.26× · 1,384 · 2024-11-28 · clip 141 s · Psicología/Felicidad · No controlas tu mente ella te controla a ti
+- 0.26× · 674 · 2024-09-14 · reel 35 s · Otro · Si eres auténtico podrás conectar
+- 0.26× · 757 · 2024-01-18 · clip 152 s · Otro · Cuando poder denominarte hacker
+- 0.27× · 1,752 · 2024-04-18 · clip 411 s · Pareja/Infidelidad · La forma correcta de hablar con tus hijos de divorcio
+- 0.27× · 1,758 · 2024-04-08 · clip 104 s · Otro · ¿Es bueno ayudar a alguien y subirlo a redes?
+- 0.27× · 1,537 · 2024-03-20 · clip 154 s · Otro · Enojarte no te llevará a tener la vida de tus sueños
+- 0.27× · 1,538 · 2024-03-27 · clip 146 s · Hijos/Crianza · Hay que rescatar a nuestro niño interior
+- 0.27× · 1,173 · 2024-02-24 · clip 148 s · Otro · Esto hago cuando no me llega la creatividad
+- 0.27× · 410 · 2024-07-29 · clip 215 s · Hijos/Crianza · Desde niños nos enseñan a nunca decir NO
+- 0.27× · 530 · 2024-05-15 · clip 174 s · Salud/Cuerpo · Como tener pensamientos sanos
+- 0.27× · 1,445 · 2026-10-01 · reel 119 s · Otro · No necesitas mucho para empezar
+- 0.27× · 1,782 · 2024-04-09 · clip 104 s · Otro · Grabarte ayudando a alguien no está mal
+- 0.27× · 1,193 · 2024-02-20 · clip 142 s · Otro · Le debo mi carrera a mi madre
+- 0.27× · 1,471 · 2026-10-04 · reel 202 s · Pareja/Infidelidad · Tenía novios para poder encajar
+- 0.27× · 2,941 · 2026-01-29 · reel 17 s · Dinero/Pobreza · Trabaja en lo que amas y no trabajarás nunca." 💼❤️ Esta frase no solo es un recordatorio de la importancia de encontrar pasión en lo que haces, sino que también
+- 0.27× · 786 · 2024-01-18 · clip 149 s · Salud/Cuerpo · Comer mucho te provoca pesadillas
+- 0.28× · 1,601 · 2024-03-11 · clip 143 s · Otro · Televisa creía que era el gigante de las novelas
+- 0.28× · 3,022 · 2025-05-05 · clip 151 s · Otro · Las personas que no estudian y no se superan, no llega hacer nada en la vida
+- 0.28× · 703 · 2024-09-14 · clip 166 s · Otro · El miedo te impide dar el paso al éxito
+- 0.28× · 798 · 2024-01-09 · clip 137 s · Otro · Creer en tu intuición siempre es bueno
+- 0.28× · 4,627 · 2026-02-14 · reel 38 s · Dinero/Pobreza · Contestar WhatsApps TODO el día… no te hace empresario, te hace empleado de tu propia empresa. 📱⚠️
+- 0.28× · 1,242 · 2024-02-22 · clip 148 s · Hijos/Crianza · Así trabajamos mi mamá y yo para que tenga éxito
+- 0.28× · 622 · 2024-06-11 · clip 167 s · Salud/Cuerpo · Dentro de tu cuerpo hay una guerra
+- 0.29× · 13,374 · 2025-11-11 · reel 52 s · Salud/Cuerpo · Dicen que al final de la vida solo pesan cinco cosas… No haber vivido tu propósito, haber trabajado más de lo que amaste, callar lo que sentías, no atreverte a 
+- 0.29× · 643 · 2026-09-09 · reel 129 s · Otro · Dedícate a lo que más amas
+- 0.29× · 2,986 · 2025-09-18 · clip 47 s · Psicología/Felicidad · La vida es un juego de conexiones y relaciones. Saber moverse, pedir ayuda y generar confianza abre puertas que el talento solo no puede.
+- 0.29× · 1,422 · 2024-05-23 · reel 45 s · Otro · ¿Qué es la hipertensión?
+- 0.29× · 1,652 · 2024-03-19 · clip 207 s · Hijos/Crianza · Si bebes los fines de semana eres un alcohólico
+- 0.29× · 1,664 · 2024-03-11 · clip 143 s · Otro · La gente no quiere dejar de ver novelas
+- 0.29× · 1,088 · 2024-06-04 · reel 47 s · Psicología/Felicidad · La basura no desaparece mágicamente
+- 0.29× · 834 · 2024-01-25 · clip 136 s · Otro · Cuidado, así pueden estafarte
+- 0.29× · 8,172 · 2025-03-15 · reel 28 s · Dinero/Pobreza · Cómo hacer RIQUEZA cuando ganas POCO dinero
+- 0.29× · 1,929 · 2024-04-23 · clip 126 s · Otro · El valiente vive hasta que el cobarde quiere
+- 0.29× · 1,936 · 2024-04-22 · clip 141 s · Salud/Cuerpo · Así se ve una dieta ideal para mantenerse joven
+- 0.29× · 1,695 · 2024-03-19 · clip 220 s · Salud/Cuerpo · Por esto la gente se enfermaba menos antes
+- 0.29× · 1,292 · 2024-02-23 · clip 140 s · Otro · Así puedes saber con quien eres compatible
+- 0.30× · 2,174 · 2025-04-10 · clip 156 s · Otro · En México los salarios son muy injustos
+- 0.30× · 1,121 · 2024-06-17 · reel 30 s · Otro · Si quieres mejorar algo mídelo
+- 0.30× · 1,989 · 2024-04-12 · clip 140 s · Psicología/Felicidad · Tener baja autoestima es falta de madurez
+- 0.30× · 595 · 2024-05-01 · clip 138 s · Otro · ¿Qué necesitas para tener éxito en internet?
+- 0.30× · 761 · 2024-09-11 · clip 163 s · Dinero/Pobreza · Siempre mantén tu negocio actualizado
+- 0.30× · 1,994 · 2024-04-12 · clip 129 s · Otro · Todos querían que fuera la más bonita pero no era mi sueño
+- 0.30× · 1,632 · 2026-10-04 · reel 112 s · Hijos/Crianza · Me criaron para ser la niña perfecta
+- 0.30× · 1,753 · 2024-03-11 · clip 58 s · Otro · ¿Por qué despertaste?
+- 0.30× · 1,333 · 2024-02-07 · clip 113 s · Salud/Cuerpo · ¿La diabetes se hereda?
+- 0.31× · 714 · 2024-08-24 · reel 33 s · Otro · Nunca digas la palabra sacrificio
+- 0.31× · 5,036 · 2026-02-07 · reel 30 s · Otro · Ya te ganaste a ti mismo. 🏅
+- 0.31× · 1,349 · 2024-02-01 · clip 199 s · Hijos/Crianza · Llevo la foto de mi hijo hasta encontrarlo
+- 0.31× · 1,782 · 2024-03-06 · clip 125 s · Otro · Es importante soñar en grande
+- 0.31× · 783 · 2024-09-16 · clip 129 s · Dinero/Pobreza · Los ricos no son malas personas
+- 0.31× · 476 · 2024-07-25 · clip 131 s · Otro · Las redes sociales te corrompen
+- 0.31× · 1,364 · 2024-02-13 · clip 160 s · Historia de vida · Mi amigo me salvó de terminar con mi vida
+- 0.31× · 2,057 · 2024-04-15 · clip 178 s · Salud/Cuerpo · Lo que tienes que hacer para cuidar tu salud mental
+- 0.31× · 1,678 · 2026-10-04 · reel 131 s · Otro · Esto está apagando tu brillo
+- 0.31× · 5,451 · 2025-10-28 · reel 73 s · Otro · Tu entorno puede ser tu impulso… o tu jaula.
+- 0.31× · 4,134 · 2024-03-21 · reel 70 s · Otro · Vivo más tranquilo desde que dejé mi programa
+- 0.31× · 640 · 2024-08-27 · clip 252 s · Otro · Vende tus productos con este truco
+- 0.31× · 2,778 · 2024-04-21 · reel 35 s · Otro · La meta no es tan importante como el camino
+- 0.31× · 1,808 · 2024-03-11 · clip 63 s · Dinero/Pobreza · ¿El dinero es la solución?
+- 0.31× · 2,783 · 2024-04-17 · reel 53 s · Psicología/Felicidad · El arbitraje es una carrera egoísta
+- 0.31× · 1,811 · 2024-03-20 · clip 144 s · Otro · No tengas miedo de innovar en tu forma de vida
+- 0.31× · 526 · 2024-12-29 · clip 207 s · Otro · Con pasión lograrás lo que sea
+- 0.31× · 900 · 2024-01-08 · clip 101 s · Otro · ¿Por qué estamos aquí?
+- 0.31× · 1,695 · 2026-10-25 · reel 62 s · Salud/Cuerpo · Cuando entramos al trabajo nos quitamos el cerebro
+- 0.32× · 795 · 2024-09-07 · clip 155 s · Dinero/Pobreza · ¿Cómo volverte millonario con el arte?
+- 0.32× · 530 · 2024-12-29 · clip 128 s · Otro · La ciberseguridad no solo pelea contra hackers
+- 0.32× · 846 · 2024-07-02 · reel 59 s · Dinero/Pobreza · Trabaja primero en ti
+- 0.32× · 653 · 2024-08-27 · clip 136 s · Otro · Si quieres tener éxito no tengas un plan B
+- 0.32× · 1,855 · 2024-03-20 · clip 141 s · Salud/Cuerpo · Con esto puedes vivir más años
+- 0.32× · 710 · 2024-06-25 · clip 125 s · Salud/Cuerpo · Preferimos tomar pastillas para estar sanos
+- 0.32× · 927 · 2024-01-24 · clip 142 s · Salud/Cuerpo · El dolor puede hacer más bien que mal
+- 0.32× · 640 · 2024-05-09 · clip 153 s · Otro · Como evitar que te roben tu cuenta de Facebook
+- 0.32× · 1,873 · 2024-03-11 · clip 145 s · Otro · Borracho y tirado pero nunca dejé de estudiar
+- 0.33× · 1,880 · 2024-03-11 · clip 69 s · Psicología/Felicidad · Lo que tienes en la mente
+- 0.33× · 644 · 2024-05-14 · clip 135 s · Dinero/Pobreza · Ganarse a uno mismo es trabajo de todos los días
+- 0.33× · 4,327 · 2024-03-22 · reel 43 s · Salud/Cuerpo · La corrupción de las empresas de alimentos
+- 0.33× · 2,181 · 2024-04-11 · clip 156 s · Otro · Así puedes identificar a una persona narcisista

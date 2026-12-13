@@ -1,0 +1,1044 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,880"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 880
+			},
+			"text": " ¿A ti te da diabetes?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,420",
+				"to": "00:00:03,400"
+			},
+			"offsets": {
+				"from": 1420,
+				"to": 3400
+			},
+			"text": " La ciencia dice que no se hereda."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,660",
+				"to": "00:00:06,900"
+			},
+			"offsets": {
+				"from": 3660,
+				"to": 6900
+			},
+			"text": " La ciencia dice que es una falla que tu cuerpo de repente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,900",
+				"to": "00:00:07,400"
+			},
+			"offsets": {
+				"from": 6900,
+				"to": 7400
+			},
+			"text": " desata"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,400",
+				"to": "00:00:11,140"
+			},
+			"offsets": {
+				"from": 7400,
+				"to": 11140
+			},
+			"text": " y por alguna razón se ataca a sí mismo hasta que en este"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,140",
+				"to": "00:00:12,780"
+			},
+			"offsets": {
+				"from": 11140,
+				"to": 12780
+			},
+			"text": " caso el páncreas deja de funcionar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,020",
+				"to": "00:00:15,680"
+			},
+			"offsets": {
+				"from": 13020,
+				"to": 15680
+			},
+			"text": " Entender eso en una cabeza de cualquier edad es bien"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,680",
+				"to": "00:00:16,380"
+			},
+			"offsets": {
+				"from": 15680,
+				"to": 16380
+			},
+			"text": " difícil."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,540",
+				"to": "00:00:18,620"
+			},
+			"offsets": {
+				"from": 16540,
+				"to": 18620
+			},
+			"text": " A mí me diagnosticaron hace dos años."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,980",
+				"to": "00:00:20,180"
+			},
+			"offsets": {
+				"from": 18980,
+				"to": 20180
+			},
+			"text": " ¿A tus 27 años?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,300",
+				"to": "00:00:22,980"
+			},
+			"offsets": {
+				"from": 20300,
+				"to": 22980
+			},
+			"text": " Sí, un 18 de febrero de 2022."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,320",
+				"to": "00:00:24,960"
+			},
+			"offsets": {
+				"from": 23320,
+				"to": 24960
+			},
+			"text": " En 2021, este año cumplo tres."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,960",
+				"to": "00:00:28,740"
+			},
+			"offsets": {
+				"from": 24960,
+				"to": 28740
+			},
+			"text": " Y yo me acuerdo que cuando me empiezo a sentir mal,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,040",
+				"to": "00:00:31,320"
+			},
+			"offsets": {
+				"from": 29040,
+				"to": 31320
+			},
+			"text": " siendo esta joven que se cuidaba mucho,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,520",
+				"to": "00:00:35,200"
+			},
+			"offsets": {
+				"from": 31520,
+				"to": 35200
+			},
+			"text": " que se enfermaba y con gotitas o chuchitos se aliviaba."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,420",
+				"to": "00:00:39,230"
+			},
+			"offsets": {
+				"from": 35420,
+				"to": 39230
+			},
+			"text": " Me imaginaba mil razones menos que podía llegar a tener"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,230",
+				"to": "00:00:40,040"
+			},
+			"offsets": {
+				"from": 39230,
+				"to": 40040
+			},
+			"text": " diabetes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,200",
+				"to": "00:00:41,200"
+			},
+			"offsets": {
+				"from": 40200,
+				"to": 41200
+			},
+			"text": " por lo que tocabas decir,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,620",
+				"to": "00:00:43,890"
+			},
+			"offsets": {
+				"from": 41620,
+				"to": 43890
+			},
+			"text": " si la diabetes es esta enfermedad que le da a la gente que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,890",
+				"to": "00:00:45,860"
+			},
+			"offsets": {
+				"from": 43890,
+				"to": 45860
+			},
+			"text": " normalmente tiene obesidad"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,860",
+				"to": "00:00:49,340"
+			},
+			"offsets": {
+				"from": 45860,
+				"to": 49340
+			},
+			"text": " o ya están mayores o comian muy mal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,460",
+				"to": "00:00:52,900"
+			},
+			"offsets": {
+				"from": 49460,
+				"to": 52900
+			},
+			"text": " Entonces no cabía en mi cabeza jamás esa enfermedad."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,900",
+				"to": "00:00:55,200"
+			},
+			"offsets": {
+				"from": 52900,
+				"to": 55200
+			},
+			"text": " Y entonces me siento muy mal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,600",
+				"to": "00:00:58,760"
+			},
+			"offsets": {
+				"from": 55600,
+				"to": 58760
+			},
+			"text": " Si no fuera suficiente, yo estaba en un proceso personal"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,760",
+				"to": "00:01:01,940"
+			},
+			"offsets": {
+				"from": 58760,
+				"to": 61940
+			},
+			"text": " complejo porque estaba compitiendo en la elección,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,260",
+				"to": "00:01:04,290"
+			},
+			"offsets": {
+				"from": 62260,
+				"to": 64290
+			},
+			"text": " quería ser diputada y entonces yo estaba en un reto"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,290",
+				"to": "00:01:05,560"
+			},
+			"offsets": {
+				"from": 64290,
+				"to": 65560
+			},
+			"text": " personal importante."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,820",
+				"to": "00:01:10,220"
+			},
+			"offsets": {
+				"from": 65820,
+				"to": 70220
+			},
+			"text": " Yo me acuerdo que iba mucho al baño y mi hoy esposo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,340",
+				"to": "00:01:11,480"
+			},
+			"offsets": {
+				"from": 70340,
+				"to": 71480
+			},
+			"text": " entonces novio me decía,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,840",
+				"to": "00:01:13,280"
+			},
+			"offsets": {
+				"from": 71840,
+				"to": 73280
+			},
+			"text": " vas a tener infección de orina,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,500",
+				"to": "00:01:13,780"
+			},
+			"offsets": {
+				"from": 73500,
+				"to": 73780
+			},
+			"text": " o sea,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,960",
+				"to": "00:01:14,920"
+			},
+			"offsets": {
+				"from": 73960,
+				"to": 74920
+			},
+			"text": " vas a tener una infección,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,160",
+				"to": "00:01:16,700"
+			},
+			"offsets": {
+				"from": 75160,
+				"to": 76700
+			},
+			"text": " te voy a comprar jugos de arándano,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,780",
+				"to": "00:01:19,440"
+			},
+			"offsets": {
+				"from": 76780,
+				"to": 79440
+			},
+			"text": " y me traía todos los días mis jugos de arándano y shot de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,440",
+				"to": "00:01:19,880"
+			},
+			"offsets": {
+				"from": 79440,
+				"to": 79880
+			},
+			"text": " azúcar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,300",
+				"to": "00:01:22,840"
+			},
+			"offsets": {
+				"from": 80300,
+				"to": 82840
+			},
+			"text": " Y yo así no pues tomándomelos y tomándomelos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,320",
+				"to": "00:01:27,040"
+			},
+			"offsets": {
+				"from": 83320,
+				"to": 87040
+			},
+			"text": " porque de verdad pasaban en nuestra cabeza 10 mil diagnósticos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,040",
+				"to": "00:01:28,900"
+			},
+			"offsets": {
+				"from": 87040,
+				"to": 88900
+			},
+			"text": " y nuestros médicos antes que decir,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,280",
+				"to": "00:01:30,320"
+			},
+			"offsets": {
+				"from": 89280,
+				"to": 90320
+			},
+			"text": " debes de tener diabetes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,480",
+				"to": "00:01:30,600"
+			},
+			"offsets": {
+				"from": 90480,
+				"to": 90600
+			},
+			"text": " ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,900",
+				"to": "00:01:32,040"
+			},
+			"offsets": {
+				"from": 90900,
+				"to": 92040
+			},
+			"text": " Pero luego bajé de peso,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,160",
+				"to": "00:01:33,720"
+			},
+			"offsets": {
+				"from": 92160,
+				"to": 93720
+			},
+			"text": " me eché como 8 kilos en dos semanas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,880",
+				"to": "00:01:34,300"
+			},
+			"offsets": {
+				"from": 93880,
+				"to": 94300
+			},
+			"text": " así me,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,760",
+				"to": "00:01:36,020"
+			},
+			"offsets": {
+				"from": 94760,
+				"to": 96020
+			},
+			"text": " si me ven delgada ahorita,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,120",
+				"to": "00:01:36,960"
+			},
+			"offsets": {
+				"from": 96120,
+				"to": 96960
+			},
+			"text": " no pues feo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,020",
+				"to": "00:01:37,080"
+			},
+			"offsets": {
+				"from": 97020,
+				"to": 97080
+			},
+			"text": " ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,080",
+				"to": "00:01:37,220"
+			},
+			"offsets": {
+				"from": 97080,
+				"to": 97220
+			},
+			"text": " O sea,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,220",
+				"to": "00:01:40,980"
+			},
+			"offsets": {
+				"from": 97220,
+				"to": 100980
+			},
+			"text": " me enflaqué súper feo y estaba brutalmente agotada."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,740",
+				"to": "00:01:42,180"
+			},
+			"offsets": {
+				"from": 101740,
+				"to": 102180
+			},
+			"text": " Levantarme,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,480",
+				"to": "00:01:45,400"
+			},
+			"offsets": {
+				"from": 102480,
+				"to": 105400
+			},
+			"text": " aunque estaba por tratar de conquistar mi gran sueño de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,400",
+				"to": "00:01:46,260"
+			},
+			"offsets": {
+				"from": 105400,
+				"to": 106260
+			},
+			"text": " toda mi vida,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,480",
+				"to": "00:01:48,300"
+			},
+			"offsets": {
+				"from": 106480,
+				"to": 108300
+			},
+			"text": " porque ya llevaba 10 años trabajando,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,760",
+				"to": "00:01:50,000"
+			},
+			"offsets": {
+				"from": 108760,
+				"to": 110000
+			},
+			"text": " no podía levantarme,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,120",
+				"to": "00:01:51,620"
+			},
+			"offsets": {
+				"from": 110120,
+				"to": 111620
+			},
+			"text": " y entonces era esta frustración de,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,040",
+				"to": "00:01:53,100"
+			},
+			"offsets": {
+				"from": 112040,
+				"to": 113100
+			},
+			"text": " de no estoy pudiendo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,240",
+				"to": "00:01:55,380"
+			},
+			"offsets": {
+				"from": 113240,
+				"to": 115380
+			},
+			"text": " no estoy en medio de un reto personal importante,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,480",
+				"to": "00:01:56,180"
+			},
+			"offsets": {
+				"from": 115480,
+				"to": 116180
+			},
+			"text": " y no puedo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,660",
+				"to": "00:01:58,900"
+			},
+			"offsets": {
+				"from": 116660,
+				"to": 118900
+			},
+			"text": " porque algo no está funcionando."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,240",
+				"to": "00:01:59,760"
+			},
+			"offsets": {
+				"from": 119240,
+				"to": 119760
+			},
+			"text": " Sin embargo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,140",
+				"to": "00:02:01,140"
+			},
+			"offsets": {
+				"from": 120140,
+				"to": 121140
+			},
+			"text": " voy con un doctor,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,480",
+				"to": "00:02:02,520"
+			},
+			"offsets": {
+				"from": 121480,
+				"to": 122520
+			},
+			"text": " me hacen mis estudios,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,700",
+				"to": "00:02:03,700"
+			},
+			"offsets": {
+				"from": 122700,
+				"to": 123700
+			},
+			"text": " me diagnostican,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,860",
+				"to": "00:02:05,340"
+			},
+			"offsets": {
+				"from": 123860,
+				"to": 125340
+			},
+			"text": " y mi doctor en ese momento me dice,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,480",
+				"to": "00:02:05,600"
+			},
+			"offsets": {
+				"from": 125480,
+				"to": 125600
+			},
+			"text": " no,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,640",
+				"to": "00:02:05,760"
+			},
+			"offsets": {
+				"from": 125640,
+				"to": 125760
+			},
+			"text": " no,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,780",
+				"to": "00:02:07,920"
+			},
+			"offsets": {
+				"from": 125780,
+				"to": 127920
+			},
+			"text": " no puede ser que sea diabetes tipo 1,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,040",
+				"to": "00:02:09,860"
+			},
+			"offsets": {
+				"from": 128040,
+				"to": 129860
+			},
+			"text": " hay que hacer el diagnóstico en dos días más."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,000",
+				"to": "00:02:10,780"
+			},
+			"offsets": {
+				"from": 130000,
+				"to": 130780
+			},
+			"text": " Yo ya no aguanté,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,940",
+				"to": "00:02:11,780"
+			},
+			"offsets": {
+				"from": 130940,
+				"to": 131780
+			},
+			"text": " regreso con el doctor,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,020",
+				"to": "00:02:15,040"
+			},
+			"offsets": {
+				"from": 132020,
+				"to": 135040
+			},
+			"text": " ya sintiéndome muy mal y viéndome ya muy mal."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,040",
+				"to": "00:02:17,100"
+			},
+			"offsets": {
+				"from": 135040,
+				"to": 137100
+			},
+			"text": " En ese entonces no entendía mi estado de salud."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,400",
+				"to": "00:02:19,960"
+			},
+			"offsets": {
+				"from": 137400,
+				"to": 139960
+			},
+			"text": " Hoy que yo ya conozco pues más sobre diabetes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,080",
+				"to": "00:02:21,840"
+			},
+			"offsets": {
+				"from": 140080,
+				"to": 141840
+			},
+			"text": " y que tengo que ser un páncreas consciente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,060",
+				"to": "00:02:22,960"
+			},
+			"offsets": {
+				"from": 142060,
+				"to": 142960
+			},
+			"text": " que revisé mis últimos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,120",
+				"to": "00:02:24,340"
+			},
+			"offsets": {
+				"from": 143120,
+				"to": 144340
+			},
+			"text": " mis primeros estudios,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,600",
+				"to": "00:02:26,520"
+			},
+			"offsets": {
+				"from": 144600,
+				"to": 146520
+			},
+			"text": " me doy cuenta que yo estaba en acetoacidosis,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,580",
+				"to": "00:02:28,400"
+			},
+			"offsets": {
+				"from": 146580,
+				"to": 148400
+			},
+			"text": " que es casi lo que normalmente le dicen a la gente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,500",
+				"to": "00:02:31,800"
+			},
+			"offsets": {
+				"from": 148500,
+				"to": 151800
+			},
+			"text": " que es como el coma diabético en el que está tu cuerpo colapsado."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,060",
+				"to": "00:02:32,660"
+			},
+			"offsets": {
+				"from": 152060,
+				"to": 152660
+			},
+			"text": " Pero yo me acuerdo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,780",
+				"to": "00:02:32,960"
+			},
+			"offsets": {
+				"from": 152780,
+				"to": 152960
+			},
+			"text": " Jorge,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,020",
+				"to": "00:02:33,840"
+			},
+			"offsets": {
+				"from": 153020,
+				"to": 153840
+			},
+			"text": " que le dije a mi doctor,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,180",
+				"to": "00:02:34,420"
+			},
+			"offsets": {
+				"from": 154180,
+				"to": 154420
+			},
+			"text": " así,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,580",
+				"to": "00:02:35,160"
+			},
+			"offsets": {
+				"from": 154580,
+				"to": 155160
+			},
+			"text": " primero me dice,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,240",
+				"to": "00:02:35,340"
+			},
+			"offsets": {
+				"from": 155240,
+				"to": 155340
+			},
+			"text": " no,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,400",
+				"to": "00:02:36,400"
+			},
+			"offsets": {
+				"from": 155400,
+				"to": 156400
+			},
+			"text": " tienes diabetes tipo 1,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,620",
+				"to": "00:02:37,860"
+			},
+			"offsets": {
+				"from": 156620,
+				"to": 157860
+			},
+			"text": " esa es una enfermedad crónica,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,960",
+				"to": "00:02:38,040"
+			},
+			"offsets": {
+				"from": 157960,
+				"to": 158040
+			},
+			"text": " no,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,080",
+				"to": "00:02:39,000"
+			},
+			"offsets": {
+				"from": 158080,
+				"to": 159000
+			},
+			"text": " no la podemos curar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,100",
+				"to": "00:02:40,180"
+			},
+			"offsets": {
+				"from": 159100,
+				"to": 160180
+			},
+			"text": " necesito que paso 1,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,300",
+				"to": "00:02:40,820"
+			},
+			"offsets": {
+				"from": 160300,
+				"to": 160820
+			},
+			"text": " aprendas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,040",
+				"to": "00:02:42,780"
+			},
+			"offsets": {
+				"from": 161040,
+				"to": 162780
+			},
+			"text": " que esto te va a acompañar el resto de tu vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,040",
+				"to": "00:02:46,540"
+			},
+			"offsets": {
+				"from": 165040,
+				"to": 166540
+			},
+			"text": " CC por Antarctica Films Argentina"
+		}
+	]
+}

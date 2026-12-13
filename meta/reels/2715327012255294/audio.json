@@ -1,0 +1,285 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,260"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3260
+			},
+			"text": " O dicho de otra forma, vamos a vivir menos de un segundo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,260",
+				"to": "00:00:04,180"
+			},
+			"offsets": {
+				"from": 3260,
+				"to": 4180
+			},
+			"text": " galáctico."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,300",
+				"to": "00:00:05,380"
+			},
+			"offsets": {
+				"from": 4300,
+				"to": 5380
+			},
+			"text": " Pensamos que vamos eternos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,820",
+				"to": "00:00:08,760"
+			},
+			"offsets": {
+				"from": 5820,
+				"to": 8760
+			},
+			"text": " La vida en la Tierra es temporal, sin embargo algunos viven"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,760",
+				"to": "00:00:11,000"
+			},
+			"offsets": {
+				"from": 8760,
+				"to": 11000
+			},
+			"text": " como si fueran a quedarse eternamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,720",
+				"to": "00:00:15,610"
+			},
+			"offsets": {
+				"from": 11720,
+				"to": 15610
+			},
+			"text": " ¿Saben cuánto tiene la pelota Tierra? ¿Cuántos años tiene"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,610",
+				"to": "00:00:17,000"
+			},
+			"offsets": {
+				"from": 15610,
+				"to": 17000
+			},
+			"text": " la pelotita Tierra?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,200",
+				"to": "00:00:20,820"
+			},
+			"offsets": {
+				"from": 17200,
+				"to": 20820
+			},
+			"text": " Hace 10 mil millones de años hubo un pedacito ahí que se"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,820",
+				"to": "00:00:22,160"
+			},
+			"offsets": {
+				"from": 20820,
+				"to": 22160
+			},
+			"text": " llamó Tierra,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,340",
+				"to": "00:00:25,200"
+			},
+			"offsets": {
+				"from": 22340,
+				"to": 25200
+			},
+			"text": " que tiene 4 mil 500 millones de años, 4 mil 500."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,200",
+				"to": "00:00:28,690"
+			},
+			"offsets": {
+				"from": 25200,
+				"to": 28690
+			},
+			"text": " Si yo lo pongo en un calendario, enero a diciembre, ¿sabes"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,690",
+				"to": "00:00:30,680"
+			},
+			"offsets": {
+				"from": 28690,
+				"to": 30680
+			},
+			"text": " cuándo apareció el ser humano?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,860",
+				"to": "00:00:34,540"
+			},
+			"offsets": {
+				"from": 30860,
+				"to": 34540
+			},
+			"text": " El 30 de diciembre a las 23.40."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,080",
+				"to": "00:00:38,040"
+			},
+			"offsets": {
+				"from": 35080,
+				"to": 38040
+			},
+			"text": " Es decir, acabamos de llegar, llevamos un millón de años."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,240",
+				"to": "00:00:41,780"
+			},
+			"offsets": {
+				"from": 38240,
+				"to": 41780
+			},
+			"text": " ¿Y sabes cuánto es un segundo de los 4 mil millones de años?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,900",
+				"to": "00:00:44,300"
+			},
+			"offsets": {
+				"from": 41900,
+				"to": 44300
+			},
+			"text": " Un segundo son 143 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,400",
+				"to": "00:00:47,130"
+			},
+			"offsets": {
+				"from": 44400,
+				"to": 47130
+			},
+			"text": " O dicho de otra forma, vamos a vivir menos de un segundo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,130",
+				"to": "00:00:47,940"
+			},
+			"offsets": {
+				"from": 47130,
+				"to": 47940
+			},
+			"text": " galáctico."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,060",
+				"to": "00:00:49,020"
+			},
+			"offsets": {
+				"from": 48060,
+				"to": 49020
+			},
+			"text": " Pensamos que vamos eternos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,020",
+				"to": "00:00:51,910"
+			},
+			"offsets": {
+				"from": 49020,
+				"to": 51910
+			},
+			"text": " Entonces más bien lo que yo digo es el valor más importante"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,910",
+				"to": "00:00:53,800"
+			},
+			"offsets": {
+				"from": 51910,
+				"to": 53800
+			},
+			"text": " que tenemos en la vida no es dinero,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,980",
+				"to": "00:00:57,190"
+			},
+			"offsets": {
+				"from": 53980,
+				"to": 57190
+			},
+			"text": " es el tiempo y no nos damos cuenta lo valioso y lo desperdiciamos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,190",
+				"to": "00:00:58,260"
+			},
+			"offsets": {
+				"from": 57190,
+				"to": 58260
+			},
+			"text": " terriblemente."
+		}
+	]
+}

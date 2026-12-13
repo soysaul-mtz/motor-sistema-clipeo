@@ -1,0 +1,428 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,100",
+				"to": "00:00:03,090"
+			},
+			"offsets": {
+				"from": 100,
+				"to": 3090
+			},
+			"text": " Conozco personas que duermen 5 horas y dicen que están"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,090",
+				"to": "00:00:04,460"
+			},
+			"offsets": {
+				"from": 3090,
+				"to": 4460
+			},
+			"text": " perfectamente bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,720",
+				"to": "00:00:05,400"
+			},
+			"offsets": {
+				"from": 4720,
+				"to": 5400
+			},
+			"text": " ¿Se están engañando?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,740",
+				"to": "00:00:07,990"
+			},
+			"offsets": {
+				"from": 5740,
+				"to": 7990
+			},
+			"text": " Qué bueno que lo traes a colación, porque muchas de estas"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,990",
+				"to": "00:00:09,440"
+			},
+			"offsets": {
+				"from": 7990,
+				"to": 9440
+			},
+			"text": " personas creen que es práctica,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,820",
+				"to": "00:00:12,340"
+			},
+			"offsets": {
+				"from": 9820,
+				"to": 12340
+			},
+			"text": " que es un tema de, si duermo todos los días 5 horas, va a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,340",
+				"to": "00:00:13,980"
+			},
+			"offsets": {
+				"from": 12340,
+				"to": 13980
+			},
+			"text": " llegar un momento en donde lo voy a dominar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,100",
+				"to": "00:00:17,260"
+			},
+			"offsets": {
+				"from": 14100,
+				"to": 17260
+			},
+			"text": " Y te digo una cosa, dice Till Ronenberg, uno de mis maestros"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,260",
+				"to": "00:00:18,440"
+			},
+			"offsets": {
+				"from": 17260,
+				"to": 18440
+			},
+			"text": " en cronobiología,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,060",
+				"to": "00:00:23,470"
+			},
+			"offsets": {
+				"from": 19060,
+				"to": 23470
+			},
+			"text": " el ser humano no se acostumbra, no se adapta a vivir cansado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,470",
+				"to": "00:00:25,500"
+			},
+			"offsets": {
+				"from": 23470,
+				"to": 25500
+			},
+			"text": " solo se acostumbra."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,760",
+				"to": "00:00:29,170"
+			},
+			"offsets": {
+				"from": 25760,
+				"to": 29170
+			},
+			"text": " Entonces, no puedes adaptarte a dormir menos, pero puedes"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,170",
+				"to": "00:00:31,920"
+			},
+			"offsets": {
+				"from": 29170,
+				"to": 31920
+			},
+			"text": " acostumbrarte a vivir cansado y a dejar de notarlo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,020",
+				"to": "00:00:34,650"
+			},
+			"offsets": {
+				"from": 32020,
+				"to": 34650
+			},
+			"text": " porque aparte ocurre algo muy curioso en el ser humano y es"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,650",
+				"to": "00:00:36,240"
+			},
+			"offsets": {
+				"from": 34650,
+				"to": 36240
+			},
+			"text": " que se empieza a anestesiar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,780",
+				"to": "00:00:40,150"
+			},
+			"offsets": {
+				"from": 36780,
+				"to": 40150
+			},
+			"text": " empieza a dejar su cerebro de ver que el problema es el cansancio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,150",
+				"to": "00:00:40,700"
+			},
+			"offsets": {
+				"from": 40150,
+				"to": 40700
+			},
+			"text": " ¿sí?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,900",
+				"to": "00:00:43,320"
+			},
+			"offsets": {
+				"from": 40900,
+				"to": 43320
+			},
+			"text": " No sé si me explico correcto, pero como que vas perdiendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,320",
+				"to": "00:00:46,180"
+			},
+			"offsets": {
+				"from": 43320,
+				"to": 46180
+			},
+			"text": " la conciencia de que el problema real es que estás cansado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,180",
+				"to": "00:00:46,940"
+			},
+			"offsets": {
+				"from": 46180,
+				"to": 46940
+			},
+			"text": " lo dejas de ver."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,020",
+				"to": "00:00:50,570"
+			},
+			"offsets": {
+				"from": 48020,
+				"to": 50570
+			},
+			"text": " La mayor parte de la gente, estoy hablando, se hizo un consenso"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,570",
+				"to": "00:00:52,620"
+			},
+			"offsets": {
+				"from": 50570,
+				"to": 52620
+			},
+			"text": " de expertos en donde veían, bueno,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,020",
+				"to": "00:00:55,780"
+			},
+			"offsets": {
+				"from": 53020,
+				"to": 55780
+			},
+			"text": " ¿abajo de cuántas horas empieza a haber problemas? Abajo de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,780",
+				"to": "00:00:56,280"
+			},
+			"offsets": {
+				"from": 55780,
+				"to": 56280
+			},
+			"text": " 7."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,760",
+				"to": "00:01:00,270"
+			},
+			"offsets": {
+				"from": 56760,
+				"to": 60270
+			},
+			"text": " Y la cantidad de gente que puede dormir menos de 7 horas y"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,270",
+				"to": "00:01:04,180"
+			},
+			"offsets": {
+				"from": 60270,
+				"to": 64180
+			},
+			"text": " estar bien tiene una condición específica genética,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,340",
+				"to": "00:01:07,360"
+			},
+			"offsets": {
+				"from": 64340,
+				"to": 67360
+			},
+			"text": " que estoy hablando de menos del 1% de la población, esos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,360",
+				"to": "00:01:08,740"
+			},
+			"offsets": {
+				"from": 67360,
+				"to": 68740
+			},
+			"text": " podrían dormir bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,240",
+				"to": "00:01:12,070"
+			},
+			"offsets": {
+				"from": 69240,
+				"to": 72070
+			},
+			"text": " No vale la pena apostarle a hacer el 1%, más bien a traer"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,070",
+				"to": "00:01:15,260"
+			},
+			"offsets": {
+				"from": 72070,
+				"to": 75260
+			},
+			"text": " la conciencia de qué me está trayendo la falta de sueño,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,340",
+				"to": "00:01:18,710"
+			},
+			"offsets": {
+				"from": 75340,
+				"to": 78710
+			},
+			"text": " porque muchas veces no es cansancio, pero es hipertensión,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,710",
+				"to": "00:01:20,580"
+			},
+			"offsets": {
+				"from": 78710,
+				"to": 80580
+			},
+			"text": " es problemas en la glucosa,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,940",
+				"to": "00:01:23,780"
+			},
+			"offsets": {
+				"from": 80940,
+				"to": 83780
+			},
+			"text": " es problemas en la insulina, es problemas en la claridad"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,780",
+				"to": "00:01:25,660"
+			},
+			"offsets": {
+				"from": 83780,
+				"to": 85660
+			},
+			"text": " mental, en las emociones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,020",
+				"to": "00:01:28,480"
+			},
+			"offsets": {
+				"from": 86020,
+				"to": 88480
+			},
+			"text": " en donde no estás detectando que el problema es el sueño."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,560",
+				"to": "00:01:33,420"
+			},
+			"offsets": {
+				"from": 88560,
+				"to": 93420
+			},
+			"text": " Y como no lo asocio, te puedes tardar años en corregirlo."
+		}
+	]
+}

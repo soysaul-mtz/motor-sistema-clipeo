@@ -1,0 +1,802 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,180",
+				"to": "00:00:03,810"
+			},
+			"offsets": {
+				"from": 180,
+				"to": 3810
+			},
+			"text": " Bueno, yo les voy a dar un secreto, y esto viene de un geriatra,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,810",
+				"to": "00:00:04,620"
+			},
+			"offsets": {
+				"from": 3810,
+				"to": 4620
+			},
+			"text": " no es mío."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,560",
+				"to": "00:00:08,530"
+			},
+			"offsets": {
+				"from": 5560,
+				"to": 8530
+			},
+			"text": " Platicando, hay muy pocos geriatras en este país, o sea,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,530",
+				"to": "00:00:09,940"
+			},
+			"offsets": {
+				"from": 8530,
+				"to": 9940
+			},
+			"text": " muchos doctores que atienden abuelos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,940",
+				"to": "00:00:12,740"
+			},
+			"offsets": {
+				"from": 9940,
+				"to": 12740
+			},
+			"text": " pero que se dedican solo a personas mayores son los geriatras."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,820",
+				"to": "00:00:15,250"
+			},
+			"offsets": {
+				"from": 12820,
+				"to": 15250
+			},
+			"text": " Los gerontólogos hacen cosas para personas mayores, pero"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,250",
+				"to": "00:00:16,180"
+			},
+			"offsets": {
+				"from": 15250,
+				"to": 16180
+			},
+			"text": " más bien en lo social,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,980",
+				"to": "00:00:20,560"
+			},
+			"offsets": {
+				"from": 16980,
+				"to": 20560
+			},
+			"text": " y los geriatras son médicos especializados en adultos mayores."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,520",
+				"to": "00:00:25,130"
+			},
+			"offsets": {
+				"from": 21520,
+				"to": 25130
+			},
+			"text": " Y un geriatra me dijo esto, me dijo, yo cuando una persona"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,130",
+				"to": "00:00:26,800"
+			},
+			"offsets": {
+				"from": 25130,
+				"to": 26800
+			},
+			"text": " mayor llega a mi consulta,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,800",
+				"to": "00:00:30,520"
+			},
+			"offsets": {
+				"from": 26800,
+				"to": 30520
+			},
+			"text": " solo le pregunto tres cosas, y con eso sé perfecto qué"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,520",
+				"to": "00:00:31,960"
+			},
+			"offsets": {
+				"from": 30520,
+				"to": 31960
+			},
+			"text": " males va a tener."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,940",
+				"to": "00:00:34,660"
+			},
+			"offsets": {
+				"from": 32940,
+				"to": 34660
+			},
+			"text": " Entonces yo le dije, ah, pues interesante, solo tres"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,660",
+				"to": "00:00:37,560"
+			},
+			"offsets": {
+				"from": 34660,
+				"to": 37560
+			},
+			"text": " preguntas, y con eso defines todo su perfil médico."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,340",
+				"to": "00:00:40,380"
+			},
+			"offsets": {
+				"from": 38340,
+				"to": 40380
+			},
+			"text": " Muy bien, ¿y cuáles son las tres preguntas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,900",
+				"to": "00:00:44,300"
+			},
+			"offsets": {
+				"from": 40900,
+				"to": 44300
+			},
+			"text": " La primera es, ¿qué le metes a tu cuerpo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,680",
+				"to": "00:00:50,280"
+			},
+			"offsets": {
+				"from": 45680,
+				"to": 50280
+			},
+			"text": " Y en el que le metes a tu cuerpo estaba lo que comes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,020",
+				"to": "00:00:53,560"
+			},
+			"offsets": {
+				"from": 51020,
+				"to": 53560
+			},
+			"text": " o sea, todo lo que tiene que ver con tu alimentación,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,040",
+				"to": "00:00:57,020"
+			},
+			"offsets": {
+				"from": 54040,
+				"to": 57020
+			},
+			"text": " obviamente el alcohol, etcétera, etcétera, pero también si"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,020",
+				"to": "00:00:58,680"
+			},
+			"offsets": {
+				"from": 57020,
+				"to": 58680
+			},
+			"text": " le metes vape,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,780",
+				"to": "00:01:01,760"
+			},
+			"offsets": {
+				"from": 58780,
+				"to": 61760
+			},
+			"text": " si le metes cigarros, si le metes drogas, o sea, ¿qué le"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,760",
+				"to": "00:01:02,880"
+			},
+			"offsets": {
+				"from": 61760,
+				"to": 62880
+			},
+			"text": " metes a tu cuerpo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,940",
+				"to": "00:01:04,300"
+			},
+			"offsets": {
+				"from": 62940,
+				"to": 64300
+			},
+			"text": " Esa es la pregunta, y así la hace."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,840",
+				"to": "00:01:06,670"
+			},
+			"offsets": {
+				"from": 64840,
+				"to": 66670
+			},
+			"text": " Y entonces cuando le empiezan a decir, no, no, no, yo les"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,670",
+				"to": "00:01:09,300"
+			},
+			"offsets": {
+				"from": 66670,
+				"to": 69300
+			},
+			"text": " pregunto de todo lo que le pueden meter a su cuerpo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,480",
+				"to": "00:01:12,400"
+			},
+			"offsets": {
+				"from": 69480,
+				"to": 72400
+			},
+			"text": " medicamentos, ¿qué medicamentos estás tomando?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,540",
+				"to": "00:01:14,740"
+			},
+			"offsets": {
+				"from": 72540,
+				"to": 74740
+			},
+			"text": " ¿Cuánto medicamento tomas cada vez que te enfermas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,740",
+				"to": "00:01:17,560"
+			},
+			"offsets": {
+				"from": 74740,
+				"to": 77560
+			},
+			"text": " Y cuáles, o sea, ¿qué le metes a tu cuerpo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,120",
+				"to": "00:01:21,990"
+			},
+			"offsets": {
+				"from": 78120,
+				"to": 81990
+			},
+			"text": " Y con eso defino el 60% de las cosas que van a tener de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,990",
+				"to": "00:01:22,860"
+			},
+			"offsets": {
+				"from": 81990,
+				"to": 82860
+			},
+			"text": " males."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,560",
+				"to": "00:01:24,020"
+			},
+			"offsets": {
+				"from": 83560,
+				"to": 84020
+			},
+			"text": " Así es."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,860",
+				"to": "00:01:29,520"
+			},
+			"offsets": {
+				"from": 84860,
+				"to": 89520
+			},
+			"text": " La segunda cosa es, ¿cuánto ejercicio haces?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,640",
+				"to": "00:01:35,320"
+			},
+			"offsets": {
+				"from": 90640,
+				"to": 95320
+			},
+			"text": " Porque si haces nada de ejercicio, tus males internos van a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,320",
+				"to": "00:01:36,580"
+			},
+			"offsets": {
+				"from": 95320,
+				"to": 96580
+			},
+			"text": " ser gravísimos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,580",
+				"to": "00:01:39,380"
+			},
+			"offsets": {
+				"from": 96580,
+				"to": 99380
+			},
+			"text": " y ya sé perfectamente por dónde van a venir sus males."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,820",
+				"to": "00:01:43,690"
+			},
+			"offsets": {
+				"from": 99820,
+				"to": 103690
+			},
+			"text": " Si no se mueve, si no hace ejercicio, sé claramente cuáles"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,690",
+				"to": "00:01:46,460"
+			},
+			"offsets": {
+				"from": 103690,
+				"to": 106460
+			},
+			"text": " órganos no van a estar funcionando internos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,600",
+				"to": "00:01:53,450"
+			},
+			"offsets": {
+				"from": 107600,
+				"to": 113450
+			},
+			"text": " Pero, si eres uno de estos de exceso de ejercicio, cuidado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,450",
+				"to": "00:01:54,200"
+			},
+			"offsets": {
+				"from": 113450,
+				"to": 114200
+			},
+			"text": " ¿eh?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,500",
+				"to": "00:01:59,440"
+			},
+			"offsets": {
+				"from": 114500,
+				"to": 119440
+			},
+			"text": " Porque hay mucha gente que se va al extremo de convertirse"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,440",
+				"to": "00:02:03,260"
+			},
+			"offsets": {
+				"from": 119440,
+				"to": 123260
+			},
+			"text": " en una persona que el ejercicio es toda su vida"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,260",
+				"to": "00:02:05,320"
+			},
+			"offsets": {
+				"from": 123260,
+				"to": 125320
+			},
+			"text": " y van de triatlón."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,620",
+				"to": "00:02:06,920"
+			},
+			"offsets": {
+				"from": 125620,
+				"to": 126920
+			},
+			"text": " Yo ya iba en ese camino, ¿eh?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,680",
+				"to": "00:02:11,040"
+			},
+			"offsets": {
+				"from": 127680,
+				"to": 131040
+			},
+			"text": " Porque del triatlón seguía el medio airon y del medio airon"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,040",
+				"to": "00:02:12,500"
+			},
+			"offsets": {
+				"from": 131040,
+				"to": 132500
+			},
+			"text": " seguía el airon."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,720",
+				"to": "00:02:13,980"
+			},
+			"offsets": {
+				"from": 132720,
+				"to": 133980
+			},
+			"text": " Ah, no, seguía el olímpico, perdón."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,980",
+				"to": "00:02:16,960"
+			},
+			"offsets": {
+				"from": 133980,
+				"to": 136960
+			},
+			"text": " Era el triatlón, el triatlón olímpico, el medio airon y"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,960",
+				"to": "00:02:18,540"
+			},
+			"offsets": {
+				"from": 136960,
+				"to": 138540
+			},
+			"text": " luego el airon y yo iba en ese camino."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,680",
+				"to": "00:02:19,540"
+			},
+			"offsets": {
+				"from": 138680,
+				"to": 139540
+			},
+			"text": " Llegué hasta el olímpico."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,620",
+				"to": "00:02:24,010"
+			},
+			"offsets": {
+				"from": 140620,
+				"to": 144010
+			},
+			"text": " Y empiezo a estudiar otra vez esto y nos dicen esto y decimos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,010",
+				"to": "00:02:25,340"
+			},
+			"offsets": {
+				"from": 144010,
+				"to": 145340
+			},
+			"text": " wow, ¿por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,560",
+				"to": "00:02:27,240"
+			},
+			"offsets": {
+				"from": 145560,
+				"to": 147240
+			},
+			"text": " Porque sus males van a ser funcionales."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,300",
+				"to": "00:02:28,220"
+			},
+			"offsets": {
+				"from": 147300,
+				"to": 148220
+			},
+			"text": " No se van a poder mover."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,320",
+				"to": "00:02:31,550"
+			},
+			"offsets": {
+				"from": 149320,
+				"to": 151550
+			},
+			"text": " Todo lo que tiene que ver con sus ligamentos, todo lo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,550",
+				"to": "00:02:33,760"
+			},
+			"offsets": {
+				"from": 151550,
+				"to": 153760
+			},
+			"text": " tiene que ver con su musculatura,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,100",
+				"to": "00:02:35,240"
+			},
+			"offsets": {
+				"from": 154100,
+				"to": 155240
+			},
+			"text": " todo eso va a estar dañado."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,640",
+				"to": "00:02:38,250"
+			},
+			"offsets": {
+				"from": 155640,
+				"to": 158250
+			},
+			"text": " Todo depende del exceso de ejercicio que hubiera hecho en"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,250",
+				"to": "00:02:38,960"
+			},
+			"offsets": {
+				"from": 158250,
+				"to": 158960
+			},
+			"text": " qué área."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,960",
+				"to": "00:02:43,080"
+			},
+			"offsets": {
+				"from": 159960,
+				"to": 163080
+			},
+			"text": " Los tenistas, los golfistas, que si el manguito rotador,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,080",
+				"to": "00:02:44,540"
+			},
+			"offsets": {
+				"from": 163080,
+				"to": 164540
+			},
+			"text": " que si el codo de tenista,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,660",
+				"to": "00:02:48,800"
+			},
+			"offsets": {
+				"from": 164660,
+				"to": 168800
+			},
+			"text": " que todos esos males van a estar todo el tiempo presentes."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,260",
+				"to": "00:02:52,000"
+			},
+			"offsets": {
+				"from": 169260,
+				"to": 172000
+			},
+			"text": " Y van a caminar terrible y no se van a poder mover bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,400",
+				"to": "00:02:54,940"
+			},
+			"offsets": {
+				"from": 172400,
+				"to": 174940
+			},
+			"text": " Van a estar padeciendo dolores musculares, etcétera."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,440",
+				"to": "00:02:56,780"
+			},
+			"offsets": {
+				"from": 175440,
+				"to": 176780
+			},
+			"text": " El exceso de ejercicio."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,100",
+				"to": "00:03:00,900"
+			},
+			"offsets": {
+				"from": 178100,
+				"to": 180900
+			},
+			"text": " Y luego la tercera pregunta, que es donde yo fallé,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:00,960",
+				"to": "00:03:03,220"
+			},
+			"offsets": {
+				"from": 180960,
+				"to": 183220
+			},
+			"text": " porque la verdad que todas las otras estaban muy bien,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:03,840",
+				"to": "00:03:07,540"
+			},
+			"offsets": {
+				"from": 183840,
+				"to": 187540
+			},
+			"text": " pero en la tercera es, ¿cuánto estrés manejas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:08,720",
+				"to": "00:03:12,180"
+			},
+			"offsets": {
+				"from": 188720,
+				"to": 192180
+			},
+			"text": " Y ahí todos caemos en, ¡qué horror!"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,940",
+				"to": "00:03:17,620"
+			},
+			"offsets": {
+				"from": 192940,
+				"to": 197620
+			},
+			"text": " El estrés es uno de los venenos más fuertes que tiene el"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:17,620",
+				"to": "00:03:19,480"
+			},
+			"offsets": {
+				"from": 197620,
+				"to": 199480
+			},
+			"text": " ser humano contemporáneo."
+		}
+	]
+}

@@ -1,0 +1,615 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,580"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4580
+			},
+			"text": " Vas en un avión, se apagan las turbinas y te avisa el piloto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,840",
+				"to": "00:00:08,560"
+			},
+			"offsets": {
+				"from": 5840,
+				"to": 8560
+			},
+			"text": " Mala noticia, 10 minutos, ¡pah!"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,340",
+				"to": "00:00:11,900"
+			},
+			"offsets": {
+				"from": 9340,
+				"to": 11900
+			},
+			"text": " ¿Cómo encontrar el propósito? ¿Cómo lo encontraste tú,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,900",
+				"to": "00:00:12,400"
+			},
+			"offsets": {
+				"from": 11900,
+				"to": 12400
+			},
+			"text": " señor?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,680",
+				"to": "00:00:15,380"
+			},
+			"offsets": {
+				"from": 12680,
+				"to": 15380
+			},
+			"text": " ¿Cómo te diste cuenta? ¿En qué momento de tu vida te volviste"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,380",
+				"to": "00:00:16,680"
+			},
+			"offsets": {
+				"from": 15380,
+				"to": 16680
+			},
+			"text": " consciente de decir"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,680",
+				"to": "00:00:19,860"
+			},
+			"offsets": {
+				"from": 16680,
+				"to": 19860
+			},
+			"text": " este es mi propósito de vida? ¿Qué estaba pasando?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,160",
+				"to": "00:00:22,700"
+			},
+			"offsets": {
+				"from": 20160,
+				"to": 22700
+			},
+			"text": " Lo que pasa es que tienes que crear ejercicios."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,200",
+				"to": "00:00:26,920"
+			},
+			"offsets": {
+				"from": 24200,
+				"to": 26920
+			},
+			"text": " ¿Cuál es la peor adversidad que te puede pasar en la vida?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,580",
+				"to": "00:00:32,420"
+			},
+			"offsets": {
+				"from": 28580,
+				"to": 32420
+			},
+			"text": " Entonces, haz un ejercicio de simular que te vas a..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,420",
+				"to": "00:00:37,880"
+			},
+			"offsets": {
+				"from": 32420,
+				"to": 37880
+			},
+			"text": " Vas en un avión, se apagan las turbinas y te avisa el piloto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,160",
+				"to": "00:00:41,860"
+			},
+			"offsets": {
+				"from": 39160,
+				"to": 41860
+			},
+			"text": " Mala noticia, 10 minutos, ¡pah!"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,640",
+				"to": "00:00:45,440"
+			},
+			"offsets": {
+				"from": 42640,
+				"to": 45440
+			},
+			"text": " Buena noticia, pueden escribir una cartita a sus seres queridos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,440",
+				"to": "00:00:46,360"
+			},
+			"offsets": {
+				"from": 45440,
+				"to": 46360
+			},
+			"text": " a su familia."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,000",
+				"to": "00:00:49,220"
+			},
+			"offsets": {
+				"from": 48000,
+				"to": 49220
+			},
+			"text": " 10 minutos, escribe."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,060",
+				"to": "00:00:53,560"
+			},
+			"offsets": {
+				"from": 51060,
+				"to": 53560
+			},
+			"text": " Yo escribí mi cartita en 1973."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,580",
+				"to": "00:00:55,500"
+			},
+			"offsets": {
+				"from": 54580,
+				"to": 55500
+			},
+			"text": " ¿1973?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,500",
+				"to": "00:00:59,920"
+			},
+			"offsets": {
+				"from": 55500,
+				"to": 59920
+			},
+			"text": " Y esa cartita decía lo que yo quería y lo que decía."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,460",
+				"to": "00:01:02,640"
+			},
+			"offsets": {
+				"from": 60460,
+				"to": 62640
+			},
+			"text": " Y subrayé las palabras que eran importantes."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,960",
+				"to": "00:01:08,500"
+			},
+			"offsets": {
+				"from": 63960,
+				"to": 68500
+			},
+			"text": " Y con esas palabras construí algo que al final no era yo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,380",
+				"to": "00:01:12,300"
+			},
+			"offsets": {
+				"from": 69380,
+				"to": 72300
+			},
+			"text": " pero era lo que yo estaba dando de regalo a mi familia."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,720",
+				"to": "00:01:15,860"
+			},
+			"offsets": {
+				"from": 72720,
+				"to": 75860
+			},
+			"text": " Estas cartitas cuando tienes eventos, por ejemplo, todo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,860",
+				"to": "00:01:19,270"
+			},
+			"offsets": {
+				"from": 75860,
+				"to": 79270
+			},
+			"text": " esto, en eventos hay que manejarlo, pero se requieren dos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,270",
+				"to": "00:01:20,180"
+			},
+			"offsets": {
+				"from": 79270,
+				"to": 80180
+			},
+			"text": " tres horas para ello."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,900",
+				"to": "00:01:23,770"
+			},
+			"offsets": {
+				"from": 80900,
+				"to": 83770
+			},
+			"text": " Cuando la gente comparte sus cartas, es un yuriqueo, y les"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,770",
+				"to": "00:01:26,020"
+			},
+			"offsets": {
+				"from": 83770,
+				"to": 86020
+			},
+			"text": " digo, a ver, ¿quién de ustedes vivió lo que puso en la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,020",
+				"to": "00:01:26,540"
+			},
+			"offsets": {
+				"from": 86020,
+				"to": 86540
+			},
+			"text": " carta?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,940",
+				"to": "00:01:27,980"
+			},
+			"offsets": {
+				"from": 86940,
+				"to": 87980
+			},
+			"text": " Nadie levanta la mano."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,120",
+				"to": "00:01:32,020"
+			},
+			"offsets": {
+				"from": 90120,
+				"to": 92020
+			},
+			"text": " Entonces les digo, bueno, eso fue tu mejor regalo, 10"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,020",
+				"to": "00:01:32,700"
+			},
+			"offsets": {
+				"from": 92020,
+				"to": 92700
+			},
+			"text": " minutos antes."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,880",
+				"to": "00:01:37,500"
+			},
+			"offsets": {
+				"from": 93880,
+				"to": 97500
+			},
+			"text": " Entonces yo les digo, a ver, a ver, les recomiendo que rompan"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,500",
+				"to": "00:01:38,580"
+			},
+			"offsets": {
+				"from": 97500,
+				"to": 98580
+			},
+			"text": " la cartita."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,260",
+				"to": "00:01:39,900"
+			},
+			"offsets": {
+				"from": 99260,
+				"to": 99900
+			},
+			"text": " Me dicen, ¿por qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,320",
+				"to": "00:01:42,910"
+			},
+			"offsets": {
+				"from": 100320,
+				"to": 102910
+			},
+			"text": " Porque si no la rompen y salen mañana, ya tienen por"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,910",
+				"to": "00:01:45,660"
+			},
+			"offsets": {
+				"from": 102910,
+				"to": 105660
+			},
+			"text": " escrito lo que ustedes les recomendarían."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,920",
+				"to": "00:01:47,440"
+			},
+			"offsets": {
+				"from": 105920,
+				"to": 107440
+			},
+			"text": " Vívanlo, sean congruentes."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,840",
+				"to": "00:01:51,020"
+			},
+			"offsets": {
+				"from": 108840,
+				"to": 111020
+			},
+			"text": " Entonces ya le empiezas a generar una fricción."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,520",
+				"to": "00:01:53,540"
+			},
+			"offsets": {
+				"from": 111520,
+				"to": 113540
+			},
+			"text": " No te moriste, pero genera un cambio."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,660",
+				"to": "00:01:54,040"
+			},
+			"offsets": {
+				"from": 113660,
+				"to": 114040
+			},
+			"text": " Sí, claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,700",
+				"to": "00:01:57,820"
+			},
+			"offsets": {
+				"from": 114700,
+				"to": 117820
+			},
+			"text": " Y ahí en esa cartita yo puse, crear un mundo mejor a través"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,820",
+				"to": "00:02:00,130"
+			},
+			"offsets": {
+				"from": 117820,
+				"to": 120130
+			},
+			"text": " de servir y amar a los demás, viviendo con optimismo día a"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,130",
+				"to": "00:02:00,440"
+			},
+			"offsets": {
+				"from": 120130,
+				"to": 120440
+			},
+			"text": " día."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,840",
+				"to": "00:02:01,520"
+			},
+			"offsets": {
+				"from": 120840,
+				"to": 121520
+			},
+			"text": " Nada de eso era yo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,080",
+				"to": "00:02:05,640"
+			},
+			"offsets": {
+				"from": 123080,
+				"to": 125640
+			},
+			"text": " Y curiosamente, crear un mundo mejor a través de servir y"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,640",
+				"to": "00:02:07,040"
+			},
+			"offsets": {
+				"from": 125640,
+				"to": 127040
+			},
+			"text": " amar, servir."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,240",
+				"to": "00:02:09,920"
+			},
+			"offsets": {
+				"from": 127240,
+				"to": 129920
+			},
+			"text": " Yo viví en una organización jerárquica como la mayoría de"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,920",
+				"to": "00:02:10,780"
+			},
+			"offsets": {
+				"from": 129920,
+				"to": 130780
+			},
+			"text": " liderazgos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,620",
+				"to": "00:02:13,720"
+			},
+			"offsets": {
+				"from": 131620,
+				"to": 133720
+			},
+			"text": " Yo digo, yo quiero crear un liderazgo al servicio."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,500",
+				"to": "00:02:16,940"
+			},
+			"offsets": {
+				"from": 134500,
+				"to": 136940
+			},
+			"text": " Y ahí me preparé, con los mejores pensadores del mundo, el"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,940",
+				"to": "00:02:18,400"
+			},
+			"offsets": {
+				"from": 136940,
+				"to": 138400
+			},
+			"text": " liderazgo al servicio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,840",
+				"to": "00:02:21,400"
+			},
+			"offsets": {
+				"from": 138840,
+				"to": 141400
+			},
+			"text": " y tú me preguntas, oye, ¿por qué yo llegué a los puestos"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,400",
+				"to": "00:02:22,100"
+			},
+			"offsets": {
+				"from": 141400,
+				"to": 142100
+			},
+			"text": " que llegué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,780",
+				"to": "00:02:24,160"
+			},
+			"offsets": {
+				"from": 142780,
+				"to": 144160
+			},
+			"text": " Porque tenía un liderazgo diferente."
+		}
+	]
+}

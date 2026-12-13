@@ -1,0 +1,384 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,670"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2670
+			},
+			"text": " Familia, ¿cómo están? Les presento a Becky. Becky es la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,670",
+				"to": "00:00:04,400"
+			},
+			"offsets": {
+				"from": 2670,
+				"to": 4400
+			},
+			"text": " productora de Sinergéticos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,540",
+				"to": "00:00:07,500"
+			},
+			"offsets": {
+				"from": 4540,
+				"to": 7500
+			},
+			"text": " Si tú alguna vez has visto un podcast, un clip en TikTok,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,500",
+				"to": "00:00:09,780"
+			},
+			"offsets": {
+				"from": 7500,
+				"to": 9780
+			},
+			"text": " en Facebook, en Instagram, en YouTube,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,040",
+				"to": "00:00:13,010"
+			},
+			"offsets": {
+				"from": 10040,
+				"to": 13010
+			},
+			"text": " nos ves en Spotify, Becky es la productora. Hace un trabajo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,010",
+				"to": "00:00:14,380"
+			},
+			"offsets": {
+				"from": 13010,
+				"to": 14380
+			},
+			"text": " súper espectacular."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,520",
+				"to": "00:00:16,000"
+			},
+			"offsets": {
+				"from": 14520,
+				"to": 16000
+			},
+			"text": " Cuéntales, ¿qué haces en Sinergéticos, Becky?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,180",
+				"to": "00:00:18,700"
+			},
+			"offsets": {
+				"from": 16180,
+				"to": 18700
+			},
+			"text": " Bueno, yo me encargo la producción del podcast desde"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,700",
+				"to": "00:00:21,840"
+			},
+			"offsets": {
+				"from": 18700,
+				"to": 21840
+			},
+			"text": " contactar al invitado hasta la optimización del episodio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,980",
+				"to": "00:00:24,540"
+			},
+			"offsets": {
+				"from": 21980,
+				"to": 24540
+			},
+			"text": " ¿Qué es la optimización del episodio? Sonó muy fácil, pero"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,540",
+				"to": "00:00:26,600"
+			},
+			"offsets": {
+				"from": 24540,
+				"to": 26600
+			},
+			"text": " son portadas, aguantar las llamadas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,600",
+				"to": "00:00:29,530"
+			},
+			"offsets": {
+				"from": 26600,
+				"to": 29530
+			},
+			"text": " Jorge. Ah, no, eso no lo tenéis que decir. No, no, también,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,530",
+				"to": "00:00:29,860"
+			},
+			"offsets": {
+				"from": 29530,
+				"to": 29860
+			},
+			"text": " también."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,280",
+				"to": "00:00:32,860"
+			},
+			"offsets": {
+				"from": 30280,
+				"to": 32860
+			},
+			"text": " Oye, ¿qué se le va a poner aquí? ¿Qué se le va a poner acá?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,860",
+				"to": "00:00:34,580"
+			},
+			"offsets": {
+				"from": 32860,
+				"to": 34580
+			},
+			"text": " Yo la verdad es que hago muy poco ya."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,840",
+				"to": "00:00:38,390"
+			},
+			"offsets": {
+				"from": 34840,
+				"to": 38390
+			},
+			"text": " Bueno, la entrevista es importante, la preparación, el"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,390",
+				"to": "00:00:40,340"
+			},
+			"offsets": {
+				"from": 38390,
+				"to": 40340
+			},
+			"text": " drift toma algunas veces."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,800",
+				"to": "00:00:44,000"
+			},
+			"offsets": {
+				"from": 40800,
+				"to": 44000
+			},
+			"text": " Hoy nos hemos profesionalizado mucho. Becky, ¿y tú qué crees?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,000",
+				"to": "00:00:44,820"
+			},
+			"offsets": {
+				"from": 44000,
+				"to": 44820
+			},
+			"text": " No te he preguntado."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,020",
+				"to": "00:00:47,580"
+			},
+			"offsets": {
+				"from": 45020,
+				"to": 47580
+			},
+			"text": " Ahora que estamos participando, ¿no? ¿Crees que ganemos o"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,580",
+				"to": "00:00:47,960"
+			},
+			"offsets": {
+				"from": 47580,
+				"to": 47960
+			},
+			"text": " no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,340",
+				"to": "00:00:51,160"
+			},
+			"offsets": {
+				"from": 48340,
+				"to": 51160
+			},
+			"text": " Claro, pero estos también son muy buenos. Son amigos míos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,160",
+				"to": "00:00:52,180"
+			},
+			"offsets": {
+				"from": 51160,
+				"to": 52180
+			},
+			"text": " algunos también."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,700",
+				"to": "00:00:54,020"
+			},
+			"offsets": {
+				"from": 52700,
+				"to": 54020
+			},
+			"text": " ¿Por qué crees que vamos a ganar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,020",
+				"to": "00:00:57,290"
+			},
+			"offsets": {
+				"from": 54020,
+				"to": 57290
+			},
+			"text": " Porque nosotros tenemos la sinergia, nosotros trabajamos en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,290",
+				"to": "00:00:57,920"
+			},
+			"offsets": {
+				"from": 57290,
+				"to": 57920
+			},
+			"text": " equipo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,360",
+				"to": "00:01:00,440"
+			},
+			"offsets": {
+				"from": 58360,
+				"to": 60440
+			},
+			"text": " Bueno, nosotros trabajamos en equipo en ese sentido."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,820",
+				"to": "00:01:02,890"
+			},
+			"offsets": {
+				"from": 60820,
+				"to": 62890
+			},
+			"text": " Y como bien lo dice Becky, si tú eres parte de este"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,890",
+				"to": "00:01:05,360"
+			},
+			"offsets": {
+				"from": 62890,
+				"to": 65360
+			},
+			"text": " movimiento y crees en la sinergia y trabajas en equipo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,880",
+				"to": "00:01:08,960"
+			},
+			"offsets": {
+				"from": 65880,
+				"to": 68960
+			},
+			"text": " sí ve a votar, sí déjale un like a este video, pero sobre"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,960",
+				"to": "00:01:12,080"
+			},
+			"offsets": {
+				"from": 68960,
+				"to": 72080
+			},
+			"text": " todo, haz que otras personas voten."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,300",
+				"to": "00:01:14,080"
+			},
+			"offsets": {
+				"from": 72300,
+				"to": 74080
+			},
+			"text": " Compárteles el movimiento. ¡Saludos!"
+		}
+	]
+}

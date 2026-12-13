@@ -1,0 +1,384 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,260"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3260
+			},
+			"text": " Mi familia no hubiera pasado hambre, no se hubiera quedado"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,260",
+				"to": "00:00:04,520"
+			},
+			"offsets": {
+				"from": 3260,
+				"to": 4520
+			},
+			"text": " sin luz varios días."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,980",
+				"to": "00:00:12,140"
+			},
+			"offsets": {
+				"from": 4980,
+				"to": 12140
+			},
+			"text": " Lo único que yo sí te digo es que si te la rifas y tienes éxito,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,680",
+				"to": "00:00:16,200"
+			},
+			"offsets": {
+				"from": 12680,
+				"to": 16200
+			},
+			"text": " empieces a guardar dinero, no todo lo tengas en la misma"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,200",
+				"to": "00:00:17,220"
+			},
+			"offsets": {
+				"from": 16200,
+				"to": 17220
+			},
+			"text": " canasta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,320",
+				"to": "00:00:22,480"
+			},
+			"offsets": {
+				"from": 18320,
+				"to": 22480
+			},
+			"text": " Al principio sí, al principio tienes que rifártela y echarle"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,480",
+				"to": "00:00:23,180"
+			},
+			"offsets": {
+				"from": 22480,
+				"to": 23180
+			},
+			"text": " todo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,180",
+				"to": "00:00:28,120"
+			},
+			"offsets": {
+				"from": 23180,
+				"to": 28120
+			},
+			"text": " pero el día que tengas éxito, como te decía, no va a ser"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,120",
+				"to": "00:00:29,400"
+			},
+			"offsets": {
+				"from": 28120,
+				"to": 29400
+			},
+			"text": " para siempre,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:31,980"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 31980
+			},
+			"text": " siempre tienes que ir haciendo un guardadito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,600",
+				"to": "00:00:36,580"
+			},
+			"offsets": {
+				"from": 32600,
+				"to": 36580
+			},
+			"text": " Si yo, al tener éxito en ese fraccionamiento campestre,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,160",
+				"to": "00:00:40,700"
+			},
+			"offsets": {
+				"from": 37160,
+				"to": 40700
+			},
+			"text": " me hubiera quedado con un guardadito en vez de regresárselo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,700",
+				"to": "00:00:42,900"
+			},
+			"offsets": {
+				"from": 40700,
+				"to": 42900
+			},
+			"text": " todo a los clientes que nos podían devolver,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,680",
+				"to": "00:00:46,330"
+			},
+			"offsets": {
+				"from": 43680,
+				"to": 46330
+			},
+			"text": " mi familia no hubiera pasado hambre, nos hubiera quedado"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,330",
+				"to": "00:00:47,720"
+			},
+			"offsets": {
+				"from": 46330,
+				"to": 47720
+			},
+			"text": " sin luz varios días."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,720",
+				"to": "00:00:51,700"
+			},
+			"offsets": {
+				"from": 47720,
+				"to": 51700
+			},
+			"text": " O sea, créeme que eso fue uno de los más grandes errores"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,700",
+				"to": "00:00:53,200"
+			},
+			"offsets": {
+				"from": 51700,
+				"to": 53200
+			},
+			"text": " que he cometido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,740",
+				"to": "00:00:57,430"
+			},
+			"offsets": {
+				"from": 53740,
+				"to": 57430
+			},
+			"text": " O sea, querer cumplirle a todo el mundo cuando a veces es"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,430",
+				"to": "00:00:58,580"
+			},
+			"offsets": {
+				"from": 57430,
+				"to": 58580
+			},
+			"text": " imposible."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,180",
+				"to": "00:01:02,560"
+			},
+			"offsets": {
+				"from": 59180,
+				"to": 62560
+			},
+			"text": " Siempre tienes que tener algo para proteger a tu familia."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,900",
+				"to": "00:01:03,620"
+			},
+			"offsets": {
+				"from": 62900,
+				"to": 63620
+			},
+			"text": " Tener un guardadito."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,900",
+				"to": "00:01:05,140"
+			},
+			"offsets": {
+				"from": 63900,
+				"to": 65140
+			},
+			"text": " Un guardadito, siempre."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,860",
+				"to": "00:01:08,440"
+			},
+			"offsets": {
+				"from": 65860,
+				"to": 68440
+			},
+			"text": " Cumple la gente hasta donde puedas, pero no desprotejas a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,440",
+				"to": "00:01:09,400"
+			},
+			"offsets": {
+				"from": 68440,
+				"to": 69400
+			},
+			"text": " tu familia."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,900",
+				"to": "00:01:12,260"
+			},
+			"offsets": {
+				"from": 69900,
+				"to": 72260
+			},
+			"text": " ¿Cómo determinas tu guardadito, ese fondo hoy en día?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,820",
+				"to": "00:01:13,540"
+			},
+			"offsets": {
+				"from": 72820,
+				"to": 73540
+			},
+			"text": " ¿Cómo lo cuadras?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,700",
+				"to": "00:01:15,960"
+			},
+			"offsets": {
+				"from": 73700,
+				"to": 75960
+			},
+			"text": " Depende de cuáles son tus necesidades como familia."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,640",
+				"to": "00:01:20,120"
+			},
+			"offsets": {
+				"from": 76640,
+				"to": 80120
+			},
+			"text": " O sea, si tú eres una persona que estás acostumbrado a un"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,120",
+				"to": "00:01:21,360"
+			},
+			"offsets": {
+				"from": 80120,
+				"to": 81360
+			},
+			"text": " nivel de vida,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,900",
+				"to": "00:01:25,420"
+			},
+			"offsets": {
+				"from": 81900,
+				"to": 85420
+			},
+			"text": " protege tu nivel de vida por lo menos dos años, ¿ok?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,480",
+				"to": "00:01:27,080"
+			},
+			"offsets": {
+				"from": 85480,
+				"to": 87080
+			},
+			"text": " Para que no afectes a tu familia."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,360",
+				"to": "00:01:31,260"
+			},
+			"offsets": {
+				"from": 88360,
+				"to": 91260
+			},
+			"text": " CC por Antarctica Films Argentina"
+		}
+	]
+}

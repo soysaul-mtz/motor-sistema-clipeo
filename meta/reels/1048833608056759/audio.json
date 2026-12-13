@@ -1,0 +1,373 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,480"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2480
+			},
+			"text": " ¿Cómo ha sido dirigir a la selección mexicana?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,840",
+				"to": "00:00:06,190"
+			},
+			"offsets": {
+				"from": 2840,
+				"to": 6190
+			},
+			"text": " Pues primero ha sido la ilusión, porque cuando yo dije voy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,190",
+				"to": "00:00:06,700"
+			},
+			"offsets": {
+				"from": 6190,
+				"to": 6700
+			},
+			"text": " a ser técnico,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,820",
+				"to": "00:00:09,810"
+			},
+			"offsets": {
+				"from": 6820,
+				"to": 9810
+			},
+			"text": " yo primero dije voy a llegar a un equipo grande y apunté a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,810",
+				"to": "00:00:10,540"
+			},
+			"offsets": {
+				"from": 9810,
+				"to": 10540
+			},
+			"text": " la América."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,900",
+				"to": "00:00:13,460"
+			},
+			"offsets": {
+				"from": 10900,
+				"to": 13460
+			},
+			"text": " Y dije, ese equipo, yo tengo que llegar, porque había lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,460",
+				"to": "00:00:14,480"
+			},
+			"offsets": {
+				"from": 13460,
+				"to": 14480
+			},
+			"text": " que hablaban de ese equipo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,480",
+				"to": "00:00:17,190"
+			},
+			"offsets": {
+				"from": 14480,
+				"to": 17190
+			},
+			"text": " y lo que decían, oía Rogeri, que jugó en el Real Madrid,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,190",
+				"to": "00:00:18,120"
+			},
+			"offsets": {
+				"from": 17190,
+				"to": 18120
+			},
+			"text": " que ganó todo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,240",
+				"to": "00:00:21,540"
+			},
+			"offsets": {
+				"from": 18240,
+				"to": 21540
+			},
+			"text": " y dijo, la América es el Real Madrid de México y de América,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,800",
+				"to": "00:00:24,820"
+			},
+			"offsets": {
+				"from": 21800,
+				"to": 24820
+			},
+			"text": " y es un equipo importante, y jugó en River, en Boca,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,920",
+				"to": "00:00:27,380"
+			},
+			"offsets": {
+				"from": 24920,
+				"to": 27380
+			},
+			"text": " entonces jugó en todos lados, la selección argentina, campeón"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,380",
+				"to": "00:00:27,860"
+			},
+			"offsets": {
+				"from": 27380,
+				"to": 27860
+			},
+			"text": " del mundo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,060",
+				"to": "00:00:29,960"
+			},
+			"offsets": {
+				"from": 28060,
+				"to": 29960
+			},
+			"text": " y habla muy bien de la América, yo tengo que llegar a ese"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,960",
+				"to": "00:00:30,280"
+			},
+			"offsets": {
+				"from": 29960,
+				"to": 30280
+			},
+			"text": " equipo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,540",
+				"to": "00:00:32,720"
+			},
+			"offsets": {
+				"from": 30540,
+				"to": 32720
+			},
+			"text": " Y trabajé fuerte para llegar, se me dio la oportunidad,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,200",
+				"to": "00:00:35,140"
+			},
+			"offsets": {
+				"from": 33200,
+				"to": 35140
+			},
+			"text": " y después ese equipo me catapultó a la selección,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,700",
+				"to": "00:00:37,520"
+			},
+			"offsets": {
+				"from": 35700,
+				"to": 37520
+			},
+			"text": " y mi idea era ser técnico de selección."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,720",
+				"to": "00:00:41,490"
+			},
+			"offsets": {
+				"from": 37720,
+				"to": 41490
+			},
+			"text": " Entonces, cuando logras todo eso, dices, ya estoy, ¿y ahora"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,490",
+				"to": "00:00:41,660"
+			},
+			"offsets": {
+				"from": 41490,
+				"to": 41660
+			},
+			"text": " qué?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,340",
+				"to": "00:00:44,400"
+			},
+			"offsets": {
+				"from": 42340,
+				"to": 44400
+			},
+			"text": " Porque sería un techo, yo siempre he dicho, el techo te lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,400",
+				"to": "00:00:45,000"
+			},
+			"offsets": {
+				"from": 44400,
+				"to": 45000
+			},
+			"text": " pones tú,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,840",
+				"to": "00:00:47,600"
+			},
+			"offsets": {
+				"from": 45840,
+				"to": 47600
+			},
+			"text": " y yo no tengo un techo, yo quiero seguir, y si el día"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,600",
+				"to": "00:00:48,100"
+			},
+			"offsets": {
+				"from": 47600,
+				"to": 48100
+			},
+			"text": " mañana,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,540",
+				"to": "00:00:51,740"
+			},
+			"offsets": {
+				"from": 48540,
+				"to": 51740
+			},
+			"text": " pues no fue la selección regresar, el equipo que yo agarre,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,800",
+				"to": "00:00:54,080"
+			},
+			"offsets": {
+				"from": 51800,
+				"to": 54080
+			},
+			"text": " lo tengo que poner allá arriba otra vez, para tratar de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,080",
+				"to": "00:00:54,720"
+			},
+			"offsets": {
+				"from": 54080,
+				"to": 54720
+			},
+			"text": " estar bien,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,720",
+				"to": "00:00:57,660"
+			},
+			"offsets": {
+				"from": 54720,
+				"to": 57660
+			},
+			"text": " y puedes tener mucho fracaso, la Costa Rica fue un fracaso"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,660",
+				"to": "00:00:58,400"
+			},
+			"offsets": {
+				"from": 57660,
+				"to": 58400
+			},
+			"text": " muy fuerte,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,800",
+				"to": "00:01:01,730"
+			},
+			"offsets": {
+				"from": 58800,
+				"to": 61730
+			},
+			"text": " me dolió muchísimo, pero también, como te dije, ahí se quedó"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,730",
+				"to": "00:01:02,140"
+			},
+			"offsets": {
+				"from": 61730,
+				"to": 62140
+			},
+			"text": " ya."
+		}
+	]
+}

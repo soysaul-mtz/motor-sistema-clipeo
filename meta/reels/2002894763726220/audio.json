@@ -1,0 +1,373 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:05,050"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 5050
+			},
+			"text": " Si hubo inversiones, pues que no se recuperó ni el 10% de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,050",
+				"to": "00:00:05,680"
+			},
+			"offsets": {
+				"from": 5050,
+				"to": 5680
+			},
+			"text": " lo que le metimos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,040",
+				"to": "00:00:07,880"
+			},
+			"offsets": {
+				"from": 6040,
+				"to": 7880
+			},
+			"text": " ¿Cómo te convertiste de tiburón en Chart Time? Háblame de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,880",
+				"to": "00:00:08,420"
+			},
+			"offsets": {
+				"from": 7880,
+				"to": 8420
+			},
+			"text": " ese proceso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,600",
+				"to": "00:00:11,770"
+			},
+			"offsets": {
+				"from": 8600,
+				"to": 11770
+			},
+			"text": " Entonces, fue una experiencia muy padre. La verdad la gocé"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,770",
+				"to": "00:00:13,580"
+			},
+			"offsets": {
+				"from": 11770,
+				"to": 13580
+			},
+			"text": " mucho, me divertí mucho."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,880",
+				"to": "00:00:17,530"
+			},
+			"offsets": {
+				"from": 13880,
+				"to": 17530
+			},
+			"text": " Perdí dinero también. Le entré como 18 negocios en las 3 o"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,530",
+				"to": "00:00:18,920"
+			},
+			"offsets": {
+				"from": 17530,
+				"to": 18920
+			},
+			"text": " 4, en las 3 temporadas que estuve."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,220",
+				"to": "00:00:21,620"
+			},
+			"offsets": {
+				"from": 19220,
+				"to": 21620
+			},
+			"text": " Y muchos de los que nos fue mal fue porque no se dejaron"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,620",
+				"to": "00:00:22,100"
+			},
+			"offsets": {
+				"from": 21620,
+				"to": 22100
+			},
+			"text": " ayudar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,620",
+				"to": "00:00:25,480"
+			},
+			"offsets": {
+				"from": 22620,
+				"to": 25480
+			},
+			"text": " Y muchas veces se caen porque te mienten."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,480",
+				"to": "00:00:28,110"
+			},
+			"offsets": {
+				"from": 25480,
+				"to": 28110
+			},
+			"text": " O sea, quedas en algo y te dijeron, vendí tanto y a la hora"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,110",
+				"to": "00:00:30,280"
+			},
+			"offsets": {
+				"from": 28110,
+				"to": 30280
+			},
+			"text": " que haces la investigación de su negocio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,360",
+				"to": "00:00:32,930"
+			},
+			"offsets": {
+				"from": 30360,
+				"to": 32930
+			},
+			"text": " o sea que en los números ves todo, te das cuenta que ni"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,930",
+				"to": "00:00:34,080"
+			},
+			"offsets": {
+				"from": 32930,
+				"to": 34080
+			},
+			"text": " habían vendido tanto"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,080",
+				"to": "00:00:35,810"
+			},
+			"offsets": {
+				"from": 34080,
+				"to": 35810
+			},
+			"text": " y que sus gastos a lo mejor son mucho más de lo que te"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,810",
+				"to": "00:00:36,360"
+			},
+			"offsets": {
+				"from": 35810,
+				"to": 36360
+			},
+			"text": " habían dicho."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,840",
+				"to": "00:00:38,900"
+			},
+			"offsets": {
+				"from": 36840,
+				"to": 38900
+			},
+			"text": " Y ahí pues obviamente se rompe el trato."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,300",
+				"to": "00:00:41,870"
+			},
+			"offsets": {
+				"from": 39300,
+				"to": 41870
+			},
+			"text": " Porque te echan mentiras o nada más fueron por publicidad"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,870",
+				"to": "00:00:42,920"
+			},
+			"offsets": {
+				"from": 41870,
+				"to": 42920
+			},
+			"text": " ahí al programa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,280",
+				"to": "00:00:46,660"
+			},
+			"offsets": {
+				"from": 43280,
+				"to": 46660
+			},
+			"text": " 18 negocios que no funcionaron porque no se dejaron."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,660",
+				"to": "00:00:47,340"
+			},
+			"offsets": {
+				"from": 46660,
+				"to": 47340
+			},
+			"text": " Lo que sí lo invertimos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,400",
+				"to": "00:00:49,840"
+			},
+			"offsets": {
+				"from": 47400,
+				"to": 49840
+			},
+			"text": " Lo que la mitad son los que no funcionaron."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,720",
+				"to": "00:00:52,900"
+			},
+			"offsets": {
+				"from": 50720,
+				"to": 52900
+			},
+			"text": " Porque de dos nos salimos que nos compraron."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,900",
+				"to": "00:00:56,000"
+			},
+			"offsets": {
+				"from": 52900,
+				"to": 56000
+			},
+			"text": " Y de otros cuatro ahí seguimos que se han ido creciendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,160",
+				"to": "00:00:57,480"
+			},
+			"offsets": {
+				"from": 56160,
+				"to": 57480
+			},
+			"text": " Pero todos los demás, bye bye."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,780",
+				"to": "00:00:58,880"
+			},
+			"offsets": {
+				"from": 57780,
+				"to": 58880
+			},
+			"text": " Los que necesitan son ellos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,020",
+				"to": "00:01:00,660"
+			},
+			"offsets": {
+				"from": 59020,
+				"to": 60660
+			},
+			"text": " Y yo ya les ofrecí todo esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,940",
+				"to": "00:01:03,420"
+			},
+			"offsets": {
+				"from": 60940,
+				"to": 63420
+			},
+			"text": " Y no lo están aprovechando, pues vámonos, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,800",
+				"to": "00:01:05,410"
+			},
+			"offsets": {
+				"from": 63800,
+				"to": 65410
+			},
+			"text": " ¿Qué necesidad tengo de estar perdiendo el tiempo ahí con"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,410",
+				"to": "00:01:05,840"
+			},
+			"offsets": {
+				"from": 65410,
+				"to": 65840
+			},
+			"text": " ellos?"
+		}
+	]
+}

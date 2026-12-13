@@ -1,0 +1,329 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,250"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3250
+			},
+			"text": " Y esa noche lo anunció en frente de todos, ahorita a partir"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,250",
+				"to": "00:00:06,060"
+			},
+			"offsets": {
+				"from": 3250,
+				"to": 6060
+			},
+			"text": " de hoy, estos cabrones son los que van a dirigir el negocio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,280",
+				"to": "00:00:08,680"
+			},
+			"offsets": {
+				"from": 6280,
+				"to": 8680
+			},
+			"text": " Si volteo para atrás y digo, ay cabrón, mi papá no sé cómo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,680",
+				"to": "00:00:12,520"
+			},
+			"offsets": {
+				"from": 8680,
+				"to": 12520
+			},
+			"text": " se atrevió a hacer eso, yo pensé con los 22, ya vamos 6"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,520",
+				"to": "00:00:14,960"
+			},
+			"offsets": {
+				"from": 12520,
+				"to": 14960
+			},
+			"text": " años ya, no nos dijo que nos iba a soltar la rienda en ese"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,960",
+				"to": "00:00:15,560"
+			},
+			"offsets": {
+				"from": 14960,
+				"to": 15560
+			},
+			"text": " momento."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,060",
+				"to": "00:00:17,380"
+			},
+			"offsets": {
+				"from": 16060,
+				"to": 17380
+			},
+			"text": " Me acuerdo muy bien, fue la primera vez que hicimos un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,380",
+				"to": "00:00:19,970"
+			},
+			"offsets": {
+				"from": 17380,
+				"to": 19970
+			},
+			"text": " evento en la Arena Ciudad de México, donde yo iba a hablar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,970",
+				"to": "00:00:23,500"
+			},
+			"offsets": {
+				"from": 19970,
+				"to": 23500
+			},
+			"text": " 20 minutos en el escenario y todo lo demás se lo iba a echar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,500",
+				"to": "00:00:24,260"
+			},
+			"offsets": {
+				"from": 23500,
+				"to": 24260
+			},
+			"text": " a mi papá."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,260",
+				"to": "00:00:26,540"
+			},
+			"offsets": {
+				"from": 24260,
+				"to": 26540
+			},
+			"text": " Entonces de repente en la mañana me dice, ¿saben qué? Pues"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,540",
+				"to": "00:00:28,750"
+			},
+			"offsets": {
+				"from": 26540,
+				"to": 28750
+			},
+			"text": " vas tú cabrón, el que va a hablar 20 minutos soy yo y tú te"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,750",
+				"to": "00:00:29,980"
+			},
+			"offsets": {
+				"from": 28750,
+				"to": 29980
+			},
+			"text": " avientas todo el evento."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,200",
+				"to": "00:00:32,770"
+			},
+			"offsets": {
+				"from": 30200,
+				"to": 32770
+			},
+			"text": " Y esa noche lo anunció en frente de todos, ahorita a partir"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,770",
+				"to": "00:00:35,550"
+			},
+			"offsets": {
+				"from": 32770,
+				"to": 35550
+			},
+			"text": " de hoy, estos cabrones son los que van a dirigir el negocio"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,550",
+				"to": "00:00:38,500"
+			},
+			"offsets": {
+				"from": 35550,
+				"to": 38500
+			},
+			"text": " y pues realmente fue un choque, que ya se venía preparando"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,500",
+				"to": "00:00:39,280"
+			},
+			"offsets": {
+				"from": 38500,
+				"to": 39280
+			},
+			"text": " con la gente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,280",
+				"to": "00:00:40,000"
+			},
+			"offsets": {
+				"from": 39280,
+				"to": 40000
+			},
+			"text": " Sí, sí, pero..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,000",
+				"to": "00:00:42,550"
+			},
+			"offsets": {
+				"from": 40000,
+				"to": 42550
+			},
+			"text": " Pero para todos se quedaron así con el ojo cuadrado, dicen,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,550",
+				"to": "00:00:44,840"
+			},
+			"offsets": {
+				"from": 42550,
+				"to": 44840
+			},
+			"text": " ¿cómo este par de chamacos van a venir aquí a tomar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,940",
+				"to": "00:00:47,400"
+			},
+			"offsets": {
+				"from": 44940,
+				"to": 47400
+			},
+			"text": " O sea, nuestra vida depende de este negocio, ¿cómo se nos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,400",
+				"to": "00:00:48,940"
+			},
+			"offsets": {
+				"from": 47400,
+				"to": 48940
+			},
+			"text": " va a dejar a estos cuates, no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,940",
+				"to": "00:00:51,860"
+			},
+			"offsets": {
+				"from": 48940,
+				"to": 51860
+			},
+			"text": " Fue mucho, ya nos conocían, ya habían visto que empezamos a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,860",
+				"to": "00:00:55,110"
+			},
+			"offsets": {
+				"from": 51860,
+				"to": 55110
+			},
+			"text": " implementar estrategias nuevas, empezaron a ganar más lana"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,110",
+				"to": "00:00:57,990"
+			},
+			"offsets": {
+				"from": 55110,
+				"to": 57990
+			},
+			"text": " y eso fue lo que realmente, yo creo que ese reto ha sido de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,990",
+				"to": "00:01:00,530"
+			},
+			"offsets": {
+				"from": 57990,
+				"to": 60530
+			},
+			"text": " los más complicados o más fuertes que me ha tocado en la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,530",
+				"to": "00:01:01,120"
+			},
+			"offsets": {
+				"from": 60530,
+				"to": 61120
+			},
+			"text": " vida."
+		}
+	]
+}

@@ -1,0 +1,626 @@
+{
+ "LARGO 1": {
+  "salida": "/Volumes/SANDISK K/Podcast /jokoi kenji/Versiones largas/LARGO 1 - Un experto de la ONU me pidió no estudiar oratoria.mp4",
+  "dur": 229.7,
+  "bruto": 252.1,
+  "pedazos": 15,
+  "tomas": 17,
+  "claves": [
+   [
+    5.7,
+    7.31
+   ],
+   [
+    33.92,
+    35.44
+   ],
+   [
+    49.74,
+    51.12
+   ],
+   [
+    103.86,
+    105.48
+   ],
+   [
+    122.35,
+    123.49
+   ],
+   [
+    160.87,
+    162.57
+   ],
+   [
+    206.15,
+    208.63
+   ]
+  ],
+  "efectos": [
+   [
+    0.0,
+    "whoosh"
+   ],
+   [
+    5.7,
+    "pop"
+   ],
+   [
+    11.15,
+    "whoosh"
+   ],
+   [
+    33.92,
+    "pop"
+   ],
+   [
+    49.74,
+    "pop"
+   ],
+   [
+    103.86,
+    "pop"
+   ],
+   [
+    122.35,
+    "pop"
+   ],
+   [
+    160.87,
+    "pop"
+   ],
+   [
+    206.15,
+    "pop"
+   ],
+   [
+    229.43,
+    "whoosh"
+   ]
+  ],
+  "cod": "LARGO 1",
+  "titulo": "Un experto de la ONU me pidió no estudiar oratoria",
+  "tramos": [
+   [
+    252.2,
+    263.41
+   ],
+   [
+    153.98,
+    395.93
+   ]
+  ],
+  "archivo": "LARGO 1 - Un experto de la ONU me pidió no estudiar oratoria.mp4",
+  "seg_render": 92,
+  "firma": "[[[252.2, 263.41], [153.98, 395.93]], \"Un experto de la ONU me pidió no estudiar oratoria\", \"no estudiar oratoria\", [[\"estudie oratorio\", \"estudie oratoria,\"], [\"y es lo hago todo\", \"y ∅ lo hago todo\"], [\"cumplo los los parámetros\", \"cumplo los ∅ parámetros\"], [\"afectan no lo disfruto\", \"afectan no, lo disfruto\"]], [\"sin querer queriendo\", \"mejor no estudie oratoria\", \"es orgánico\", \"los aprecio mucho los silencios\", \"haciendo nada eso es muy japonés\"]]"
+ },
+ "LARGO 3": {
+  "salida": "/Volumes/SANDISK K/Podcast /jokoi kenji/Versiones largas/LARGO 3 - Lo que hizo mi papá japonés cuando me colé en el tren.mp4",
+  "dur": 134.0,
+  "bruto": 143.1,
+  "pedazos": 6,
+  "tomas": 6,
+  "claves": [
+   [
+    23.8,
+    26.08
+   ],
+   [
+    76.32,
+    78.84
+   ],
+   [
+    88.47,
+    90.59
+   ],
+   [
+    99.13,
+    101.19
+   ],
+   [
+    132.12,
+    134.03
+   ]
+  ],
+  "efectos": [
+   [
+    0.0,
+    "whoosh"
+   ],
+   [
+    23.8,
+    "pop"
+   ],
+   [
+    76.32,
+    "pop"
+   ],
+   [
+    88.47,
+    "pop"
+   ],
+   [
+    99.13,
+    "pop"
+   ],
+   [
+    132.12,
+    "pop"
+   ],
+   [
+    133.73,
+    "whoosh"
+   ]
+  ],
+  "cod": "LARGO 3",
+  "titulo": "Lo que hizo mi papá japonés cuando me colé en el tren",
+  "tramos": [
+   [
+    1676.26,
+    1819.07
+   ]
+  ],
+  "archivo": "LARGO 3 - Lo que hizo mi papá japonés cuando me colé en el tren.mp4",
+  "seg_render": 55,
+  "firma": "[[[1676.26, 1819.07]], \"Lo que hizo mi papá japonés cuando me colé en el tren\", \"me colé en el tren\", [[\"pensaba él\", \"pensaba yo,\"], [\"cuando tenían años\", \"cuando tenían ocho_años,\"], [\"nunca más hablo de eso\", \"nunca más habló de eso\"]], [\"por su culpa no puedo ir a trabajar mañana\", \"se fue a trabajar no se despidió\", \"nunca jamás volvió a hablar de eso\", \"se pagó se acabó\"]]"
+ },
+ "LARGO 5": {
+  "salida": "/Volumes/SANDISK K/Podcast /jokoi kenji/Versiones largas/LARGO 5 - Los jóvenes de hoy la tienen más difícil que nosotros.mp4",
+  "dur": 135.6,
+  "bruto": 152.2,
+  "pedazos": 10,
+  "tomas": 11,
+  "claves": [
+   [
+    44.66,
+    45.75
+   ],
+   [
+    78.27,
+    79.59
+   ],
+   [
+    80.36,
+    81.38
+   ],
+   [
+    128.88,
+    130.49
+   ],
+   [
+    134.01,
+    135.18
+   ]
+  ],
+  "efectos": [
+   [
+    0.0,
+    "whoosh"
+   ],
+   [
+    7.89,
+    "whoosh"
+   ],
+   [
+    44.66,
+    "pop"
+   ],
+   [
+    78.27,
+    "pop"
+   ],
+   [
+    80.36,
+    "pop"
+   ],
+   [
+    128.88,
+    "pop"
+   ],
+   [
+    134.01,
+    "pop"
+   ],
+   [
+    135.3,
+    "whoosh"
+   ]
+  ],
+  "cod": "LARGO 5",
+  "titulo": "Los jóvenes de hoy la tienen más difícil que nosotros",
+  "tramos": [
+   [
+    4504.8,
+    4512.07
+   ],
+   [
+    4417.72,
+    4561.05
+   ]
+  ],
+  "archivo": "LARGO 5 - Los jóvenes de hoy la tienen más difícil que nosotros.mp4",
+  "seg_render": 56,
+  "firma": "[[[4504.8, 4512.07], [4417.72, 4561.05]], \"Los jóvenes de hoy la tienen más difícil que nosotros\", \"más difícil que nosotros\", [[\"yo coño que joven\", \"Yokoi ∅ de joven,\"], [\"que dirías no es\", \"¿qué dirías? No es\"], [\"que quiere estudiar y que quiere comer\", \"¿qué quiere estudiar? ¿y qué quiere comer?\"], [\"que yo me sacrifique\", \"que yo me sacrifiqué\"]], [\"para mí fue muy fácil\", \"el cerebro colapsa\", \"los papás no ayudan\", \"mire todo lo que hay que perder\", \"qué difícil es\"]]"
+ },
+ "LARGO 7": {
+  "salida": "/Volumes/SANDISK K/Podcast /jokoi kenji/Versiones largas/LARGO 7 - Por qué 1 + 1 sí puede dar 3.mp4",
+  "dur": 121.9,
+  "bruto": 131.6,
+  "pedazos": 9,
+  "tomas": 9,
+  "claves": [
+   [
+    11.65,
+    13.58
+   ],
+   [
+    33.79,
+    35.98
+   ],
+   [
+    76.06,
+    79.58
+   ],
+   [
+    116.48,
+    118.24
+   ]
+  ],
+  "efectos": [
+   [
+    0.0,
+    "whoosh"
+   ],
+   [
+    3.55,
+    "whoosh"
+   ],
+   [
+    11.65,
+    "pop"
+   ],
+   [
+    33.79,
+    "pop"
+   ],
+   [
+    76.06,
+    "pop"
+   ],
+   [
+    116.48,
+    "pop"
+   ],
+   [
+    121.6,
+    "whoosh"
+   ]
+  ],
+  "cod": "LARGO 7",
+  "titulo": "Por qué 1 + 1 sí puede dar 3",
+  "tramos": [
+   [
+    5180.78,
+    5184.97
+   ],
+   [
+    5157.18,
+    5285.25
+   ]
+  ],
+  "archivo": "LARGO 7 - Por qué 1 + 1 sí puede dar 3.mp4",
+  "seg_render": 53,
+  "firma": "[[[5180.78, 5184.97], [5157.18, 5285.25]], \"Por qué 1 + 1 sí puede dar 3\", \"sí puede dar 3\", [], [\"Esos son números sublimes\", \"el resultado siempre es más\", \"lo que realmente suma, son números sublimes\", \"es matemática, pero sublime\"]]"
+ },
+ "LARGO 8": {
+  "salida": "/Volumes/SANDISK K/Podcast /jokoi kenji/Versiones largas/LARGO 8 - Los japoneses tienen tres verdades y casi nunca dicen la tercera.mp4",
+  "dur": 113.4,
+  "bruto": 129.4,
+  "pedazos": 8,
+  "tomas": 8,
+  "claves": [
+   [
+    15.55,
+    16.84
+   ],
+   [
+    24.49,
+    25.7
+   ],
+   [
+    49.84,
+    50.39
+   ],
+   [
+    54.32,
+    55.13
+   ],
+   [
+    65.28,
+    67.14
+   ],
+   [
+    96.2,
+    97.06
+   ]
+  ],
+  "efectos": [
+   [
+    0.0,
+    "whoosh"
+   ],
+   [
+    15.55,
+    "pop"
+   ],
+   [
+    24.49,
+    "pop"
+   ],
+   [
+    49.84,
+    "pop"
+   ],
+   [
+    54.32,
+    "pop"
+   ],
+   [
+    65.28,
+    "pop"
+   ],
+   [
+    96.2,
+    "pop"
+   ],
+   [
+    113.1,
+    "whoosh"
+   ]
+  ],
+  "cod": "LARGO 8",
+  "titulo": "Los japoneses tienen tres verdades y casi nunca dicen la tercera",
+  "tramos": [
+   [
+    5425.16,
+    5554.21
+   ]
+  ],
+  "archivo": "LARGO 8 - Los japoneses tienen tres verdades y casi nunca dicen la tercera.mp4",
+  "seg_render": 51,
+  "firma": "[[[5425.16, 5554.21]], \"Los japoneses tienen tres verdades y casi nunca dicen la tercera\", \"la tercera\", [[\"tienen los jamones\", \"tienen los japoneses\"], [\"no va a pérdese\", \"No, vaya ∅ péinese.\"], [\"eso es válido la\", \"eso es válido. ∅\"]], [\"Tres verdades\", \"la primera es por mí\", \"la segunda es por usted\", \"una verdad horrible\", \"hay que sacárselas\"]]"
+ },
+ "LARGO 2": {
+  "salida": "/Volumes/SANDISK K/Podcast /jokoi kenji/Versiones largas/LARGO 2 - Lo que un japonés aprendió de los latinos.mp4",
+  "dur": 164.7,
+  "bruto": 182.9,
+  "pedazos": 9,
+  "tomas": 14,
+  "claves": [
+   [
+    27.78,
+    29.28
+   ],
+   [
+    80.65,
+    82.33
+   ],
+   [
+    102.66,
+    104.3
+   ],
+   [
+    121.33,
+    124.59
+   ],
+   [
+    145.03,
+    145.96
+   ]
+  ],
+  "efectos": [
+   [
+    0.0,
+    "whoosh"
+   ],
+   [
+    8.65,
+    "whoosh"
+   ],
+   [
+    27.78,
+    "pop"
+   ],
+   [
+    80.65,
+    "pop"
+   ],
+   [
+    102.66,
+    "pop"
+   ],
+   [
+    121.33,
+    "pop"
+   ],
+   [
+    145.03,
+    "pop"
+   ],
+   [
+    164.4,
+    "whoosh"
+   ]
+  ],
+  "cod": "LARGO 2",
+  "titulo": "Lo que un japonés aprendió de los latinos",
+  "tramos": [
+   [
+    500.22,
+    509.03
+   ],
+   [
+    447.32,
+    621.95
+   ]
+  ],
+  "archivo": "LARGO 2 - Lo que un japonés aprendió de los latinos.mp4",
+  "seg_render": 67,
+  "firma": "[[[500.22, 509.03], [447.32, 621.95]], \"Lo que un japonés aprendió de los latinos\", \"de los latinos\", [[\"Japones o colombian\", \"¿Japonés o colombiano?\"], [\"¿Usted tiene una combinación?\", \"∅ ∅ ∅ ∅\"], [\"Diciendo Soeses\", \"Diciendo soeces\"], [\"se llama hanse\", \"se llama hansei,\"], [\"su pecado, hanse\", \"su pecado, hansei,\"], [\"Yo creo que en la carta es más colombiana\", \"∅ ∅ ∅ ∅ ∅ ∅ ∅ ∅ ∅\"], [\"la madre perdió en el diluvio\", \"∅ más_se perdió en el diluvio.\"], [\"pero sea samurai\", \"pero sea samurái,\"], [\"Yo sí creo. Yo me siento\", \"Yo sí creo. Más_colombiano_en_la_casa. me siento\"]], [\"según lo que me conviene\", \"me salva el latino que llevo adentro\", \"aquí hay que ser samurái\", \"sea honorable, no importa el costo\", \"muy latino\"]]"
+ },
+ "LARGO 4": {
+  "salida": "/Volumes/SANDISK K/Podcast /jokoi kenji/Versiones largas/LARGO 4 - Por qué en Japón lo roto vale más.mp4",
+  "dur": 171.0,
+  "bruto": 186.0,
+  "pedazos": 12,
+  "tomas": 12,
+  "claves": [
+   [
+    51.46,
+    52.34
+   ],
+   [
+    70.0,
+    71.51
+   ],
+   [
+    108.64,
+    113.38
+   ],
+   [
+    147.86,
+    149.09
+   ],
+   [
+    169.43,
+    170.97
+   ]
+  ],
+  "efectos": [
+   [
+    0.0,
+    "whoosh"
+   ],
+   [
+    2.85,
+    "whoosh"
+   ],
+   [
+    51.46,
+    "pop"
+   ],
+   [
+    70.0,
+    "pop"
+   ],
+   [
+    108.64,
+    "pop"
+   ],
+   [
+    147.86,
+    "pop"
+   ],
+   [
+    169.43,
+    "pop"
+   ],
+   [
+    170.67,
+    "whoosh"
+   ]
+  ],
+  "cod": "LARGO 4",
+  "titulo": "Por qué en Japón lo roto vale más",
+  "tramos": [
+   [
+    2134.96,
+    2140.61
+   ],
+   [
+    1981.24,
+    2163.27
+   ]
+  ],
+  "archivo": "LARGO 4 - Por qué en Japón lo roto vale más.mp4",
+  "seg_render": 69,
+  "firma": "[[[2134.96, 2140.61], [1981.24, 2163.27]], \"Por qué en Japón lo roto vale más\", \"lo roto vale más\", [[\"le gustó a chicago\", \"le gustó a Ashikaga,\"], [\"hizo quien sigue y quien sigue no\", \"hizo kintsugi, ∅ ∅ kintsugi ∅ no\"], [\"echemos les oro\", \"echémosles ∅ oro,\"], [\"peguemos las ahondemos\", \"peguémoslas, ∅ ahondemos\"]], [\"echémosles oro\", \"así nació el kintsugi\", \"hay oro en las grietas\", \"todos tenemos heridas\", \"de eso se trata la vida\"]]"
+ },
+ "LARGO 6": {
+  "salida": "/Volumes/SANDISK K/Podcast /jokoi kenji/Versiones largas/LARGO 6 - Deja de estudiar el algoritmo y construye tu personaje.mp4",
+  "dur": 210.4,
+  "bruto": 223.6,
+  "pedazos": 9,
+  "tomas": 9,
+  "claves": [
+   [
+    33.68,
+    36.46
+   ],
+   [
+    68.26,
+    70.6
+   ],
+   [
+    132.36,
+    135.35
+   ],
+   [
+    147.73,
+    149.05
+   ],
+   [
+    178.8,
+    180.87
+   ]
+  ],
+  "efectos": [
+   [
+    0.0,
+    "whoosh"
+   ],
+   [
+    8.49,
+    "whoosh"
+   ],
+   [
+    33.68,
+    "pop"
+   ],
+   [
+    68.26,
+    "pop"
+   ],
+   [
+    132.36,
+    "pop"
+   ],
+   [
+    147.73,
+    "pop"
+   ],
+   [
+    178.8,
+    "pop"
+   ],
+   [
+    210.1,
+    "whoosh"
+   ]
+  ],
+  "cod": "LARGO 6",
+  "titulo": "Deja de estudiar el algoritmo y construye tu personaje",
+  "tramos": [
+   [
+    4852.08,
+    4860.53
+   ],
+   [
+    4769.4,
+    4984.75
+   ]
+  ],
+  "archivo": "LARGO 6 - Deja de estudiar el algoritmo y construye tu personaje.mp4",
+  "seg_render": 84,
+  "firma": "[[[4852.08, 4860.53], [4769.4, 4984.75]], \"Deja de estudiar el algoritmo y construye tu personaje\", \"tu personaje\", [[\"grabando no haga\", \"grabando o_no. Haga\"], [\"muchas sillas diciendo\", \"muchas IAs diciendo\"], [\"cual es tu consejo de como\", \"¿Cuál es tu consejo de cómo\"], [\"Yokoi Kenji otra vez\", \"Yokoi Kenji? Otra vez,\"]], [\"se viralizó el personaje sin ser yo\", \"lo que se construye es un personaje\", \"para esta vida, no para las cámaras\", \"usted es el protagonista\", \"porque no tiene el personaje\"]]"
+ }
+}

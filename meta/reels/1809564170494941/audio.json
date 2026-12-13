@@ -1,0 +1,417 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,560"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2560
+			},
+			"text": " En general, cuando la gente muestra muchos lujos o algo, ya"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,560",
+				"to": "00:00:04,700"
+			},
+			"offsets": {
+				"from": 2560,
+				"to": 4700
+			},
+			"text": " tiene que ser una bandera, una red flag, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,300",
+				"to": "00:00:05,940"
+			},
+			"offsets": {
+				"from": 5300,
+				"to": 5940
+			},
+			"text": " Un foco."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,480",
+				"to": "00:00:09,010"
+			},
+			"offsets": {
+				"from": 6480,
+				"to": 9010
+			},
+			"text": " O sea, el típico que sale con el Porsche, con los lujos, yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,010",
+				"to": "00:00:10,320"
+			},
+			"offsets": {
+				"from": 9010,
+				"to": 10320
+			},
+			"text": " ya sé que es muy conocido,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,380",
+				"to": "00:00:12,420"
+			},
+			"offsets": {
+				"from": 10380,
+				"to": 12420
+			},
+			"text": " pero mucha gente todavía sigue creyendo que eso es éxito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,900",
+				"to": "00:00:14,240"
+			},
+			"offsets": {
+				"from": 12900,
+				"to": 14240
+			},
+			"text": " Esa es la primera muy grande, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,700",
+				"to": "00:00:16,220"
+			},
+			"offsets": {
+				"from": 14700,
+				"to": 16220
+			},
+			"text": " O sea, es cuando te hablan."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,620",
+				"to": "00:00:19,680"
+			},
+			"offsets": {
+				"from": 16620,
+				"to": 19680
+			},
+			"text": " También a mí, y que ojo, pido disculpa pública porque yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,680",
+				"to": "00:00:23,060"
+			},
+			"offsets": {
+				"from": 19680,
+				"to": 23060
+			},
+			"text": " cada vez cuido mucho no vender magia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,300",
+				"to": "00:00:25,260"
+			},
+			"offsets": {
+				"from": 23300,
+				"to": 25260
+			},
+			"text": " facilidad, hacer rico, fácil, todo esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,400",
+				"to": "00:00:27,020"
+			},
+			"offsets": {
+				"from": 25400,
+				"to": 27020
+			},
+			"text": " Creo que si alguien lo hace, también tiene que salir una"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,020",
+				"to": "00:00:27,660"
+			},
+			"offsets": {
+				"from": 27020,
+				"to": 27660
+			},
+			"text": " bandera roja."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,020",
+				"to": "00:00:31,030"
+			},
+			"offsets": {
+				"from": 28020,
+				"to": 31030
+			},
+			"text": " Si alguien te dice, vas a hacerte rico con esto, no es"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,030",
+				"to": "00:00:31,780"
+			},
+			"offsets": {
+				"from": 31030,
+				"to": 31780
+			},
+			"text": " cierto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,100",
+				"to": "00:00:34,120"
+			},
+			"offsets": {
+				"from": 32100,
+				"to": 34120
+			},
+			"text": " Ya aguas, es muy probable que sea mentira, es una estafa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,440",
+				"to": "00:00:37,960"
+			},
+			"offsets": {
+				"from": 34440,
+				"to": 37960
+			},
+			"text": " El crear lana, el hacer capital, es un proceso y es dificilísimo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,080",
+				"to": "00:00:40,460"
+			},
+			"offsets": {
+				"from": 38080,
+				"to": 40460
+			},
+			"text": " Por más que, sí, yo te puedo dar ciertas herramientas en un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,460",
+				"to": "00:00:43,180"
+			},
+			"offsets": {
+				"from": 40460,
+				"to": 43180
+			},
+			"text": " curso de flipping para que la riegues menos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,300",
+				"to": "00:00:45,600"
+			},
+			"offsets": {
+				"from": 43300,
+				"to": 45600
+			},
+			"text": " no va a ser mágico, va a ser un proceso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,720",
+				"to": "00:00:48,400"
+			},
+			"offsets": {
+				"from": 45720,
+				"to": 48400
+			},
+			"text": " Si alguien te ofrece riqueza instantánea o fácil, ya es muy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,400",
+				"to": "00:00:49,600"
+			},
+			"offsets": {
+				"from": 48400,
+				"to": 49600
+			},
+			"text": " probable que es mentira,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,980",
+				"to": "00:00:51,840"
+			},
+			"offsets": {
+				"from": 49980,
+				"to": 51840
+			},
+			"text": " está vendiendo humo, es falso, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,580",
+				"to": "00:00:54,690"
+			},
+			"offsets": {
+				"from": 52580,
+				"to": 54690
+			},
+			"text": " El que te quieran deslumbrar con riquezas, pues es porque"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,690",
+				"to": "00:00:56,520"
+			},
+			"offsets": {
+				"from": 54690,
+				"to": 56520
+			},
+			"text": " quieren llegar a tu mente y decirte,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,520",
+				"to": "00:00:58,900"
+			},
+			"offsets": {
+				"from": 56520,
+				"to": 58900
+			},
+			"text": " mira, yo soy rico por esto, tú también puedes ser rico."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,020",
+				"to": "00:01:00,820"
+			},
+			"offsets": {
+				"from": 59020,
+				"to": 60820
+			},
+			"text": " Pues claro que no, no funciona así, ¿sí me explico?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,620",
+				"to": "00:01:03,700"
+			},
+			"offsets": {
+				"from": 61620,
+				"to": 63700
+			},
+			"text": " Y ya si son de temas de inversiones lo que hemos hablado,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,780",
+				"to": "00:01:06,550"
+			},
+			"offsets": {
+				"from": 63780,
+				"to": 66550
+			},
+			"text": " pues te están ofreciendo rendimientos fuera de mercado, muy"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,550",
+				"to": "00:01:07,560"
+			},
+			"offsets": {
+				"from": 66550,
+				"to": 67560
+			},
+			"text": " altos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,220",
+				"to": "00:01:12,070"
+			},
+			"offsets": {
+				"from": 68220,
+				"to": 72070
+			},
+			"text": " que se multiplique tu capital muchas veces, pues va a ser"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,070",
+				"to": "00:01:13,080"
+			},
+			"offsets": {
+				"from": 72070,
+				"to": 73080
+			},
+			"text": " mentira."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,040",
+				"to": "00:01:16,400"
+			},
+			"offsets": {
+				"from": 74040,
+				"to": 76400
+			},
+			"text": " Y voy a decirles números, o sea, si alguien te dice,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,480",
+				"to": "00:01:19,920"
+			},
+			"offsets": {
+				"from": 76480,
+				"to": 79920
+			},
+			"text": " dame tu dinero y te voy a dar más del 14% al año,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,460",
+				"to": "00:01:21,680"
+			},
+			"offsets": {
+				"from": 80460,
+				"to": 81680
+			},
+			"text": " es casi seguro que es una estafa."
+		}
+	]
+}

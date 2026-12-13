@@ -1,0 +1,154 @@
+{
+ "CLIP 1": {
+  "salida": "/Volumes/SANDISK K/Podcast /jokoi kenji/CLIP 1 - Tus hijos tienen todo y no se dan cuenta.mp4",
+  "dur": 145.9,
+  "bruto": 175.8,
+  "pedazos": 17,
+  "tomas": 17,
+  "saltos_sin_corte": 0,
+  "frases": 0,
+  "cod": "CLIP 1",
+  "formato": "clip",
+  "titulo": "Tus hijos tienen todo y no se dan cuenta",
+  "tramos": [
+   [
+    4694.1,
+    4701.27
+   ],
+   [
+    4561.56,
+    4730.95
+   ]
+  ],
+  "archivo": "CLIP 1 - Tus hijos tienen todo y no se dan cuenta.mp4",
+  "seg_render": 51
+ },
+ "CLIP 2": {
+  "salida": "/Volumes/SANDISK K/Podcast /jokoi kenji/CLIP 2 - Llegó una hora tarde a su propio homenaje.mp4",
+  "dur": 154.5,
+  "bruto": 178.2,
+  "pedazos": 13,
+  "tomas": 20,
+  "saltos_sin_corte": 1,
+  "frases": 0,
+  "cod": "CLIP 2",
+  "formato": "clip",
+  "titulo": "Llegó una hora tarde a su propio homenaje",
+  "tramos": [
+   [
+    5045.0,
+    5063.21
+   ],
+   [
+    4994.98,
+    5154.19
+   ]
+  ],
+  "archivo": "CLIP 2 - Llegó una hora tarde a su propio homenaje.mp4",
+  "seg_render": 51
+ },
+ "REEL 1": {
+  "salida": "/Volumes/SANDISK K/Podcast /jokoi kenji/REEL 1 - Mi mensaje para el mundo son solo dos palabras.mp4",
+  "dur": 93.5,
+  "bruto": 109.2,
+  "pedazos": 9,
+  "tomas": 13,
+  "saltos_sin_corte": 0,
+  "frases": 69,
+  "cod": "REEL 1",
+  "formato": "reel",
+  "titulo": "Mi mensaje para el mundo son solo dos palabras",
+  "tramos": [
+   [
+    5313.18,
+    5421.47
+   ]
+  ],
+  "archivo": "REEL 1 - Mi mensaje para el mundo son solo dos palabras.mp4",
+  "seg_render": 38
+ },
+ "REEL 2": {
+  "salida": "/Volumes/SANDISK K/Podcast /jokoi kenji/REEL 2 - Los japoneses le ponen oro a sus heridas.mp4",
+  "dur": 62.4,
+  "bruto": 71.9,
+  "pedazos": 7,
+  "tomas": 7,
+  "saltos_sin_corte": 0,
+  "frases": 48,
+  "cod": "REEL 2",
+  "formato": "reel",
+  "titulo": "Los japoneses le ponen oro a sus heridas",
+  "tramos": [
+   [
+    2091.64,
+    2163.27
+   ]
+  ],
+  "archivo": "REEL 2 - Los japoneses le ponen oro a sus heridas.mp4",
+  "seg_render": 25
+ },
+ "REEL 3": {
+  "salida": "/Volumes/SANDISK K/Podcast /jokoi kenji/REEL 3 - Que te digan no cambies nunca es un insulto.mp4",
+  "dur": 22.2,
+  "bruto": 26.5,
+  "pedazos": 4,
+  "tomas": 4,
+  "saltos_sin_corte": 0,
+  "frases": 18,
+  "cod": "REEL 3",
+  "formato": "reel",
+  "titulo": "Que te digan no cambies nunca es un insulto",
+  "tramos": [
+   [
+    409.86,
+    436.95
+   ]
+  ],
+  "archivo": "REEL 3 - Que te digan no cambies nunca es un insulto.mp4",
+  "seg_render": 10
+ },
+ "REEL 4": {
+  "salida": "/Volumes/SANDISK K/Podcast /jokoi kenji/REEL 4 - En mi casa soy más colombiano que japonés.mp4",
+  "dur": 37.6,
+  "bruto": 49.2,
+  "pedazos": 4,
+  "tomas": 6,
+  "saltos_sin_corte": 0,
+  "frases": 28,
+  "cod": "REEL 4",
+  "formato": "reel",
+  "titulo": "En mi casa soy más colombiano que japonés",
+  "tramos": [
+   [
+    572.62,
+    621.95
+   ]
+  ],
+  "archivo": "REEL 4 - En mi casa soy más colombiano que japonés.mp4",
+  "seg_render": 17
+ },
+ "REEL 5": {
+  "salida": "/Volumes/SANDISK K/Podcast /jokoi kenji/REEL 5 - Baila aunque nadie te esté grabando.mp4",
+  "dur": 83.0,
+  "bruto": 86.0,
+  "pedazos": 4,
+  "tomas": 4,
+  "saltos_sin_corte": 0,
+  "frases": 69,
+  "cod": "REEL 5",
+  "formato": "reel",
+  "titulo": "Baila aunque nadie te esté grabando",
+  "tramos": [
+   [
+    4852.08,
+    4914.83
+   ],
+   [
+    4931.86,
+    4955.09
+   ]
+  ],
+  "archivo": "REEL 5 - Baila aunque nadie te esté grabando.mp4",
+  "seg_render": 31
+ }
+}

@@ -1,0 +1,637 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,120"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3120
+			},
+			"text": " Yo trabajé 15 años en el mundo corporativo, o sea, yo era"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,120",
+				"to": "00:00:06,750"
+			},
+			"offsets": {
+				"from": 3120,
+				"to": 6750
+			},
+			"text": " una gran ejecutiva, yo tenía mi carrera de trabajo, no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,750",
+				"to": "00:00:10,470"
+			},
+			"offsets": {
+				"from": 6750,
+				"to": 10470
+			},
+			"text": " planeaba ni siquiera dejarla y la vida, ya sabes que tiene"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,470",
+				"to": "00:00:14,640"
+			},
+			"offsets": {
+				"from": 10470,
+				"to": 14640
+			},
+			"text": " sus lindas invitaciones, a veces parecen una broma, pero no,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,640",
+				"to": "00:00:17,760"
+			},
+			"offsets": {
+				"from": 14640,
+				"to": 17760
+			},
+			"text": " son unas invitaciones a soltar el control, a querer"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,760",
+				"to": "00:00:21,310"
+			},
+			"offsets": {
+				"from": 17760,
+				"to": 21310
+			},
+			"text": " controlar la narrativa de la vida, lo que tiene que pasar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,310",
+				"to": "00:00:23,620"
+			},
+			"offsets": {
+				"from": 21310,
+				"to": 23620
+			},
+			"text": " lo que el otro tiene que pensar de ti."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,620",
+				"to": "00:00:27,240"
+			},
+			"offsets": {
+				"from": 23620,
+				"to": 27240
+			},
+			"text": " Y la primera invitación muy fuerte fue un divorcio, y me tupé"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,240",
+				"to": "00:00:30,660"
+			},
+			"offsets": {
+				"from": 27240,
+				"to": 30660
+			},
+			"text": " con un montón de preguntas que yo no estaba encontrando en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,660",
+				"to": "00:00:34,240"
+			},
+			"offsets": {
+				"from": 30660,
+				"to": 34240
+			},
+			"text": " psicoterapia, todo este mundo de, es que pide y se te dará,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,240",
+				"to": "00:00:37,620"
+			},
+			"offsets": {
+				"from": 34240,
+				"to": 37620
+			},
+			"text": " y abre tu corazón, y pídele al universo, yo decía, pero"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,620",
+				"to": "00:00:41,140"
+			},
+			"offsets": {
+				"from": 37620,
+				"to": 41140
+			},
+			"text": " cómo, esta gente está frita, de qué hablan, o sea, la ley"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,140",
+				"to": "00:00:45,120"
+			},
+			"offsets": {
+				"from": 41140,
+				"to": 45120
+			},
+			"text": " de la atracción no funciona con el pensamiento positivo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,120",
+				"to": "00:00:48,440"
+			},
+			"offsets": {
+				"from": 45120,
+				"to": 48440
+			},
+			"text": " porque yo lo llevo diciendo, y no aparecen los lingotes de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,440",
+				"to": "00:00:51,640"
+			},
+			"offsets": {
+				"from": 48440,
+				"to": 51640
+			},
+			"text": " oro, o sea, no aparece el dinero que yo positivamente estoy"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,640",
+				"to": "00:00:52,880"
+			},
+			"offsets": {
+				"from": 51640,
+				"to": 52880
+			},
+			"text": " pensando todo el tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,880",
+				"to": "00:00:55,070"
+			},
+			"offsets": {
+				"from": 52880,
+				"to": 55070
+			},
+			"text": " Entonces, ¿cómo funciona todo eso? Entonces, empecé con"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,070",
+				"to": "00:00:57,750"
+			},
+			"offsets": {
+				"from": 55070,
+				"to": 57750
+			},
+			"text": " todas estas preguntas, estos cuestionamientos del mundo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,750",
+				"to": "00:01:00,840"
+			},
+			"offsets": {
+				"from": 57750,
+				"to": 60840
+			},
+			"text": " energético, no me estaba, no estaba encontrando en psicoterapia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,840",
+				"to": "00:01:03,760"
+			},
+			"offsets": {
+				"from": 60840,
+				"to": 63760
+			},
+			"text": " y empecé a irme a retiros, vete, te retiro, te va a gustar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,760",
+				"to": "00:01:06,180"
+			},
+			"offsets": {
+				"from": 63760,
+				"to": 66180
+			},
+			"text": " vete, retiro de tal, te va a gustar, y yo llegaba con mis"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,180",
+				"to": "00:01:09,380"
+			},
+			"offsets": {
+				"from": 66180,
+				"to": 69380
+			},
+			"text": " preguntas, ¿no? Muy escépticas, muy mentales, muy racionales,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,380",
+				"to": "00:01:12,290"
+			},
+			"offsets": {
+				"from": 69380,
+				"to": 72290
+			},
+			"text": " yo era tea, o sea, en mi casa no era algo que se practicaba"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,290",
+				"to": "00:01:16,140"
+			},
+			"offsets": {
+				"from": 72290,
+				"to": 76140
+			},
+			"text": " la relación con Dios, no, no se practicaba la religión,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,140",
+				"to": "00:01:18,550"
+			},
+			"offsets": {
+				"from": 76140,
+				"to": 78550
+			},
+			"text": " como que se practicaba de una forma ahí superficial, como"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,550",
+				"to": "00:01:21,840"
+			},
+			"offsets": {
+				"from": 78550,
+				"to": 81840
+			},
+			"text": " más social, como por cumplir con algo social, pero no había"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,840",
+				"to": "00:01:22,140"
+			},
+			"offsets": {
+				"from": 81840,
+				"to": 82140
+			},
+			"text": " una"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,140",
+				"to": "00:01:25,140"
+			},
+			"offsets": {
+				"from": 82140,
+				"to": 85140
+			},
+			"text": " relación genuina de eso, entonces, yo no te hablaba ese"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,140",
+				"to": "00:01:25,940"
+			},
+			"offsets": {
+				"from": 85140,
+				"to": 85940
+			},
+			"text": " lenguaje."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,500",
+				"to": "00:01:29,200"
+			},
+			"offsets": {
+				"from": 87500,
+				"to": 89200
+			},
+			"text": " Entonces, me empecé a ir a retiros, y yo soltaba estas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,200",
+				"to": "00:01:30,340"
+			},
+			"offsets": {
+				"from": 89200,
+				"to": 90340
+			},
+			"text": " preguntas, ¿pero cómo funciona?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,380",
+				"to": "00:01:33,160"
+			},
+			"offsets": {
+				"from": 91380,
+				"to": 93160
+			},
+			"text": " Pero necesito, a ver, ¿cuáles son los pasos para abrir el"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,160",
+				"to": "00:01:35,920"
+			},
+			"offsets": {
+				"from": 93160,
+				"to": 95920
+			},
+			"text": " corazón? ¿Cómo sé que ya se abrió? Y me decían, ay, es que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,920",
+				"to": "00:01:39,430"
+			},
+			"offsets": {
+				"from": 95920,
+				"to": 99430
+			},
+			"text": " eres demasiado mental, entonces, como que más mal me sentía"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,430",
+				"to": "00:01:41,720"
+			},
+			"offsets": {
+				"from": 99430,
+				"to": 101720
+			},
+			"text": " de ser lo que yo estaba haciendo en ese momento."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,580",
+				"to": "00:01:45,690"
+			},
+			"offsets": {
+				"from": 102580,
+				"to": 105690
+			},
+			"text": " Si no te surge a ti la confianza en todo esto natural, que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,690",
+				"to": "00:01:49,190"
+			},
+			"offsets": {
+				"from": 105690,
+				"to": 109190
+			},
+			"text": " te digan, confía ciegamente, es como imposible, no te entra"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,190",
+				"to": "00:01:53,280"
+			},
+			"offsets": {
+				"from": 109190,
+				"to": 113280
+			},
+			"text": " esa información. Uno no pasa de confiar cero a confiar cien"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,280",
+				"to": "00:01:55,760"
+			},
+			"offsets": {
+				"from": 113280,
+				"to": 115760
+			},
+			"text": " en un segundo o con un pensamiento."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,600",
+				"to": "00:01:59,350"
+			},
+			"offsets": {
+				"from": 116600,
+				"to": 119350
+			},
+			"text": " La confianza es algo que o sientes o no sientes. No te"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,350",
+				"to": "00:02:01,920"
+			},
+			"offsets": {
+				"from": 119350,
+				"to": 121920
+			},
+			"text": " puedes convencer de que tienes que confiar. Es una"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,920",
+				"to": "00:02:03,480"
+			},
+			"offsets": {
+				"from": 121920,
+				"to": 123480
+			},
+			"text": " respuesta corporal."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,640",
+				"to": "00:02:08,140"
+			},
+			"offsets": {
+				"from": 124640,
+				"to": 128140
+			},
+			"text": " Y hasta que caigo con el doctor Bruce Lipton, hace como ocho"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,140",
+				"to": "00:02:11,220"
+			},
+			"offsets": {
+				"from": 128140,
+				"to": 131220
+			},
+			"text": " años, que es el padre de la epigenética moderna."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,640",
+				"to": "00:02:14,440"
+			},
+			"offsets": {
+				"from": 131640,
+				"to": 134440
+			},
+			"text": " La epigenética es la ciencia de cómo la información epi"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,440",
+				"to": "00:02:17,380"
+			},
+			"offsets": {
+				"from": 134440,
+				"to": 137380
+			},
+			"text": " arriba de los genes impacta el código genético."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,840",
+				"to": "00:02:22,300"
+			},
+			"offsets": {
+				"from": 137840,
+				"to": 142300
+			},
+			"text": " Es decir, ¿activa genes o desactiva genes? Porque culturalmente"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,300",
+				"to": "00:02:24,880"
+			},
+			"offsets": {
+				"from": 142300,
+				"to": 144880
+			},
+			"text": " nos dicen que somos víctimas de nuestros genes."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,040",
+				"to": "00:02:28,240"
+			},
+			"offsets": {
+				"from": 145040,
+				"to": 148240
+			},
+			"text": " Bueno, este señor descubrió cómo los pensamientos activan"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,240",
+				"to": "00:02:31,200"
+			},
+			"offsets": {
+				"from": 148240,
+				"to": 151200
+			},
+			"text": " ciertos genes y cómo las emociones pueden desactivar"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,200",
+				"to": "00:02:32,700"
+			},
+			"offsets": {
+				"from": 151200,
+				"to": 152700
+			},
+			"text": " también otros genes."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,820",
+				"to": "00:02:35,180"
+			},
+			"offsets": {
+				"from": 152820,
+				"to": 155180
+			},
+			"text": " Es fantástica su investigación. Es una locura."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,180",
+				"to": "00:02:39,720"
+			},
+			"offsets": {
+				"from": 155180,
+				"to": 159720
+			},
+			"text": " Su libro, como best-seller, es el de la biología de la creencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,860",
+				"to": "00:02:44,230"
+			},
+			"offsets": {
+				"from": 160860,
+				"to": 164230
+			},
+			"text": " Literalmente es como las creencias que tenemos tienen un"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:44,230",
+				"to": "00:02:47,040"
+			},
+			"offsets": {
+				"from": 164230,
+				"to": 167040
+			},
+			"text": " impacto biológico en nosotros."
+		}
+	]
+}

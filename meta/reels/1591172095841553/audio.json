@@ -1,0 +1,1539 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,370"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2370
+			},
+			"text": " Me tocó un negocio muy chistoso en ese mundial famoso del"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,370",
+				"to": "00:00:04,280"
+			},
+			"offsets": {
+				"from": 2370,
+				"to": 4280
+			},
+			"text": " 2014 que mencionaste."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,440",
+				"to": "00:00:04,640"
+			},
+			"offsets": {
+				"from": 4440,
+				"to": 4640
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,040",
+				"to": "00:00:08,700"
+			},
+			"offsets": {
+				"from": 5040,
+				"to": 8700
+			},
+			"text": " Aterrizando en Santos, ya estamos aquí en el mundial,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,820",
+				"to": "00:00:11,580"
+			},
+			"offsets": {
+				"from": 8820,
+				"to": 11580
+			},
+			"text": " ya estamos aquí en el primer partido, en el primer día de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,580",
+				"to": "00:00:12,200"
+			},
+			"offsets": {
+				"from": 11580,
+				"to": 12200
+			},
+			"text": " entrenamiento,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,520",
+				"to": "00:00:14,780"
+			},
+			"offsets": {
+				"from": 12520,
+				"to": 14780
+			},
+			"text": " y todos los juntos y les digo, a ver, véanse las caras."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,560",
+				"to": "00:00:17,300"
+			},
+			"offsets": {
+				"from": 15560,
+				"to": 17300
+			},
+			"text": " Y todos así como que viéndome, no, véanse, volteándose a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,300",
+				"to": "00:00:17,700"
+			},
+			"offsets": {
+				"from": 17300,
+				"to": 17700
+			},
+			"text": " ver."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,400",
+				"to": "00:00:20,610"
+			},
+			"offsets": {
+				"from": 18400,
+				"to": 20610
+			},
+			"text": " Todos volteándose a ver y le digo, a ver, Rafa, dame un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,610",
+				"to": "00:00:21,580"
+			},
+			"offsets": {
+				"from": 20610,
+				"to": 21580
+			},
+			"text": " once titular."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,780",
+				"to": "00:00:25,340"
+			},
+			"offsets": {
+				"from": 23780,
+				"to": 25340
+			},
+			"text": " Y se me quedan, no, pues eso te toca a ti."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,920",
+				"to": "00:00:27,020"
+			},
+			"offsets": {
+				"from": 25920,
+				"to": 27020
+			},
+			"text": " Claro que me toca a mí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,380",
+				"to": "00:00:29,630"
+			},
+			"offsets": {
+				"from": 27380,
+				"to": 29630
+			},
+			"text": " Entonces, dejen que yo los elija y ustedes pónganse a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,630",
+				"to": "00:00:30,200"
+			},
+			"offsets": {
+				"from": 29630,
+				"to": 30200
+			},
+			"text": " entrenar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,980",
+				"to": "00:00:31,520"
+			},
+			"offsets": {
+				"from": 30980,
+				"to": 31520
+			},
+			"text": " Y listo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,240",
+				"to": "00:00:34,860"
+			},
+			"offsets": {
+				"from": 32240,
+				"to": 34860
+			},
+			"text": " Entonces, yo creo que eso convence a todos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,020",
+				"to": "00:00:37,100"
+			},
+			"offsets": {
+				"from": 35020,
+				"to": 37100
+			},
+			"text": " Pues decir, no, pues no me toca poner a mí el once."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,240",
+				"to": "00:00:39,600"
+			},
+			"offsets": {
+				"from": 37240,
+				"to": 39600
+			},
+			"text": " Pues sí, pues si me dicen, pon el once, a ver, yo de titular"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,600",
+				"to": "00:00:40,880"
+			},
+			"offsets": {
+				"from": 39600,
+				"to": 40880
+			},
+			"text": " y a ver después a quién pongo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,380",
+				"to": "00:00:44,100"
+			},
+			"offsets": {
+				"from": 42380,
+				"to": 44100
+			},
+			"text": " Entonces, no, eso le toca al técnico."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,240",
+				"to": "00:00:48,140"
+			},
+			"offsets": {
+				"from": 44240,
+				"to": 48140
+			},
+			"text": " Bueno, el técnico trata de hacer lo menos errático posible."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,660",
+				"to": "00:00:50,120"
+			},
+			"offsets": {
+				"from": 48660,
+				"to": 50120
+			},
+			"text": " Te pagan y te vas a equivocar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,140",
+				"to": "00:00:54,370"
+			},
+			"offsets": {
+				"from": 51140,
+				"to": 54370
+			},
+			"text": " Muchas veces dicen, es que hay gente muy buena así, Michael"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,370",
+				"to": "00:00:54,760"
+			},
+			"offsets": {
+				"from": 54370,
+				"to": 54760
+			},
+			"text": " Jordan,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,760",
+				"to": "00:00:58,140"
+			},
+			"offsets": {
+				"from": 54760,
+				"to": 58140
+			},
+			"text": " que es el top para mí de los tipos exitosos de todos los"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,140",
+				"to": "00:00:59,120"
+			},
+			"offsets": {
+				"from": 58140,
+				"to": 59120
+			},
+			"text": " deportes."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,580",
+				"to": "00:01:02,520"
+			},
+			"offsets": {
+				"from": 59580,
+				"to": 62520
+			},
+			"text": " Hay cuatro o cinco que son súper exitosos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,720",
+				"to": "00:01:06,970"
+			},
+			"offsets": {
+				"from": 62720,
+				"to": 66970
+			},
+			"text": " Pero poniendo en cuestión, el top, Michael Jordan, Tom"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,970",
+				"to": "00:01:07,520"
+			},
+			"offsets": {
+				"from": 66970,
+				"to": 67520
+			},
+			"text": " Brady,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,980",
+				"to": "00:01:10,180"
+			},
+			"offsets": {
+				"from": 67980,
+				"to": 70180
+			},
+			"text": " lo que tú me digas de los competidores."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,700",
+				"to": "00:01:13,680"
+			},
+			"offsets": {
+				"from": 70700,
+				"to": 73680
+			},
+			"text": " Jugó 20 temporadas Michael Jordan y ganó seis."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,500",
+				"to": "00:01:15,100"
+			},
+			"offsets": {
+				"from": 74500,
+				"to": 75100
+			},
+			"text": " ¿Cuántas perdió?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,500",
+				"to": "00:01:19,520"
+			},
+			"offsets": {
+				"from": 76500,
+				"to": 79520
+			},
+			"text": " ¿Y por qué lo consideran el mejor?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,380",
+				"to": "00:01:22,700"
+			},
+			"offsets": {
+				"from": 80380,
+				"to": 82700
+			},
+			"text": " Si perdió, pedió mucho a más veces de las que ganó."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,860",
+				"to": "00:01:23,020"
+			},
+			"offsets": {
+				"from": 82860,
+				"to": 83020
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,400",
+				"to": "00:01:24,080"
+			},
+			"offsets": {
+				"from": 83400,
+				"to": 84080
+			},
+			"text": " Pero ganó."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,560",
+				"to": "00:01:25,860"
+			},
+			"offsets": {
+				"from": 84560,
+				"to": 85860
+			},
+			"text": " Y cuando ganó fue muy bueno."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,240",
+				"to": "00:01:27,420"
+			},
+			"offsets": {
+				"from": 86240,
+				"to": 87420
+			},
+			"text": " Y nadie es perfecto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,480",
+				"to": "00:01:30,620"
+			},
+			"offsets": {
+				"from": 87480,
+				"to": 90620
+			},
+			"text": " Entonces, tienes que conseguir tratar de ser, mantenerte en"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,620",
+				"to": "00:01:31,300"
+			},
+			"offsets": {
+				"from": 90620,
+				"to": 91300
+			},
+			"text": " una elite."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,580",
+				"to": "00:01:34,630"
+			},
+			"offsets": {
+				"from": 91580,
+				"to": 94630
+			},
+			"text": " Pero de que te va a ir mal, pues hay muchos más compitiendo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,630",
+				"to": "00:01:35,180"
+			},
+			"offsets": {
+				"from": 94630,
+				"to": 95180
+			},
+			"text": " ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,320",
+				"to": "00:01:38,220"
+			},
+			"offsets": {
+				"from": 95320,
+				"to": 98220
+			},
+			"text": " En un equipo de fútbol hay 18 competidores para ganar un"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,220",
+				"to": "00:01:38,680"
+			},
+			"offsets": {
+				"from": 98220,
+				"to": 98680
+			},
+			"text": " título."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,160",
+				"to": "00:01:40,080"
+			},
+			"offsets": {
+				"from": 99160,
+				"to": 100080
+			},
+			"text": " Y uno solamente gana."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,240",
+				"to": "00:01:41,660"
+			},
+			"offsets": {
+				"from": 100240,
+				"to": 101660
+			},
+			"text": " Los otros 17 pierden."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,780",
+				"to": "00:01:42,400"
+			},
+			"offsets": {
+				"from": 101780,
+				"to": 102400
+			},
+			"text": " ¿Y quieren ganar?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,900",
+				"to": "00:01:43,260"
+			},
+			"offsets": {
+				"from": 102900,
+				"to": 103260
+			},
+			"text": " Claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,500",
+				"to": "00:01:45,240"
+			},
+			"offsets": {
+				"from": 103500,
+				"to": 105240
+			},
+			"text": " Porque el segundo lugar, yo siempre he dicho, es el primer"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,240",
+				"to": "00:01:46,300"
+			},
+			"offsets": {
+				"from": 105240,
+				"to": 106300
+			},
+			"text": " lugar de los perdedores."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,620",
+				"to": "00:01:47,520"
+			},
+			"offsets": {
+				"from": 106620,
+				"to": 107520
+			},
+			"text": " Porque todos perdieron."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,900",
+				"to": "00:01:48,720"
+			},
+			"offsets": {
+				"from": 107900,
+				"to": 108720
+			},
+			"text": " Solamente uno gana."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,260",
+				"to": "00:01:51,800"
+			},
+			"offsets": {
+				"from": 109260,
+				"to": 111800
+			},
+			"text": " Sí, llegaste a la final y es una buena temporada, dependiendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,800",
+				"to": "00:01:52,380"
+			},
+			"offsets": {
+				"from": 111800,
+				"to": 112380
+			},
+			"text": " de tu equipo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,000",
+				"to": "00:01:56,400"
+			},
+			"offsets": {
+				"from": 113000,
+				"to": 116400
+			},
+			"text": " el presupuesto de tu equipo, lo que es, y jugadores."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,720",
+				"to": "00:01:58,000"
+			},
+			"offsets": {
+				"from": 116720,
+				"to": 118000
+			},
+			"text": " Pero solamente uno gana."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,540",
+				"to": "00:02:00,750"
+			},
+			"offsets": {
+				"from": 118540,
+				"to": 120750
+			},
+			"text": " Entonces, hay que estar conscientes de que para eso tienes"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,750",
+				"to": "00:02:01,960"
+			},
+			"offsets": {
+				"from": 120750,
+				"to": 121960
+			},
+			"text": " que estar preparado."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,440",
+				"to": "00:02:04,930"
+			},
+			"offsets": {
+				"from": 122440,
+				"to": 124930
+			},
+			"text": " Para tratar de hacer lo mejor posible y tratar de equivocarte"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,930",
+				"to": "00:02:05,800"
+			},
+			"offsets": {
+				"from": 124930,
+				"to": 125800
+			},
+			"text": " lo menos posible."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,440",
+				"to": "00:02:07,700"
+			},
+			"offsets": {
+				"from": 126440,
+				"to": 127700
+			},
+			"text": " ¿Cómo trabajas la derrota?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,520",
+				"to": "00:02:12,900"
+			},
+			"offsets": {
+				"from": 128520,
+				"to": 132900
+			},
+			"text": " Pues en eso, en sí, la derrota dura mismo que la victoria."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,100",
+				"to": "00:02:14,760"
+			},
+			"offsets": {
+				"from": 134100,
+				"to": 134760
+			},
+			"text": " Un instante."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,300",
+				"to": "00:02:16,560"
+			},
+			"offsets": {
+				"from": 135300,
+				"to": 136560
+			},
+			"text": " Terminó el partido, gané."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,700",
+				"to": "00:02:17,640"
+			},
+			"offsets": {
+				"from": 136700,
+				"to": 137640
+			},
+			"text": " Terminó el partido, perdí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,100",
+				"to": "00:02:18,560"
+			},
+			"offsets": {
+				"from": 138100,
+				"to": 138560
+			},
+			"text": " ¿Qué sigue?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,840",
+				"to": "00:02:20,600"
+			},
+			"offsets": {
+				"from": 138840,
+				"to": 140600
+			},
+			"text": " Prepara el siguiente partido."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,040",
+				"to": "00:02:23,210"
+			},
+			"offsets": {
+				"from": 141040,
+				"to": 143210
+			},
+			"text": " Porque ni me voy a quedar llorando porque perdí, ni me voy"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,210",
+				"to": "00:02:24,680"
+			},
+			"offsets": {
+				"from": 143210,
+				"to": 144680
+			},
+			"text": " a pasar festejando porque gané."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,140",
+				"to": "00:02:25,580"
+			},
+			"offsets": {
+				"from": 145140,
+				"to": 145580
+			},
+			"text": " Ya gané."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,060",
+				"to": "00:02:27,340"
+			},
+			"offsets": {
+				"from": 146060,
+				"to": 147340
+			},
+			"text": " Este partido ya fue historia."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,800",
+				"to": "00:02:28,700"
+			},
+			"offsets": {
+				"from": 147800,
+				"to": 148700
+			},
+			"text": " Hay que preparar el que siga."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,760",
+				"to": "00:02:29,940"
+			},
+			"offsets": {
+				"from": 148760,
+				"to": 149940
+			},
+			"text": " Hoy disfrútenlo, digo los muchachos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,040",
+				"to": "00:02:31,870"
+			},
+			"offsets": {
+				"from": 150040,
+				"to": 151870
+			},
+			"text": " Hoy, porque mañana estamos a trabajar para el siguiente"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,870",
+				"to": "00:02:32,340"
+			},
+			"offsets": {
+				"from": 151870,
+				"to": 152340
+			},
+			"text": " partido."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,340",
+				"to": "00:02:35,590"
+			},
+			"offsets": {
+				"from": 153340,
+				"to": 155590
+			},
+			"text": " Y también, si perdimos hoy, corregimos los errores, lo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,590",
+				"to": "00:02:37,620"
+			},
+			"offsets": {
+				"from": 155590,
+				"to": 157620
+			},
+			"text": " hicimos mal, pero este partido ya pasó."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,940",
+				"to": "00:02:38,920"
+			},
+			"offsets": {
+				"from": 157940,
+				"to": 158920
+			},
+			"text": " Ya no le podemos..."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,920",
+				"to": "00:02:40,600"
+			},
+			"offsets": {
+				"from": 158920,
+				"to": 160600
+			},
+			"text": " Si yo mañana les digo, no, es que en lugar de haber hecho"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,600",
+				"to": "00:02:42,960"
+			},
+			"offsets": {
+				"from": 160600,
+				"to": 162960
+			},
+			"text": " hoy, si haces esto, esto, no me van a regresar los puntos."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,460",
+				"to": "00:02:44,320"
+			},
+			"offsets": {
+				"from": 163460,
+				"to": 164320
+			},
+			"text": " Y eso ya se fueron."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,160",
+				"to": "00:02:46,770"
+			},
+			"offsets": {
+				"from": 165160,
+				"to": 166770
+			},
+			"text": " Preparamos y corregimos lo que nos hicimos mal, pero para"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,770",
+				"to": "00:02:48,500"
+			},
+			"offsets": {
+				"from": 166770,
+				"to": 168500
+			},
+			"text": " que el siguiente partido sea mejor."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,520",
+				"to": "00:02:52,280"
+			},
+			"offsets": {
+				"from": 169520,
+				"to": 172280
+			},
+			"text": " Entonces, cada partido es una historia."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,740",
+				"to": "00:02:53,400"
+			},
+			"offsets": {
+				"from": 172740,
+				"to": 173400
+			},
+			"text": " Ya pasó."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,760",
+				"to": "00:02:55,420"
+			},
+			"offsets": {
+				"from": 173760,
+				"to": 175420
+			},
+			"text": " Fue buena o fue mala, ya pasó."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,860",
+				"to": "00:02:56,960"
+			},
+			"offsets": {
+				"from": 175860,
+				"to": 176960
+			},
+			"text": " Hay que preparar el que sigue."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,540",
+				"to": "00:02:58,800"
+			},
+			"offsets": {
+				"from": 177540,
+				"to": 178800
+			},
+			"text": " Hay que vivir del presente, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,800",
+				"to": "00:03:00,900"
+			},
+			"offsets": {
+				"from": 178800,
+				"to": 180900
+			},
+			"text": " Porque el pasado ya pasó y el futuro no sabe si va a llegar."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,640",
+				"to": "00:03:03,320"
+			},
+			"offsets": {
+				"from": 181640,
+				"to": 183320
+			},
+			"text": " Yo no te puedo decir, es que mañana te voy a ver."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:03,480",
+				"to": "00:03:05,580"
+			},
+			"offsets": {
+				"from": 183480,
+				"to": 185580
+			},
+			"text": " Si me muero hoy en la noche, ya no te vi."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,140",
+				"to": "00:03:07,120"
+			},
+			"offsets": {
+				"from": 186140,
+				"to": 187120
+			},
+			"text": " Entonces, hay que vivir el hoy."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,660",
+				"to": "00:03:10,600"
+			},
+			"offsets": {
+				"from": 187660,
+				"to": 190600
+			},
+			"text": " Y cuando termina el partido, es lo mejor que puedes pensar."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:11,040",
+				"to": "00:03:11,540"
+			},
+			"offsets": {
+				"from": 191040,
+				"to": 191540
+			},
+			"text": " Se acabó."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,120",
+				"to": "00:03:12,440"
+			},
+			"offsets": {
+				"from": 192120,
+				"to": 192440
+			},
+			"text": " Gané."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,240",
+				"to": "00:03:13,560"
+			},
+			"offsets": {
+				"from": 193240,
+				"to": 193560
+			},
+			"text": " Padrísimo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,840",
+				"to": "00:03:15,460"
+			},
+			"offsets": {
+				"from": 193840,
+				"to": 195460
+			},
+			"text": " Disfrutémoslo ahorita, porque mañana hay que trabajar para"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:15,460",
+				"to": "00:03:16,340"
+			},
+			"offsets": {
+				"from": 195460,
+				"to": 196340
+			},
+			"text": " el siguiente partido."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,660",
+				"to": "00:03:18,340"
+			},
+			"offsets": {
+				"from": 196660,
+				"to": 198340
+			},
+			"text": " Y yo mañana ya estoy pensando en el siguiente equipo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:18,440",
+				"to": "00:03:19,560"
+			},
+			"offsets": {
+				"from": 198440,
+				"to": 199560
+			},
+			"text": " Y en la noche estoy..."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:19,560",
+				"to": "00:03:21,860"
+			},
+			"offsets": {
+				"from": 199560,
+				"to": 201860
+			},
+			"text": " Me voy a tu casa, me acuesto, empiezo a pensar en el"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:21,860",
+				"to": "00:03:22,480"
+			},
+			"offsets": {
+				"from": 201860,
+				"to": 202480
+			},
+			"text": " partido."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:22,920",
+				"to": "00:03:23,920"
+			},
+			"offsets": {
+				"from": 202920,
+				"to": 203920
+			},
+			"text": " A ver, 6, 4, 5 horas."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:24,240",
+				"to": "00:03:25,900"
+			},
+			"offsets": {
+				"from": 204240,
+				"to": 205900
+			},
+			"text": " Ahora, el partido de Atlas, vamos a la..."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:25,900",
+				"to": "00:03:27,500"
+			},
+			"offsets": {
+				"from": 205900,
+				"to": 207500
+			},
+			"text": " Termina a las 11 de la noche, el partido."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:27,840",
+				"to": "00:03:28,880"
+			},
+			"offsets": {
+				"from": 207840,
+				"to": 208880
+			},
+			"text": " Vamos a las 9, termina a las 11."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:29,160",
+				"to": "00:03:30,970"
+			},
+			"offsets": {
+				"from": 209160,
+				"to": 210970
+			},
+			"text": " Estamos llegando al hotel casi a las 1 de la mañana, a las"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:30,970",
+				"to": "00:03:32,840"
+			},
+			"offsets": {
+				"from": 210970,
+				"to": 212840
+			},
+			"text": " 12 y media, ahí a cenar."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:33,540",
+				"to": "00:03:35,500"
+			},
+			"offsets": {
+				"from": 213540,
+				"to": 215500
+			},
+			"text": " Y a las 6 de la mañana teníamos que pararnos para regresarnos"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:35,500",
+				"to": "00:03:36,140"
+			},
+			"offsets": {
+				"from": 215500,
+				"to": 216140
+			},
+			"text": " a México."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:36,780",
+				"to": "00:03:37,400"
+			},
+			"offsets": {
+				"from": 216780,
+				"to": 217400
+			},
+			"text": " No dormí nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:37,780",
+				"to": "00:03:39,640"
+			},
+			"offsets": {
+				"from": 217780,
+				"to": 219640
+			},
+			"text": " Y la verdad es que también soy muy desvelado."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:39,880",
+				"to": "00:03:41,720"
+			},
+			"offsets": {
+				"from": 219880,
+				"to": 221720
+			},
+			"text": " Porque me quedo pensando en el partido, en el partido, lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:41,720",
+				"to": "00:03:43,600"
+			},
+			"offsets": {
+				"from": 221720,
+				"to": 223600
+			},
+			"text": " que fallamos, el penal, esto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,860",
+				"to": "00:03:47,080"
+			},
+			"offsets": {
+				"from": 223860,
+				"to": 227080
+			},
+			"text": " cómo nos hicieron el gol, cómo pudimos haber mejorado."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:47,380",
+				"to": "00:03:49,880"
+			},
+			"offsets": {
+				"from": 227380,
+				"to": 229880
+			},
+			"text": " Y entonces ya estoy maquinando y entonces digo, llego y al"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:49,880",
+				"to": "00:03:51,820"
+			},
+			"offsets": {
+				"from": 229880,
+				"to": 231820
+			},
+			"text": " día siguiente empiezo a ver el video y digo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:51,880",
+				"to": "00:03:53,020"
+			},
+			"offsets": {
+				"from": 231880,
+				"to": 233020
+			},
+			"text": " esto sí está bien, esto no."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:53,440",
+				"to": "00:03:54,360"
+			},
+			"offsets": {
+				"from": 233440,
+				"to": 234360
+			},
+			"text": " Pero ¿por qué estoy viendo eso?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:54,400",
+				"to": "00:03:56,160"
+			},
+			"offsets": {
+				"from": 234400,
+				"to": 236160
+			},
+			"text": " Porque estoy preparando el partido que sigue."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:56,340",
+				"to": "00:03:56,560"
+			},
+			"offsets": {
+				"from": 236340,
+				"to": 236560
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:56,720",
+				"to": "00:03:59,010"
+			},
+			"offsets": {
+				"from": 236720,
+				"to": 239010
+			},
+			"text": " Porque esto lo hicimos mal, esto lo hicimos muy bien, hay"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:59,010",
+				"to": "00:03:59,820"
+			},
+			"offsets": {
+				"from": 239010,
+				"to": 239820
+			},
+			"text": " que repetirlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:00,160",
+				"to": "00:04:03,060"
+			},
+			"offsets": {
+				"from": 240160,
+				"to": 243060
+			},
+			"text": " Y al rival que vamos a enfrentar hace esto, ya estoy"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:03,060",
+				"to": "00:04:04,780"
+			},
+			"offsets": {
+				"from": 243060,
+				"to": 244780
+			},
+			"text": " pensando, ya estoy trabajando con el cuerpo técnico,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:04,840",
+				"to": "00:04:06,380"
+			},
+			"offsets": {
+				"from": 244840,
+				"to": 246380
+			},
+			"text": " en el siguiente rival, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:06,380",
+				"to": "00:04:09,490"
+			},
+			"offsets": {
+				"from": 246380,
+				"to": 249490
+			},
+			"text": " Cómo juega, qué jugadores tiene importantes, cómo podemos"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:09,490",
+				"to": "00:04:11,960"
+			},
+			"offsets": {
+				"from": 249490,
+				"to": 251960
+			},
+			"text": " ganarle, cómo están trabajando los muchachos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:12,100",
+				"to": "00:04:15,000"
+			},
+			"offsets": {
+				"from": 252100,
+				"to": 255000
+			},
+			"text": " qué tenemos que trabajar en la semana, nos falta contundencia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:15,000",
+				"to": "00:04:17,080"
+			},
+			"offsets": {
+				"from": 255000,
+				"to": 257080
+			},
+			"text": " hay que trabajar más en la definición"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:17,080",
+				"to": "00:04:19,600"
+			},
+			"offsets": {
+				"from": 257080,
+				"to": 259600
+			},
+			"text": " y trabajamos específicamente en trabajos para definir y"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:19,600",
+				"to": "00:04:20,620"
+			},
+			"offsets": {
+				"from": 259600,
+				"to": 260620
+			},
+			"text": " definir y definir."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:21,120",
+				"to": "00:04:23,100"
+			},
+			"offsets": {
+				"from": 261120,
+				"to": 263100
+			},
+			"text": " Y así es, llega el partido, tienes un penal para ganar el"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:23,100",
+				"to": "00:04:24,460"
+			},
+			"offsets": {
+				"from": 263100,
+				"to": 264460
+			},
+			"text": " juego, pues no lo fallas."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:26,520",
+				"to": "00:04:27,700"
+			},
+			"offsets": {
+				"from": 266520,
+				"to": 267700
+			},
+			"text": " Y el culpable eres, es uno."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:28,780",
+				"to": "00:04:29,800"
+			},
+			"offsets": {
+				"from": 268780,
+				"to": 269800
+			},
+			"text": " Aunque yo no patí el penal."
+		}
+	]
+}

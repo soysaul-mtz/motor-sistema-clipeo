@@ -1,0 +1,307 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,640"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4640
+			},
+			"text": " ¿Mujer moderna, desde tu punto de vista, crees que se está"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,640",
+				"to": "00:00:07,360"
+			},
+			"offsets": {
+				"from": 4640,
+				"to": 7360
+			},
+			"text": " alejando del modelo de Dios, del diseño de Dios?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,500",
+				"to": "00:00:13,250"
+			},
+			"offsets": {
+				"from": 7500,
+				"to": 13250
+			},
+			"text": " Sí, sí. Se está alejando porque, volvemos al principio de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,250",
+				"to": "00:00:16,140"
+			},
+			"offsets": {
+				"from": 13250,
+				"to": 16140
+			},
+			"text": " lo que hablábamos, del poder."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,180",
+				"to": "00:00:19,310"
+			},
+			"offsets": {
+				"from": 17180,
+				"to": 19310
+			},
+			"text": " Y el dinero da mucho poder, por eso te decía, hay que saber"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,310",
+				"to": "00:00:20,440"
+			},
+			"offsets": {
+				"from": 19310,
+				"to": 20440
+			},
+			"text": " administrarlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,520",
+				"to": "00:00:25,270"
+			},
+			"offsets": {
+				"from": 22520,
+				"to": 25270
+			},
+			"text": " El dinero a mí me da mucho poder y yo soy partidaria en mis"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,270",
+				"to": "00:00:26,920"
+			},
+			"offsets": {
+				"from": 25270,
+				"to": 26920
+			},
+			"text": " redes sociales,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,920",
+				"to": "00:00:28,880"
+			},
+			"offsets": {
+				"from": 26920,
+				"to": 28880
+			},
+			"text": " le salgo a la mujer y le digo, haga dinero, aprenda a hacer"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,880",
+				"to": "00:00:29,660"
+			},
+			"offsets": {
+				"from": 28880,
+				"to": 29660
+			},
+			"text": " su propio dinero."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,760",
+				"to": "00:00:32,030"
+			},
+			"offsets": {
+				"from": 29760,
+				"to": 32030
+			},
+			"text": " Si usted quiere mil, aprenda a hacer cien y aprenda a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,030",
+				"to": "00:00:32,740"
+			},
+			"offsets": {
+				"from": 32030,
+				"to": 32740
+			},
+			"text": " volverlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,860",
+				"to": "00:00:34,400"
+			},
+			"offsets": {
+				"from": 32860,
+				"to": 34400
+			},
+			"text": " Esos cien los tiene que volver en doscientos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,480",
+				"to": "00:00:37,220"
+			},
+			"offsets": {
+				"from": 34480,
+				"to": 37220
+			},
+			"text": " Cuando usted sepa cómo hacerlo, puede pedir mil, puede"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,220",
+				"to": "00:00:39,140"
+			},
+			"offsets": {
+				"from": 37220,
+				"to": 39140
+			},
+			"text": " pedir un millón, puede pedir lo siguiente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,780",
+				"to": "00:00:41,720"
+			},
+			"offsets": {
+				"from": 39780,
+				"to": 41720
+			},
+			"text": " Y pídalo con convicción y trabaje por ello."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,940",
+				"to": "00:00:45,170"
+			},
+			"offsets": {
+				"from": 42940,
+				"to": 45170
+			},
+			"text": " Pero eso no, que yo tenga un millón de dólares no significa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,170",
+				"to": "00:00:48,560"
+			},
+			"offsets": {
+				"from": 45170,
+				"to": 48560
+			},
+			"text": " que yo vaya con ese millón de dólares a aplastar a mi pareja."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,240",
+				"to": "00:00:51,960"
+			},
+			"offsets": {
+				"from": 49240,
+				"to": 51960
+			},
+			"text": " No significa que yo tenga dinero, no significa que yo sea"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,960",
+				"to": "00:00:53,380"
+			},
+			"offsets": {
+				"from": 51960,
+				"to": 53380
+			},
+			"text": " mejor persona que mi esposo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,140",
+				"to": "00:00:57,290"
+			},
+			"offsets": {
+				"from": 54140,
+				"to": 57290
+			},
+			"text": " Significa que para mí como mujer, el tener dinero me da la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,290",
+				"to": "00:00:59,820"
+			},
+			"offsets": {
+				"from": 57290,
+				"to": 59820
+			},
+			"text": " oportunidad de tomar mejores decisiones,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,860",
+				"to": "00:01:02,320"
+			},
+			"offsets": {
+				"from": 59860,
+				"to": 62320
+			},
+			"text": " de servir, de ayudar, de multiplicar, de conservar en el"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,320",
+				"to": "00:01:04,320"
+			},
+			"offsets": {
+				"from": 62320,
+				"to": 64320
+			},
+			"text": " hogar, de poder ayudar a nuestra familia,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,740",
+				"to": "00:01:06,080"
+			},
+			"offsets": {
+				"from": 64740,
+				"to": 66080
+			},
+			"text": " pero no de aplastar a mi pareja."
+		}
+	]
+}

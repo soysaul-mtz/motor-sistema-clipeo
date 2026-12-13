@@ -1,0 +1,318 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,460"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2460
+			},
+			"text": " Yo atiendo a todas mis mascotas de 6 a 7 y media de la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,460",
+				"to": "00:00:06,710"
+			},
+			"offsets": {
+				"from": 2460,
+				"to": 6710
+			},
+			"text": " mañana, de 7 y media a 8, atiendo a mi esposo, de 8 a 9"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,710",
+				"to": "00:00:09,740"
+			},
+			"offsets": {
+				"from": 6710,
+				"to": 9740
+			},
+			"text": " entreno, a las 9 y media empiezo mis reuniones y después"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,740",
+				"to": "00:00:12,420"
+			},
+			"offsets": {
+				"from": 9740,
+				"to": 12420
+			},
+			"text": " empiezo a atenderme a mí, voy a mi gimnasio, hago mis pilates,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,420",
+				"to": "00:00:15,060"
+			},
+			"offsets": {
+				"from": 12420,
+				"to": 15060
+			},
+			"text": " hago mis cosas, trabajo con mi equipo, cojo mis llamadas y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,060",
+				"to": "00:00:17,710"
+			},
+			"offsets": {
+				"from": 15060,
+				"to": 17710
+			},
+			"text": " esa es parte de mi vida que me hace sentir femenina y es"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,710",
+				"to": "00:00:19,080"
+			},
+			"offsets": {
+				"from": 17710,
+				"to": 19080
+			},
+			"text": " poder atender a mi pareja."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,280",
+				"to": "00:00:21,470"
+			},
+			"offsets": {
+				"from": 19280,
+				"to": 21470
+			},
+			"text": " Y es algo que las mujeres ya no hacen porque ahora tienen"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,470",
+				"to": "00:00:23,740"
+			},
+			"offsets": {
+				"from": 21470,
+				"to": 23740
+			},
+			"text": " tanto dinero que dicen, si yo tengo tanto dinero, yo a un"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,740",
+				"to": "00:00:27,350"
+			},
+			"offsets": {
+				"from": 23740,
+				"to": 27350
+			},
+			"text": " hombre no me le aguanto ni un peo. ¿Por qué lo dicen? ¿Yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,350",
+				"to": "00:00:29,710"
+			},
+			"offsets": {
+				"from": 27350,
+				"to": 29710
+			},
+			"text": " por qué voy a estar estresada con un hombre al lado de mi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,710",
+				"to": "00:00:32,260"
+			},
+			"offsets": {
+				"from": 29710,
+				"to": 32260
+			},
+			"text": " vida que me está escribiendo qué hacer, qué no hacer, por"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,260",
+				"to": "00:00:34,800"
+			},
+			"offsets": {
+				"from": 32260,
+				"to": 34800
+			},
+			"text": " qué sí, por qué no, por qué le gustó, por qué no le gustó,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,800",
+				"to": "00:00:36,080"
+			},
+			"offsets": {
+				"from": 34800,
+				"to": 36080
+			},
+			"text": " si yo pago todo lo mío?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,300",
+				"to": "00:00:39,660"
+			},
+			"offsets": {
+				"from": 36300,
+				"to": 39660
+			},
+			"text": " Y eso es lo que hay que parar, porque te venden esa fantasía"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,660",
+				"to": "00:00:42,700"
+			},
+			"offsets": {
+				"from": 39660,
+				"to": 42700
+			},
+			"text": " de que yo soy omnipotente y todo lo puedo, y sí, mi amor,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,700",
+				"to": "00:00:45,720"
+			},
+			"offsets": {
+				"from": 42700,
+				"to": 45720
+			},
+			"text": " tú lo puedes todo, pero sola en la vida, toda tu vida, y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,720",
+				"to": "00:00:48,930"
+			},
+			"offsets": {
+				"from": 45720,
+				"to": 48930
+			},
+			"text": " luego entonces salen a pedir y a decir, yo quiero un esposo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,930",
+				"to": "00:00:51,930"
+			},
+			"offsets": {
+				"from": 48930,
+				"to": 51930
+			},
+			"text": " que me trate así, entonces conviértete en la mujer que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,930",
+				"to": "00:00:53,320"
+			},
+			"offsets": {
+				"from": 51930,
+				"to": 53320
+			},
+			"text": " deberías de ser."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,320",
+				"to": "00:00:56,250"
+			},
+			"offsets": {
+				"from": 53320,
+				"to": 56250
+			},
+			"text": " En la Biblia está que la mujer debe de ser sumisa con su"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,250",
+				"to": "00:00:59,720"
+			},
+			"offsets": {
+				"from": 56250,
+				"to": 59720
+			},
+			"text": " pareja, y yo no era sumisa, pero conocí a Josué, me entregué"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,720",
+				"to": "00:01:03,060"
+			},
+			"offsets": {
+				"from": 59720,
+				"to": 63060
+			},
+			"text": " más a Dios, y aunque tengo un negocio que factura millones"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,060",
+				"to": "00:01:06,720"
+			},
+			"offsets": {
+				"from": 63060,
+				"to": 66720
+			},
+			"text": " de dólares, sigo siendo sumisa en mi hogar, y cubro las"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,720",
+				"to": "00:01:10,480"
+			},
+			"offsets": {
+				"from": 66720,
+				"to": 70480
+			},
+			"text": " áreas que a mí me corresponden, y hacemos un balance porque"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,480",
+				"to": "00:01:11,780"
+			},
+			"offsets": {
+				"from": 70480,
+				"to": 71780
+			},
+			"text": " él cubre las de él."
+		}
+	]
+}

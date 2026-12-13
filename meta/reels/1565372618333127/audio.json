@@ -1,0 +1,681 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,940"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1940
+			},
+			"text": " Vos vas a contar del 1 al 10."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,220",
+				"to": "00:00:03,840"
+			},
+			"offsets": {
+				"from": 2220,
+				"to": 3840
+			},
+			"text": " 1, 2, 3, 4, 5, 6, 7, 8, 9, 10."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,980",
+				"to": "00:00:06,880"
+			},
+			"offsets": {
+				"from": 3980,
+				"to": 6880
+			},
+			"text": " Y a continuación, sin parar, va a ser ABCDFGHIJ."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,000",
+				"to": "00:00:07,860"
+			},
+			"offsets": {
+				"from": 7000,
+				"to": 7860
+			},
+			"text": " Y yo voy a controlar tu tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,020",
+				"to": "00:00:08,160"
+			},
+			"offsets": {
+				"from": 8020,
+				"to": 8160
+			},
+			"text": " Dale."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,260",
+				"to": "00:00:09,460"
+			},
+			"offsets": {
+				"from": 8260,
+				"to": 9460
+			},
+			"text": " Liz, 2, ya."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,520",
+				"to": "00:00:10,860"
+			},
+			"offsets": {
+				"from": 9520,
+				"to": 10860
+			},
+			"text": " 1, 2, 3, 4, 5, 6, 7, 8, 9, 10."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,320",
+				"to": "00:00:12,200"
+			},
+			"offsets": {
+				"from": 11320,
+				"to": 12200
+			},
+			"text": " ABCDFGHIJ."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,280",
+				"to": "00:00:13,880"
+			},
+			"offsets": {
+				"from": 12280,
+				"to": 13880
+			},
+			"text": " Bien, te demoraste 3 segundos 91."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,040",
+				"to": "00:00:14,780"
+			},
+			"offsets": {
+				"from": 14040,
+				"to": 14780
+			},
+			"text": " Buen tiempo, buen tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,800",
+				"to": "00:00:15,380"
+			},
+			"offsets": {
+				"from": 14800,
+				"to": 15380
+			},
+			"text": " Muy buen tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,460",
+				"to": "00:00:15,600"
+			},
+			"offsets": {
+				"from": 15460,
+				"to": 15600
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,820",
+				"to": "00:00:19,040"
+			},
+			"offsets": {
+				"from": 15820,
+				"to": 19040
+			},
+			"text": " Ahora, en el siguiente forma de contar, vas a hacer 1A, 2B,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,040",
+				"to": "00:00:21,020"
+			},
+			"offsets": {
+				"from": 19040,
+				"to": 21020
+			},
+			"text": " 3C, así, hasta 10J."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,140",
+				"to": "00:00:22,240"
+			},
+			"offsets": {
+				"from": 21140,
+				"to": 22240
+			},
+			"text": " Te complicó un poquito, pero no importa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,340",
+				"to": "00:00:23,720"
+			},
+			"offsets": {
+				"from": 22340,
+				"to": 23720
+			},
+			"text": " El objetivo es el mismo, es decir, la misma cantidad de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,720",
+				"to": "00:00:24,900"
+			},
+			"offsets": {
+				"from": 23720,
+				"to": 24900
+			},
+			"text": " números, la misma cantidad de letras,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,960",
+				"to": "00:00:26,520"
+			},
+			"offsets": {
+				"from": 24960,
+				"to": 26520
+			},
+			"text": " solamente que ahora vamos a ir alternando."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,580",
+				"to": "00:00:26,760"
+			},
+			"offsets": {
+				"from": 26580,
+				"to": 26760
+			},
+			"text": " Dale."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,840",
+				"to": "00:00:28,280"
+			},
+			"offsets": {
+				"from": 26840,
+				"to": 28280
+			},
+			"text": " La idea es que lo puedas terminar, si te equivocas no pasa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,280",
+				"to": "00:00:29,380"
+			},
+			"offsets": {
+				"from": 28280,
+				"to": 29380
+			},
+			"text": " nada, yo si lo hago me equivoco también."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,460",
+				"to": "00:00:30,900"
+			},
+			"offsets": {
+				"from": 29460,
+				"to": 30900
+			},
+			"text": " Vamos, listos, ya."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,960",
+				"to": "00:00:38,000"
+			},
+			"offsets": {
+				"from": 30960,
+				"to": 38000
+			},
+			"text": " 1A, 2B, 3C, 4D, 5E, 6, 7G, 8H, 9I, 10J."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,140",
+				"to": "00:00:38,420"
+			},
+			"offsets": {
+				"from": 38140,
+				"to": 38420
+			},
+			"text": " Perfecto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,880",
+				"to": "00:00:39,200"
+			},
+			"offsets": {
+				"from": 38880,
+				"to": 39200
+			},
+			"text": " Excelente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,380",
+				"to": "00:00:39,980"
+			},
+			"offsets": {
+				"from": 39380,
+				"to": 39980
+			},
+			"text": " No te equivocaste."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,080",
+				"to": "00:00:40,240"
+			},
+			"offsets": {
+				"from": 40080,
+				"to": 40240
+			},
+			"text": " Exacto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,240",
+				"to": "00:00:41,160"
+			},
+			"offsets": {
+				"from": 40240,
+				"to": 41160
+			},
+			"text": " Tomaste tu tiempo y lo dijiste bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,260",
+				"to": "00:00:42,180"
+			},
+			"offsets": {
+				"from": 41260,
+				"to": 42180
+			},
+			"text": " Varias cosas para analizar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,300",
+				"to": "00:00:43,590"
+			},
+			"offsets": {
+				"from": 42300,
+				"to": 43590
+			},
+			"text": " ¿Qué es lo que vemos con este ejercicio que acabamos de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,590",
+				"to": "00:00:43,920"
+			},
+			"offsets": {
+				"from": 43590,
+				"to": 43920
+			},
+			"text": " hacer?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,020",
+				"to": "00:00:46,180"
+			},
+			"offsets": {
+				"from": 44020,
+				"to": 46180
+			},
+			"text": " En la primera vez que lo hizo, se demoró 3.9 segundos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,380",
+				"to": "00:00:47,980"
+			},
+			"offsets": {
+				"from": 46380,
+				"to": 47980
+			},
+			"text": " Y la segunda, 22.4."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,100",
+				"to": "00:00:50,730"
+			},
+			"offsets": {
+				"from": 48100,
+				"to": 50730
+			},
+			"text": " En la segunda se demoró 5.7 veces más en hacer la misma tarea"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,730",
+				"to": "00:00:51,820"
+			},
+			"offsets": {
+				"from": 50730,
+				"to": 51820
+			},
+			"text": " que era decir los números"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,820",
+				"to": "00:00:52,420"
+			},
+			"offsets": {
+				"from": 51820,
+				"to": 52420
+			},
+			"text": " y decir las letras."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,620",
+				"to": "00:00:52,780"
+			},
+			"offsets": {
+				"from": 52620,
+				"to": 52780
+			},
+			"text": " Wow."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,780",
+				"to": "00:00:55,040"
+			},
+			"offsets": {
+				"from": 52780,
+				"to": 55040
+			},
+			"text": " Entonces, ¿qué es lo que nos demuestra esto para la cabeza?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,180",
+				"to": "00:00:55,620"
+			},
+			"offsets": {
+				"from": 55180,
+				"to": 55620
+			},
+			"text": " Varias cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,820",
+				"to": "00:00:57,390"
+			},
+			"offsets": {
+				"from": 55820,
+				"to": 57390
+			},
+			"text": " Uno, que la forma en la cual hacemos las cosas cambia"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,390",
+				"to": "00:00:58,460"
+			},
+			"offsets": {
+				"from": 57390,
+				"to": 58460
+			},
+			"text": " muchísimo los resultados."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,660",
+				"to": "00:01:00,790"
+			},
+			"offsets": {
+				"from": 58660,
+				"to": 60790
+			},
+			"text": " Entonces, acá no hablamos de nuevos recursos, no hablamos"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,790",
+				"to": "00:01:01,840"
+			},
+			"offsets": {
+				"from": 60790,
+				"to": 61840
+			},
+			"text": " de una tarea distinta."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,000",
+				"to": "00:01:03,900"
+			},
+			"offsets": {
+				"from": 62000,
+				"to": 63900
+			},
+			"text": " Era la misma tarea, solamente que cambiamos la forma en la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,900",
+				"to": "00:01:05,300"
+			},
+			"offsets": {
+				"from": 63900,
+				"to": 65300
+			},
+			"text": " cual lo estábamos construyendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,420",
+				"to": "00:01:07,690"
+			},
+			"offsets": {
+				"from": 65420,
+				"to": 67690
+			},
+			"text": " Entonces, bueno, necesitas más recursos, no necesitas más"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,690",
+				"to": "00:01:08,120"
+			},
+			"offsets": {
+				"from": 67690,
+				"to": 68120
+			},
+			"text": " cosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,260",
+				"to": "00:01:10,100"
+			},
+			"offsets": {
+				"from": 68260,
+				"to": 70100
+			},
+			"text": " Necesitas cambiar la forma en la cual estás operando."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,280",
+				"to": "00:01:10,640"
+			},
+			"offsets": {
+				"from": 70280,
+				"to": 70640
+			},
+			"text": " Increíble."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,720",
+				"to": "00:01:13,040"
+			},
+			"offsets": {
+				"from": 70720,
+				"to": 73040
+			},
+			"text": " Y cuando vos podés darte cuenta de eso en tu negocio, en tu"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,040",
+				"to": "00:01:14,100"
+			},
+			"offsets": {
+				"from": 73040,
+				"to": 74100
+			},
+			"text": " vida y en un montón de cosas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,160",
+				"to": "00:01:16,900"
+			},
+			"offsets": {
+				"from": 74160,
+				"to": 76900
+			},
+			"text": " de repente podés multiplicar tus resultados por 5 sin siquiera"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,900",
+				"to": "00:01:18,080"
+			},
+			"offsets": {
+				"from": 76900,
+				"to": 78080
+			},
+			"text": " invertir más, sin siquiera"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,080",
+				"to": "00:01:18,220"
+			},
+			"offsets": {
+				"from": 78080,
+				"to": 78220
+			},
+			"text": " nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,260",
+				"to": "00:01:18,760"
+			},
+			"offsets": {
+				"from": 78260,
+				"to": 78760
+			},
+			"text": " Es una locura."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,760",
+				"to": "00:01:20,890"
+			},
+			"offsets": {
+				"from": 78760,
+				"to": 80890
+			},
+			"text": " Hay que hacer esos saltos al vacío que nos cuestan tanto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,890",
+				"to": "00:01:22,040"
+			},
+			"offsets": {
+				"from": 80890,
+				"to": 82040
+			},
+			"text": " básicamente, y confiar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,100",
+				"to": "00:01:23,760"
+			},
+			"offsets": {
+				"from": 82100,
+				"to": 83760
+			},
+			"text": " ¿Qué es lo que representa en realidad la identidad del emprendedor?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,840",
+				"to": "00:01:26,060"
+			},
+			"offsets": {
+				"from": 83840,
+				"to": 86060
+			},
+			"text": " tener el valor de saltar al vacío sin saber qué va a pasar."
+		}
+	]
+}

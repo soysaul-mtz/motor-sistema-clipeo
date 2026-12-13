@@ -1,0 +1,428 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,500",
+				"to": "00:00:03,000"
+			},
+			"offsets": {
+				"from": 500,
+				"to": 3000
+			},
+			"text": " Asando bombones a la orilla de la playa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,860",
+				"to": "00:00:06,000"
+			},
+			"offsets": {
+				"from": 4860,
+				"to": 6000
+			},
+			"text": " Haciendo corto circuito."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,000",
+				"to": "00:00:09,800"
+			},
+			"offsets": {
+				"from": 8000,
+				"to": 9800
+			},
+			"text": " Tuvimos una plática muy profunda."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,740",
+				"to": "00:00:11,560"
+			},
+			"offsets": {
+				"from": 10740,
+				"to": 11560
+			},
+			"text": " En este tronco."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,640",
+				"to": "00:00:13,120"
+			},
+			"offsets": {
+				"from": 12640,
+				"to": 13120
+			},
+			"text": " Sentados."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,740",
+				"to": "00:00:17,260"
+			},
+			"offsets": {
+				"from": 16740,
+				"to": 17260
+			},
+			"text": " Bombón."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,360",
+				"to": "00:00:19,840"
+			},
+			"offsets": {
+				"from": 18360,
+				"to": 19840
+			},
+			"text": " La luna espectacular."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,880",
+				"to": "00:00:23,320"
+			},
+			"offsets": {
+				"from": 20880,
+				"to": 23320
+			},
+			"text": " Yo cuando comencé a hacer redes sociales,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,500",
+				"to": "00:00:25,940"
+			},
+			"offsets": {
+				"from": 23500,
+				"to": 25940
+			},
+			"text": " mi esposa no creía mucho en este cotorreo, pero me apoyó."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,380",
+				"to": "00:00:28,340"
+			},
+			"offsets": {
+				"from": 26380,
+				"to": 28340
+			},
+			"text": " Importante que tu esposa, tu pareja te apoye."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,420",
+				"to": "00:00:29,160"
+			},
+			"offsets": {
+				"from": 28420,
+				"to": 29160
+			},
+			"text": " ¿Por qué me apoyaste, amor?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,320",
+				"to": "00:00:31,980"
+			},
+			"offsets": {
+				"from": 29320,
+				"to": 31980
+			},
+			"text": " Porque siempre te he apoyado en todos tus proyectos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,980",
+				"to": "00:00:32,940"
+			},
+			"offsets": {
+				"from": 31980,
+				"to": 32940
+			},
+			"text": " y en tu espíritu emprendedor."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,420",
+				"to": "00:00:35,060"
+			},
+			"offsets": {
+				"from": 33420,
+				"to": 35060
+			},
+			"text": " Gracias por apoyarme."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,960",
+				"to": "00:00:38,300"
+			},
+			"offsets": {
+				"from": 35960,
+				"to": 38300
+			},
+			"text": " Estaba agradeciendo que es muy bonito,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,340",
+				"to": "00:00:40,340"
+			},
+			"offsets": {
+				"from": 38340,
+				"to": 40340
+			},
+			"text": " es muy bonito sentir el apoyo y el respaldo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,340",
+				"to": "00:00:42,160"
+			},
+			"offsets": {
+				"from": 40340,
+				"to": 42160
+			},
+			"text": " y la sinergia de tu pareja."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,580",
+				"to": "00:00:44,240"
+			},
+			"offsets": {
+				"from": 42580,
+				"to": 44240
+			},
+			"text": " Es mejor en equipo, es mejor en pareja."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,380",
+				"to": "00:00:45,800"
+			},
+			"offsets": {
+				"from": 44380,
+				"to": 45800
+			},
+			"text": " Cuando yo comencé a hacer redes sociales,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,240",
+				"to": "00:00:47,600"
+			},
+			"offsets": {
+				"from": 46240,
+				"to": 47600
+			},
+			"text": " era muy tronco, muy malo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,780",
+				"to": "00:00:48,600"
+			},
+			"offsets": {
+				"from": 47780,
+				"to": 48600
+			},
+			"text": " ¿Te acuerdas cómo lo hacíamos?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,820",
+				"to": "00:00:49,040"
+			},
+			"offsets": {
+				"from": 48820,
+				"to": 49040
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,540",
+				"to": "00:00:52,400"
+			},
+			"offsets": {
+				"from": 49540,
+				"to": 52400
+			},
+			"text": " Y la ARDA por muchos años me apoyó,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,500",
+				"to": "00:00:53,200"
+			},
+			"offsets": {
+				"from": 52500,
+				"to": 53200
+			},
+			"text": " pero ella no lo hacía."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,480",
+				"to": "00:00:54,780"
+			},
+			"offsets": {
+				"from": 53480,
+				"to": 54780
+			},
+			"text": " Tiene un año que empezó a hacer redes sociales."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,920",
+				"to": "00:00:56,040"
+			},
+			"offsets": {
+				"from": 54920,
+				"to": 56040
+			},
+			"text": " ¿Por qué empezaste a hacer redes sociales, amor?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,920",
+				"to": "00:00:58,620"
+			},
+			"offsets": {
+				"from": 56920,
+				"to": 58620
+			},
+			"text": " Pues porque te va arrastrando la corriente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,640",
+				"to": "00:01:00,040"
+			},
+			"offsets": {
+				"from": 58640,
+				"to": 60040
+			},
+			"text": " Es lo que veo día a día"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,040",
+				"to": "00:01:03,000"
+			},
+			"offsets": {
+				"from": 60040,
+				"to": 63000
+			},
+			"text": " y es lo que veo alrededor de todas las personas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,000",
+				"to": "00:01:04,520"
+			},
+			"offsets": {
+				"from": 63000,
+				"to": 64520
+			},
+			"text": " que están con nosotros"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,520",
+				"to": "00:01:06,620"
+			},
+			"offsets": {
+				"from": 64520,
+				"to": 66620
+			},
+			"text": " y, digo, va fluyendo naturalmente."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,120",
+				"to": "00:01:09,020"
+			},
+			"offsets": {
+				"from": 67120,
+				"to": 69020
+			},
+			"text": " Rodéate de personas creadoras de contenido"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,020",
+				"to": "00:01:11,280"
+			},
+			"offsets": {
+				"from": 69020,
+				"to": 71280
+			},
+			"text": " que te sumen y que te arrastren a la corriente"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,280",
+				"to": "00:01:12,940"
+			},
+			"offsets": {
+				"from": 71280,
+				"to": 72940
+			},
+			"text": " a que estés dentro de redes sociales"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,940",
+				"to": "00:01:14,680"
+			},
+			"offsets": {
+				"from": 72940,
+				"to": 74680
+			},
+			"text": " y a que estés en vista de todas las personas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,620",
+				"to": "00:01:16,000"
+			},
+			"offsets": {
+				"from": 75620,
+				"to": 76000
+			},
+			"text": " Dale click."
+		}
+	]
+}

@@ -1,0 +1,1231 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,900"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4900
+			},
+			"text": " Una buena parte de la población, como alrededor del 50,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,900",
+				"to": "00:00:08,480"
+			},
+			"offsets": {
+				"from": 4900,
+				"to": 8480
+			},
+			"text": " arriba del 50% de los hombres ronca, cerca del 40% de las"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,480",
+				"to": "00:00:09,080"
+			},
+			"offsets": {
+				"from": 8480,
+				"to": 9080
+			},
+			"text": " mujeres."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,300",
+				"to": "00:00:13,000"
+			},
+			"offsets": {
+				"from": 9300,
+				"to": 13000
+			},
+			"text": " ¿50% de los hombres ronca? Estoy dentro de ese 50%, saludos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,000",
+				"to": "00:00:14,440"
+			},
+			"offsets": {
+				"from": 13000,
+				"to": 14440
+			},
+			"text": " a todos mis 50%."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,440",
+				"to": "00:00:15,600"
+			},
+			"offsets": {
+				"from": 14440,
+				"to": 15600
+			},
+			"text": " ¿Tú también? ¿Trocas tu hermano?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,220",
+				"to": "00:00:16,960"
+			},
+			"offsets": {
+				"from": 16220,
+				"to": 16960
+			},
+			"text": " Saludos a todos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,980",
+				"to": "00:00:19,580"
+			},
+			"offsets": {
+				"from": 16980,
+				"to": 19580
+			},
+			"text": " Pero ojo, ojo, yo lo he intentado de todo en mi defensa y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,580",
+				"to": "00:00:21,080"
+			},
+			"offsets": {
+				"from": 19580,
+				"to": 21080
+			},
+			"text": " le mando saludos a mi esposa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,740",
+				"to": "00:00:25,360"
+			},
+			"offsets": {
+				"from": 22740,
+				"to": 25360
+			},
+			"text": " Ya me operé la nariz y me dijo el doctor, si te opero la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,360",
+				"to": "00:00:27,380"
+			},
+			"offsets": {
+				"from": 25360,
+				"to": 27380
+			},
+			"text": " nariz, déjase roncar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,380",
+				"to": "00:00:31,100"
+			},
+			"offsets": {
+				"from": 27380,
+				"to": 31100
+			},
+			"text": " Hay muchos factores por los que ocurre el ronquido."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,380",
+				"to": "00:00:33,620"
+			},
+			"offsets": {
+				"from": 31380,
+				"to": 33620
+			},
+			"text": " A veces es aquí arriba, a veces es aquí abajo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,700",
+				"to": "00:00:36,580"
+			},
+			"offsets": {
+				"from": 33700,
+				"to": 36580
+			},
+			"text": " La mayor parte de las veces el ronquido peligroso es el que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,580",
+				"to": "00:00:37,840"
+			},
+			"offsets": {
+				"from": 36580,
+				"to": 37840
+			},
+			"text": " viene en el cuello."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,220",
+				"to": "00:00:42,680"
+			},
+			"offsets": {
+				"from": 38220,
+				"to": 42680
+			},
+			"text": " Perdón, ya me operé inclusive con un especialista, me quemaron,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,680",
+				"to": "00:00:45,260"
+			},
+			"offsets": {
+				"from": 42680,
+				"to": 45260
+			},
+			"text": " así parecía yo una cosa terrible."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,740",
+				"to": "00:00:47,320"
+			},
+			"offsets": {
+				"from": 45740,
+				"to": 47320
+			},
+			"text": " Le dije, lo hago por ti, mi amor, para no roncar."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,160",
+				"to": "00:00:50,860"
+			},
+			"offsets": {
+				"from": 48160,
+				"to": 50860
+			},
+			"text": " Sí disminuyó, pero sigo roncando."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,320",
+				"to": "00:00:54,600"
+			},
+			"offsets": {
+				"from": 51320,
+				"to": 54600
+			},
+			"text": " A ver, el punto del ronquido no es el molesto ruido que pudiera"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,600",
+				"to": "00:00:56,300"
+			},
+			"offsets": {
+				"from": 54600,
+				"to": 56300
+			},
+			"text": " ser para la otra persona,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,500",
+				"to": "00:00:59,480"
+			},
+			"offsets": {
+				"from": 56500,
+				"to": 59480
+			},
+			"text": " sino que el 50% de las personas que roncan pudieran llegar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,480",
+				"to": "00:01:01,540"
+			},
+			"offsets": {
+				"from": 59480,
+				"to": 61540
+			},
+			"text": " a tener apnea obstructiva del sueño."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,760",
+				"to": "00:01:04,360"
+			},
+			"offsets": {
+				"from": 61760,
+				"to": 64360
+			},
+			"text": " Imagino que ya la descartaron en tu caso porque es el punto"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,360",
+				"to": "00:01:06,120"
+			},
+			"offsets": {
+				"from": 64360,
+				"to": 66120
+			},
+			"text": " más importante que tenemos que ver."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,600",
+				"to": "00:01:09,600"
+			},
+			"offsets": {
+				"from": 66600,
+				"to": 69600
+			},
+			"text": " Porque de las personas que sí tienen apnea, como el 80% no"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,600",
+				"to": "00:01:10,300"
+			},
+			"offsets": {
+				"from": 69600,
+				"to": 70300
+			},
+			"text": " lo sabe."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,480",
+				"to": "00:01:12,220"
+			},
+			"offsets": {
+				"from": 70480,
+				"to": 72220
+			},
+			"text": " Ni siquiera se lo han diagnosticado nunca."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,340",
+				"to": "00:01:14,540"
+			},
+			"offsets": {
+				"from": 72340,
+				"to": 74540
+			},
+			"text": " ¿Qué quieres decir apnea primero?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,560",
+				"to": "00:01:19,460"
+			},
+			"offsets": {
+				"from": 74560,
+				"to": 79460
+			},
+			"text": " Yo fui con un especialista que tenía una clínica de sueño y"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,460",
+				"to": "00:01:22,800"
+			},
+			"offsets": {
+				"from": 79460,
+				"to": 82800
+			},
+			"text": " me recomendaron un CPAP, no sé si lo dije bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,860",
+				"to": "00:01:23,000"
+			},
+			"offsets": {
+				"from": 82860,
+				"to": 83000
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,560",
+				"to": "00:01:26,180"
+			},
+			"offsets": {
+				"from": 83560,
+				"to": 86180
+			},
+			"text": " Va para dormir, pero se dije, no, yo no soy Darth Vader"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,180",
+				"to": "00:01:28,020"
+			},
+			"offsets": {
+				"from": 86180,
+				"to": 88020
+			},
+			"text": " para dormir con esa chingadera."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,260",
+				"to": "00:01:28,980"
+			},
+			"offsets": {
+				"from": 88260,
+				"to": 88980
+			},
+			"text": " Tienes que saber."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,500",
+				"to": "00:01:31,060"
+			},
+			"offsets": {
+				"from": 89500,
+				"to": 91060
+			},
+			"text": " Saludos a todos los que sí ponen el CPAP."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,060",
+				"to": "00:01:32,020"
+			},
+			"offsets": {
+				"from": 91060,
+				"to": 92020
+			},
+			"text": " Saludos a todos los que usan CPAP."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,100",
+				"to": "00:01:33,100"
+			},
+			"offsets": {
+				"from": 92100,
+				"to": 93100
+			},
+			"text": " Saludos a todos los que sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,100",
+				"to": "00:01:36,400"
+			},
+			"offsets": {
+				"from": 93100,
+				"to": 96400
+			},
+			"text": " La verdad es que, de hecho, lo tengo y no lo uso en mí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,720",
+				"to": "00:01:39,530"
+			},
+			"offsets": {
+				"from": 96720,
+				"to": 99530
+			},
+			"text": " Jorge, no va a haber otra manera de quitar el ronquido y de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,530",
+				"to": "00:01:42,930"
+			},
+			"offsets": {
+				"from": 99530,
+				"to": 102930
+			},
+			"text": " que mejore tu sueño si no usas el CPAP y te voy a explicar"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,930",
+				"to": "00:01:43,400"
+			},
+			"offsets": {
+				"from": 102930,
+				"to": 103400
+			},
+			"text": " por qué."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,420",
+				"to": "00:01:43,540"
+			},
+			"offsets": {
+				"from": 103420,
+				"to": 103540
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,360",
+				"to": "00:01:45,180"
+			},
+			"offsets": {
+				"from": 104360,
+				"to": 105180
+			},
+			"text": " Primero, la apnea."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,200",
+				"to": "00:01:46,920"
+			},
+			"offsets": {
+				"from": 105200,
+				"to": 106920
+			},
+			"text": " Este podcast es que no lo vea mi mujer, si no me lo va a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,920",
+				"to": "00:01:47,580"
+			},
+			"offsets": {
+				"from": 106920,
+				"to": 107580
+			},
+			"text": " poner afuera."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,760",
+				"to": "00:01:48,780"
+			},
+			"offsets": {
+				"from": 107760,
+				"to": 108780
+			},
+			"text": " Sí, sí tiene que saberlo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,780",
+				"to": "00:01:48,960"
+			},
+			"offsets": {
+				"from": 108780,
+				"to": 108960
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,960",
+				"to": "00:01:50,780"
+			},
+			"offsets": {
+				"from": 108960,
+				"to": 110780
+			},
+			"text": " Porque no solo por ella, por ti."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,900",
+				"to": "00:01:52,820"
+			},
+			"offsets": {
+				"from": 110900,
+				"to": 112820
+			},
+			"text": " Pero, pero, pero, pero en el estudio no tengo apnea, ¿eh?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,000",
+				"to": "00:01:53,680"
+			},
+			"offsets": {
+				"from": 113000,
+				"to": 113680
+			},
+			"text": " Ah, ¿no tienes apnea?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,680",
+				"to": "00:01:54,240"
+			},
+			"offsets": {
+				"from": 113680,
+				"to": 114240
+			},
+			"text": " No, no tengo apnea."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,240",
+				"to": "00:01:55,220"
+			},
+			"offsets": {
+				"from": 114240,
+				"to": 115220
+			},
+			"text": " Ok, entonces te perdono."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,340",
+				"to": "00:01:56,560"
+			},
+			"offsets": {
+				"from": 115340,
+				"to": 116560
+			},
+			"text": " No tengo apnea, pero..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,560",
+				"to": "00:01:57,940"
+			},
+			"offsets": {
+				"from": 116560,
+				"to": 117940
+			},
+			"text": " Pero te lo recomiendo para el ruido."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,200",
+				"to": "00:01:59,240"
+			},
+			"offsets": {
+				"from": 118200,
+				"to": 119240
+			},
+			"text": " Para, sí, pues para..."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,240",
+				"to": "00:02:01,720"
+			},
+			"offsets": {
+				"from": 119240,
+				"to": 121720
+			},
+			"text": " No, entonces estamos hablando de otra condición distinta."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,140",
+				"to": "00:02:06,600"
+			},
+			"offsets": {
+				"from": 122140,
+				"to": 126600
+			},
+			"text": " En la situación de apnea es cuando haces pausa en tu respiración,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,600",
+				"to": "00:02:09,780"
+			},
+			"offsets": {
+				"from": 126600,
+				"to": 129780
+			},
+			"text": " por lo menos por 10 segundos, al menos 5 veces cada hora."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,240",
+				"to": "00:02:12,860"
+			},
+			"offsets": {
+				"from": 130240,
+				"to": 132860
+			},
+			"text": " Y hay veces que la pareja puede referirlo y decir, está"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,860",
+				"to": "00:02:13,400"
+			},
+			"offsets": {
+				"from": 132860,
+				"to": 133400
+			},
+			"text": " haciendo pausas."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,400",
+				"to": "00:02:16,290"
+			},
+			"offsets": {
+				"from": 133400,
+				"to": 136290
+			},
+			"text": " Yo lo he escuchado atragantarse después de algunos segundos"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,290",
+				"to": "00:02:17,480"
+			},
+			"offsets": {
+				"from": 136290,
+				"to": 137480
+			},
+			"text": " y que vuelve..."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,480",
+				"to": "00:02:18,000"
+			},
+			"offsets": {
+				"from": 137480,
+				"to": 138000
+			},
+			"text": " Que se encuaca."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,420",
+				"to": "00:02:18,640"
+			},
+			"offsets": {
+				"from": 138420,
+				"to": 138640
+			},
+			"text": " Claro."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,040",
+				"to": "00:02:21,290"
+			},
+			"offsets": {
+				"from": 139040,
+				"to": 141290
+			},
+			"text": " Pero a veces no lo puede referir la pareja, no lo escucha o"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,290",
+				"to": "00:02:23,080"
+			},
+			"offsets": {
+				"from": 141290,
+				"to": 143080
+			},
+			"text": " está igual de dormida que el otro."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,160",
+				"to": "00:02:23,340"
+			},
+			"offsets": {
+				"from": 143160,
+				"to": 143340
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,500",
+				"to": "00:02:26,120"
+			},
+			"offsets": {
+				"from": 143500,
+				"to": 146120
+			},
+			"text": " Entonces hay ciertos estudios que te pueden ayudar a ver"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,120",
+				"to": "00:02:28,080"
+			},
+			"offsets": {
+				"from": 146120,
+				"to": 148080
+			},
+			"text": " cómo está la respiración en la noche."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,220",
+				"to": "00:02:31,210"
+			},
+			"offsets": {
+				"from": 148220,
+				"to": 151210
+			},
+			"text": " Si estás haciendo esas pausas, imagínate qué le pasa al"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,210",
+				"to": "00:02:34,740"
+			},
+			"offsets": {
+				"from": 151210,
+				"to": 154740
+			},
+			"text": " cerebro cuando la saturación de oxígeno va cayendo de noventa"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,740",
+				"to": "00:02:36,120"
+			},
+			"offsets": {
+				"from": 154740,
+				"to": 156120
+			},
+			"text": " y tantos a setenta."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,080",
+				"to": "00:02:39,440"
+			},
+			"offsets": {
+				"from": 157080,
+				"to": 159440
+			},
+			"text": " Cuando el cerebro deja de oxigenarse, se empieza a prender"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,440",
+				"to": "00:02:42,060"
+			},
+			"offsets": {
+				"from": 159440,
+				"to": 162060
+			},
+			"text": " el estado de alerta, ese que estábamos hablando del sistema"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,060",
+				"to": "00:02:42,580"
+			},
+			"offsets": {
+				"from": 162060,
+				"to": 162580
+			},
+			"text": " simpático,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,580",
+				"to": "00:02:45,560"
+			},
+			"offsets": {
+				"from": 162580,
+				"to": 165560
+			},
+			"text": " se prende a todo lo que da porque algo está amenazando el"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,560",
+				"to": "00:02:46,840"
+			},
+			"offsets": {
+				"from": 165560,
+				"to": 166840
+			},
+			"text": " oxígeno cerebral."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,100",
+				"to": "00:02:50,440"
+			},
+			"offsets": {
+				"from": 167100,
+				"to": 170440
+			},
+			"text": " Entonces, prende todas las vías que tiene para estar alerta,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,440",
+				"to": "00:02:52,780"
+			},
+			"offsets": {
+				"from": 170440,
+				"to": 172780
+			},
+			"text": " adrenalina, cortisol, nonadrenalina."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,860",
+				"to": "00:02:56,360"
+			},
+			"offsets": {
+				"from": 172860,
+				"to": 176360
+			},
+			"text": " La gente se despierta normalmente, aunque no lo recuerda,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:56,360",
+				"to": "00:03:00,220"
+			},
+			"offsets": {
+				"from": 176360,
+				"to": 180220
+			},
+			"text": " pero se despierta agitado, con palpitaciones, inquieto,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:00,220",
+				"to": "00:03:00,900"
+			},
+			"offsets": {
+				"from": 180220,
+				"to": 180900
+			},
+			"text": " preocupado."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,320",
+				"to": "00:03:03,100"
+			},
+			"offsets": {
+				"from": 181320,
+				"to": 183100
+			},
+			"text": " Y a veces se vuelve a dormir, pero los niveles de esa"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:03,100",
+				"to": "00:03:05,740"
+			},
+			"offsets": {
+				"from": 183100,
+				"to": 185740
+			},
+			"text": " adrenalina se quedan elevados, el cortisol también."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:05,900",
+				"to": "00:03:09,790"
+			},
+			"offsets": {
+				"from": 185900,
+				"to": 189790
+			},
+			"text": " Imagínate el desgaste del corazón de estar pompeando sintiendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:09,790",
+				"to": "00:03:12,920"
+			},
+			"offsets": {
+				"from": 189790,
+				"to": 192920
+			},
+			"text": " que se le acabe el oxígeno, del hígado, de todos nuestros"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,920",
+				"to": "00:03:14,200"
+			},
+			"offsets": {
+				"from": 192920,
+				"to": 194200
+			},
+			"text": " órganos, cómo se desgasta."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:14,300",
+				"to": "00:03:17,830"
+			},
+			"offsets": {
+				"from": 194300,
+				"to": 197830
+			},
+			"text": " Entonces, es muy importante detectar si el ronquido está asociado"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:17,830",
+				"to": "00:03:18,820"
+			},
+			"offsets": {
+				"from": 197830,
+				"to": 198820
+			},
+			"text": " con apnea o no."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:18,900",
+				"to": "00:03:22,000"
+			},
+			"offsets": {
+				"from": 198900,
+				"to": 202000
+			},
+			"text": " Así que si nos están escuchando y roncan, lejos de ser un"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:22,000",
+				"to": "00:03:25,460"
+			},
+			"offsets": {
+				"from": 202000,
+				"to": 205460
+			},
+			"text": " tema chistoso, gracioso, es un tema que se tiene que revisar"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:25,460",
+				"to": "00:03:27,100"
+			},
+			"offsets": {
+				"from": 205460,
+				"to": 207100
+			},
+			"text": " para ver si no está habiendo apnea de sueño."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:27,180",
+				"to": "00:03:30,540"
+			},
+			"offsets": {
+				"from": 207180,
+				"to": 210540
+			},
+			"text": " Porque si sí, si les ponen un CPAP, el CPAP es una máquina"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:30,540",
+				"to": "00:03:34,110"
+			},
+			"offsets": {
+				"from": 210540,
+				"to": 214110
+			},
+			"text": " que avienta aire a presión para volver a abrir las vías aéreas"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:34,110",
+				"to": "00:03:36,800"
+			},
+			"offsets": {
+				"from": 214110,
+				"to": 216800
+			},
+			"text": " y que puedas respirar bien y oxigenarte."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:37,420",
+				"to": "00:03:40,960"
+			},
+			"offsets": {
+				"from": 217420,
+				"to": 220960
+			},
+			"text": " Sí, sí es incómodo, ya no es tanto como dar, pero cada vez"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:40,960",
+				"to": "00:03:45,340"
+			},
+			"offsets": {
+				"from": 220960,
+				"to": 225340
+			},
+			"text": " hay más dispositivos y adaptaciones de las mascarillas para"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:45,340",
+				"to": "00:03:49,020"
+			},
+			"offsets": {
+				"from": 225340,
+				"to": 229020
+			},
+			"text": " poder hacerlo más cómodo, más portátil, más fácil y que"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:49,020",
+				"to": "00:03:50,820"
+			},
+			"offsets": {
+				"from": 229020,
+				"to": 230820
+			},
+			"text": " puedan respirar durante la noche."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:50,820",
+				"to": "00:03:53,440"
+			},
+			"offsets": {
+				"from": 230820,
+				"to": 233440
+			},
+			"text": " Porque esto les quita el reflujo, les baja la presión arterial,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:53,440",
+				"to": "00:03:55,220"
+			},
+			"offsets": {
+				"from": 233440,
+				"to": 235220
+			},
+			"text": " les quita el dolor de cabeza en la mañana."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:55,760",
+				"to": "00:03:58,740"
+			},
+			"offsets": {
+				"from": 235760,
+				"to": 238740
+			},
+			"text": " Si eres una persona que se levanta con dolor de cabeza, con"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:58,740",
+				"to": "00:04:01,520"
+			},
+			"offsets": {
+				"from": 238740,
+				"to": 241520
+			},
+			"text": " la boca seca, que además de ser ronquido estás cansado"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:01,520",
+				"to": "00:04:05,020"
+			},
+			"offsets": {
+				"from": 241520,
+				"to": 245020
+			},
+			"text": " durante el día o te estás quedando dormido a cada rato"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:05,020",
+				"to": "00:04:08,070"
+			},
+			"offsets": {
+				"from": 245020,
+				"to": 248070
+			},
+			"text": " porque vas de copiloto en el coche y te quedas dormido, vas"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:08,070",
+				"to": "00:04:09,200"
+			},
+			"offsets": {
+				"from": 248070,
+				"to": 249200
+			},
+			"text": " al cine y te quedas dormido."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:09,560",
+				"to": "00:04:12,740"
+			},
+			"offsets": {
+				"from": 249560,
+				"to": 252740
+			},
+			"text": " Esas son señales de alerta para pensar que el ronquido va"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:12,740",
+				"to": "00:04:14,880"
+			},
+			"offsets": {
+				"from": 252740,
+				"to": 254880
+			},
+			"text": " más allá de un ruido incómodo."
+		}
+	]
+}

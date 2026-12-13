@@ -1,0 +1,1550 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,440"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2440
+			},
+			"text": " Nosotros tenemos un sistema que se llama sistema nervioso"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,440",
+				"to": "00:00:03,020"
+			},
+			"offsets": {
+				"from": 2440,
+				"to": 3020
+			},
+			"text": " autónomo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,260",
+				"to": "00:00:06,480"
+			},
+			"offsets": {
+				"from": 3260,
+				"to": 6480
+			},
+			"text": " Es el que rige todo nuestro, todas las cosas en nuestro"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,480",
+				"to": "00:00:08,580"
+			},
+			"offsets": {
+				"from": 6480,
+				"to": 8580
+			},
+			"text": " cuerpo que son automáticas y no tienes que pensar en ellas."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,660",
+				"to": "00:00:11,420"
+			},
+			"offsets": {
+				"from": 8660,
+				"to": 11420
+			},
+			"text": " Tu frecuencia cardíaca, tu digestión, tu temperatura, la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,420",
+				"to": "00:00:13,440"
+			},
+			"offsets": {
+				"from": 11420,
+				"to": 13440
+			},
+			"text": " presión de los vasos sanguíneos, etc."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,920",
+				"to": "00:00:17,140"
+			},
+			"offsets": {
+				"from": 13920,
+				"to": 17140
+			},
+			"text": " Y ese sistema puede irse hacia ayudarte a sobrevivir, y se"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,140",
+				"to": "00:00:20,620"
+			},
+			"offsets": {
+				"from": 17140,
+				"to": 20620
+			},
+			"text": " llama sistema nervioso simpático, el sistema de alerta,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,280",
+				"to": "00:00:25,460"
+			},
+			"offsets": {
+				"from": 21280,
+				"to": 25460
+			},
+			"text": " o el sistema de calma o sistema nervioso parasimpático, que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,460",
+				"to": "00:00:28,140"
+			},
+			"offsets": {
+				"from": 25460,
+				"to": 28140
+			},
+			"text": " es el que te ayuda a trascender."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,140",
+				"to": "00:00:31,040"
+			},
+			"offsets": {
+				"from": 28140,
+				"to": 31040
+			},
+			"text": " Y no puedo activar los dos al mismo tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,600",
+				"to": "00:00:33,950"
+			},
+			"offsets": {
+				"from": 31600,
+				"to": 33950
+			},
+			"text": " Tienen dos vías distintas, tienen nervios específicos, o"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,950",
+				"to": "00:00:36,610"
+			},
+			"offsets": {
+				"from": 33950,
+				"to": 36610
+			},
+			"text": " sea, no es una cuestión hippie que yo nada más estoy aquí"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,610",
+				"to": "00:00:37,600"
+			},
+			"offsets": {
+				"from": 36610,
+				"to": 37600
+			},
+			"text": " platicando."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,700",
+				"to": "00:00:41,450"
+			},
+			"offsets": {
+				"from": 37700,
+				"to": 41450
+			},
+			"text": " Es una cuestión tangible, en donde cada uno de estos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,450",
+				"to": "00:00:45,560"
+			},
+			"offsets": {
+				"from": 41450,
+				"to": 45560
+			},
+			"text": " sistemas tiene incluso sus vías específicas, sus nervios"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,560",
+				"to": "00:00:47,140"
+			},
+			"offsets": {
+				"from": 45560,
+				"to": 47140
+			},
+			"text": " específicos y su forma de estimular."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,940",
+				"to": "00:00:50,520"
+			},
+			"offsets": {
+				"from": 47940,
+				"to": 50520
+			},
+			"text": " Imagínate, y hay un libro, hay un autor muy interesante que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,520",
+				"to": "00:00:52,140"
+			},
+			"offsets": {
+				"from": 50520,
+				"to": 52140
+			},
+			"text": " se llama Robert Sapolsky,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,560",
+				"to": "00:00:55,250"
+			},
+			"offsets": {
+				"from": 52560,
+				"to": 55250
+			},
+			"text": " que ha estudiado mucho el sistema del estrés en el cuerpo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,250",
+				"to": "00:00:57,820"
+			},
+			"offsets": {
+				"from": 55250,
+				"to": 57820
+			},
+			"text": " humano y cómo diferencia de los animales."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,820",
+				"to": "00:01:00,710"
+			},
+			"offsets": {
+				"from": 57820,
+				"to": 60710
+			},
+			"text": " Si un animal tiene que escapar porque lo está persiguiendo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,710",
+				"to": "00:01:03,380"
+			},
+			"offsets": {
+				"from": 60710,
+				"to": 63380
+			},
+			"text": " imagínate una cebra la está persiguiendo un león y tiene"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,380",
+				"to": "00:01:04,220"
+			},
+			"offsets": {
+				"from": 63380,
+				"to": 64220
+			},
+			"text": " que escapar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,480",
+				"to": "00:01:06,940"
+			},
+			"offsets": {
+				"from": 64480,
+				"to": 66940
+			},
+			"text": " tiene que activar su sistema de alerta a todo lo que da."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,300",
+				"to": "00:01:09,770"
+			},
+			"offsets": {
+				"from": 67300,
+				"to": 69770
+			},
+			"text": " El día que se te cerraron y te sacan una p***, sacas tu"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,770",
+				"to": "00:01:12,210"
+			},
+			"offsets": {
+				"from": 69770,
+				"to": 72210
+			},
+			"text": " sistema de alerta a todo lo que da porque es el que te va a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,210",
+				"to": "00:01:13,420"
+			},
+			"offsets": {
+				"from": 72210,
+				"to": 73420
+			},
+			"text": " ayudar a sobrevivir."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,760",
+				"to": "00:01:16,000"
+			},
+			"offsets": {
+				"from": 73760,
+				"to": 76000
+			},
+			"text": " Si Dios no lo quiera, te hubieran dado un balazo. En ese"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,000",
+				"to": "00:01:19,840"
+			},
+			"offsets": {
+				"from": 76000,
+				"to": 79840
+			},
+			"text": " momento necesitabas cicatrizar, necesitabas hacer inflamación,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,840",
+				"to": "00:01:22,160"
+			},
+			"offsets": {
+				"from": 79840,
+				"to": 82160
+			},
+			"text": " necesitabas que tu frecuencia cardíaca suba,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,480",
+				"to": "00:01:25,060"
+			},
+			"offsets": {
+				"from": 82480,
+				"to": 85060
+			},
+			"text": " huir si tenías que escapar de ahí. Probablemente te subiste"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,060",
+				"to": "00:01:27,890"
+			},
+			"offsets": {
+				"from": 85060,
+				"to": 87890
+			},
+			"text": " a tu carro, no pasó nada, pero tu sistema de alerta estaba"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,890",
+				"to": "00:01:30,560"
+			},
+			"offsets": {
+				"from": 87890,
+				"to": 90560
+			},
+			"text": " a todo lo que daba para zafarte de esa situación."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,140",
+				"to": "00:01:33,760"
+			},
+			"offsets": {
+				"from": 91140,
+				"to": 93760
+			},
+			"text": " Entonces no es un problema tener el sistema de alerta, al"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,760",
+				"to": "00:01:35,420"
+			},
+			"offsets": {
+				"from": 93760,
+				"to": 95420
+			},
+			"text": " revés, nos ayuda a sobrevivir."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,220",
+				"to": "00:01:39,440"
+			},
+			"offsets": {
+				"from": 96220,
+				"to": 99440
+			},
+			"text": " Después, cuando llegas a tu casa, termina la situación"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,440",
+				"to": "00:01:42,650"
+			},
+			"offsets": {
+				"from": 99440,
+				"to": 102650
+			},
+			"text": " grave, lo ideal hubiera sido que puedas activar el sistema"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,650",
+				"to": "00:01:43,460"
+			},
+			"offsets": {
+				"from": 102650,
+				"to": 103460
+			},
+			"text": " de calma."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,800",
+				"to": "00:01:45,940"
+			},
+			"offsets": {
+				"from": 103800,
+				"to": 105940
+			},
+			"text": " Se pasó el sistema de alerta, el sistema de calma ahora te"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,940",
+				"to": "00:01:48,710"
+			},
+			"offsets": {
+				"from": 105940,
+				"to": 108710
+			},
+			"text": " ayuda a bajar la frecuencia cardíaca, a sudar para volver a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,710",
+				"to": "00:01:50,020"
+			},
+			"offsets": {
+				"from": 108710,
+				"to": 110020
+			},
+			"text": " regular tu temperatura,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,800",
+				"to": "00:01:53,160"
+			},
+			"offsets": {
+				"from": 110800,
+				"to": 113160
+			},
+			"text": " tu corazón empieza a latir más lento y ya está."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,700",
+				"to": "00:01:55,620"
+			},
+			"offsets": {
+				"from": 113700,
+				"to": 115620
+			},
+			"text": " Esa cebra que viene perseguida por el león."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,040",
+				"to": "00:01:58,380"
+			},
+			"offsets": {
+				"from": 116040,
+				"to": 118380
+			},
+			"text": " Cuando el león ya cazó, imagínate que no la cazó a ella y"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,380",
+				"to": "00:02:02,860"
+			},
+			"offsets": {
+				"from": 118380,
+				"to": 122860
+			},
+			"text": " la cazó a su prima, le da igual, ya vio que ya cazó, ya"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,860",
+				"to": "00:02:05,200"
+			},
+			"offsets": {
+				"from": 122860,
+				"to": 125200
+			},
+			"text": " está comiendo y ya no la pescó a ella."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,840",
+				"to": "00:02:07,220"
+			},
+			"offsets": {
+				"from": 125840,
+				"to": 127220
+			},
+			"text": " Y entonces, ¿qué puede hacer el animal?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,460",
+				"to": "00:02:10,160"
+			},
+			"offsets": {
+				"from": 127460,
+				"to": 130160
+			},
+			"text": " Switchar muy fácil del estado de alerta al estado de calma,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,160",
+				"to": "00:02:13,450"
+			},
+			"offsets": {
+				"from": 130160,
+				"to": 133450
+			},
+			"text": " tan fácil que podría estar pastando ahí al lado del león"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,450",
+				"to": "00:02:15,740"
+			},
+			"offsets": {
+				"from": 133450,
+				"to": 135740
+			},
+			"text": " comiéndose a su prima, ¿cierto?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,660",
+				"to": "00:02:19,080"
+			},
+			"offsets": {
+				"from": 136660,
+				"to": 139080
+			},
+			"text": " El ser humano no puede hacer ese switch tan fácil y cada"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,080",
+				"to": "00:02:20,580"
+			},
+			"offsets": {
+				"from": 139080,
+				"to": 140580
+			},
+			"text": " vez lo perdemos más."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,820",
+				"to": "00:02:21,220"
+			},
+			"offsets": {
+				"from": 140820,
+				"to": 141220
+			},
+			"text": " Cierto."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,440",
+				"to": "00:02:24,660"
+			},
+			"offsets": {
+				"from": 141440,
+				"to": 144660
+			},
+			"text": " Porque los estimuladores del estado de alerta no solamente"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,660",
+				"to": "00:02:28,250"
+			},
+			"offsets": {
+				"from": 144660,
+				"to": 148250
+			},
+			"text": " es el león que te viene persiguiendo, también es la imaginación"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,250",
+				"to": "00:02:30,440"
+			},
+			"offsets": {
+				"from": 148250,
+				"to": 150440
+			},
+			"text": " que tienes del león persiguiéndote."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,760",
+				"to": "00:02:33,510"
+			},
+			"offsets": {
+				"from": 150760,
+				"to": 153510
+			},
+			"text": " Esto quiere decir que con solo imaginar, el ser humano"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,510",
+				"to": "00:02:36,560"
+			},
+			"offsets": {
+				"from": 153510,
+				"to": 156560
+			},
+			"text": " tiene la capacidad de prender el estado de alerta."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,880",
+				"to": "00:02:39,670"
+			},
+			"offsets": {
+				"from": 156880,
+				"to": 159670
+			},
+			"text": " A eso súmale los microestresores que tenemos todos los días,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,670",
+				"to": "00:02:43,360"
+			},
+			"offsets": {
+				"from": 159670,
+				"to": 163360
+			},
+			"text": " tú tal vez no tanto, yo que vivo en Ciudad de México, el tráfico,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,360",
+				"to": "00:02:45,500"
+			},
+			"offsets": {
+				"from": 163360,
+				"to": 165500
+			},
+			"text": " las notificaciones que llegan a cada rato."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,500",
+				"to": "00:02:48,720"
+			},
+			"offsets": {
+				"from": 165500,
+				"to": 168720
+			},
+			"text": " Hay muchos estresores que el acumulo y la suma nos están"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:48,720",
+				"to": "00:02:51,760"
+			},
+			"offsets": {
+				"from": 168720,
+				"to": 171760
+			},
+			"text": " haciendo que el sistema nervioso, en lugar de estar neutro"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:51,760",
+				"to": "00:02:54,760"
+			},
+			"offsets": {
+				"from": 171760,
+				"to": 174760
+			},
+			"text": " y pasar del estado de alerta al estado de calma y switchar"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,760",
+				"to": "00:02:57,660"
+			},
+			"offsets": {
+				"from": 174760,
+				"to": 177660
+			},
+			"text": " fácil y hacer ese cambio, no estamos pudiendo."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,020",
+				"to": "00:02:58,240"
+			},
+			"offsets": {
+				"from": 178020,
+				"to": 178240
+			},
+			"text": " Ok."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,420",
+				"to": "00:03:01,210"
+			},
+			"offsets": {
+				"from": 178420,
+				"to": 181210
+			},
+			"text": " Entonces, ¿qué pasa? Se queda hiperactivo el estado de"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,210",
+				"to": "00:03:04,730"
+			},
+			"offsets": {
+				"from": 181210,
+				"to": 184730
+			},
+			"text": " alerta, una hiper simpaticotonía, un estado de alerta, haz"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:04,730",
+				"to": "00:03:08,160"
+			},
+			"offsets": {
+				"from": 184730,
+				"to": 188160
+			},
+			"text": " de cuenta que el botón de on se quedó oprimido y ya está."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:08,940",
+				"to": "00:03:12,820"
+			},
+			"offsets": {
+				"from": 188940,
+				"to": 192820
+			},
+			"text": " La melatonina no va a ser suficiente para desatascar el botón."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,820",
+				"to": "00:03:15,960"
+			},
+			"offsets": {
+				"from": 192820,
+				"to": 195960
+			},
+			"text": " Necesitamos encontrar una manera de volver a activar al"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:15,960",
+				"to": "00:03:18,970"
+			},
+			"offsets": {
+				"from": 195960,
+				"to": 198970
+			},
+			"text": " sistema parasimpático y tiene que hacer contrapeso"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:18,970",
+				"to": "00:03:21,500"
+			},
+			"offsets": {
+				"from": 198970,
+				"to": 201500
+			},
+			"text": " suficiente para desatascar ese botón."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:22,160",
+				"to": "00:03:24,770"
+			},
+			"offsets": {
+				"from": 202160,
+				"to": 204770
+			},
+			"text": " Ahora, volviendo un poco al tema del cortisol, porque tiene"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:24,770",
+				"to": "00:03:27,800"
+			},
+			"offsets": {
+				"from": 204770,
+				"to": 207800
+			},
+			"text": " mucho que ver en este momento, hay una curva que nosotros"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:27,800",
+				"to": "00:03:30,220"
+			},
+			"offsets": {
+				"from": 207800,
+				"to": 210220
+			},
+			"text": " tenemos. ¿Has escuchado hablar del cortisol?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:30,660",
+				"to": "00:03:31,780"
+			},
+			"offsets": {
+				"from": 210660,
+				"to": 211780
+			},
+			"text": " He escuchado hablar del cortisol."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:32,040",
+				"to": "00:03:34,060"
+			},
+			"offsets": {
+				"from": 212040,
+				"to": 214060
+			},
+			"text": " Tiene mala fama, ¿no? ¿Qué le conoces al cortisol?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:35,060",
+				"to": "00:03:38,510"
+			},
+			"offsets": {
+				"from": 215060,
+				"to": 218510
+			},
+			"text": " Pues es que es malo, que si se sube, porque si se sube, que"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:38,510",
+				"to": "00:03:41,620"
+			},
+			"offsets": {
+				"from": 218510,
+				"to": 221620
+			},
+			"text": " si se sube, que hasta te puede dar un infierno."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:42,180",
+				"to": "00:03:45,460"
+			},
+			"offsets": {
+				"from": 222180,
+				"to": 225460
+			},
+			"text": " Correcto, pero déjame te digo que el cortisol no es malo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:45,460",
+				"to": "00:03:47,660"
+			},
+			"offsets": {
+				"from": 225460,
+				"to": 227660
+			},
+			"text": " El cortisol es necesario y necesitamos elevarlo en la"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:47,660",
+				"to": "00:03:48,160"
+			},
+			"offsets": {
+				"from": 227660,
+				"to": 228160
+			},
+			"text": " mañana."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:48,280",
+				"to": "00:03:51,440"
+			},
+			"offsets": {
+				"from": 228280,
+				"to": 231440
+			},
+			"text": " El cortisol es la hormona que te ayuda a tener buen estado"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:51,440",
+				"to": "00:03:55,000"
+			},
+			"offsets": {
+				"from": 231440,
+				"to": 235000
+			},
+			"text": " de ánimo, a tener energía, a ser creativo, a hacer ejercicio,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:55,000",
+				"to": "00:03:55,820"
+			},
+			"offsets": {
+				"from": 235000,
+				"to": 235820
+			},
+			"text": " todo eso."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:56,420",
+				"to": "00:03:58,950"
+			},
+			"offsets": {
+				"from": 236420,
+				"to": 238950
+			},
+			"text": " Entonces, lo que nosotros necesitamos es que en la mañana,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:58,950",
+				"to": "00:04:01,900"
+			},
+			"offsets": {
+				"from": 238950,
+				"to": 241900
+			},
+			"text": " al despertar, el cortisol se eleve la primera hora."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:02,580",
+				"to": "00:04:05,350"
+			},
+			"offsets": {
+				"from": 242580,
+				"to": 245350
+			},
+			"text": " Y esa elevación también te va a permitir que vaya bajando a"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:05,350",
+				"to": "00:04:06,400"
+			},
+			"offsets": {
+				"from": 245350,
+				"to": 246400
+			},
+			"text": " lo largo del día."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:06,860",
+				"to": "00:04:09,550"
+			},
+			"offsets": {
+				"from": 246860,
+				"to": 249550
+			},
+			"text": " Entonces, si en la noche el cortisol baja, tú estás más"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:09,550",
+				"to": "00:04:12,390"
+			},
+			"offsets": {
+				"from": 249550,
+				"to": 252390
+			},
+			"text": " tranquilo y puedes dormirte, pero en la mañana lo quieres"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:12,390",
+				"to": "00:04:12,880"
+			},
+			"offsets": {
+				"from": 252390,
+				"to": 252880
+			},
+			"text": " elevado."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:13,380",
+				"to": "00:04:17,140"
+			},
+			"offsets": {
+				"from": 253380,
+				"to": 257140
+			},
+			"text": " Y es, digamos, la hormona contrarreguladora de la melatonina."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:17,320",
+				"to": "00:04:20,540"
+			},
+			"offsets": {
+				"from": 257320,
+				"to": 260540
+			},
+			"text": " La melatonina la tienes muy bajita en la mañana y va subiendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:20,540",
+				"to": "00:04:23,600"
+			},
+			"offsets": {
+				"from": 260540,
+				"to": 263600
+			},
+			"text": " al grado que en la noche necesita subir para mantener tu"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:23,600",
+				"to": "00:04:24,880"
+			},
+			"offsets": {
+				"from": 263600,
+				"to": 264880
+			},
+			"text": " noche completa."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:25,320",
+				"to": "00:04:27,980"
+			},
+			"offsets": {
+				"from": 265320,
+				"to": 267980
+			},
+			"text": " Entonces, ¿qué baja la melatonina? Decíamos, la pantalla."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:28,500",
+				"to": "00:04:31,790"
+			},
+			"offsets": {
+				"from": 268500,
+				"to": 271790
+			},
+			"text": " El cortisol, cuando nosotros estamos con una sobreproducción"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:31,790",
+				"to": "00:04:35,840"
+			},
+			"offsets": {
+				"from": 271790,
+				"to": 275840
+			},
+			"text": " o estamos continuamente pidiéndole el cortisol a las adrenales,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:35,920",
+				"to": "00:04:38,260"
+			},
+			"offsets": {
+				"from": 275920,
+				"to": 278260
+			},
+			"text": " que son unas glándulas ahí en forma de frijolito arriba de"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:38,260",
+				"to": "00:04:40,480"
+			},
+			"offsets": {
+				"from": 278260,
+				"to": 280480
+			},
+			"text": " los riñones, que son las que lo producen,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:40,860",
+				"to": "00:04:44,080"
+			},
+			"offsets": {
+				"from": 280860,
+				"to": 284080
+			},
+			"text": " si constantemente estoy sintiendo que alguien me persigue,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:44,080",
+				"to": "00:04:47,220"
+			},
+			"offsets": {
+				"from": 284080,
+				"to": 287220
+			},
+			"text": " que alguien amenaza mi seguridad de cualquier tipo."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:47,220",
+				"to": "00:04:50,440"
+			},
+			"offsets": {
+				"from": 287220,
+				"to": 290440
+			},
+			"text": " Ya tú tuviste los dos ejemplos, quien amenaza tu seguridad"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:50,440",
+				"to": "00:04:52,400"
+			},
+			"offsets": {
+				"from": 290440,
+				"to": 292400
+			},
+			"text": " literalmente, físicamente hablando,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:52,860",
+				"to": "00:04:56,080"
+			},
+			"offsets": {
+				"from": 292860,
+				"to": 296080
+			},
+			"text": " y quien amenaza tu seguridad intelectualmente, laboralmente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:56,080",
+				"to": "00:04:57,540"
+			},
+			"offsets": {
+				"from": 296080,
+				"to": 297540
+			},
+			"text": " económicamente hablando."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:57,860",
+				"to": "00:05:00,940"
+			},
+			"offsets": {
+				"from": 297860,
+				"to": 300940
+			},
+			"text": " Entonces, si te fijas, el cerebro no hace distinción."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:01,240",
+				"to": "00:05:03,580"
+			},
+			"offsets": {
+				"from": 301240,
+				"to": 303580
+			},
+			"text": " Ya sé que alguien te apunte con una p*** o que alguien amenace"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:03,580",
+				"to": "00:05:04,460"
+			},
+			"offsets": {
+				"from": 303580,
+				"to": 304460
+			},
+			"text": " todo tu negocio."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:05,160",
+				"to": "00:05:08,220"
+			},
+			"offsets": {
+				"from": 305160,
+				"to": 308220
+			},
+			"text": " El sistema se llama, el sistema de estrés es genérico."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:08,480",
+				"to": "00:05:11,820"
+			},
+			"offsets": {
+				"from": 308480,
+				"to": 311820
+			},
+			"text": " No hace diferencia ante lo que ves, ante lo que imaginas."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:12,360",
+				"to": "00:05:13,380"
+			},
+			"offsets": {
+				"from": 312360,
+				"to": 313380
+			},
+			"text": " Y ese es el problema."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:13,520",
+				"to": "00:05:16,720"
+			},
+			"offsets": {
+				"from": 313520,
+				"to": 316720
+			},
+			"text": " Entonces, empiezas a segregar demasiada hormona del estrés."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:16,940",
+				"to": "00:05:18,820"
+			},
+			"offsets": {
+				"from": 316940,
+				"to": 318820
+			},
+			"text": " Entonces, no puedes sentirte en seguridad."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:19,060",
+				"to": "00:05:21,380"
+			},
+			"offsets": {
+				"from": 319060,
+				"to": 321380
+			},
+			"text": " Para dormir necesitamos sentirnos seguros."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:21,720",
+				"to": "00:05:25,280"
+			},
+			"offsets": {
+				"from": 321720,
+				"to": 325280
+			},
+			"text": " Para muchas personas eso implica abrazar a alguien."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:25,860",
+				"to": "00:05:27,780"
+			},
+			"offsets": {
+				"from": 325860,
+				"to": 327780
+			},
+			"text": " Para otras personas es dormir con su perro."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:28,260",
+				"to": "00:05:29,840"
+			},
+			"offsets": {
+				"from": 328260,
+				"to": 329840
+			},
+			"text": " Para otros es cerrar la puerta."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:30,320",
+				"to": "00:05:32,660"
+			},
+			"offsets": {
+				"from": 330320,
+				"to": 332660
+			},
+			"text": " Pero el punto es que el sistema tiene que sentir cierta"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:32,660",
+				"to": "00:05:35,780"
+			},
+			"offsets": {
+				"from": 332660,
+				"to": 335780
+			},
+			"text": " seguridad para poder inducir esa calidad de sueño."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:36,640",
+				"to": "00:05:39,840"
+			},
+			"offsets": {
+				"from": 336640,
+				"to": 339840
+			},
+			"text": " Entonces, la realidad es que el cortisol no es el problema,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:39,840",
+				"to": "00:05:41,460"
+			},
+			"offsets": {
+				"from": 339840,
+				"to": 341460
+			},
+			"text": " es la sobreproducción."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:41,920",
+				"to": "00:05:44,280"
+			},
+			"offsets": {
+				"from": 341920,
+				"to": 344280
+			},
+			"text": " Cortisol, adrenalina, noradrenalina."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:44,280",
+				"to": "00:05:48,040"
+			},
+			"offsets": {
+				"from": 344280,
+				"to": 348040
+			},
+			"text": " Y déjame te digo que si cortisol, te suena la palabra parecida"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:48,040",
+				"to": "00:05:50,260"
+			},
+			"offsets": {
+				"from": 348040,
+				"to": 350260
+			},
+			"text": " a cortisona, es porque es lo mismo."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:50,660",
+				"to": "00:05:53,880"
+			},
+			"offsets": {
+				"from": 350660,
+				"to": 353880
+			},
+			"text": " Solamente que cortisol es la forma interna, la forma"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:53,880",
+				"to": "00:05:56,850"
+			},
+			"offsets": {
+				"from": 353880,
+				"to": 356850
+			},
+			"text": " natural del cuerpo de producirla y cortisona es la forma"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:56,850",
+				"to": "00:05:57,460"
+			},
+			"offsets": {
+				"from": 356850,
+				"to": 357460
+			},
+			"text": " sintética."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:57,600",
+				"to": "00:06:00,110"
+			},
+			"offsets": {
+				"from": 357600,
+				"to": 360110
+			},
+			"text": " Entonces, hace mucho sentido que en su momento, cuando tú"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:00,110",
+				"to": "00:06:03,230"
+			},
+			"offsets": {
+				"from": 360110,
+				"to": 363230
+			},
+			"text": " tomaste cortisona, pues te estaban dando hormona de alguna"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:03,230",
+				"to": "00:06:05,900"
+			},
+			"offsets": {
+				"from": 363230,
+				"to": 365900
+			},
+			"text": " manera de estrés, de sobrevivencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:06,020",
+				"to": "00:06:08,360"
+			},
+			"offsets": {
+				"from": 366020,
+				"to": 368360
+			},
+			"text": " Y que en su momento estaba indicada y era necesaria."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:08,360",
+				"to": "00:06:13,830"
+			},
+			"offsets": {
+				"from": 368360,
+				"to": 373830
+			},
+			"text": " Pero es contraria a lo que se requiere para poder dormir"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:13,830",
+				"to": "00:06:14,240"
+			},
+			"offsets": {
+				"from": 373830,
+				"to": 374240
+			},
+			"text": " bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:14,280",
+				"to": "00:06:17,940"
+			},
+			"offsets": {
+				"from": 374280,
+				"to": 377940
+			},
+			"text": " ¡Gracias por ver el video!"
+		}
+	]
+}

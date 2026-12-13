@@ -1,0 +1,571 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,120",
+				"to": "00:00:02,360"
+			},
+			"offsets": {
+				"from": 120,
+				"to": 2360
+			},
+			"text": " Cinco cosas que no envidiarías de mí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,500",
+				"to": "00:00:05,200"
+			},
+			"offsets": {
+				"from": 2500,
+				"to": 5200
+			},
+			"text": " Número uno, tengo psoriasis desde que tengo 18 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,380",
+				"to": "00:00:07,340"
+			},
+			"offsets": {
+				"from": 5380,
+				"to": 7340
+			},
+			"text": " Entonces, cuando hace mucho frío, cuando hace mucho calor,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,440",
+				"to": "00:00:09,240"
+			},
+			"offsets": {
+				"from": 7440,
+				"to": 9240
+			},
+			"text": " me salen unas pequeñas erupciones en el cuerpo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,600",
+				"to": "00:00:12,820"
+			},
+			"offsets": {
+				"from": 9600,
+				"to": 12820
+			},
+			"text": " Ya me acepté, ya me amé, pero no te recomiendo vivir con psoriasis."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,280",
+				"to": "00:00:15,000"
+			},
+			"offsets": {
+				"from": 13280,
+				"to": 15000
+			},
+			"text": " Ronco. Me he hecho dos operaciones."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,120",
+				"to": "00:00:17,580"
+			},
+			"offsets": {
+				"from": 15120,
+				"to": 17580
+			},
+			"text": " Me operé la nariz para no roncar. He bajado de peso."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,040",
+				"to": "00:00:20,000"
+			},
+			"offsets": {
+				"from": 18040,
+				"to": 20000
+			},
+			"text": " Me hicieron una operación con las amigdalas acá."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,380",
+				"to": "00:00:21,680"
+			},
+			"offsets": {
+				"from": 20380,
+				"to": 21680
+			},
+			"text": " Me quemaron con láser."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,060",
+				"to": "00:00:24,900"
+			},
+			"offsets": {
+				"from": 22060,
+				"to": 24900
+			},
+			"text": " A mí y a Nayo, me acuerdo que fuimos los dos, sigo roncando."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,200",
+				"to": "00:00:27,420"
+			},
+			"offsets": {
+				"from": 25200,
+				"to": 27420
+			},
+			"text": " Tercer cosa, los ojos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,420",
+				"to": "00:00:29,440"
+			},
+			"offsets": {
+				"from": 27420,
+				"to": 29440
+			},
+			"text": " Tuve un accidente cuando tenía 18 años."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,560",
+				"to": "00:00:31,020"
+			},
+			"offsets": {
+				"from": 29560,
+				"to": 31020
+			},
+			"text": " Chocamos contra las amigdalas en un tráiler."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,280",
+				"to": "00:00:33,400"
+			},
+			"offsets": {
+				"from": 31280,
+				"to": 33400
+			},
+			"text": " Entonces, todo el tiempo me pueden salir granitos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,400",
+				"to": "00:00:35,000"
+			},
+			"offsets": {
+				"from": 33400,
+				"to": 35000
+			},
+			"text": " si no me pongo gotas todos los días"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,000",
+				"to": "00:00:37,740"
+			},
+			"offsets": {
+				"from": 35000,
+				"to": 37740
+			},
+			"text": " o si no me limpio los párpados y de que no lubrico."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,860",
+				"to": "00:00:41,060"
+			},
+			"offsets": {
+				"from": 37860,
+				"to": 41060
+			},
+			"text": " Entonces, se me olvida parpadear de forma consciente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,220",
+				"to": "00:00:45,440"
+			},
+			"offsets": {
+				"from": 41220,
+				"to": 45440
+			},
+			"text": " Cuarta cosa, tengo contromalacia en mi rodilla izquierda"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,440",
+				"to": "00:00:48,660"
+			},
+			"offsets": {
+				"from": 45440,
+				"to": 48660
+			},
+			"text": " derivado del fútbol, derivado del tenis."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,880",
+				"to": "00:00:51,680"
+			},
+			"offsets": {
+				"from": 48880,
+				"to": 51680
+			},
+			"text": " Pero he aprendido con mi queridísimo Juan Pablo de Bioquinesi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,680",
+				"to": "00:00:55,700"
+			},
+			"offsets": {
+				"from": 51680,
+				"to": 55700
+			},
+			"text": " que necesito tener las cargas, equilibrarlas y fortalecer."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,700",
+				"to": "00:00:59,080"
+			},
+			"offsets": {
+				"from": 55700,
+				"to": 59080
+			},
+			"text": " Y la quinta, y tiene que ver con una historia un poco incómoda."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,320",
+				"to": "00:01:01,720"
+			},
+			"offsets": {
+				"from": 59320,
+				"to": 61720
+			},
+			"text": " Resulta que un día estaba en un evento entre 3,000 personas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,060",
+				"to": "00:01:03,970"
+			},
+			"offsets": {
+				"from": 62060,
+				"to": 63970
+			},
+			"text": " Yo sé que mi velocidad de crecimiento en la industria es"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,970",
+				"to": "00:01:04,280"
+			},
+			"offsets": {
+				"from": 63970,
+				"to": 64280
+			},
+			"text": " superior"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,280",
+				"to": "00:01:06,940"
+			},
+			"offsets": {
+				"from": 64280,
+				"to": 66940
+			},
+			"text": " a mucha gente que tiene 10 o 15 años como speaker."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,240",
+				"to": "00:01:10,460"
+			},
+			"offsets": {
+				"from": 67240,
+				"to": 70460
+			},
+			"text": " Y entonces, se acercó un conferencista que tiene 12 años"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,460",
+				"to": "00:01:11,820"
+			},
+			"offsets": {
+				"from": 70460,
+				"to": 71820
+			},
+			"text": " que me decía, Jorge, ¿por qué pegas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,080",
+				"to": "00:01:12,820"
+			},
+			"offsets": {
+				"from": 72080,
+				"to": 72820
+			},
+			"text": " ¿Qué está pasando?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,880",
+				"to": "00:01:13,420"
+			},
+			"offsets": {
+				"from": 72880,
+				"to": 73420
+			},
+			"text": " ¿Es el podcast?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,480",
+				"to": "00:01:14,120"
+			},
+			"offsets": {
+				"from": 73480,
+				"to": 74120
+			},
+			"text": " ¿Es el movimiento?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,340",
+				"to": "00:01:15,440"
+			},
+			"offsets": {
+				"from": 74340,
+				"to": 75440
+			},
+			"text": " ¿Es el 1 más 1 igual a 3?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,560",
+				"to": "00:01:18,500"
+			},
+			"offsets": {
+				"from": 75560,
+				"to": 78500
+			},
+			"text": " Y entonces, él vio mi conferencia por primera vez donde cuento"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,500",
+				"to": "00:01:18,900"
+			},
+			"offsets": {
+				"from": 78500,
+				"to": 78900
+			},
+			"text": " mi historia"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,900",
+				"to": "00:01:21,240"
+			},
+			"offsets": {
+				"from": 78900,
+				"to": 81240
+			},
+			"text": " y la madre lo odia y la energía, la gente se para de pie."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,580",
+				"to": "00:01:23,920"
+			},
+			"offsets": {
+				"from": 81580,
+				"to": 83920
+			},
+			"text": " Y cuando llego al camerino bañado en sudor, volteé a verme"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,920",
+				"to": "00:01:24,460"
+			},
+			"offsets": {
+				"from": 83920,
+				"to": 84460
+			},
+			"text": " este speaker"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,460",
+				"to": "00:01:26,700"
+			},
+			"offsets": {
+				"from": 84460,
+				"to": 86700
+			},
+			"text": " que no digo su nombre por respeto y me dice,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,020",
+				"to": "00:01:30,340"
+			},
+			"offsets": {
+				"from": 87020,
+				"to": 90340
+			},
+			"text": " me hubiera gustado que cuando yo fui niño, vivir lo mismo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,340",
+				"to": "00:01:31,680"
+			},
+			"offsets": {
+				"from": 90340,
+				"to": 91680
+			},
+			"text": " que tú y que me hubieran violado"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,680",
+				"to": "00:01:33,740"
+			},
+			"offsets": {
+				"from": 91680,
+				"to": 93740
+			},
+			"text": " para así tener el éxito que tú tienes."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,900",
+				"to": "00:01:35,180"
+			},
+			"offsets": {
+				"from": 93900,
+				"to": 95180
+			},
+			"text": " Yo no supe qué decir."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,520",
+				"to": "00:01:38,140"
+			},
+			"offsets": {
+				"from": 95520,
+				"to": 98140
+			},
+			"text": " No dije nada, no omití, agarré una manzana, me salí del"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,140",
+				"to": "00:01:39,400"
+			},
+			"offsets": {
+				"from": 98140,
+				"to": 99400
+			},
+			"text": " camerino, había más speaker,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,520",
+				"to": "00:01:40,860"
+			},
+			"offsets": {
+				"from": 99520,
+				"to": 100860
+			},
+			"text": " hubo un silencio sepulcral."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,180",
+				"to": "00:01:44,020"
+			},
+			"offsets": {
+				"from": 101180,
+				"to": 104020
+			},
+			"text": " Y digo yo, mi historia de vida, no, familia."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,180",
+				"to": "00:01:46,520"
+			},
+			"offsets": {
+				"from": 104180,
+				"to": 106520
+			},
+			"text": " Carencia de mi equipo, pero tú cuéntame qué más te gustaría"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,520",
+				"to": "00:01:46,820"
+			},
+			"offsets": {
+				"from": 106520,
+				"to": 106820
+			},
+			"text": " saber"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,820",
+				"to": "00:01:47,960"
+			},
+			"offsets": {
+				"from": 106820,
+				"to": 107960
+			},
+			"text": " y te hago un video de esto."
+		}
+	]
+}

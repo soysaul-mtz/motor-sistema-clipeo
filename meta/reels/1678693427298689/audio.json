@@ -1,0 +1,461 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,830"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2830
+			},
+			"text": " Un pez que vive en una pecera vive muy bien, vive con"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,830",
+				"to": "00:00:06,580"
+			},
+			"offsets": {
+				"from": 2830,
+				"to": 6580
+			},
+			"text": " temperatura estable, vive sin corrientes, vive sin depredadores."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,780",
+				"to": "00:00:09,480"
+			},
+			"offsets": {
+				"from": 6780,
+				"to": 9480
+			},
+			"text": " ¿Qué pasa si tú agarras al pez y lo avientas al océano? ¿Tú"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,480",
+				"to": "00:00:10,340"
+			},
+			"offsets": {
+				"from": 9480,
+				"to": 10340
+			},
+			"text": " crees que sobreviva?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,600",
+				"to": "00:00:11,740"
+			},
+			"offsets": {
+				"from": 10600,
+				"to": 11740
+			},
+			"text": " Se muere, se muere."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,140",
+				"to": "00:00:15,680"
+			},
+			"offsets": {
+				"from": 12140,
+				"to": 15680
+			},
+			"text": " ¿Se muere? ¿Por qué? Porque nunca estuvo en la situación de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,680",
+				"to": "00:00:19,370"
+			},
+			"offsets": {
+				"from": 15680,
+				"to": 19370
+			},
+			"text": " estar en el océano, nunca aprendió a poder sobrevivir si no"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,370",
+				"to": "00:00:20,500"
+			},
+			"offsets": {
+				"from": 19370,
+				"to": 20500
+			},
+			"text": " es en su pecera."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,680",
+				"to": "00:00:23,010"
+			},
+			"offsets": {
+				"from": 20680,
+				"to": 23010
+			},
+			"text": " Todos los padres que están en casa, quiero platicarles una"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,010",
+				"to": "00:00:25,350"
+			},
+			"offsets": {
+				"from": 23010,
+				"to": 25350
+			},
+			"text": " historia de un amigo mío que me duele mucho, que se llama"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,350",
+				"to": "00:00:25,800"
+			},
+			"offsets": {
+				"from": 25350,
+				"to": 25800
+			},
+			"text": " Luis."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,800",
+				"to": "00:00:29,610"
+			},
+			"offsets": {
+				"from": 25800,
+				"to": 29610
+			},
+			"text": " Luis cuando iba en la primaria, su mamá siempre le resolvía"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,610",
+				"to": "00:00:30,240"
+			},
+			"offsets": {
+				"from": 29610,
+				"to": 30240
+			},
+			"text": " todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,560",
+				"to": "00:00:33,410"
+			},
+			"offsets": {
+				"from": 30560,
+				"to": 33410
+			},
+			"text": " Si Luis no entregaba una tarea, su mamá iba a reclamar que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,410",
+				"to": "00:00:35,020"
+			},
+			"offsets": {
+				"from": 33410,
+				"to": 35020
+			},
+			"text": " no la pusieron a tiempo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,720",
+				"to": "00:00:38,760"
+			},
+			"offsets": {
+				"from": 35720,
+				"to": 38760
+			},
+			"text": " Si Luis reprobaba un examen, su mamá iba a reclamar porque"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,760",
+				"to": "00:00:40,640"
+			},
+			"offsets": {
+				"from": 38760,
+				"to": 40640
+			},
+			"text": " se lo hicieron otra vez."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,140",
+				"to": "00:00:42,910"
+			},
+			"offsets": {
+				"from": 41140,
+				"to": 42910
+			},
+			"text": " Si Luis se peleaba con un compañerito, su mamá era la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,910",
+				"to": "00:00:45,480"
+			},
+			"offsets": {
+				"from": 42910,
+				"to": 45480
+			},
+			"text": " primera en marcarle a la mamá del compañerito para arreglar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,480",
+				"to": "00:00:46,240"
+			},
+			"offsets": {
+				"from": 45480,
+				"to": 46240
+			},
+			"text": " el asunto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,440",
+				"to": "00:00:48,770"
+			},
+			"offsets": {
+				"from": 46440,
+				"to": 48770
+			},
+			"text": " ¿Tú qué crees que aprendió Luis cuando su mamá le hacía"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,770",
+				"to": "00:00:51,840"
+			},
+			"offsets": {
+				"from": 48770,
+				"to": 51840
+			},
+			"text": " absolutamente todo y le resolvía la vida en cada aspecto?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,100",
+				"to": "00:00:53,620"
+			},
+			"offsets": {
+				"from": 52100,
+				"to": 53620
+			},
+			"text": " Déjenme contarles la vida de Luis hoy en día."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,620",
+				"to": "00:00:57,480"
+			},
+			"offsets": {
+				"from": 53620,
+				"to": 57480
+			},
+			"text": " Tiene 22 años y hace poco Luis entró a su primer trabajo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,700",
+				"to": "00:00:59,800"
+			},
+			"offsets": {
+				"from": 57700,
+				"to": 59800
+			},
+			"text": " Su jefe decidió llamarle la atención por un trabajo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,800",
+				"to": "00:01:00,620"
+			},
+			"offsets": {
+				"from": 59800,
+				"to": 60620
+			},
+			"text": " hizo mal Luis."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,920",
+				"to": "00:01:03,140"
+			},
+			"offsets": {
+				"from": 60920,
+				"to": 63140
+			},
+			"text": " ¿Tú crees que su mamá podía hacer algo esta ocasión?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,700",
+				"to": "00:01:04,080"
+			},
+			"offsets": {
+				"from": 63700,
+				"to": 64080
+			},
+			"text": " Ya no."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,440",
+				"to": "00:01:05,880"
+			},
+			"offsets": {
+				"from": 64440,
+				"to": 65880
+			},
+			"text": " No podía hacer absolutamente nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,320",
+				"to": "00:01:08,720"
+			},
+			"offsets": {
+				"from": 66320,
+				"to": 68720
+			},
+			"text": " ¿Y sabes cuál fue la decisión que decidió tomar Luis?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,460",
+				"to": "00:01:09,680"
+			},
+			"offsets": {
+				"from": 69460,
+				"to": 69680
+			},
+			"text": " Al."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,700",
+				"to": "00:01:11,140"
+			},
+			"offsets": {
+				"from": 70700,
+				"to": 71140
+			},
+			"text": " Renunciar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,120",
+				"to": "00:01:13,980"
+			},
+			"offsets": {
+				"from": 72120,
+				"to": 73980
+			},
+			"text": " Ahora, les hago una pregunta a todos en casa."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,380",
+				"to": "00:01:18,900"
+			},
+			"offsets": {
+				"from": 75380,
+				"to": 78900
+			},
+			"text": " ¿De quién fue la culpa de que Luis renunciara a su trabajo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,820",
+				"to": "00:01:22,840"
+			},
+			"offsets": {
+				"from": 79820,
+				"to": 82840
+			},
+			"text": " ¿De él o de su mamá?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,160",
+				"to": "00:01:27,380"
+			},
+			"offsets": {
+				"from": 84160,
+				"to": 87380
+			},
+			"text": " ¿De él o de la persona que más lo amaba en el mundo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,320",
+				"to": "00:01:33,270"
+			},
+			"offsets": {
+				"from": 88320,
+				"to": 93270
+			},
+			"text": " ¿De él o de la persona que le quitó la capacidad de poder"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,270",
+				"to": "00:01:36,120"
+			},
+			"offsets": {
+				"from": 93270,
+				"to": 96120
+			},
+			"text": " decidir por él solo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,120",
+				"to": "00:01:40,460"
+			},
+			"offsets": {
+				"from": 96120,
+				"to": 100460
+			},
+			"text": " CC por Antarctica Films Argentina"
+		}
+	]
+}

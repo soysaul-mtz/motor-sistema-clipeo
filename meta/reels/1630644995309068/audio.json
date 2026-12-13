@@ -1,0 +1,560 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,160",
+				"to": "00:00:05,560"
+			},
+			"offsets": {
+				"from": 160,
+				"to": 5560
+			},
+			"text": " Hace unos días precisamente estaba yo con un empresario y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,560",
+				"to": "00:00:09,720"
+			},
+			"offsets": {
+				"from": 5560,
+				"to": 9720
+			},
+			"text": " ese empresario me hace una pregunta."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,680",
+				"to": "00:00:14,790"
+			},
+			"offsets": {
+				"from": 10680,
+				"to": 14790
+			},
+			"text": " ¿Cómo le hiciste? ¿A quién contrataste? ¿A qué experto para"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,790",
+				"to": "00:00:18,360"
+			},
+			"offsets": {
+				"from": 14790,
+				"to": 18360
+			},
+			"text": " poder recobrar la confianza de la gente en ti?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,240",
+				"to": "00:00:22,920"
+			},
+			"offsets": {
+				"from": 19240,
+				"to": 22920
+			},
+			"text": " Tu imagen, ¿cómo la recuperaste? Fulanito, me empezó a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,920",
+				"to": "00:00:25,880"
+			},
+			"offsets": {
+				"from": 22920,
+				"to": 25880
+			},
+			"text": " hablar de expertos aquí a nivel nacional y todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,880",
+				"to": "00:00:30,560"
+			},
+			"offsets": {
+				"from": 25880,
+				"to": 30560
+			},
+			"text": " Digo, no contraté a nadie. Yo nunca pensé en recobrar la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,560",
+				"to": "00:00:34,240"
+			},
+			"offsets": {
+				"from": 30560,
+				"to": 34240
+			},
+			"text": " confianza en la gente, ni me interesaba."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,880",
+				"to": "00:00:37,730"
+			},
+			"offsets": {
+				"from": 34880,
+				"to": 37730
+			},
+			"text": " No quería ni siquiera rumiar mis errores. Yo mis errores lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,730",
+				"to": "00:00:39,320"
+			},
+			"offsets": {
+				"from": 37730,
+				"to": 39320
+			},
+			"text": " que quería era corregirlos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,120",
+				"to": "00:00:43,020"
+			},
+			"offsets": {
+				"from": 40120,
+				"to": 43020
+			},
+			"text": " No estarlos rumiando, estarme culpando a mí mismo por mis"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,020",
+				"to": "00:00:45,380"
+			},
+			"offsets": {
+				"from": 43020,
+				"to": 45380
+			},
+			"text": " errores, eso no me interesaba."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,940",
+				"to": "00:00:49,330"
+			},
+			"offsets": {
+				"from": 45940,
+				"to": 49330
+			},
+			"text": " Me interesaba corregirlos y salir adelante, que mi familia"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,330",
+				"to": "00:00:51,200"
+			},
+			"offsets": {
+				"from": 49330,
+				"to": 51200
+			},
+			"text": " tuviera un patrimonio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,600",
+				"to": "00:00:56,500"
+			},
+			"offsets": {
+				"from": 51600,
+				"to": 56500
+			},
+			"text": " Entonces me dice, no te creo Steven, tú hiciste una serie"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,500",
+				"to": "00:01:00,720"
+			},
+			"offsets": {
+				"from": 56500,
+				"to": 60720
+			},
+			"text": " de cosas programadas para recuperar tu imagen."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,160",
+				"to": "00:01:03,720"
+			},
+			"offsets": {
+				"from": 61160,
+				"to": 63720
+			},
+			"text": " Porque hoy lo que tú vendes es confianza."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,060",
+				"to": "00:01:07,410"
+			},
+			"offsets": {
+				"from": 64060,
+				"to": 67410
+			},
+			"text": " Me dice, empiezas a hablarle a la gente que les quedaste"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,410",
+				"to": "00:01:10,420"
+			},
+			"offsets": {
+				"from": 67410,
+				"to": 70420
+			},
+			"text": " debiendo en tu crisis para decirles,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,540",
+				"to": "00:01:13,640"
+			},
+			"offsets": {
+				"from": 70540,
+				"to": 73640
+			},
+			"text": " oye, te quedé debiendo tanto, ¿te puedo mandar el triple?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,240",
+				"to": "00:01:18,960"
+			},
+			"offsets": {
+				"from": 74240,
+				"to": 78960
+			},
+			"text": " Eso no lo hace nadie. O sea, ¿eso fue programado? No. Eso"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,960",
+				"to": "00:01:20,480"
+			},
+			"offsets": {
+				"from": 78960,
+				"to": 80480
+			},
+			"text": " fue lo correcto."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,840",
+				"to": "00:01:23,150"
+			},
+			"offsets": {
+				"from": 80840,
+				"to": 83150
+			},
+			"text": " Si ya te recuperaste, si tienes el dinero para devolverlo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,150",
+				"to": "00:01:24,220"
+			},
+			"offsets": {
+				"from": 83150,
+				"to": 84220
+			},
+			"text": " ¿por qué no hacerlo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,700",
+				"to": "00:01:29,630"
+			},
+			"offsets": {
+				"from": 84700,
+				"to": 89630
+			},
+			"text": " Oye, a ver, eso que hiciste de donarle una auditoria a la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,630",
+				"to": "00:01:34,160"
+			},
+			"offsets": {
+				"from": 89630,
+				"to": 94160
+			},
+			"text": " escuela de tus hijos, que no dejaban entrar a tus hijos con"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,160",
+				"to": "00:01:34,940"
+			},
+			"offsets": {
+				"from": 94160,
+				"to": 94940
+			},
+			"text": " trucos."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,380",
+				"to": "00:01:40,140"
+			},
+			"offsets": {
+				"from": 95380,
+				"to": 100140
+			},
+			"text": " A primer retraso de cuotas de colegiatura, ya te los dejaban"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,140",
+				"to": "00:01:41,840"
+			},
+			"offsets": {
+				"from": 100140,
+				"to": 101840
+			},
+			"text": " en la banqueta."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,820",
+				"to": "00:01:46,040"
+			},
+			"offsets": {
+				"from": 102820,
+				"to": 106040
+			},
+			"text": " Y aún así llegas y les donas el auditorio de su nuevo plantel."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,580",
+				"to": "00:01:49,800"
+			},
+			"offsets": {
+				"from": 106580,
+				"to": 109800
+			},
+			"text": " A ver, eso fue estrategia por imagen. Digo, a ver, por"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,800",
+				"to": "00:01:52,360"
+			},
+			"offsets": {
+				"from": 109800,
+				"to": 112360
+			},
+			"text": " favor, le hubiera puesto mi nombre."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:52,760",
+				"to": "00:01:53,040"
+			},
+			"offsets": {
+				"from": 112760,
+				"to": 113040
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,600",
+				"to": "00:01:55,980"
+			},
+			"offsets": {
+				"from": 113600,
+				"to": 115980
+			},
+			"text": " Para recobrar mi imagen le hubiera puesto mi nombre."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,060",
+				"to": "00:02:00,140"
+			},
+			"offsets": {
+				"from": 116060,
+				"to": 120140
+			},
+			"text": " Y yo les dije, no es digno mi nombre de estar en una institución"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,140",
+				"to": "00:02:01,120"
+			},
+			"offsets": {
+				"from": 120140,
+				"to": 121120
+			},
+			"text": " educativa."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,960",
+				"to": "00:02:05,560"
+			},
+			"offsets": {
+				"from": 121960,
+				"to": 125560
+			},
+			"text": " Pero luego me quedé pensando, el nombre de mi padre sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,600",
+				"to": "00:02:09,610"
+			},
+			"offsets": {
+				"from": 126600,
+				"to": 129610
+			},
+			"text": " Él fue un médico altruista, veía gente humilde, le ayudaba,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,610",
+				"to": "00:02:12,300"
+			},
+			"offsets": {
+				"from": 129610,
+				"to": 132300
+			},
+			"text": " a veces ni le cobraba consultas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,300",
+				"to": "00:02:14,760"
+			},
+			"offsets": {
+				"from": 132300,
+				"to": 134760
+			},
+			"text": " le regalaba los medicamentos, los exámenes."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,360",
+				"to": "00:02:16,680"
+			},
+			"offsets": {
+				"from": 135360,
+				"to": 136680
+			},
+			"text": " Póngale el nombre de mi padre."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,160",
+				"to": "00:02:20,060"
+			},
+			"offsets": {
+				"from": 137160,
+				"to": 140060
+			},
+			"text": " Pero si yo he querido recobrar la confianza en mí, por"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,060",
+				"to": "00:02:22,540"
+			},
+			"offsets": {
+				"from": 140060,
+				"to": 142540
+			},
+			"text": " alguna estrategia, le pongo mi nombre."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,400",
+				"to": "00:02:26,320"
+			},
+			"offsets": {
+				"from": 143400,
+				"to": 146320
+			},
+			"text": " Y como esa te puedo contar muchas historias más."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,640",
+				"to": "00:02:30,640"
+			},
+			"offsets": {
+				"from": 146640,
+				"to": 150640
+			},
+			"text": " Entonces, sin quererlo, fuimos recobrando la confianza de"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,640",
+				"to": "00:02:31,580"
+			},
+			"offsets": {
+				"from": 150640,
+				"to": 151580
+			},
+			"text": " la gente."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,280",
+				"to": "00:02:32,940"
+			},
+			"offsets": {
+				"from": 152280,
+				"to": 152940
+			},
+			"text": " Haciendo lo correcto."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,940",
+				"to": "00:02:34,540"
+			},
+			"offsets": {
+				"from": 152940,
+				"to": 154540
+			},
+			"text": " Haciendo lo correcto."
+		}
+	]
+}

@@ -1,0 +1,659 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,990"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2990
+			},
+			"text": " Tú naciste en una familia de privilegios, naciste en una"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,990",
+				"to": "00:00:05,580"
+			},
+			"offsets": {
+				"from": 2990,
+				"to": 5580
+			},
+			"text": " familia donde dices todo bonito, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,060",
+				"to": "00:00:09,070"
+			},
+			"offsets": {
+				"from": 6060,
+				"to": 9070
+			},
+			"text": " Esquiar, la playa, vacaciones, veranos, todo aparentemente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,070",
+				"to": "00:00:10,040"
+			},
+			"offsets": {
+				"from": 9070,
+				"to": 10040
+			},
+			"text": " estaba bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,640",
+				"to": "00:00:14,090"
+			},
+			"offsets": {
+				"from": 10640,
+				"to": 14090
+			},
+			"text": " La gente que no nace en ese contexto de pronto es muy fácil"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,090",
+				"to": "00:00:17,000"
+			},
+			"offsets": {
+				"from": 14090,
+				"to": 17000
+			},
+			"text": " juzgar sin conocer ese contexto y dice"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,000",
+				"to": "00:00:20,870"
+			},
+			"offsets": {
+				"from": 17000,
+				"to": 20870
+			},
+			"text": " ¿pero por qué se metió en alcohol o por qué se volvió adicta"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,870",
+				"to": "00:00:22,660"
+			},
+			"offsets": {
+				"from": 20870,
+				"to": 22660
+			},
+			"text": " si lo tenía todo, no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,740",
+				"to": "00:00:26,200"
+			},
+			"offsets": {
+				"from": 22740,
+				"to": 26200
+			},
+			"text": " En esta vida me tocó nacer a mucho privilegio."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,200",
+				"to": "00:00:29,740"
+			},
+			"offsets": {
+				"from": 26200,
+				"to": 29740
+			},
+			"text": " O sea, en mi vida nunca me he tenido que preocupar, gracias"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,740",
+				"to": "00:00:32,480"
+			},
+			"offsets": {
+				"from": 29740,
+				"to": 32480
+			},
+			"text": " a Dios, por dinero, por oportunidades."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,700",
+				"to": "00:00:36,240"
+			},
+			"offsets": {
+				"from": 32700,
+				"to": 36240
+			},
+			"text": " O sea, siempre lo he tenido todo, entre comillas, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,400",
+				"to": "00:00:36,640"
+			},
+			"offsets": {
+				"from": 36400,
+				"to": 36640
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,780",
+				"to": "00:00:41,320"
+			},
+			"offsets": {
+				"from": 36780,
+				"to": 41320
+			},
+			"text": " Pero te digo, una hipersensible como yo nace diferente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,800",
+				"to": "00:00:44,870"
+			},
+			"offsets": {
+				"from": 41800,
+				"to": 44870
+			},
+			"text": " Yo nací adicta, nací alcohólica y desde muy chica no era"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,870",
+				"to": "00:00:46,340"
+			},
+			"offsets": {
+				"from": 44870,
+				"to": 46340
+			},
+			"text": " feliz con mi vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,960",
+				"to": "00:00:50,610"
+			},
+			"offsets": {
+				"from": 46960,
+				"to": 50610
+			},
+			"text": " O sea, yo lloraba con mi nana y le decía, o sea, por favor,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,610",
+				"to": "00:00:52,220"
+			},
+			"offsets": {
+				"from": 50610,
+				"to": 52220
+			},
+			"text": " no quiero mi vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,220",
+				"to": "00:00:54,760"
+			},
+			"offsets": {
+				"from": 52220,
+				"to": 54760
+			},
+			"text": " O sea, se la cambio a quien quiera, pero no quiero mi vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,960",
+				"to": "00:00:58,320"
+			},
+			"offsets": {
+				"from": 54960,
+				"to": 58320
+			},
+			"text": " O sea, no me gustaba, no me sentía merecedora, sentía mucha"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,320",
+				"to": "00:00:58,960"
+			},
+			"offsets": {
+				"from": 58320,
+				"to": 58960
+			},
+			"text": " culpa."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,220",
+				"to": "00:01:03,260"
+			},
+			"offsets": {
+				"from": 59220,
+				"to": 63260
+			},
+			"text": " O sea, en la escuela, no sé, cosas curiosas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,420",
+				"to": "00:01:06,780"
+			},
+			"offsets": {
+				"from": 63420,
+				"to": 66780
+			},
+			"text": " Pero mi mamá seguía viva, mi casa estaba bien, lo tenía"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,780",
+				"to": "00:01:07,400"
+			},
+			"offsets": {
+				"from": 66780,
+				"to": 67400
+			},
+			"text": " todo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,960",
+				"to": "00:01:08,780"
+			},
+			"offsets": {
+				"from": 67960,
+				"to": 68780
+			},
+			"text": " Pero yo no era feliz."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,980",
+				"to": "00:01:11,340"
+			},
+			"offsets": {
+				"from": 68980,
+				"to": 71340
+			},
+			"text": " A los ocho años ya quería terminar mi vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,460",
+				"to": "00:01:14,990"
+			},
+			"offsets": {
+				"from": 71460,
+				"to": 74990
+			},
+			"text": " O sea, es una enfermedad que me ha acompañado desde el día"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,990",
+				"to": "00:01:18,710"
+			},
+			"offsets": {
+				"from": 74990,
+				"to": 78710
+			},
+			"text": " que nací e irrelevante de las oportunidades que he tenido o"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,710",
+				"to": "00:01:19,560"
+			},
+			"offsets": {
+				"from": 78710,
+				"to": 79560
+			},
+			"text": " no tengo."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,360",
+				"to": "00:01:23,520"
+			},
+			"offsets": {
+				"from": 80360,
+				"to": 83520
+			},
+			"text": " Sabes que digo que en esta vida me tocó nacer a mucho"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,520",
+				"to": "00:01:26,900"
+			},
+			"offsets": {
+				"from": 83520,
+				"to": 86900
+			},
+			"text": " privilegio, pero en AA me regaló un privilegio nuevo que es"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,900",
+				"to": "00:01:28,300"
+			},
+			"offsets": {
+				"from": 86900,
+				"to": 88300
+			},
+			"text": " el privilegio de servir."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,620",
+				"to": "00:01:30,760"
+			},
+			"offsets": {
+				"from": 88620,
+				"to": 90760
+			},
+			"text": " Y eso no lo cambiaría por nada."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,000",
+				"to": "00:01:34,370"
+			},
+			"offsets": {
+				"from": 91000,
+				"to": 94370
+			},
+			"text": " Me ha dado mucho propósito, mucha felicidad y el ayudar a"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,370",
+				"to": "00:01:37,980"
+			},
+			"offsets": {
+				"from": 94370,
+				"to": 97980
+			},
+			"text": " alguien más mediante contar mis vulnerabilidades para mí es"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,980",
+				"to": "00:01:41,420"
+			},
+			"offsets": {
+				"from": 97980,
+				"to": 101420
+			},
+			"text": " algo que nunca me imaginé tener y es lo que más me ha llenado"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,420",
+				"to": "00:01:42,460"
+			},
+			"offsets": {
+				"from": 101420,
+				"to": 102460
+			},
+			"text": " en toda mi vida."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,220",
+				"to": "00:01:45,240"
+			},
+			"offsets": {
+				"from": 103220,
+				"to": 105240
+			},
+			"text": " ¿Cómo empezaste a tomar alcohol? ¿A qué edad?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,200",
+				"to": "00:01:49,340"
+			},
+			"offsets": {
+				"from": 106200,
+				"to": 109340
+			},
+			"text": " La primera vez que lo probé tenía yo ocho años."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,640",
+				"to": "00:01:50,220"
+			},
+			"offsets": {
+				"from": 109640,
+				"to": 110220
+			},
+			"text": " ¿Ocho años?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,220",
+				"to": "00:01:53,670"
+			},
+			"offsets": {
+				"from": 110220,
+				"to": 113670
+			},
+			"text": " Sí, pero estábamos en una cena familiar, todos estaban tomando"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,670",
+				"to": "00:01:56,680"
+			},
+			"offsets": {
+				"from": 113670,
+				"to": 116680
+			},
+			"text": " vino y yo quería ser parte de ellos, yo quería ser como mis"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,680",
+				"to": "00:01:58,040"
+			},
+			"offsets": {
+				"from": 116680,
+				"to": 118040
+			},
+			"text": " hermanos grandes."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,340",
+				"to": "00:02:01,560"
+			},
+			"offsets": {
+				"from": 118340,
+				"to": 121560
+			},
+			"text": " Así que le dije, oye papá, quiero tomar vino yo también."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,240",
+				"to": "00:02:04,130"
+			},
+			"offsets": {
+				"from": 122240,
+				"to": 124130
+			},
+			"text": " Y dijo, va, pues sírvale un chorrito a la niña para que lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,130",
+				"to": "00:02:04,700"
+			},
+			"offsets": {
+				"from": 124130,
+				"to": 124700
+			},
+			"text": " pruebe."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,420",
+				"to": "00:02:08,230"
+			},
+			"offsets": {
+				"from": 125420,
+				"to": 128230
+			},
+			"text": " Entonces me sirven así, un chorrito y yo hago un brindis"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,230",
+				"to": "00:02:10,840"
+			},
+			"offsets": {
+				"from": 128230,
+				"to": 130840
+			},
+			"text": " con mis hermanos y le doy un traguito."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,840",
+				"to": "00:02:15,340"
+			},
+			"offsets": {
+				"from": 130840,
+				"to": 135340
+			},
+			"text": " Me sabía fatal, pero yo por fin me sentía grande, me sentía"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,340",
+				"to": "00:02:19,540"
+			},
+			"offsets": {
+				"from": 135340,
+				"to": 139540
+			},
+			"text": " parte de mis hermanos y me encantó ese sentimiento."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,100",
+				"to": "00:02:23,160"
+			},
+			"offsets": {
+				"from": 140100,
+				"to": 143160
+			},
+			"text": " No era el vino como tal, pero el sentimiento de pertenencia"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,160",
+				"to": "00:02:23,980"
+			},
+			"offsets": {
+				"from": 143160,
+				"to": 143980
+			},
+			"text": " me fascinó."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,380",
+				"to": "00:02:26,960"
+			},
+			"offsets": {
+				"from": 144380,
+				"to": 146960
+			},
+			"text": " De ahí no volví a tomar hasta los 14, que fue la primera"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,960",
+				"to": "00:02:29,720"
+			},
+			"offsets": {
+				"from": 146960,
+				"to": 149720
+			},
+			"text": " vez que me emborraché y obviamente también fue la primera"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,720",
+				"to": "00:02:31,060"
+			},
+			"offsets": {
+				"from": 149720,
+				"to": 151060
+			},
+			"text": " vez que tuve en Blackouts."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,880",
+				"to": "00:02:36,380"
+			},
+			"offsets": {
+				"from": 151880,
+				"to": 156380
+			},
+			"text": " Y de ahí ya no paré, empecé a consumir aún más a los 16"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,380",
+				"to": "00:02:39,320"
+			},
+			"offsets": {
+				"from": 156380,
+				"to": 159320
+			},
+			"text": " horas, como todos los fines."
+		}
+	]
+}

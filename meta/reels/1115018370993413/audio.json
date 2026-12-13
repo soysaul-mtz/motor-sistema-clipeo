@@ -1,0 +1,483 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:05,140"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 5140
+			},
+			"text": " Háblame de algún caso que creía la persona que no lo iba a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,140",
+				"to": "00:00:07,880"
+			},
+			"offsets": {
+				"from": 5140,
+				"to": 7880
+			},
+			"text": " poder hacer y que hoy lo está haciendo y lo está haciendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,880",
+				"to": "00:00:08,120"
+			},
+			"offsets": {
+				"from": 7880,
+				"to": 8120
+			},
+			"text": " bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,780",
+				"to": "00:00:12,330"
+			},
+			"offsets": {
+				"from": 8780,
+				"to": 12330
+			},
+			"text": " Mira, hay muchos casos de poder decir a alguien que vino a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,330",
+				"to": "00:00:18,860"
+			},
+			"offsets": {
+				"from": 12330,
+				"to": 18860
+			},
+			"text": " ClipLatino que aprendió con algo de crédito, sin dinero,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,380",
+				"to": "00:00:22,700"
+			},
+			"offsets": {
+				"from": 19380,
+				"to": 22700
+			},
+			"text": " pero que aprendió a levantar capital y comprar su primera"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,700",
+				"to": "00:00:23,720"
+			},
+			"offsets": {
+				"from": 22700,
+				"to": 23720
+			},
+			"text": " propiedad."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,720",
+				"to": "00:00:27,500"
+			},
+			"offsets": {
+				"from": 23720,
+				"to": 27500
+			},
+			"text": " O sea, no traigo para el cacho, no traigo nada, pero ¿sabes"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,500",
+				"to": "00:00:31,640"
+			},
+			"offsets": {
+				"from": 27500,
+				"to": 31640
+			},
+			"text": " qué? Tengo un compadre, un amigo que creyó en mí y le dije,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,780",
+				"to": "00:00:36,130"
+			},
+			"offsets": {
+				"from": 31780,
+				"to": 36130
+			},
+			"text": " mira, si tú prestas dinero al 11, 10, 12 por ciento, yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,130",
+				"to": "00:00:39,760"
+			},
+			"offsets": {
+				"from": 36130,
+				"to": 39760
+			},
+			"text": " puedo comprar una propiedad y te voy a pagar mi interés."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,880",
+				"to": "00:00:43,410"
+			},
+			"offsets": {
+				"from": 40880,
+				"to": 43410
+			},
+			"text": " Eso es levantar capital, tú levantas capital. Hay mucha"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,410",
+				"to": "00:00:45,120"
+			},
+			"offsets": {
+				"from": 43410,
+				"to": 45120
+			},
+			"text": " gente que no sabe que existe."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,120",
+				"to": "00:00:49,170"
+			},
+			"offsets": {
+				"from": 45120,
+				"to": 49170
+			},
+			"text": " ¿Cómo usar el video de los demás? Cuando empiezas a cambiar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,170",
+				"to": "00:00:53,120"
+			},
+			"offsets": {
+				"from": 49170,
+				"to": 53120
+			},
+			"text": " de mentalidad y empiezas a ver que hay más herramientas,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,720",
+				"to": "00:00:57,640"
+			},
+			"offsets": {
+				"from": 53720,
+				"to": 57640
+			},
+			"text": " esta persona que compró su primera propiedad, ahora ya la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,640",
+				"to": "00:01:01,580"
+			},
+			"offsets": {
+				"from": 57640,
+				"to": 61580
+			},
+			"text": " está arreglando y la va a vender y va a haber una heranza."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,040",
+				"to": "00:01:06,380"
+			},
+			"offsets": {
+				"from": 62040,
+				"to": 66380
+			},
+			"text": " Entonces, cuando tú ves esos casos de esta persona, de"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,380",
+				"to": "00:01:11,150"
+			},
+			"offsets": {
+				"from": 66380,
+				"to": 71150
+			},
+			"text": " alguien más que también le abastó capital para comprar una"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,150",
+				"to": "00:01:12,300"
+			},
+			"offsets": {
+				"from": 71150,
+				"to": 72300
+			},
+			"text": " casa un poco más grande,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,300",
+				"to": "00:01:15,870"
+			},
+			"offsets": {
+				"from": 72300,
+				"to": 75870
+			},
+			"text": " para moverse con sus hijos y ahora está vendiendo la casita,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,870",
+				"to": "00:01:17,740"
+			},
+			"offsets": {
+				"from": 75870,
+				"to": 77740
+			},
+			"text": " el condominio donde vivía."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,420",
+				"to": "00:01:21,450"
+			},
+			"offsets": {
+				"from": 78420,
+				"to": 81450
+			},
+			"text": " Para mí esas cosas son importantes porque ves que hay un"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,450",
+				"to": "00:01:23,000"
+			},
+			"offsets": {
+				"from": 81450,
+				"to": 83000
+			},
+			"text": " cambio de las personas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,000",
+				"to": "00:01:26,870"
+			},
+			"offsets": {
+				"from": 84000,
+				"to": 86870
+			},
+			"text": " Hay personas aquí que han ganado 80 mil dólares en su"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,870",
+				"to": "00:01:28,080"
+			},
+			"offsets": {
+				"from": 86870,
+				"to": 88080
+			},
+			"text": " primer click."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,880",
+				"to": "00:01:33,370"
+			},
+			"offsets": {
+				"from": 88880,
+				"to": 93370
+			},
+			"text": " Uno de mis muchachos, de Saúl, él vio el podcast del día 4"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,370",
+				"to": "00:01:37,840"
+			},
+			"offsets": {
+				"from": 93370,
+				"to": 97840
+			},
+			"text": " de julio y nos empezó a buscarlo a todos lados."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,620",
+				"to": "00:01:42,750"
+			},
+			"offsets": {
+				"from": 98620,
+				"to": 102750
+			},
+			"text": " Hizo su primer podcast, su primer click, 80 mil dólares en"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,750",
+				"to": "00:01:46,580"
+			},
+			"offsets": {
+				"from": 102750,
+				"to": 106580
+			},
+			"text": " el primero y ya está haciendo otro con alguien."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,140",
+				"to": "00:01:51,290"
+			},
+			"offsets": {
+				"from": 107140,
+				"to": 111290
+			},
+			"text": " Entonces, cuando ves todos esos casos y tú dices, wow, si"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,290",
+				"to": "00:01:52,740"
+			},
+			"offsets": {
+				"from": 111290,
+				"to": 112740
+			},
+			"text": " es posible, no."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,020",
+				"to": "00:01:56,180"
+			},
+			"offsets": {
+				"from": 114020,
+				"to": 116180
+			},
+			"text": " Y te voy a decir que no es para todos posiblemente y"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,180",
+				"to": "00:01:57,700"
+			},
+			"offsets": {
+				"from": 116180,
+				"to": 117700
+			},
+			"text": " posiblemente no."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:57,700",
+				"to": "00:02:03,190"
+			},
+			"offsets": {
+				"from": 117700,
+				"to": 123190
+			},
+			"text": " Todo está en ese tipo de mentalidad o ese tipo de seguir"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,190",
+				"to": "00:02:08,310"
+			},
+			"offsets": {
+				"from": 123190,
+				"to": 128310
+			},
+			"text": " reglas o seguir instrucciones, pero el que lo sigue, lo"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,310",
+				"to": "00:02:08,920"
+			},
+			"offsets": {
+				"from": 128310,
+				"to": 128920
+			},
+			"text": " hace."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,080",
+				"to": "00:02:13,420"
+			},
+			"offsets": {
+				"from": 130080,
+				"to": 133420
+			},
+			"text": " No te voy a decir que es 100% garantizado porque siempre"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,420",
+				"to": "00:02:15,000"
+			},
+			"offsets": {
+				"from": 133420,
+				"to": 135000
+			},
+			"text": " hay sus variantes, ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,380",
+				"to": "00:02:17,200"
+			},
+			"offsets": {
+				"from": 135380,
+				"to": 137200
+			},
+			"text": " Pero sé que es imposible."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,600",
+				"to": "00:02:19,320"
+			},
+			"offsets": {
+				"from": 137600,
+				"to": 139320
+			},
+			"text": " Hay mucha gente en la coya que lo está haciendo."
+		}
+	]
+}

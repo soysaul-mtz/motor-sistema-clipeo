@@ -1,0 +1,791 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,820"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2820
+			},
+			"text": " Si te quedas dormido en el cine, es una señal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,320",
+				"to": "00:00:04,640"
+			},
+			"offsets": {
+				"from": 3320,
+				"to": 4640
+			},
+			"text": " Si te quedas dormido..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,640",
+				"to": "00:00:06,550"
+			},
+			"offsets": {
+				"from": 4640,
+				"to": 6550
+			},
+			"text": " Es como una personita que se queda dormida en todas las"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,550",
+				"to": "00:00:07,480"
+			},
+			"offsets": {
+				"from": 6550,
+				"to": 7480
+			},
+			"text": " películas que va al cine."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,560",
+				"to": "00:00:10,370"
+			},
+			"offsets": {
+				"from": 7560,
+				"to": 10370
+			},
+			"text": " Si eres la persona que se queda dormido, en cuanto estás en"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,370",
+				"to": "00:00:11,080"
+			},
+			"offsets": {
+				"from": 10370,
+				"to": 11080
+			},
+			"text": " calma,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,320",
+				"to": "00:00:14,230"
+			},
+			"offsets": {
+				"from": 11320,
+				"to": 14230
+			},
+			"text": " esa es una señal de alerta de que tu sueño no está siendo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,230",
+				"to": "00:00:15,600"
+			},
+			"offsets": {
+				"from": 14230,
+				"to": 15600
+			},
+			"text": " igual de restaurativo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,720",
+				"to": "00:00:18,100"
+			},
+			"offsets": {
+				"from": 15720,
+				"to": 18100
+			},
+			"text": " traes una deuda crónica de sueño."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,180",
+				"to": "00:00:22,060"
+			},
+			"offsets": {
+				"from": 18180,
+				"to": 22060
+			},
+			"text": " ¿Se puede recuperar el famoso sueño perdido o la deuda de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,060",
+				"to": "00:00:22,560"
+			},
+			"offsets": {
+				"from": 22060,
+				"to": 22560
+			},
+			"text": " sueño?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,040",
+				"to": "00:00:26,110"
+			},
+			"offsets": {
+				"from": 23040,
+				"to": 26110
+			},
+			"text": " Si el fin de semana duermo 10 horas, 11 horas recuperado la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,110",
+				"to": "00:00:26,780"
+			},
+			"offsets": {
+				"from": 26110,
+				"to": 26780
+			},
+			"text": " semana."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,240",
+				"to": "00:00:28,620"
+			},
+			"offsets": {
+				"from": 27240,
+				"to": 28620
+			},
+			"text": " ¿Verdad? ¿Mito? ¿Qué pasa con eso?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,620",
+				"to": "00:00:30,970"
+			},
+			"offsets": {
+				"from": 28620,
+				"to": 30970
+			},
+			"text": " Me encanta esa pregunta porque tengo un montón de gente y"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,970",
+				"to": "00:00:32,160"
+			},
+			"offsets": {
+				"from": 30970,
+				"to": 32160
+			},
+			"text": " de pacientes que me dicen"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,160",
+				"to": "00:00:34,700"
+			},
+			"offsets": {
+				"from": 32160,
+				"to": 34700
+			},
+			"text": " es que yo duermo pésimo entre semana porque me tengo que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,700",
+				"to": "00:00:35,660"
+			},
+			"offsets": {
+				"from": 34700,
+				"to": 35660
+			},
+			"text": " levantar temprano"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,660",
+				"to": "00:00:38,270"
+			},
+			"offsets": {
+				"from": 35660,
+				"to": 38270
+			},
+			"text": " y duermo 6 horas, pero el fin de semana me desquito porque"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,270",
+				"to": "00:00:39,400"
+			},
+			"offsets": {
+				"from": 38270,
+				"to": 39400
+			},
+			"text": " ahí sí duermo 10."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,600",
+				"to": "00:00:41,020"
+			},
+			"offsets": {
+				"from": 39600,
+				"to": 41020
+			},
+			"text": " Y tiene dos problemas esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,200",
+				"to": "00:00:45,210"
+			},
+			"offsets": {
+				"from": 41200,
+				"to": 45210
+			},
+			"text": " Uno, el sueño perdido no se recupera en cuanto a inflamación"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,210",
+				"to": "00:00:46,320"
+			},
+			"offsets": {
+				"from": 45210,
+				"to": 46320
+			},
+			"text": " en el cuerpo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,500",
+				"to": "00:00:48,540"
+			},
+			"offsets": {
+				"from": 46500,
+				"to": 48540
+			},
+			"text": " en cuanto a daño celular, en cuanto a oxidación."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,780",
+				"to": "00:00:50,160"
+			},
+			"offsets": {
+				"from": 48780,
+				"to": 50160
+			},
+			"text": " Lo que está hecho, hecho está."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,680",
+				"to": "00:00:56,220"
+			},
+			"offsets": {
+				"from": 50680,
+				"to": 56220
+			},
+			"text": " Pero sí puedo de alguna manera volver a..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,220",
+				"to": "00:01:00,330"
+			},
+			"offsets": {
+				"from": 56220,
+				"to": 60330
+			},
+			"text": " Puedo recuperar algo de esas horas mientras sea en las mismas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,330",
+				"to": "00:01:01,240"
+			},
+			"offsets": {
+				"from": 60330,
+				"to": 61240
+			},
+			"text": " semanas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,460",
+				"to": "00:01:04,200"
+			},
+			"offsets": {
+				"from": 61460,
+				"to": 64200
+			},
+			"text": " Y el problema secundario está en que pierdo la regularidad"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,200",
+				"to": "00:01:05,240"
+			},
+			"offsets": {
+				"from": 64200,
+				"to": 65240
+			},
+			"text": " en los horarios."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,620",
+				"to": "00:01:09,750"
+			},
+			"offsets": {
+				"from": 65620,
+				"to": 69750
+			},
+			"text": " Si yo duermo todos los días entre semana de 10 a 6 y el fin"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,750",
+				"to": "00:01:15,120"
+			},
+			"offsets": {
+				"from": 69750,
+				"to": 75120
+			},
+			"text": " de semana duermo de 12, 1 a 8, 9 de la mañana,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,600",
+				"to": "00:01:17,300"
+			},
+			"offsets": {
+				"from": 75600,
+				"to": 77300
+			},
+			"text": " estoy desfasando mis horarios."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,860",
+				"to": "00:01:20,850"
+			},
+			"offsets": {
+				"from": 77860,
+				"to": 80850
+			},
+			"text": " Y uno de los hábitos y recomendaciones que más me gustaría"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,850",
+				"to": "00:01:22,200"
+			},
+			"offsets": {
+				"from": 80850,
+				"to": 82200
+			},
+			"text": " dejar aquí claro es"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,200",
+				"to": "00:01:25,330"
+			},
+			"offsets": {
+				"from": 82200,
+				"to": 85330
+			},
+			"text": " la regularidad en los horarios de sueño te permite ser espontáneo"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,330",
+				"to": "00:01:26,720"
+			},
+			"offsets": {
+				"from": 85330,
+				"to": 86720
+			},
+			"text": " a la hora de despertar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:26,940",
+				"to": "00:01:29,890"
+			},
+			"offsets": {
+				"from": 86940,
+				"to": 89890
+			},
+			"text": " Eso que decíamos de dejar de necesitar la alarma requiere"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,890",
+				"to": "00:01:31,520"
+			},
+			"offsets": {
+				"from": 89890,
+				"to": 91520
+			},
+			"text": " de acostarte a la misma hora"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,520",
+				"to": "00:01:34,800"
+			},
+			"offsets": {
+				"from": 91520,
+				"to": 94800
+			},
+			"text": " y despertarte a la misma hora porque tenemos algo parecido"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,800",
+				"to": "00:01:36,280"
+			},
+			"offsets": {
+				"from": 94800,
+				"to": 96280
+			},
+			"text": " a un reloj interno,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,360",
+				"to": "00:01:39,560"
+			},
+			"offsets": {
+				"from": 96360,
+				"to": 99560
+			},
+			"text": " un reloj biológico interno que se llama ritmo circadiano,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,980",
+				"to": "00:01:42,480"
+			},
+			"offsets": {
+				"from": 99980,
+				"to": 102480
+			},
+			"text": " que es lo que va a ayudar a despertarte de forma espontánea"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,480",
+				"to": "00:01:45,020"
+			},
+			"offsets": {
+				"from": 102480,
+				"to": 105020
+			},
+			"text": " y a levantar todas las hormonas que necesitas en la mañana"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,020",
+				"to": "00:01:46,840"
+			},
+			"offsets": {
+				"from": 105020,
+				"to": 106840
+			},
+			"text": " para poderlas apagar durante la noche."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,920",
+				"to": "00:01:49,820"
+			},
+			"offsets": {
+				"from": 106920,
+				"to": 109820
+			},
+			"text": " Si yo le estoy dando a mi sueño, a mi cuerpo la indicación"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,820",
+				"to": "00:01:51,560"
+			},
+			"offsets": {
+				"from": 109820,
+				"to": 111560
+			},
+			"text": " de diario te duermes a las 10,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,820",
+				"to": "00:01:55,340"
+			},
+			"offsets": {
+				"from": 111820,
+				"to": 115340
+			},
+			"text": " pero de repente a las 12 y luego a las 11 y luego otra vez"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,340",
+				"to": "00:01:56,080"
+			},
+			"offsets": {
+				"from": 115340,
+				"to": 116080
+			},
+			"text": " a las 10,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,280",
+				"to": "00:01:58,680"
+			},
+			"offsets": {
+				"from": 116280,
+				"to": 118680
+			},
+			"text": " no se puede sincronizar, no lo logra dentro de la misma"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,680",
+				"to": "00:01:59,340"
+			},
+			"offsets": {
+				"from": 118680,
+				"to": 119340
+			},
+			"text": " semana."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,340",
+				"to": "00:02:02,910"
+			},
+			"offsets": {
+				"from": 119340,
+				"to": 122910
+			},
+			"text": " Por eso cuando nos vamos de viaje y de repente si cruzas 8"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,910",
+				"to": "00:02:04,680"
+			},
+			"offsets": {
+				"from": 122910,
+				"to": 124680
+			},
+			"text": " zonas horarias diferentes"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,680",
+				"to": "00:02:07,320"
+			},
+			"offsets": {
+				"from": 124680,
+				"to": 127320
+			},
+			"text": " y llegas en un horario completamente diferente,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,420",
+				"to": "00:02:10,910"
+			},
+			"offsets": {
+				"from": 127420,
+				"to": 130910
+			},
+			"text": " te cuesta trabajo adaptar tu cuerpo a la zona horaria local,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,910",
+				"to": "00:02:11,340"
+			},
+			"offsets": {
+				"from": 130910,
+				"to": 131340
+			},
+			"text": " ¿no?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,440",
+				"to": "00:02:15,100"
+			},
+			"offsets": {
+				"from": 131440,
+				"to": 135100
+			},
+			"text": " Y te tardarás pues más o menos 1 o 2 días por cada hora de"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,100",
+				"to": "00:02:15,700"
+			},
+			"offsets": {
+				"from": 135100,
+				"to": 135700
+			},
+			"text": " diferencia."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,220",
+				"to": "00:02:18,780"
+			},
+			"offsets": {
+				"from": 136220,
+				"to": 138780
+			},
+			"text": " Si esto lo estamos haciendo cada fin de semana,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,100",
+				"to": "00:02:21,660"
+			},
+			"offsets": {
+				"from": 139100,
+				"to": 141660
+			},
+			"text": " entonces estamos provocando inflamación, estamos provocando"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,660",
+				"to": "00:02:22,960"
+			},
+			"offsets": {
+				"from": 141660,
+				"to": 142960
+			},
+			"text": " alteraciones en el sueño"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,960",
+				"to": "00:02:27,700"
+			},
+			"offsets": {
+				"from": 142960,
+				"to": 147700
+			},
+			"text": " y esa desincronización puede tener estragos importantes domingo,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,700",
+				"to": "00:02:28,540"
+			},
+			"offsets": {
+				"from": 147700,
+				"to": 148540
+			},
+			"text": " lunes, martes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,540",
+				"to": "00:02:30,960"
+			},
+			"offsets": {
+				"from": 148540,
+				"to": 150960
+			},
+			"text": " que ya te estás tratando de aclimatar."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,080",
+				"to": "00:02:33,740"
+			},
+			"offsets": {
+				"from": 151080,
+				"to": 153740
+			},
+			"text": " Entonces en respuesta, no, no puedes recuperar el sueño"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,740",
+				"to": "00:02:34,240"
+			},
+			"offsets": {
+				"from": 153740,
+				"to": 154240
+			},
+			"text": " perdido"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,240",
+				"to": "00:02:37,160"
+			},
+			"offsets": {
+				"from": 154240,
+				"to": 157160
+			},
+			"text": " y si estamos variando los horarios demasiado los fines de"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,160",
+				"to": "00:02:37,600"
+			},
+			"offsets": {
+				"from": 157160,
+				"to": 157600
+			},
+			"text": " semana,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,800",
+				"to": "00:02:40,360"
+			},
+			"offsets": {
+				"from": 157800,
+				"to": 160360
+			},
+			"text": " puedes también empezar con un problema de sueño crónico."
+		}
+	]
+}

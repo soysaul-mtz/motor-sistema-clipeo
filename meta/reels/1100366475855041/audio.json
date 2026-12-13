@@ -1,0 +1,538 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:01,080"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 1080
+			},
+			"text": " ¿Qué opinas de la infidelidad?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,200",
+				"to": "00:00:05,100"
+			},
+			"offsets": {
+				"from": 1200,
+				"to": 5100
+			},
+			"text": " Le tengo mucho pánico porque creo que es la muestra más latente"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,100",
+				"to": "00:00:06,180"
+			},
+			"offsets": {
+				"from": 5100,
+				"to": 6180
+			},
+			"text": " de la deslealtad."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,320",
+				"to": "00:00:12,910"
+			},
+			"offsets": {
+				"from": 8320,
+				"to": 12910
+			},
+			"text": " Y la lealtad es la característica fundamental de un ser"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,910",
+				"to": "00:00:15,060"
+			},
+			"offsets": {
+				"from": 12910,
+				"to": 15060
+			},
+			"text": " humano bueno."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,400",
+				"to": "00:00:15,680"
+			},
+			"offsets": {
+				"from": 15400,
+				"to": 15680
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,080",
+				"to": "00:00:19,100"
+			},
+			"offsets": {
+				"from": 16080,
+				"to": 19100
+			},
+			"text": " Y entonces, bueno, la infidelidad me parece eso, pero"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,100",
+				"to": "00:00:24,690"
+			},
+			"offsets": {
+				"from": 19100,
+				"to": 24690
+			},
+			"text": " dentro de la infidelidad existe un sinnúmero de matices que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,690",
+				"to": "00:00:27,860"
+			},
+			"offsets": {
+				"from": 24690,
+				"to": 27860
+			},
+			"text": " dependen de las circunstancias."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,860",
+				"to": "00:00:29,900"
+			},
+			"offsets": {
+				"from": 27860,
+				"to": 29900
+			},
+			"text": " Y no quiero decir que la infidelidad esté bien."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,140",
+				"to": "00:00:30,400"
+			},
+			"offsets": {
+				"from": 30140,
+				"to": 30400
+			},
+			"text": " Nunca."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,780",
+				"to": "00:00:35,190"
+			},
+			"offsets": {
+				"from": 30780,
+				"to": 35190
+			},
+			"text": " Quiero decir que nosotros tenemos la capacidad de hacer"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,190",
+				"to": "00:00:40,080"
+			},
+			"offsets": {
+				"from": 35190,
+				"to": 40080
+			},
+			"text": " algo bueno con lo que nos pasa cuando nos son infieles."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,560",
+				"to": "00:00:44,130"
+			},
+			"offsets": {
+				"from": 40560,
+				"to": 44130
+			},
+			"text": " Por ejemplo, imagínate que tú tienes un producto y estás"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,130",
+				"to": "00:00:48,340"
+			},
+			"offsets": {
+				"from": 44130,
+				"to": 48340
+			},
+			"text": " muy ilusionado con ese producto, lo vas a llevar al súper,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,340",
+				"to": "00:00:52,380"
+			},
+			"offsets": {
+				"from": 48340,
+				"to": 52380
+			},
+			"text": " a un estante a exhibir, y para ti es lo mejor que hay, está"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,380",
+				"to": "00:00:54,060"
+			},
+			"offsets": {
+				"from": 52380,
+				"to": 54060
+			},
+			"text": " padrísimo y guau."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,160",
+				"to": "00:00:57,390"
+			},
+			"offsets": {
+				"from": 55160,
+				"to": 57390
+			},
+			"text": " Llegas al súper y cuando lo vas a colocar te das cuenta que"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,390",
+				"to": "00:00:59,820"
+			},
+			"offsets": {
+				"from": 57390,
+				"to": 59820
+			},
+			"text": " al lado de él hay productos mejores."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,000",
+				"to": "00:01:04,700"
+			},
+			"offsets": {
+				"from": 60000,
+				"to": 64700
+			},
+			"text": " Más baratos, con mejor packing, que pues a lo mejor a tu"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,700",
+				"to": "00:01:07,180"
+			},
+			"offsets": {
+				"from": 64700,
+				"to": 67180
+			},
+			"text": " target le satisfacen más."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,520",
+				"to": "00:01:07,740"
+			},
+			"offsets": {
+				"from": 67520,
+				"to": 67740
+			},
+			"text": " Sí."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,860",
+				"to": "00:01:11,320"
+			},
+			"offsets": {
+				"from": 67860,
+				"to": 71320
+			},
+			"text": " Tienes dos opciones, o solito te pones en el stand de los"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:11,320",
+				"to": "00:01:13,020"
+			},
+			"offsets": {
+				"from": 71320,
+				"to": 73020
+			},
+			"text": " remates o le chingas."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,400",
+				"to": "00:01:18,760"
+			},
+			"offsets": {
+				"from": 73400,
+				"to": 78760
+			},
+			"text": " Hasta que te vuelves lo que quieres volverte en comparación"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,760",
+				"to": "00:01:24,240"
+			},
+			"offsets": {
+				"from": 78760,
+				"to": 84240
+			},
+			"text": " con tu competencia para mejorar, siempre para mejorar."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,920",
+				"to": "00:01:25,840"
+			},
+			"offsets": {
+				"from": 84920,
+				"to": 85840
+			},
+			"text": " O cambias de target."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,460",
+				"to": "00:01:29,040"
+			},
+			"offsets": {
+				"from": 87460,
+				"to": 89040
+			},
+			"text": " Te das cuenta que ese no es tu target."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,180",
+				"to": "00:01:29,440"
+			},
+			"offsets": {
+				"from": 89180,
+				"to": 89440
+			},
+			"text": " Next."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,380",
+				"to": "00:01:32,440"
+			},
+			"offsets": {
+				"from": 90380,
+				"to": 92440
+			},
+			"text": " En el marketing como en el amor, allá afuera para alguien"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,440",
+				"to": "00:01:33,720"
+			},
+			"offsets": {
+				"from": 92440,
+				"to": 93720
+			},
+			"text": " eres una necesidad."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,680",
+				"to": "00:01:37,380"
+			},
+			"offsets": {
+				"from": 94680,
+				"to": 97380
+			},
+			"text": " Si el que está no te quiso, next."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,680",
+				"to": "00:01:38,180"
+			},
+			"offsets": {
+				"from": 97680,
+				"to": 98180
+			},
+			"text": " El que sigue."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,220",
+				"to": "00:01:41,000"
+			},
+			"offsets": {
+				"from": 99220,
+				"to": 101000
+			},
+			"text": " Y si tienes una creencia limitante que te va a criticar la"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,000",
+				"to": "00:01:43,930"
+			},
+			"offsets": {
+				"from": 101000,
+				"to": 103930
+			},
+			"text": " sociedad, la mamá, el papá, el tío, ¿qué le dices a esas"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,930",
+				"to": "00:01:44,720"
+			},
+			"offsets": {
+				"from": 103930,
+				"to": 104720
+			},
+			"text": " personas?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,380",
+				"to": "00:01:48,220"
+			},
+			"offsets": {
+				"from": 105380,
+				"to": 108220
+			},
+			"text": " Yo viví esa creencia limitante con algunos de mis suegros,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,220",
+				"to": "00:01:50,260"
+			},
+			"offsets": {
+				"from": 108220,
+				"to": 110260
+			},
+			"text": " de los muchos que he tenido también."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,900",
+				"to": "00:01:54,980"
+			},
+			"offsets": {
+				"from": 110900,
+				"to": 114980
+			},
+			"text": " Y vivía conflictuada entre, es que si yo no hubiera, es que"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,980",
+				"to": "00:01:59,780"
+			},
+			"offsets": {
+				"from": 114980,
+				"to": 119780
+			},
+			"text": " si yo, hasta que dije, ok, lo que yo hice o dejé de hacer"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,780",
+				"to": "00:02:02,700"
+			},
+			"offsets": {
+				"from": 119780,
+				"to": 122700
+			},
+			"text": " es lo que me hace ser hoy quien soy."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:03,380",
+				"to": "00:02:07,750"
+			},
+			"offsets": {
+				"from": 123380,
+				"to": 127750
+			},
+			"text": " Y mientras tengas la valentía de mirarte al espejo y no"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:07,750",
+				"to": "00:02:12,380"
+			},
+			"offsets": {
+				"from": 127750,
+				"to": 132380
+			},
+			"text": " sentir resentimiento por lo que ves enfrente, entonces, ¿qué"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,380",
+				"to": "00:02:14,320"
+			},
+			"offsets": {
+				"from": 132380,
+				"to": 134320
+			},
+			"text": " más da lo que digan los de afuera?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,720",
+				"to": "00:02:18,280"
+			},
+			"offsets": {
+				"from": 134720,
+				"to": 138280
+			},
+			"text": " Pero eso cuesta muchísimo trabajo, cuesta muchas miradas en"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,280",
+				"to": "00:02:20,520"
+			},
+			"offsets": {
+				"from": 138280,
+				"to": 140520
+			},
+			"text": " el espejo mentándote la madre."
+		}
+	]
+}

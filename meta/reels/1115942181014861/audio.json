@@ -1,0 +1,274 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/whisper-cpp/ggml-large-v3-turbo.bin",
+		"language": "es",
+		"translate": false
+	},
+	"result": {
+		"language": "es"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,680"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4680
+			},
+			"text": " 212 días en prisión fue una catástasis muy fuerte, pero"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,680",
+				"to": "00:00:08,000"
+			},
+			"offsets": {
+				"from": 4680,
+				"to": 8000
+			},
+			"text": " nuestra crisis fue tan fuerte que derivó en otro tipo de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,000",
+				"to": "00:00:08,560"
+			},
+			"offsets": {
+				"from": 8000,
+				"to": 8560
+			},
+			"text": " crisis."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,840",
+				"to": "00:00:12,200"
+			},
+			"offsets": {
+				"from": 8840,
+				"to": 12200
+			},
+			"text": " Entonces, pues a nosotros, más bien a mí y a un hermano nos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,200",
+				"to": "00:00:14,920"
+			},
+			"offsets": {
+				"from": 12200,
+				"to": 14920
+			},
+			"text": " llevó a la cárcel, pero injustamente."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,100",
+				"to": "00:00:18,170"
+			},
+			"offsets": {
+				"from": 15100,
+				"to": 18170
+			},
+			"text": " Estábamos pagando una injusticia porque la desesperación de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,170",
+				"to": "00:00:20,980"
+			},
+			"offsets": {
+				"from": 18170,
+				"to": 20980
+			},
+			"text": " mucha gente querer recuperar un dinero que no había"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,980",
+				"to": "00:00:25,210"
+			},
+			"offsets": {
+				"from": 20980,
+				"to": 25210
+			},
+			"text": " hizo que nos fraguaran ahí un caso de fraude que logramos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,210",
+				"to": "00:00:28,500"
+			},
+			"offsets": {
+				"from": 25210,
+				"to": 28500
+			},
+			"text": " demostrar nuestra inocencia y salimos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,500",
+				"to": "00:00:31,750"
+			},
+			"offsets": {
+				"from": 28500,
+				"to": 31750
+			},
+			"text": " Mi familia sufrió bastante, quedamos completamente en la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:31,750",
+				"to": "00:00:34,550"
+			},
+			"offsets": {
+				"from": 31750,
+				"to": 34550
+			},
+			"text": " calle al grado de que muchas veces no había ni para la"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,550",
+				"to": "00:00:35,180"
+			},
+			"offsets": {
+				"from": 34550,
+				"to": 35180
+			},
+			"text": " comida,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,420",
+				"to": "00:00:39,100"
+			},
+			"offsets": {
+				"from": 35420,
+				"to": 39100
+			},
+			"text": " pero fue una universidad para mí. El penal se llamaba Topo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,100",
+				"to": "00:00:42,140"
+			},
+			"offsets": {
+				"from": 39100,
+				"to": 42140
+			},
+			"text": " Chico y yo le llamo la Universidad del Topo Chico."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,200",
+				"to": "00:00:43,080"
+			},
+			"offsets": {
+				"from": 42200,
+				"to": 43080
+			},
+			"text": " La Universidad Topo Chico."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,220",
+				"to": "00:00:46,440"
+			},
+			"offsets": {
+				"from": 43220,
+				"to": 46440
+			},
+			"text": " Y aprendí mucho de la vida y aprendí mucho de los negocios"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,440",
+				"to": "00:00:48,840"
+			},
+			"offsets": {
+				"from": 46440,
+				"to": 48840
+			},
+			"text": " y hoy en día puedo decir con mucho orgullo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,840",
+				"to": "00:00:52,450"
+			},
+			"offsets": {
+				"from": 48840,
+				"to": 52450
+			},
+			"text": " que tengo 45 años de desarrollador inmobiliario y todos los"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,450",
+				"to": "00:00:54,620"
+			},
+			"offsets": {
+				"from": 52450,
+				"to": 54620
+			},
+			"text": " proyectos que he hecho en 45 años,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,620",
+				"to": "00:00:57,860"
+			},
+			"offsets": {
+				"from": 54620,
+				"to": 57860
+			},
+			"text": " hoy en la actualidad son exitosos, gracias a que aprendí de"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,860",
+				"to": "00:00:58,340"
+			},
+			"offsets": {
+				"from": 57860,
+				"to": 58340
+			},
+			"text": " esto."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,500",
+				"to": "00:00:59,500"
+			},
+			"offsets": {
+				"from": 58500,
+				"to": 59500
+			},
+			"text": " ¡Gracias!"
+		}
+	]
+}
