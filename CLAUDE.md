@@ -17,7 +17,6 @@ Habla siempre en español, con palabras simples y respuestas cortas.
 - El panel de Meta se lee solo en modo lectura, despacio, y solo pantallas de estadísticas. Si pide contraseña o verificación, detente y que lo haga la persona. Nunca des esa sesión a servicios de terceros.
 - Renders y transcripciones: **uno a la vez** y con prioridad baja (`nice -n 15`).
 - Sin música en los videos, salvo que lo pidan.
-- No subas este repositorio a un lugar público ni compartas sus datos: trae las ganancias de las páginas.
 - Los datos de un video publicado se leen a las 48 h y a los 7 días, no antes.
 
 ## Mapa
