@@ -11,9 +11,9 @@
  "CLIP 1": {
   "video_url": "https://media.zernio.com/temp/1797542724932_53677b9e61f22a37_CLIP_1_-_Tus_hijos_tienen_todo_y_no_se_dan_cuenta.mp4",
   "post": "6b2454bb002f21b054e350b1",
-  "estado": "pending",
-  "liga": null,
-  "id_fb": null,
+  "estado": "published",
+  "liga": "https://www.facebook.com/watch/?v=1456120783353318",
+  "id_fb": "1456120783353318",
   "error": null,
   "programado": "2026-12-17T21:40:00.000Z",
   "hora": "2026-12-17 15:40"
@@ -21,9 +21,9 @@
  "LARGO 3": {
   "video_url": "https://media.zernio.com/temp/1797542768969_82f056505ac8be27_LARGO_3_-_Lo_que_hizo_mi_papa__japone_s_cuando_me_cole__en_el_tren.mp4",
   "post": "6b2454bde8c54053915848f0",
-  "estado": "pending",
-  "liga": null,
-  "id_fb": null,
+  "estado": "published",
+  "liga": "https://www.facebook.com/watch/?v=1154514673867542",
+  "id_fb": "1154514673867542",
   "error": null,
   "programado": "2026-12-17T21:45:00.000Z",
   "hora": "2026-12-17 15:45"
@@ -31,9 +31,9 @@
  "CLIP 2": {
   "video_url": "https://media.zernio.com/temp/1797543079573_33f54d2cd5e5c541_CLIP_2_-_Llego__una_hora_tarde_a_su_propio_homenaje.mp4",
   "post": "6b2454c07e25ab14d705d2aa",
-  "estado": "pending",
-  "liga": null,
-  "id_fb": null,
+  "estado": "published",
+  "liga": "https://www.facebook.com/watch/?v=2703718093477953",
+  "id_fb": "2703718093477953",
   "error": null,
   "programado": "2026-12-17T21:50:00.000Z",
   "hora": "2026-12-17 15:50"
@@ -41,9 +41,9 @@
  "LARGO 2": {
   "video_url": "https://media.zernio.com/temp/1797542843478_942c79ea74ec1b88_LARGO_2_-_Lo_que_un_japone_s_aprendio__de_los_latinos.mp4",
   "post": "6b2454c3002f21b054e350c1",
-  "estado": "pending",
-  "liga": null,
-  "id_fb": null,
+  "estado": "published",
+  "liga": "https://www.facebook.com/watch/?v=3517433645127389",
+  "id_fb": "3517433645127389",
   "error": null,
   "programado": "2026-12-17T21:55:00.000Z",
   "hora": "2026-12-17 15:55"
@@ -51,9 +51,9 @@
  "LARGO 5": {
   "video_url": "https://media.zernio.com/temp/1797542883223_93ebca2ae9739ff8_LARGO_5_-_Los_jo_venes_de_hoy_la_tienen_ma_s_difi_cil_que_nosotros.mp4",
   "post": "6b2454c83dc22fac5428df9b",
-  "estado": "pending",
-  "liga": null,
-  "id_fb": null,
+  "estado": "published",
+  "liga": "https://www.facebook.com/watch/?v=1935082627658475",
+  "id_fb": "1935082627658475",
   "error": null,
   "programado": "2026-12-17T22:00:00.000Z",
   "hora": "2026-12-17 16:00"
@@ -61,9 +61,9 @@
  "LARGO 4": {
   "video_url": "https://media.zernio.com/temp/1797542893734_e6c5a551012704f3_LARGO_4_-_Por_que__en_Japo_n_lo_roto_vale_ma_s.mp4",
   "post": "6b2454cbde5dbfdb5ad4e877",
-  "estado": "pending",
-  "liga": null,
-  "id_fb": null,
+  "estado": "published",
+  "liga": "https://www.facebook.com/watch/?v=1508442991353069",
+  "id_fb": "1508442991353069",
   "error": null,
   "programado": "2026-12-17T22:05:00.000Z",
   "hora": "2026-12-17 16:05"
@@ -71,9 +71,9 @@
  "REEL 1": {
   "video_url": "https://media.zernio.com/temp/1797542914054_8d01548669e51c6e_REEL_1_-_Mi_mensaje_para_el_mundo_son_solo_dos_palabras.mp4",
   "post": "6b2454cf002f21b054e350d3",
-  "estado": "pending",
-  "liga": null,
-  "id_fb": null,
+  "estado": "published",
+  "liga": "https://www.facebook.com/watch/?v=2417277639063511",
+  "id_fb": "2417277639063511",
   "error": null,
   "programado": "2026-12-17T22:10:00.000Z",
   "hora": "2026-12-17 16:10"
@@ -81,9 +81,9 @@
  "LARGO 6": {
   "video_url": "https://media.zernio.com/temp/1797542935066_82c3a58a74a36575_LARGO_6_-_Deja_de_estudiar_el_algoritmo_y_construye_tu_personaje.mp4",
   "post": "6b2454d4f019940d40ce06e2",
-  "estado": "pending",
-  "liga": null,
-  "id_fb": null,
+  "estado": "published",
+  "liga": "https://www.facebook.com/watch/?v=1690923462492600",
+  "id_fb": "1690923462492600",
   "error": null,
   "programado": "2026-12-17T22:15:00.000Z",
   "hora": "2026-12-17 16:15"
@@ -91,9 +91,9 @@
  "LARGO 7": {
   "video_url": "https://media.zernio.com/temp/1797542998398_504d4e460abe4fef_LARGO_7_-_Por_que__1___1_si__puede_dar_3.mp4",
   "post": "6b2454d8f0dacc64682c468b",
-  "estado": "pending",
-  "liga": null,
-  "id_fb": null,
+  "estado": "published",
+  "liga": "https://www.facebook.com/watch/?v=1159825119790059",
+  "id_fb": "1159825119790059",
   "error": null,
   "programado": "2026-12-17T22:20:00.000Z",
   "hora": "2026-12-17 16:20"
@@ -101,9 +101,9 @@
  "REEL 3": {
   "video_url": "https://media.zernio.com/temp/1797543022675_0446618fac67b961_REEL_3_-_Que_te_digan_no_cambies_nunca_es_un_insulto.mp4",
   "post": "6b2454db983cef57c83892c1",
-  "estado": "pending",
-  "liga": null,
-  "id_fb": null,
+  "estado": "published",
+  "liga": "https://www.facebook.com/watch/?v=1152369151035547",
+  "id_fb": "1152369151035547",
   "error": null,
   "programado": "2026-12-17T22:25:00.000Z",
   "hora": "2026-12-17 16:25"
@@ -111,9 +111,9 @@
  "LARGO 8": {
   "video_url": "https://media.zernio.com/temp/1797543025115_553baca7055f4a6b_LARGO_8_-_Los_japoneses_tienen_tres_verdades_y_casi_nunca_dicen_la_tercera.mp4",
   "post": "6b2454de983cef57c83892d3",
-  "estado": "pending",
-  "liga": null,
-  "id_fb": null,
+  "estado": "published",
+  "liga": "https://www.facebook.com/watch/?v=1411958144187825",
+  "id_fb": "1411958144187825",
   "error": null,
   "programado": "2026-12-17T22:30:00.000Z",
   "hora": "2026-12-17 16:30"
@@ -121,9 +121,9 @@
  "REEL 4": {
   "video_url": "https://media.zernio.com/temp/1797543046771_fa8ba22e611573af_REEL_4_-_En_mi_casa_soy_ma_s_colombiano_que_japone_s.mp4",
   "post": "6b2454e242fc9fc7dc20e002",
-  "estado": "pending",
-  "liga": null,
-  "id_fb": null,
+  "estado": "published",
+  "liga": "https://www.facebook.com/watch/?v=1151286464183892",
+  "id_fb": "1151286464183892",
   "error": null,
   "programado": "2026-12-17T22:35:00.000Z",
   "hora": "2026-12-17 16:35"
@@ -131,9 +131,9 @@
  "REEL 2": {
   "video_url": "https://media.zernio.com/temp/1797543055233_2e597b6d16102198_REEL_2_-_Los_japoneses_le_ponen_oro_a_sus_heridas.mp4",
   "post": "6b2454e40c2b5e5839be3d4d",
-  "estado": "pending",
-  "liga": null,
-  "id_fb": null,
+  "estado": "published",
+  "liga": "https://www.facebook.com/watch/?v=1194505826333662",
+  "id_fb": "1194505826333662",
   "error": null,
   "programado": "2026-12-17T22:40:00.000Z",
   "hora": "2026-12-17 16:40"
@@ -141,9 +141,9 @@
  "REEL 5": {
   "video_url": "https://media.zernio.com/temp/1797543066526_e69b105c40b428ed_REEL_5_-_Baila_aunque_nadie_te_este__grabando.mp4",
   "post": "6b2454e7ff74e76891b53e05",
-  "estado": "pending",
-  "liga": null,
-  "id_fb": null,
+  "estado": "published",
+  "liga": "https://www.facebook.com/watch/?v=1961180425256063",
+  "id_fb": "1961180425256063",
   "error": null,
   "programado": "2026-12-17T22:45:00.000Z",
   "hora": "2026-12-17 16:45"
