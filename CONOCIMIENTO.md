@@ -1,4 +1,4 @@
-# Lo aprendido hasta el 13 de diciembre de 2026
+# Lo aprendido hasta el 17 de diciembre de 2026
 
 Todo lo que se sabe de cómo clipear podcasts de Jorge Serratos para que paguen en Facebook, sacado de los datos de las dos páginas y de dos tandas reales. Léelo completo antes de proponer un solo corte. Cada dato dice de dónde salió; los informes completos están en `informes/`.
 
@@ -62,11 +62,12 @@ Canal de YouTube de donde salen los podcasts: youtube.com/@jorgeserratos.
 7. `revisar.py` (tamaño, duración, volumen, silencio al arranque, hoja de fotogramas) y `nivelar.py`.
 8. Volver a transcribir el video terminado y comparar con los subtítulos.
 9. Mirar la franja inferior de cada tramo en busca de letreros quemados (punto 7).
-10. Entregar con un archivo de títulos. **Publica una persona, a mano.**
+10. Entregar con un archivo de títulos. Se publica a mano o, si Saúl lo pide, por Zernio con `publicar_zernio.py` (primero uno solo para comprobar que corre, luego el resto programado).
 
 ## 7. Errores que ya se cometieron
 
 - **Subir por la API.** Los 12 videos de la primera tanda subidos por la API quedaron «publicados» con 0 reproducciones a las 24 h; Facebook no los distribuyó. Luego se subieron a mano y sí corrieron. Por eso `subir.py` no viene en este repositorio.
+- **Publicar por Zernio sí distribuye (probado el 17 dic 2026).** Zernio usa su propia app de Meta, ya aprobada. El primer video subido así (`clipper/publicar_zernio.py`) quedó público y juntó 31 vistas en 6 minutos; por la API directa eran 0 en 24 horas. Falta ver en el panel, a las 48 h, en qué nivel de pago cae.
 - Whisper adelanta hasta medio segundo la primera palabra después de una pausa. Al quitar silencios se perdía esa palabra del subtítulo. `render.repartir` reparte las palabras por dónde suenan de verdad.
 - El video de YouTube trae letreros quemados abajo («Suscrito» y el rojo «Únete al canal»). `letreros.py` solo detecta el primero. Los rangos se anotan en `<episodio>/ajustes.json` (`letreros`: inicio, fin, fracción de arriba que se conserva) o se termina el corte antes.
 - El ajuste de volumen de una sola pasada dejaba −15 / −16.5 LUFS con invitados de muchas pausas; por eso existe `nivelar.py`.
@@ -83,7 +84,7 @@ A menos de un día un video lleva un tercio de sus vistas; a 2 días ~70 %; a 3�
 ## 9. Resultados de las tandas propias
 
 - **#555 «¿Dios es real?»** (6 clips y 6 reels, publicados a mano el 2 dic 2026): a 7 días, 1,098,537 vistas, 806,903 minutos, 9,183 compartidos y 2,315 seguidores. Los 6 clips dieron el 83 % de los minutos. Mejor: «La prueba más grande de que Jesús es Dios» 358 mil. Los otros 35 videos de la página en esos días: mediana 3,695 vistas. Dejó 59.37 dólares (nivel bajo de pago; al normal habrían sido ~150). Datos en `clipper/555/metricas/`.
-- **#562 Yokoi Kenji** (10 dic 2026): 2 clips, 5 reels y 8 largos ligeros (1:57–3:53). Entregados; a esta fecha no hay datos de publicación.
+- **#562 Yokoi Kenji** (10 dic 2026): 2 clips, 5 reels y 8 largos ligeros (1:57–3:53). Publicados los 15 por Zernio el 17 dic 2026, de 15:25 a 16:45, uno cada 5 minutos (decisión de Saúl; orden y ligas en `clipper/562/publicar.json` y `zernio.json`). Tres largos (2, 4 y 6) traen completo un reel de la misma tanda: sirve para ver si Facebook castiga esa repetición. Falta la lectura de 48 h y de 7 días.
 
 ## 10. Historia de las páginas (para leer bien los datos)
 
@@ -100,4 +101,4 @@ A menos de un día un video lleva un tercio de sus vistas; a 2 días ~70 %; a 3�
 - Por qué 11 de los 12 videos de la tanda #555 pagan en el nivel bajo.
 - Si el arranque fuerte gana contra la versión normal (prueba hecha con el clip 6 del #555, sin medir).
 - Si a Saúl le gusta el formato LARGO ligero.
-- Una ruta para publicar por la API que Facebook sí distribuya (hoy no hay).
+- Si lo publicado por Zernio paga en el nivel normal o en el bajo (leer el panel a las 48 h de la tanda #562).

@@ -12,7 +12,7 @@ Habla siempre en español, con palabras simples y respuestas cortas.
 
 ## Reglas que no se rompen
 
-- **No publiques, borres ni cambies nada en las páginas de Facebook.** Publica una persona, a mano. No escribas un programa que suba videos por la API: lo subido así no se distribuyó (ver CONOCIMIENTO, punto 7).
+- **No publiques, borres ni cambies nada en las páginas de Facebook sin que Saúl lo pida en ese momento.** Cuando lo pide, se publica por Zernio con `clipper/publicar_zernio.py` (llave `zernio-api-key-3` en el Llavero): primero un solo video para comprobar que corre, después el resto programado. Nunca por la API directa de Meta: lo subido así no se distribuyó (ver CONOCIMIENTO, punto 7).
 - Las llaves van solo en el Llavero de la Mac. Nunca las imprimas, las escribas en un archivo ni las pongas en el chat. Si hace falta guardar una, que la persona la copie y tú la pases del portapapeles al Llavero sin mostrarla.
 - El panel de Meta se lee solo en modo lectura, despacio, y solo pantallas de estadísticas. Si pide contraseña o verificación, detente y que lo haga la persona. Nunca des esa sesión a servicios de terceros.
 - Renders y transcripciones: **uno a la vez** y con prioridad baja (`nice -n 15`).
@@ -59,6 +59,7 @@ nice -n 15 ../.venv/bin/python tanda_<episodio>.py
 - `largos.json` agrega `acento` (parte amarilla del título) y `claves` (frases que se resaltan).
 - `ajustes.json`: `tope_der`, `propios` (nombres que llevan mayúscula) y `letreros` (rangos con letrero quemado).
 - Motor: `render.py` (`hacer`, formatos clip y reel; `repartir` reparte las palabras por dónde suenan), `ligero.py` (`hacer`, largo ligero), `util.py` (buscar frases en la transcripción). `seco=True` devuelve los subtítulos sin renderizar.
+- Publicar: `publicar_zernio.py <episodio> subir | ahora "COD" | programar HH:MM 5 | estado` (lee `<episodio>/publicar.json`, registra en `<episodio>/zernio.json`).
 - Otros: `usados.py`, `gancho.py` (arranque fuerte), `censurar.py` (silencia y pixela la boca), `letreros.py`, `metricas_555.py` (necesita llave).
 - `bin/personas` es el detector de personas (Apple Vision). Lo compila `instalar.sh` desde `bin/personas.swift`.
 - Antes de entregar: tamaño 1080x1350, −14 LUFS, voz desde el segundo 0, subtítulos comparados contra una segunda transcripción del video terminado, y la franja inferior sin letreros.

@@ -41,11 +41,11 @@ En Windows solo sirven los datos, los informes y `estilo-reel/` (el reel vertica
 
 - **Videos.** Ni los podcasts, ni los clips terminados, ni los ejemplos de referencia. Los podcasts se bajan de YouTube.
 - **Llaves de Facebook.** Sin ellas se puede clipear y leer todos los datos que ya vienen; lo único que no se puede es bajar datos nuevos de las páginas. Las llaves las da Saúl, si decide darlas, y van en el Llavero de la Mac (ver `CLAUDE.md`).
-- **El programa que subía videos por la API.** Lo subido así no se distribuyó. Los videos se publican a mano.
+- **El programa que subía videos por la API directa de Meta.** Lo subido así no se distribuyó. Se publica a mano o por Zernio (`clipper/publicar_zernio.py`, necesita la llave de Zernio de Saúl).
 
 ## Reglas de las páginas
 
 - Nada se publica sin el visto bueno de Saúl.
-- Se publica a mano, una sola vez, sin copia por la API.
+- Cada video se publica una sola vez: a mano o por Zernio, nunca por la API directa de Meta.
 - Poco volumen y solo material nuevo: las páginas se recuperaron de una restricción y no se arriesgan con contenido repetido.
 - No se borra nada de las páginas sin su permiso.
