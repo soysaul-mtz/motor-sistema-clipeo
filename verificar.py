@@ -2,7 +2,7 @@
 uso: .venv/bin/python verificar.py"""
 import json, shutil, sys, importlib
 from pathlib import Path
-R = Path(__file__).parent; mal = []
+RAIZ = Path(__file__).parent; R = RAIZ / "contenido-corto-facebook"; L = RAIZ / "contenido-largo-youtube"; mal = []
 def linea(ok, texto):
     print(("  bien  " if ok else "  FALTA ") + texto)
     if not ok: mal.append(texto)
@@ -21,6 +21,19 @@ linea(len(list((R / "meta/reels").glob("*/audio.json"))) > 500, "transcripciones
 linea(len(list((R / "ganchos").glob("*/texto.json"))) >= 120, "120 ganchos transcritos (ganchos)")
 linea(len(list((R / "youtube").glob("*.txt"))) >= 20, "transcripciones de 20 podcasts (youtube)")
 linea(len(list((R / "informes").glob("INFORME-*.md"))) == 8, "8 informes")
+
+print("Datos de YouTube (contenido largo)")
+for canal in sorted((L / "datos").glob("*")) if (L / "datos").exists() else []:
+    f = canal / "videos.json"
+    if not f.exists():
+        linea(False, f"{f.relative_to(RAIZ)} (corre: python3 descomprimir.py)"); continue
+    V = json.load(open(f)); nombre = json.load(open(canal / "canal.json"))["titulo"]
+    linea(len(V) > 1000, f"{nombre}: {len(V):,} videos públicos")
+    for arch, texto in [("metricas.json", "métricas por video"), ("retencion.json", "curvas de retención"),
+                        ("retencion_org.json", "curvas de retención del público orgánico"), ("intros.json", "medición de intros")]:
+        g = canal / arch
+        linea(g.exists() and len(json.load(open(g))) > 300, f"{texto} ({arch})")
+    linea(len(list((canal / "transcripciones").glob("*.txt"))) > 300, "transcripciones de los podcasts")
 
 print("Programas")
 for p in ("ffmpeg", "ffprobe", "yt-dlp"):

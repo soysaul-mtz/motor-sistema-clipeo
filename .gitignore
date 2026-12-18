@@ -1,24 +1,31 @@
 # copias descomprimidas de los .json.gz (las crea descomprimir.py)
-meta/2023_videos.json
-meta/2024_videos.json
-meta/js_2024_videos.json
-meta/js_2024_videos_norm.json
-meta/js_2a_videos.json
-meta/js_historial_reels.json
-meta/js_todo_norm.json
-meta/todo_norm.json
+contenido-corto-facebook/meta/2023_videos.json
+contenido-corto-facebook/meta/2024_videos.json
+contenido-corto-facebook/meta/js_2024_videos.json
+contenido-corto-facebook/meta/js_2024_videos_norm.json
+contenido-corto-facebook/meta/js_2a_videos.json
+contenido-corto-facebook/meta/js_historial_reels.json
+contenido-corto-facebook/meta/js_todo_norm.json
+contenido-corto-facebook/meta/todo_norm.json
+contenido-largo-youtube/datos/UCcm-t4sVAZQes5Mqt5kymEw/videos.json
 
 .venv/
 __pycache__/
 .DS_Store
 *.log
-clipper/bin/personas
-clipper/pruebas/
-meta/panel/ax
-meta/panel/ventanas
+contenido-corto-facebook/clipper/bin/personas
+contenido-corto-facebook/clipper/pruebas/
+contenido-corto-facebook/meta/panel/ax
+contenido-corto-facebook/meta/panel/ventanas
+contenido-largo-youtube/datos/*/retencion/
+contenido-largo-youtube/datos/*/retencion_org/
+# llaves: nunca van en el repositorio
+client_secret*.json
+*.token
+
 # videos y audios de trabajo
 *.mp4
-!clipper/activos/salida.mp4
+!contenido-corto-facebook/clipper/activos/salida.mp4
 *.mov
 *.wav
 *.m4a

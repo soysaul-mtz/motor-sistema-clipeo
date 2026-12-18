@@ -1,0 +1,1644 @@
+000:00 Qué tan cierto es que los teléfonos nos
+000:04 escuchan La respuesta es compleja debido
+000:07 a que existen distintos tipos de
+000:08 fabricantes y pues eso es secreto de
+000:11 cada una de las empresas no es peligroso
+000:13 dar mis datos personales claro es muy
+000:16 muy peligroso cuánto pagarías mañana por
+000:19 la base de datos de tu competencia o sea
+000:21 Esa es la pregunta específicamente para
+000:23 el tema de redes sociales es no
+000:25 solamente es una combinación de análisis
+000:27 de datos hay otra área muy importante
+000:31 que es el análisis de comportamiento No
+000:33 solamente la recomendación es lo que
+000:35 crea en ti El punto es el análisis de
+000:37 datos muchas veces se lleva por el
+000:39 camino del mal pasa lo mismo que con la
+000:41 energía nuclear O sea la energía nuclear
+000:43 es algo que hoy en día es casi nulo en
+000:45 el planeta Por así decirlo todo mundo le
+000:47 tiene miedo y todo esto es derivado de
+000:49 accidentes como Chernobyl Yo nunca he
+000:52 sacado una tarjeta no tengo cuenta en
+000:54 ese banco pero me están hablando para
+000:55 ofrecerme su famosísima tarjeta cómo
+000:58 consiguieron mis datos seguramente por
+001:00 [Música]
+001:12 Qué tal sinergéticos cómo están
+001:14 bienvenidos de regreso a otro episodio
+001:16 de este podcast tenemos un invitadazo y
+001:19 vamos a hablar de un tema que nunca
+001:21 hemos tocado en la historia de
+001:23 sinergéticos va a ser muy interesante
+001:25 para esto le voy a dar la bienvenida a
+001:27 mi tocayo Jorge cómo estás bienvenido a
+001:29 este espacio bien bien cuadrado de calor
+001:31 pero todavía gracias por la invitación
+001:32 hay pocos episodios yo me preparo para
+001:36 hacer las entrevistas y lo disfruto
+001:38 mucho pero cuando tengo un invitado del
+001:41 tema que vamos a hablar en específico me
+001:43 genera como cierta
+001:44 entre emoción entre amor o entre
+001:48 curiosidad porque la verdad es una
+001:50 competencia que no tengo pero soy
+001:52 consciente que no la tengo Y me gustaría
+001:54 aprender entonces me pongo por dos en
+001:56 modo aprendiz no del tema de los datos
+001:58 de Inteligencia artificial que tanto es
+002:00 cierto mitos y realidades quiero iniciar
+002:03 preguntándote qué tan cierto es que los
+002:07 teléfonos nos escuchan La respuesta es
+002:11 compleja
+002:12 debido a que existen distintos tipos de
+002:15 fabricantes por ejemplo el tema de Apple
+002:17 te podría decir que no o sea lo tienen
+002:19 muy aterrizado sin embargo Tienes todas
+002:21 las otras estructuras de teléfono no sé
+002:23 chinos o asiáticos Sí donde no cuidan
+002:26 toda esa parte no el compliance o quién
+002:29 los pueda demandar o quién los pueda
+002:30 estar escuchando está muy libre Por así
+002:33 decirlo adicional a esto cómo funciona
+002:37 todo el tema de los celulares de
+002:38 software y demás normalmente en
+002:40 ingeniería construye sobre bases es
+002:42 decir si tiene mañana mañana quieres
+002:44 hacer una aplicación para un teléfono
+002:45 iPhone tienes que construir sobre una
+002:47 plataforma de iPhone no Entonces al
+002:49 final del día tú estés tú estás
+002:51 desarrollando muy arriba pero no sabes
+002:53 todo lo que hay este en la parte de
+002:55 abajo no no sabes si la plataforma de
+002:58 Apple por detrás haciendo algo y pues
+003:01 eso es digamos así secreto de cada una
+003:04 de las empresas no es muy difícil hay
+003:06 muchas consultoras que se dedican a todo
+003:08 este tema de ciberseguridad donde todo
+003:10 el tiempo están analizando aplicaciones
+003:11 y teléfonos de cómo se comportan por
+003:14 ejemplo el caso de Uber fue muy este fue
+003:17 muy famoso porque Uber Hace 4 años me
+003:20 parece estaba traqueando tu ubicación
+003:22 aunque no estuvieras pidiendo un Uber
+003:23 eso lo hizo una consultora que se dedica
+003:27 a revisar Oye este la aplicación de Uber
+003:29 no está funcionando en este momento
+003:31 Entonces para qué quiere mi hijo
+003:32 localización no se digámoslo así se
+003:34 confrontó a Uber hubo represalias por el
+003:37 app store por parte de Apple Pero al
+003:39 final del día este son pocos los
+003:41 escenarios o digámoslo así son pocas
+003:43 veces las que se corren análisis sobre
+003:46 todas las aplicaciones que se hacen y te
+003:48 digo al final del día los ingenieros
+003:50 construyen sobre algunas bases y nadie
+003:52 te garantiza que alguna de esas bases
+003:54 tenga algún hueco de seguridad y demás
+003:56 Ok O sea no hay una garantía como tal no
+003:58 no hay una garantía como tal Apple lo
+004:00 hace bastante bien Apple creo que es de
+004:02 las empresas que más ha trabajado en
+004:03 darle tranquilidad a los usuarios no hay
+004:06 casos de Apple donde Incluso en FBI lo
+004:08 confrontó Oye necesito que por favor
+004:10 desbloquees este iPhone para tener la
+004:12 información de X persona y no accedieron
+004:14 se le negaron esa ese acceso al FBI qué
+004:17 provocación en fmi aplicar ingeniería
+004:19 inversa para desarrollar algoritmos que
+004:21 contrastaban la seguridad de Apple Este
+004:23 pero creo que les duró como cinco o seis
+004:24 meses porque Apple volvió otra vez a
+004:26 darles la vuelta este Pero a ese nivel
+004:29 de seguridad estamos llegando pero creo
+004:31 que son pocas de las empresas que lo
+004:32 hacen y lo presumen bastante bien tú
+004:34 puedes entrar a apple y hay bastantes
+004:35 comerciales donde te garantizan eso yo
+004:37 compro un iPhone y estoy seguro de que
+004:39 mi privacidad no se comparte y todo el
+004:41 tiempo te están preguntando Oye esta
+004:43 aplicación quiere acceder a esto quieres
+004:45 dan acceso solo Cuando abras la
+004:47 aplicación o quieres que todo el tiempo
+004:48 lo tenga no tienes un poco más de
+004:50 control Por así decirlo pero incluso
+004:53 hasta estas grandes empresas en
+004:55 marketplace están abiertos es difícil
+004:57 que puedas hacer un análisis de 100
+004:59 seguro Ok Oye y cómo te metiste este
+005:02 mundo de los datos o sea cuáles fueron
+005:04 tus inicios ya este día de ingeniería en
+005:06 comunicaciones y electrónica aprendí a
+005:09 programar en esta ingeniería y después
+005:12 empiezo a trabajar en un call center
+005:14 dando soporte a una plataforma de de
+005:17 ingenieros y en esta en este call center
+005:20 trabajaba un ingeniero bastante bastante
+005:21 bueno su nombre es Guillermo Carrillo de
+005:23 hecho él es el director de operaciones
+005:25 este de uno de los call center más
+005:28 grandes de latinoamérica y lo conozco y
+005:31 me empieza a decir Oye este he visto que
+005:33 no sé tus llamadas son buenas podrías
+005:36 este estar desarrollando un software te
+005:38 interesa me da la oportunidad estoy con
+005:40 una especie de entrenamiento con él
+005:43 durante dos años o sea donde me empieza
+005:45 a dar las mejores prácticas desarrollo
+005:48 de software y demás entonces me vuelvo
+005:50 bueno desarrollando software trabajó
+005:52 mucho tiempo con él y después viene el
+005:54 tema de yo tener contacto con las bases
+005:56 de datos de los clientes a qué voy con
+005:58 esto todo el Software que desarrollas
+005:59 regular recaba datos ya sea para dar
+006:02 Data nuevos clientes este que compran
+006:04 Entonces dos cosas que aprendí es que el
+006:08 software normalmente necesita una base
+006:10 de datos y la y la otra es que esa área
+006:14 de oportunidad de Ya tengo los datos Y
+006:17 cómo los interpreto después existían
+006:19 todas las empresas no cuando desarrollas
+006:21 software de alguna manera te vuelves el
+006:23 experto de negocio o sea que voy a
+006:25 vender no sé camisetas Ok como las
+006:28 vendes donde las fabricas tienes que
+006:30 entender todo eso para trasladar el
+006:32 software al software y que funcione
+006:33 bastante bien entonces estuve
+006:35 desarrollando software alrededor de 8
+006:37 años lleva una empresa de biotecnología
+006:39 Este ahí conozco a mi socio este
+006:41 Fernando Vázquez en esta empresa
+006:43 biotecnología lo que hacíamos era cosas
+006:45 locas con ADN o sea hacen
+006:47 secuenciaciones y demás entonces vimos
+006:50 que había una gran oportunidad de lo que
+006:52 estábamos aplicando para el tema del
+006:54 genoma aplicarlo para la iniciativa este
+006:56 privada no que son las empresas
+006:58 empezamos a pinchar empresas y vemos Que
+007:01 sí que la oportunidad está ahí Y pues
+007:03 nos seguimos no fundamos sex Data y pues
+007:05 es como el la historia corta de cómo
+007:07 cómo empecé y Cómo llegamos al tema del
+007:10 análisis de datos es relevante no es
+007:12 relevante el tema del manejo de datos es
+007:14 relevante Aunque todo está opacado por
+007:16 el tema de la Inteligencia artificial o
+007:18 sea recuerdo que no sé en 2017 mediados
+007:21 de 2017 Facebook y yo fuimos a pincharle
+007:23 a un sí o en México de Oye necesitas Big
+007:26 Data es una gran cantidad de datos y lo
+007:28 que nos preguntó es Oye y quién más en
+007:30 México lo está haciendo No pues dos
+007:33 personas más Ah entonces no me interesa
+007:35 o sea hasta que no se normalice y no vea
+007:37 que realmente todas las otras empresas
+007:39 lo están haciendo No quiero invertir en
+007:41 esto porque son inversiones
+007:42 considerables para para empresas grandes
+007:45 hoy en día puedes llegar con los
+007:48 directivos en las empresas hablas de
+007:50 datos y lo entienden lo relaciona con
+007:52 big Data lo relacionan con Inteligencia
+007:54 artificial lo relacionan con mil y un
+007:56 cosas que en 2016 y 2017 no era tangible
+008:00 eran sistemas Y eso quedaría de sistemas
+008:02 hoy en día Ya las personas que están en
+008:05 el Word de una empresa sea comercial
+008:07 finanzas lo que sea saben el poder que
+008:09 tienen los datos entonces están más
+008:11 abiertos a escuchar Oye descubrí un
+008:13 software que te hace el análisis de
+008:15 utilidad y sobre eso no qué empresa le
+008:18 recomiendas tú a partir de qué monto de
+008:20 qué número de colaboradores qué número
+008:22 de facturación está lista para utilizar
+008:26 el tema de manejo de datos Okay
+008:28 realmente todas las empresas lo deben de
+008:31 hacer el costo que hoy en día no sé la
+008:35 otra vez creo que estábamos cotizando
+008:36 antes guardar teras de información en la
+008:38 nube muy costoso hoy te cuestan un par
+008:41 de dólares a 3 dólares entonces
+008:43 cualquier empresa puede empezar a
+008:44 guardar Data Por qué crees que falta un
+008:47 tema de cultura para el tema de
+008:49 implementación de datos hay dos cosas y
+008:52 todo lo que es nuevo o tenemos a temerle
+008:55 o de alguna manera hacerlo a un lado y
+008:57 delegárselo a alguien más no Entonces
+008:58 cuando tú mencionas el tema de los datos
+009:00 es de si yo estoy en comercial o si yo
+009:03 estoy en finanzas porque me debería de
+009:05 interesar Esto si es un tema técnico se
+009:07 lo delego al tema entonces creo que ese
+009:10 es el punto existe una un área de
+009:13 oportunidad muy grande este del tema de
+009:15 la cultura de los datos de hecho es algo
+009:17 que nosotros estamos impulsando bastante
+009:19 de cómo alineas a aquella persona que en
+009:23 su vida ha tocado incluso una
+009:25 computadora a que mi mente información
+009:27 Eso pasa con las empresas manufactureras
+009:30 no donde tienes todo el tema de ayotti
+009:32 que ya empiezas a traquear Data este de
+009:34 producción de cómo se hace la producción
+009:36 quieres la persona que está en tal línea
+009:39 de producción se empiezas a capturar ya
+009:41 ya mucha Data de No todo es en el mundo
+009:44 digital incluso es en el mundo este
+009:46 físico no por ejemplo no sé en puntos de
+009:49 venta en puntos de venta es muy común
+009:51 que la venta negada es aquella venta que
+009:54 tú yo llego y pregunto Oye tienes este
+009:57 refresco Por así decirlo no lo tengo ese
+010:00 dato de que alguien fue y te pidió el
+010:02 refresco y tú no lo tenías no se captura
+010:04 entonces esa es la Ese es el gran
+010:06 oportunidad porque si lo capturaras
+010:08 entonces haces una lista de todos los
+010:10 productos que tienes que traer con mayor
+010:12 stock para el siguiente mes y
+010:14 incrementas tus ventas no pero es la
+010:17 falta de la cultura de datos O sea no
+010:19 existe este tema de Incluso en estar en
+010:22 el mostrador debería de capturar esta
+010:23 información entonces es la parte de la
+010:26 cultura lo que este es el principal área
+010:28 de oportunidad que nosotros vemos por
+010:30 dónde puedo empezar una empresa tocayo
+010:32 que quiere empezar a implementar la
+010:34 cultura del manejo de datos lo alinearía
+010:36 primero a detectar un área de
+010:38 oportunidad Hemos llegado empresas que
+010:41 tienen esfuerzos muy grandes pero no
+010:42 tienen muy alineado que es lo que
+010:45 quieren conseguir en tres meses o sea
+010:47 porque el tema de convertir una empresa
+010:50 Data driven es un proceso largo a veces
+010:52 lleva de 3 a 5 años pero cómo haces para
+010:55 que toda la empresa se alinee pues fácil
+010:57 tienes que hacer victorias muy rápidas
+011:00 entonces cada tres meses entregas valor
+011:01 como lo haces A cuál es mi principal
+011:04 problema no sé el tema de compras No
+011:06 tengo los insumos suficientes no o son
+011:09 muy caros Ok qué podemos hacer que te
+011:13 puedas apoyar en datos que te darían un
+011:16 retorno de inversión bastante sencillo
+011:17 no Entonces ese sería como el primer
+011:20 gran punto que detecten una necesidad el
+011:23 segundo es que se alinean a herramientas
+011:25 Excel es otra vez
+011:28 muy usado pero ahí existen herramientas
+011:32 nuevas que son muy baratas y que podrías
+011:35 estar implementando por ejemplo hay una
+011:38 muy famosa que se llama el Table que es
+011:40 como una estructura similar a Excel que
+011:42 está en la nube puedes empezar a subir
+011:43 información sin problema hay algunas
+011:45 otras que su principal cualidad es
+011:47 conectar sistemas es decir tengo
+011:48 información en Excel tengo información
+011:50 si es que Pauta en Facebook tengo
+011:52 información si es que el auto acá y la
+011:54 única funcionalidad de estas
+011:55 herramientas que te cobran como 15
+011:56 dólares al mes es conectar todas las
+011:58 fuentes de información y depositartelas
+012:00 en algún lado Entonces ya existen ese
+012:02 tipo de herramientas esas Serían como
+012:04 los dos principales puntos que yo vería
+012:07 este antes incluso de contratar una
+012:09 consultora o de hacer un algún esfuerzo
+012:11 muy grande es conseguir alguna Victoria
+012:13 muy pequeña respaldada en información
+012:15 que te sirva para que tú aliñes a toda
+012:18 la empresa miren esto lo hice con 50
+012:21 dólares al mes estoy atacando esta
+012:23 necesidad se imaginan lo que pasaría si
+012:26 destináramos presupuesto y un
+012:27 departamento para construir eso creo que
+012:29 sería una de las primeras cosas que que
+012:32 yo le recomendaría a cualquiera hacer
+012:34 Cuál es la ventaja más grande que una
+012:36 persona va a tener cuando empieza a
+012:40 utilizar e implementar datos tomar
+012:42 decisiones informadas a veces se
+012:44 confunde esta parte de Inteligencia
+012:46 artificial viene a tomar decisiones por
+012:47 los otros o todo este tema Data driven
+012:50 lo que hace es automatizar la toma de
+012:52 decisiones No yo lo que diría es este
+012:55 digamos este análisis lo que hace es que
+012:58 estés lo mejor informado para que el día
+012:59 que tengas que tomar esa decisión en
+013:02 riesgo sea lo mínimo es como si fueras
+013:05 el día de mañana te diagnostican cáncer
+013:08 o algo así más al doctor te manda hacer
+013:10 todo un chequeo y llegas con el doctor y
+013:13 ve todo el análisis de Pues sí de
+013:15 información acerca de tu cuerpo y el
+013:17 doctor es el que decide cuál tratamiento
+013:19 te va a dar incluso lo consulta contigo
+013:21 sabes que de acuerdo al análisis de
+013:22 datos que estamos viendo ahorita este
+013:24 podemos llegar a x cosa en el manejo de
+013:26 datos
+013:28 que es importante o sea voy a poder
+013:30 hacerlo vamos a vamos a bajar un poquito
+013:32 la conversación y te quiero preguntar
+013:33 cómo entiendo yo el manejo de datos Qué
+013:36 es que es que son esos datos Okay
+013:41 digámoslo Así es toda la representación
+013:43 de digital de algo
+013:48 que pasa dentro de tu empresa digo le
+013:51 estoy acotando una empresa Pero podría
+013:52 ser alguna organización este sin fines
+013:55 de lucro o incluso hasta tu persona y
+013:58 demás
+013:59 no tiene que ser incluso numérico o este
+014:02 escrito puede ser incluso imágenes puede
+014:04 ser incluso vídeos Es peligroso dar mis
+014:06 datos personales claro es muy muy
+014:09 peligroso Te apuesto a que la sinergia
+014:11 puede cambiar tu vida así como lo
+014:13 escuchaste qué tienes que hacer aprender
+014:15 a entender Por qué uno más uno es igual
+014:17 a tres en donde todo mundo entiende la
+014:19 individualismo pero no sabemos cómo
+014:21 trabajar en equipo nace sinergéticos
+014:23 mentalidad capital social networking
+014:26 Perdón conexión vulnerabilidad muchos
+014:30 conceptos que no he podido desempeñar en
+014:32 mis conferencias o que son muy largos o
+014:34 muy cortos en tema YouTube Los
+014:36 reservamos para esta filosofía Te
+014:38 presento al patrocinador oficial de este
+014:40 podcast te dejo un código aquí que se
+014:43 llama sinergia para que tengas un
+014:44 descuento y lo puedas comprar la verdad
+014:46 hasta ahorita es el proyecto más bonito
+014:48 de mi vida Dime qué piensas después de
+014:50 que lo leas saludos
+014:53 digo hay ejemplos muy tangibles o sea ni
+014:55 siquiera es que lo tengas que ver con
+014:57 algo muy técnico se hace el día de
+015:00 mañana te roban un celular y ese celular
+015:01 tenía no tenía contraseña tienen acceso
+015:04 a tus cuentas bancarias tienen acceso a
+015:06 con quién te ves donde te ves Cuántos
+015:08 hijos tienes mamá papá entonces todo
+015:11 este tema la información es muy
+015:12 peligroso Entonces el punto es si sabes
+015:14 ese peligro que existe que te roben la
+015:17 información cuando se llevan tu celular
+015:18 Pues por qué lo haces de una manera
+015:20 deliberada Cuando bajas una aplicación y
+015:23 ahora otra vez estaba hablando con una
+015:24 persona que lleva todo el tema se llama
+015:27 trun y la empresa Ellos están haciendo
+015:28 esfuerzos bastante fuertes para por
+015:32 ejemplo Qué pasa hoy en día Cuando
+015:35 te conectas a una videollamada Y ves una
+015:38 persona del otro lado y es idéntica a ti
+015:40 o sea cómo no sabes que es una imagen
+015:42 alterada o un vídeo alterado con
+015:44 Inteligencia artificial esta empresa lo
+015:46 que hace es enfocarse a detectar todo
+015:48 ese tipo de fraudes no entonces el punto
+015:50 ahí es si es muy peligros pero mucho
+015:53 viene de la adopción de los usuarios o
+015:55 sea todo mundo sabe que es peligroso de
+015:57 alguna manera tenemos contexto de Qué
+016:00 tan peligroso puede llegar a llegar a
+016:02 ser pero a veces nos dejamos llevar por
+016:04 modas no hablaba con esta persona y lo
+016:07 que nos dice es que muchas personas
+016:08 subieron fotos personales para entrenar
+016:11 al algoritmo Y obtener resultados de
+016:13 cómo se vería este su hijo si es que
+016:16 tuvieron este estuviera con x persona no
+016:20 le estás dando todo entonces es como
+016:23 complicado y es un tema más humano Por
+016:25 qué las empresas buscan tanto nuestra
+016:27 información para qué las quieren y es
+016:29 importante darle a la empresa su
+016:31 información si es importante la razón
+016:34 por la cual la buscan es para dar un
+016:36 mejor servicio o sea el tema de los
+016:37 datos te permite conocer mejor a tus
+016:39 consumidores Ese es el ese es el punto
+016:42 cuánto viajan a la semana donde gastan
+016:44 Cuáles son cuál es su comportamiento a
+016:47 la hora de comprar son impulsivos no son
+016:49 impulsivos sus métodos de pago todo eso
+016:51 es muy Pues sí es una gran hay
+016:56 oportunidad que tienen las
+016:56 organizaciones para mejorar a la hora de
+016:58 hacer ofertas de valor más
+016:59 personalizadas hacia el cliente hay un
+017:03 vídeo de esto lo hice mal con gradwell
+017:05 Me parece que lo dicen a texto en no sé
+017:07 2008 algo así y habla del cuate este que
+017:11 analizó la salsa de espagueti y cómo
+017:13 hace análisis diferenciados y encuentra
+017:15 que no hay una sola respuesta que
+017:17 realmente el mercado deberían de ser 10
+017:19 alzas distintas Por qué Porque el
+017:21 mercado cada vez está más fragmentado es
+017:23 decir ya no puede sacar una sola oferta
+017:24 de valor para los 10.000 usuarios que
+017:26 tienes es como Netflix te hace una
+017:29 oferta de valor personalizada a ti la
+017:31 oferta cuando tú entras y cargas Netflix
+017:33 lo que te carga a ti es personalizado o
+017:35 sea es lo que Jorge está viendo es a
+017:37 Jorge le gusta y no tiene nada que ver
+017:39 con lo de Sergio o lo de Óscar no tiene
+017:42 nada que ver entonces hay un análisis de
+017:43 datos atrás que lo que hace es crear
+017:45 esas ofertas de valor personalizadas por
+017:47 eso es tan importante
+017:49 por eso para Netflix tú eres único te
+017:52 pone a ti tengo mi perfil y me salen
+017:54 unas cosas Mi esposa le salen otras
+017:55 cosas en el perfil así es y Netflix no
+017:58 sé durante tres años intentó
+018:01 distinguir en el mismo perfil quien no
+018:05 sé si tuviste Netflix en los primeros
+018:06 Este sí no sé 2015 algo así 2014 el tema
+018:11 de los perfiles no estaba entrabas con
+018:14 la cuenta y se acabó Ya no había
+018:15 perfiles el tema es que Netflix se dio
+018:17 cuenta eso no puedo hacer una oferta de
+018:19 valor personalizada si no distingo entre
+018:21 las personas hicieron grandes esfuerzos
+018:23 en tema de analítica por si Jorge
+018:26 compartían la cuenta con su esposa
+018:28 intentaré identificar Cuántas personas
+018:30 había ahí y que veía cada persona pero
+018:33 no se logró y hubo retos y jacatones
+018:36 alrededor y demás no se logró Y qué fue
+018:38 lo más sencillo pues vamos a crear
+018:39 perfiles en las páginas de internet te
+018:42 parece siempre la leyenda aceptar las
+018:44 cookies Sí y ha escuchado personas que
+018:47 dicen no les aceptes porque eso es
+018:48 peligroso así no pasa nada
+018:50 Es peligroso para el manejo de datos se
+018:52 debe aceptar sí o no y porque
+018:54 este es un tema la discusión otra vez
+018:57 con otra persona y la respuesta que me
+018:59 dio fue muy buena Este es un tema del
+019:01 valor que te ofrece El ceder tus datos O
+019:03 sea si es para lo que te digo cruzar la
+019:06 imagen de cómo se vería tu hijo este con
+019:08 x persona realmente no hay valor no lo
+019:11 hagas pero si realmente la aceptan Las
+019:13 Cookies te va a abrir el mundo a un no
+019:16 sé a una plataforma de videos educativos
+019:19 que son muy importantes para ti pues el
+019:21 valor está está ahí y vale la pena no
+019:23 entonces creo que todo está más centrado
+019:26 en el tema del valor que vas a obtener a
+019:28 cambio de de ese tracking de Data este
+019:30 personal y cuando dices valor te
+019:33 refieres a qué
+019:34 algo que te beneficie principalmente
+019:36 sería sería eso qué tan cierto es que el
+019:40 manejo de datos hoy puede ayudar a que
+019:42 un presidente quede bloque de qué tanto
+019:44 le apuestan los presidentes por ejemplo
+019:46 la política en época recientes al manejo
+019:49 de datos Okay creo que es una de las
+019:52 variables más importantes sin embargo no
+019:55 diría que es la la que Define si hay
+019:58 demasiada demasiado digamos así un
+020:02 Universo de variables o el universo es
+020:04 muy complejo como para decir que el
+020:06 análisis de datos es decisivo Yo diría
+020:08 que es muy estratégico lo que haces
+020:10 definir una estrategia para para la
+020:12 agenda de esta persona que se va a
+020:13 postular Y sí podría marcar un antes y
+020:16 un después de hecho cuando en la teoría
+020:18 hablas del análisis de datos en la
+020:22 teoría te dicen que estás creando una
+020:24 ventaja competitiva o sea tener una
+020:26 ventaja competitiva se ilustra muy bien
+020:29 imagina que el día de mañana este no sé
+020:32 queremos lanzar una plataforma de
+020:33 streaming nueva
+020:35 el tema es Aunque tuvieras aterrizado
+020:38 técnicamente los mismos skins de Netflix
+020:40 y lo pudieras hacer al día siguiente el
+020:43 punto es que Netflix lleva iterando con
+020:45 análisis de datos 10 años para que tú
+020:48 llegues a ese nivel de conocimiento que
+020:50 tiene Netflix de sus usuarios de qué es
+020:53 lo que hacen Cómo incrementan el consumo
+020:56 de Su contenido y demás va a pasar la
+020:59 misma cantidad de tiempo entonces ellos
+021:01 crean una ventaja competitiva respaldar
+021:03 el análisis de datos que nos pone mucho
+021:06 digamos así mucho más adelante de los
+021:08 competidores y por eso no les importa
+021:11 tanto o sea podrá llegar a otro
+021:12 competidor Pero ellos ya tienen bastante
+021:15 experiencia y pasan todos los en todos
+021:17 los mercados cuando empiezas a analizar
+021:19 datos no solo es el tema técnico si no
+021:22 estás creando una ventaja competitiva
+021:24 para tu negocio si yo tengo una flotilla
+021:26 de taxis y les Quiero una aplicación y
+021:29 veo Cuáles son las zonas más este
+021:30 calientes para transportar gente tengo
+021:33 una ventaja competitiva sobre cualquier
+021:35 otro sitio de taxis que el día de mañana
+021:36 este intenté entrar en el mercado
+021:39 quisieras ver tu punto de vista personal
+021:42 para alguien que es especialista en el
+021:43 tema de manejo de datos hoy queda claro
+021:46 que las redes sociales saben mediante
+021:48 este manejo de datos qué es lo que
+021:49 nosotros queremos ver y nos lo muestra
+021:51 Netflix también lo pones a esa película
+021:54 es la que yo quiero ver no Claro pero
+021:57 esto se genera una especie como de
+022:01 adicción o sea hoy veo cada vez más
+022:03 personas enganchadas con Netflix y con
+022:05 redes sociales y esto hace 10 años pues
+022:06 no estaba también es el crecimiento de
+022:08 las redes sociales desde tu punto de
+022:10 vista cómo lo consideras tú ético Es
+022:14 bueno o es malo cómo lo percibes porque
+022:16 desde que lo que yo entiendo entre más
+022:19 utilizas tú los datos pues más tienes a
+022:22 la gente enganchada qué piensas
+022:25 específicamente para el tema de redes
+022:27 sociales es no solamente es una
+022:29 combinación de análisis de datos hay
+022:31 otra área muy importante que es el
+022:34 análisis de
+022:35 A qué voy con esto no solamente es la
+022:38 recomendación es lo que crea en ti o sea
+022:41 que crea que Qué sensación crea en mí el
+022:45 estar consumiendo contenido que de
+022:46 alguna manera me no se va acorde a mis
+022:50 preferencias crea cierta satisfacciones
+022:52 hay demasiados estudios que respaldan
+022:54 esto no el estar tanto el darle click a
+022:57 ciertas cosas o al recibir me gustas
+022:58 crea este cierto la segregación de
+023:01 ciertas hormonas en el cerebro que te
+023:04 hacen más adicto ahí no entonces una
+023:06 combinación de ambas
+023:09 el punto es el análisis de datos muchas
+023:12 veces se lleva por el camino del mal
+023:14 Aunque Hay demasiadas cosas donde sí se
+023:19 aterrizan muy bien pasa lo mismo que con
+023:20 la energía nuclear O sea la energía
+023:22 nuclear es algo que hoy en día es casi
+023:23 nulo en el planeta Por así decirlo todo
+023:26 mundo le tiene miedo y todo esto es
+023:28 derivado de accidentes como chernóbil
+023:29 pero no quiere decir que la energía
+023:31 nuclear por sí sola sea mala o sea
+023:33 realmente los esfuerzos que se hicieron
+023:35 este en un inicio fueron muy buenos
+023:37 trajeron buenos resultados es de las
+023:39 energías más limpias Aunque Sí es muy
+023:40 riesgoso no Entonces tienes ambos lados
+023:43 de la moneda donde los humanos siempre
+023:45 estamos
+023:46 desgraciadamente oscilando entre ambos y
+023:49 viendo Cuál es la la mejor este forma de
+023:52 de estar aplicando cómo está el tema de
+023:55 la venta de base de datos qué tan común
+023:57 es desde tu punto de vista Cómo funciona
+023:59 ese como especie de Mercado no Oye te
+024:02 vendí la base de datos qué pasa Ahí no
+024:04 en Latinoamérica y todo todo un mercado
+024:06 negro informal algo que comentaba
+024:09 también la persona del tema de seguridad
+024:11 desde
+024:12 normalmente cuando algo pasa si se
+024:15 filtró una fuente lo que dicen nos
+024:16 hackearon ese hackeo el 80% o el 90% de
+024:21 las veces de lo que me digas es porque
+024:23 una persona lo filtró O sea no tiene
+024:25 nada que ver con las reglas de complias
+024:26 ni las ciberseguridad nada técnico es
+024:29 simplemente porque fulanito le vio valor
+024:31 lo sacó al mercado y lo empezó a vender
+024:33 y así funciona la mayoría de ocasiones
+024:36 De hecho si estudias la mayoría de temas
+024:38 de hackeo es eso no hay una filtración o
+024:41 una brecha de seguridad real o sea
+024:43 técnica que digas a este no sé es un tal
+024:47 Puerto cosas muy muy técnicas no pasan
+024:50 es una persona este liberando los datos
+024:53 Y eso pasa mucho en en Latinoamérica Por
+024:57 qué pasa mucho en Latinoamérica porque
+024:58 las empresas no han decidido darle el
+025:01 valor que merece a esa Data
+025:03 esto lo ejemplificamos mucho cuando
+025:06 llegamos a los Bots de las empresas es
+025:07 de necesitas invertir en ciberseguridad
+025:10 o necesitas invertir en analizar la Data
+025:12 o almacenarla de una manera correcta
+025:14 pocas veces les queda claro el punto es
+025:17 que cuánto pagarías mañana
+025:20 por digámoslo así por la base de datos
+025:23 de tu competencia o sea Esa es la
+025:25 pregunta y cuando se las preguntas es
+025:27 como pues lo que necesites o sea pásame
+025:30 cuánto vende mi competencia y yo lo hago
+025:33 entonces por qué estás dispuesto a pagar
+025:35 tanto por la Data de tu competencia y no
+025:37 por la tuya o sea asegurar buenas
+025:39 prácticas de compliance asegurar buenas
+025:41 ciberseguridad que sean maneras se
+025:44 almacene de una manera correcta creo que
+025:46 es un tema donde
+025:48 Singapur lo está haciendo bien Singapur
+025:50 tiene una legislación bastante buena
+025:52 donde lo que dijeron es lo siguiente los
+025:55 datos tienen un valor todas las empresas
+025:56 hoy en día van a tener Data Entonces
+025:58 cómo le hacemos para que todas las
+026:00 empresas en Singapur tengan una buena
+026:02 cultura de datos fácil vamos a hacer los
+026:04 datos deducibles de impuestos cómo los
+026:07 vamos a evaluar para hacer esa
+026:09 evaluación tienes ir a un instituto
+026:10 público en Singapur y lo que hacen ellos
+026:12 es traquear a a ver qué empresa tienes
+026:15 tú y vamos Un ejemplo muy sencillo Yo
+026:17 vendo hamburguesas no sé si se vendan
+026:20 hamburguesas en Singapur o no pero el
+026:22 punto es que imagina que vendes
+026:23 hamburguesas y la Data que tienes es de
+026:26 donde digamos así repartes esas
+026:29 hamburguesas Qué tipo de hamburguesas
+026:31 Con qué frecuencia te compra el cliente
+026:34 x tipo de hamburguesas y que eso después
+026:37 lo expones de manera pública Por así
+026:40 decirlo para que otra empresa lo compre
+026:41 tal vez no una empresa de hamburguesas
+026:44 pero si una empresa que va a abrir un
+026:45 nuevo restaurante entonces Ah ok a mí
+026:48 como nuevo restaurante me interesa tener
+026:49 esa Data para saber dónde abrir Entonces
+026:51 hay un mercado abierto de datos donde
+026:53 existe un ente impulsado por por el
+026:57 gobierno que lo que hace es evaluar la
+026:59 Data hacer la deducible de impuestos
+027:01 garantizar el libre y buen y la buena
+027:05 comercialización de datos de una manera
+027:07 que todo salgan salgan ganando entonces
+027:08 creo que tenemos mucho que aprender de
+027:10 de este ejemplo Y tal vez por ahí
+027:14 podríamos llevarla ahorita mencionamos
+027:16 la palabra hackeo no el 80% a 90 es
+027:20 porque alguien filtró los datos Qué debe
+027:22 hacer una persona o cómo reaccionar sin
+027:24 me entero que en la empresa en la que yo
+027:26 estoy hackearon los datos y ahí están
+027:28 mis datos hay algo que puedo hacer
+027:30 realmente creo que no son temas muy
+027:35 atinados hacia la legislación te digo lo
+027:39 comentaba con otra persona en alguna
+027:40 otra ocasión y lo que nos decía es de
+027:42 Okay imagina que te enteras que no sé
+027:45 cierta empresa que debiste tus datos
+027:48 para el tema médico está filtrando la
+027:51 información Ajá pero la empresa tiene
+027:53 una no sé la empresa que le estás
+027:55 contratando a este servicio está en
+027:57 Estados Unidos y luego en Data Center
+027:59 está en Europa y las personas
+028:00 responsables de esto están en África
+028:02 bajo qué legislación demandas o bajo qué
+028:06 legislación va sobre ellos Entonces es
+028:07 muy complicado Y ese es el tema de que
+028:10 esta área de oportunidad que existe con
+028:12 el tema de los datos o la cultura
+028:13 alrededor es muy muy importante en
+028:15 México este no tenemos esa cultura creo
+028:18 que Hay pocas leyes que impulsan a las
+028:21 empresas a ser muy transparentes en eso
+028:23 hay temas arcos los famosos este
+028:25 derechos arco que son los que garantizan
+028:27 que las empresas que recaban datos
+028:30 personales tengan un responsable de
+028:33 recabar esos datos pero sin embargo
+028:36 siguen pasando este tema no buró de
+028:38 crédito se filtró información hasta hoy
+028:41 en día no tenemos responsables entonces
+028:44 creo que con eso se demuestra que sí
+028:47 debería de haber una cultura de datos
+028:48 pero hoy en día no no la tenemos ahorita
+028:51 que estás tocando el tema de buró de
+028:53 crédito hablemos un poco de los bancos y
+028:54 el tema de los datos tema de creencias
+028:56 que existen ahí afuera Yo nunca he
+029:00 sacado una tarjeta no tengo cuenta en
+029:02 ese banco pero me están hablando para
+029:03 ofrecerme su famosísima tarjeta cómo
+029:06 consiguieron mis datos Cómo pensé tus
+029:08 datos seguramente por
+029:10 filtraciones de una base de datos de
+029:12 algún banco
+029:13 filtraciones quiere decir no van a saber
+029:16 todo de ti Pero saben que Jorge tiene
+029:18 cuenta en un banco no te interesa saber
+029:21 en cuál sabe el simple hecho de saber
+029:23 que tienes una cuenta Ya te hace
+029:25 candidato para para venderte otra otra
+029:27 tarjeta entonces
+029:30 en ese sentido
+029:32 lo que te diría es existen filtraciones
+029:36 O puedes empezar a hacer inferencias de
+029:40 Mercado de un mercado muy posible de un
+029:43 de personas que posiblemente te puedan
+029:45 comprar el tema de una tarjeta de
+029:47 crédito con datos muy muy pequeños por
+029:50 ahí en algún momento escuché que una
+029:52 empresa obtuvo datos de consumo
+029:55 energético de algunas otras empresas y
+029:57 lo que estaban haciendo es de si su
+029:59 consumo de energía es muy alto quiere
+030:01 decir que tienen una fuerza laboral o
+030:03 maquinaria bastante este pesada
+030:06 trabajando todo el día entonces son
+030:07 susceptibles a que nosotros vayamos y
+030:10 les vendamos paneles solares entonces
+030:13 la al final del día no necesita ser nada
+030:15 más un tema bancario aplican todo este
+030:18 por cómo consiguen tus datos te digo
+030:20 pueden ser este inferencias no y está en
+030:22 la parte humana donde muchas veces tú
+030:24 contestas y hoy al hablo de tal banco
+030:26 cuál banco no hay empiezas a soltar este
+030:28 la sopa Por así decirlo de todo lo que
+030:31 no deberías de estar diciendo no por eso
+030:33 funciona el tema de los secuestros
+030:34 telefónicos que ni siquiera tienen a la
+030:36 persona y terminas dando todo o sea al
+030:39 final ya hay un tema humano bastante
+030:40 bastante fuerte ahí es comprar una base
+030:43 de datos en el mercado es fácil y
+030:45 sencillo si alguien dice yo quiero una
+030:47 base de datos Cómo cómo está ese tema de
+030:49 filtraciones no es como que exista un
+030:52 tema sobre demanda de Yo necesito la
+030:54 información del vecino como tal No sabes
+030:57 lo que te diría es lo que hay o sea es
+030:58 de hoy alguien que trabajaba en x lugar
+031:01 decidió filtrar la información de
+031:03 de Pues sí de ese lugar y la expone en
+031:06 el mercado este negro y tampoco es
+031:09 mercado negro digo hay otro de los
+031:11 grandes mitos que es de la Deep web y
+031:13 todo eso en realidad puedes entrar a
+031:15 MercadoLibre y compras el tema de la
+031:18 cine no Entonces no está tan tan oculto
+031:20 no es como secreto que tengas que tener
+031:23 a una persona ahí dentro este te diría
+031:26 no es sobre demanda Eso sí te lo es muy
+031:29 muy cierto pero sí es un tema que no sé
+031:32 con 300 400 pesos puede estar pagando
+031:35 una base de datos de línea o de lo que
+031:38 tú digas que ya se filtró al final de
+031:40 día Tú la puedes comprar muy caro o sea
+031:41 yo y compro una base de datos por 10 mil
+031:43 pesos y el día de mañana yo la revendo
+031:45 en mil pesos entonces
+031:47 es un digital es un activo digital
+031:49 Entonces no no hay manera de frenar qué
+031:53 tan es cierto es que el análisis de
+031:55 datos te puede ayudar a predecir
+031:56 apuestas es tipidísimo las películas no
+031:58 los datos Y en contar y predecir datos
+032:00 te ayuda con las apuestas cierto mentira
+032:02 es cierto en lo que en la parte de que
+032:05 te ayuda a estar mejor preparado o sea
+032:07 creo que es otra vez el punto la final
+032:10 del día quien toma la decisión debería
+032:11 de ser un Man un humano Entonces el tema
+032:14 es el algoritmo te va a hacer una
+032:15 recomendación pero tú decides y los
+032:18 escenarios son muy complejos depende de
+032:20 que le estés apostando O sea no sé te
+032:21 diría por ejemplo el tema de fútbol de
+032:23 soccer en 2016 no 2014 SAP hizo un
+032:28 análisis SAP la empresa alemana enorme
+032:31 hizo un análisis de Cómo funciona la
+032:34 combinatoria del equipo bueno de la
+032:35 selección alemana de fútbol el tema es
+032:38 no los datos que consiguieron eran
+032:41 enormes y había una complejidad enorme
+032:43 al final del día no trasladaron nada de
+032:45 valor okay O sea el punto es el
+032:47 escenario es tan complejo o era tan
+032:49 complejo en ese momento que realmente
+032:51 interpretar algo de ese análisis era
+032:53 imposible Entonces lo dejaron en paz y
+032:56 hasta ahora no no se ha visto se enfoca
+032:59 más en el rendimiento de persona pero en
+033:02 lo que en lo que es el análisis de un
+033:04 equipo por completo O sea imagínate
+033:06 todas las variables que tienes de 11
+033:08 personas
+033:09 de buena sanación de malas Cuál es su
+033:11 nivel físico este Cuánto tiempo llevan
+033:14 jugando la posición donde están este es
+033:16 la conoce no la conocen Este no sé la
+033:19 actitud de la altitud de donde están
+033:21 jugando y es buena es mala el contrario
+033:23 contra lo que se van a enfrentar persona
+033:25 a persona es mejor que él o no O sea
+033:27 tienes toda esa cantidad de variables es
+033:29 muy difícil el predecir los resultados
+033:32 de soccer por ejemplo entonces para
+033:35 llevarlo a cualquier escenario de
+033:38 apuestas Pues esa complejidad aparece
+033:41 entonces esos escenarios y lo hace muy
+033:43 muy difícil te puede ayudar a te puede
+033:46 ayudar a tomar mejores decisiones si hay
+033:48 muchos casos
+033:49 muy aterrizados por ejemplo
+033:54 los No recuerdo el equipo de la NBA el
+033:58 nombre pero si recuerdo el nombre del
+034:01 manager es darry Murray él llegó creo
+034:04 que son los Houston Rockets ellos
+034:05 empezaron a hacer analítica de datos
+034:07 pero fuerte cinco personas qué fue lo
+034:10 que hicieron cuando este cuate estuvo o
+034:13 es egresado del mighty y lo que estuvo
+034:16 haciendo es trabajar con la Recuerdas la
+034:18 película de moneyball de Okay buenísimo
+034:21 O sea no fue de los partícipes pero
+034:23 estuvo muy en contacto con estas
+034:24 personas entonces dijo Ah si se puede
+034:26 hacer en béisbol lo puedo hacer en
+034:28 básquetbol qué es lo que hace llega a
+034:31 los piston Rockets empieza a poner
+034:32 sensores en la cancha tarda alrededor de
+034:34 24 meses en agarrarle la onda el
+034:37 análisis de datos Cómo interpretarlos y
+034:38 al final lo logra y de hecho hay casos
+034:42 de estudio de The might donde le ponen
+034:44 un pedestal este cuate de cómo a través
+034:46 del análisis de datos hizo al equipo
+034:48 bastante rentable en el tema de mejores
+034:50 juegos mejores incorporaciones y hoy en
+034:53 día se dedica de lleno al tema de
+034:55 análisis de datos Entonces si está en la
+034:58 parte mala donde dices Ah me va a ayudar
+035:00 a saber si el equipo va a ganar no lo
+035:02 creo pero te va a ayudar a tomar mejores
+035:04 decisiones estratégicas como como
+035:06 conformo al equipo como jugamos mejor si
+035:09 mañana enfrentamos este otro equipo
+035:10 Cuáles son las debilidades que podría
+035:11 estar explotando Entonces se llevaría
+035:15 por ahí estamos de acuerdo que los datos
+035:16 nos ayudan a tomar mejores decisiones Sí
+035:18 hoy tocayo tú eres casado sí tienes dos
+035:21 hijos Así es eres programador Te gustan
+035:24 los datos lo vives lo entiendes cómo
+035:26 utilizas los datos en tu vida cotidiana
+035:28 qué qué tanto implican el manejo de
+035:31 datos entre tomas decisiones por ejemplo
+035:32 en tu matrimonio con tus hijos Qué haces
+035:35 ahí en tu cerebro se desconecta y
+035:37 piensas de forma diferente o cómo cómo
+035:39 No no pienso de forma diferente o sea la
+035:42 analítica sigue ahí pero hay temas
+035:44 bastante bastante sencillos o sea por
+035:47 ejemplo el tema que escuela mis hijos o
+035:51 sea creo que es un punto Estoy parado en
+035:52 este momento yo no sé si meternos a la
+035:55 que es como más cuadradita pero me queda
+035:58 más cerca la casa y que es famosa o en
+036:00 la que hablan más inglés Exacto estamos
+036:02 ahí pues yo lo que empecé Era realmente
+036:05 quiero mandar a la escuela mis hijos o
+036:07 sea si es un tema porque hoy en día las
+036:10 competencias que necesitan cuando
+036:12 analizas cuando haces un análisis de a
+036:15 ver si el día de hoy hijo se integrará a
+036:18 la fuerza laboral que es 15 le debería
+036:20 de estar dando y la mayoría de ellas no
+036:22 están en las escuelas Entonces es que de
+036:25 la parte básica si necesitan como
+036:27 matemáticas español tal vez inglés y
+036:29 toda esta parte se lo dan de una manera
+036:31 este adecuada Pero qué otros skills
+036:34 puedo buscar en otras este en otras
+036:36 lugares por ejemplo en los Mods que son
+036:40 estas plataformas de cursos que sí les
+036:43 podrían este estar sirviendo no todo
+036:45 mundo quiere que su hijo sea innovador
+036:47 este que de alguna manera sea líder Pero
+036:50 eso realmente lo aprenden en la escuela
+036:52 entonces es Cuando haces el análisis de
+036:54 datos a ver este la mayoría de personas
+036:56 que hoy en día he visto que de alguna
+036:59 manera son buenos líderes o son
+037:01 innovadores cuál es el patrón que
+037:02 coincide con ellos no Entonces ese es
+037:05 digámoslo así un ejemplo de cómo llevo
+037:07 el tema del análisis de datos en en mi
+037:09 vida personal No es que todo el tiempo
+037:11 esté analizando todo
+037:13 Sí estoy muy mucho en la parte técnica
+037:15 pero también me gusta mucho esta parte
+037:17 humana al final del día lo que te
+037:19 comentaba hace rato Tú puedes hacer lo
+037:21 que tú quieras de manera técnica pero al
+037:22 fin espero tienes un gran porcentaje del
+037:26 éxito de tu proyecto depende de los
+037:27 humanos entonces
+037:29 se lo he dicho a muchos clientes ya en
+037:31 vez de estudiar ingeniería debía haber
+037:33 sido psicólogo porque es una manera la
+037:35 cual me comunico con las personas los
+037:36 escucho cuál es tu dolor de cabeza cómo
+037:38 te ayudo Y eso no tiene nada que ver con
+037:40 la con el análisis de datos y sin
+037:43 embargo ahí radica uno de los
+037:44 principales puntos para que el proyecto
+037:46 sea exitoso los datos me ayudan para
+037:48 encontrar una pareja pasa en Black
+037:51 mirror hay un episodio donde se la pasan
+037:53 haciendo simulaciones hasta que dan con
+037:55 la pareja adecuada Y ves lo que pasa no
+037:57 entonces creo que
+037:59 ese episodio responde muy bien esa
+038:01 pregunta donde Pues realmente son
+038:03 iteraciones puedes ver que muchas veces
+038:05 no no hay O piensas que tal vez
+038:09 con el que ibas a compaginar iba a
+038:11 funcionar y realmente no es así los
+038:13 datos prácticamente se pueden utilizar
+038:15 para todo si sabes interpretarlos Así es
+038:18 puedes tener datos pero si no logras
+038:20 este si son demasiados datos y no los
+038:23 interpretas no te van a arrojar un
+038:24 resultado
+038:26 Cómo interpretar los datos Cómo
+038:29 interpretan los datos
+038:32 lo que te diría es lejos de ser este
+038:36 gurú que llegas y te ponen un set de
+038:39 datos y no yo no ya ya
+038:44 tal cual Sí en vez de llegar y ver esta
+038:48 bola de cristal O sea a ver que me
+038:50 depara el futuro y demás yo lo que te
+038:52 diría es volver a la parte básica de
+038:54 pues para que los quiero o sea cuál es
+038:56 mi razón de analizar la Data Entonces
+038:58 cuando tienes identificado qué es lo que
+039:00 estás buscando es cuando realmente tiene
+039:02 un sentido si no realmente nada más
+039:05 estás disparando al aire sin sin darle
+039:07 algo puedes estar interpretando la Data
+039:10 de las mil maneras que tú quieras con
+039:13 los algoritmos y la tecnología que me
+039:14 digas pero si no tienes una razón Clara
+039:16 de qué es lo que estás buscando estás
+039:18 perdido Qué sería primero tocayo
+039:20 detectar un problema y mediante este
+039:22 problema Buscar el análisis de datos la
+039:24 solución O buscar datos que tienes en tu
+039:28 organización para decir Tengo estos
+039:29 problemas Sí no hay un solo escenario
+039:32 Realmente funcionan los dos puedo
+039:34 empezar hoy en día dice sabes qué hoy
+039:37 estoy metido totalmente en la operación
+039:39 Pero sé que no sé el siguiente año mi
+039:42 enfoque debería de ser el análisis de
+039:43 datos Ok entonces lo que tienes que
+039:45 hacer hoy en día es almacenar toda la
+039:46 Data que puedas tal vez no la estás
+039:48 almacenado de lata de la manera correcta
+039:50 o te falta algo pero ya estás empezando
+039:52 a almacenarla para que el siguiente año
+039:55 la puedas este analizar y el otro camino
+039:58 que planteas que no son los dos únicos
+040:00 es de sabes que tengo un dolor de cabeza
+040:03 Ahora sí necesito Este es mi no sé el
+040:06 tema otra vez comercial Quiero vender
+040:07 más de qué Data dispongo para poder
+040:10 vender más Ah pues tenemos ventas y
+040:12 también tenemos un análisis que le
+040:14 compramos una este de mercadotecnia no
+040:17 que nos pasan de manera trimestral Ah Y
+040:19 también tenemos la encuesta de opinión
+040:21 de los clientes no sé qué entonces de
+040:23 alguna manera empiezas a ver que Data
+040:25 tienes pero ya una vez que tienes
+040:26 identificada la necesidad si no te la
+040:28 pasas divagan
+040:30 cuando nosotros decimos Tengo un
+040:32 problema sí que le pase a todas las
+040:35 organizaciones todos los problemas que
+040:37 hay en una organización en una empresa
+040:38 pueden resolverse con el análisis de
+040:41 datos o No necesariamente No
+040:43 necesariamente Pero si te dan una base
+040:46 sobre la cual Avanza o sea el tema no sé
+040:51 Hemos llegado con empresas que no saben
+040:52 Por qué no están vendiendo o no saben
+040:55 Cuál es la mejor manera de bajar sus
+040:56 costos Ok y todos tienen una opinión y
+041:00 esto pasa todo el tiempo o sea hablas
+041:02 con el de compras y te dice no la razón
+041:04 por la que no vendemos es porque no
+041:06 estamos teniendo los márgenes adecuados
+041:09 a la hora de compra no y hablas con el
+041:11 de ventas y te dice no es que el de
+041:14 compras este lo que hace es de que no
+041:17 tiene una buena relación con este con
+041:19 digamos así los proveedores no y cada
+041:21 persona dentro de la empresa tiene su
+041:23 versión de qué es lo que pasa el punto
+041:25 es que todos esos escenarios pasan hay
+041:28 una regla que nos salíamos mucho el
+041:30 pareto o sea el 80% de tus digámoslo así
+041:33 de tu 100% de problemas
+041:35 digámoslo así si te enfocas en un 20% te
+041:38 van a resolver el 80% O sea me enfoque
+041:41 en el 20% más importante de mis
+041:43 problemas y me van a resolver el 80% de
+041:45 del impacto que estos tienen entonces es
+041:48 lo que deberíamos de estar haciendo
+041:49 todos en la empresa tienen una opinión
+041:51 pero pocos tienen datos Entonces cuando
+041:53 empiezas a hacer este análisis de datos
+041:55 tal vez no llegas a la conclusión de
+041:57 Cómo vender más pero ya sabes en qué
+041:58 problemas te tienes que enfocar sabes
+042:00 qué este vi que realmente el comercial
+042:03 si tiene razón o sea por ahí va todo si
+042:05 le puedo ayudar al de compras Pero si
+042:07 resuelvo la vida al de compra Solamente
+042:08 voy a aumentar 2% el margen de ganancia
+042:11 si la ayuda al de al de comercial voy a
+042:14 incrementar 20 por ciento pero no lo
+042:16 sabes hasta que no lo haces Y te digo no
+042:17 te estoy dando una solución al problema
+042:20 pero si te estoy diciendo por dónde
+042:21 puedes atacarlo cuál dirías en tu
+042:23 experiencia que es el roi
+042:26 entre paréntesis retorno de inversión de
+042:29 las empresas que se meten a analizar sus
+042:30 datos es muy alto te comentaba que hay
+042:34 estudios que muestran hay distintas
+042:37 etapas del análisis de datos donde le
+042:39 llaman nivel de madurez en el cual estás
+042:42 y todo esto se resume En qué preguntas
+042:45 de negocio resuelves en cada una de esas
+042:47 fases si tiene que ver con tecnología
+042:49 porque no sé si el día de mañana Quiero
+042:52 predecir mis ventas tengo que tener una
+042:55 sofisticación en en la parte tecnológica
+042:58 muy alta sin embargo al final del día
+043:01 Todo se resume a preguntas de negocio
+043:03 qué preguntas de negocio estoy
+043:04 resolviendo este con mi análisis de
+043:06 datos Entonces
+043:08 los números son muy buenos hemos visto
+043:10 que empresas alcanzan 15 20 a veces
+043:14 hasta 30 en México el estudio que te
+043:17 comento que es el Instituto
+043:19 internacional de analítico lo hizo con
+043:21 500 empresas en 2017 ya no han sacado
+043:24 otro pero los retornos eran de 30% con
+043:26 estas empresas que ya están en un nivel
+043:28 de madurez muy alto Entonces si tienes
+043:30 una gran motivación para impulsar este
+043:32 tipo de iniciativas cómo dirías que los
+043:34 datos se pueden transformar en dinero en
+043:36 una empresa
+043:38 es un proceso
+043:41 largo
+043:42 donde otra vez me alivia una necesidad y
+043:46 el tema es como esa necesidad de alguna
+043:49 manera la voy desmenuzando poco a poco
+043:52 es decir tal vez a veces el problema
+043:54 comercial sea un proceso que te va a
+043:55 llevar nueve meses entonces cómo le hago
+043:58 para que dentro de dos semanas o dentro
+044:00 de cuatro semanas pueda obtener un valor
+044:02 este tangible de esto Entonces lo va
+044:05 digiriendo de una manera interactiva vas
+044:07 entregando valor conforme avanzas en el
+044:09 tiempo y no terminas por esperar los
+044:13 nueve veces para ver el valor que que
+044:15 vas a obtener
+044:16 A qué te refieres con que no terminas
+044:18 esos nueve meses sí lo que te decía no
+044:21 sé imaginemos que quiero hacer un Ford
+044:24 casting para ver cuánto stop tengo
+044:26 cuánto stop tengo que comprar de cierto
+044:28 producto Ok y te digo sabes que la
+044:30 implementación de Esto va a llevar nueve
+044:31 meses es ese proceso de nueve meses lo
+044:35 que va a hacer es que todos los que
+044:36 estén subidos en el proyecto se
+044:38 desesperen O tal vez no tengan los
+044:40 resultados esperados o que incluso lo
+044:42 que estás construyendo desde un inicio
+044:43 no sean lo que esperes al final es mucho
+044:46 más sencillo si lo entregas en
+044:48 iteraciones cortas como de 6 semanas
+044:50 donde puedes ir entregando valor y de
+044:53 alguna manera lo comentas con el equipo
+044:55 ves si lo que se está construyendo tiene
+044:57 sentido y como al final del día o al
+045:00 finalizar esos nueve meses vas a tener
+045:01 algo este que realmente impacte en el
+045:04 negocio Pero no vas haciendo de manera
+045:05 interactiva los vas haciendo poco a poco
+045:07 y con todos alineados
+045:09 cómo manejas en estata el proceso y el
+045:13 manejo de datos con los clientes
+045:15 Ok es un proceso que tiene distintas
+045:18 aristas el primero es la parte legal
+045:21 donde se abre en dj donde sí a veces
+045:23 incluso ahí no compito con algunas
+045:25 empresas porque no revelan la receta
+045:27 secreta del negocio tienes temas
+045:29 técnicos donde si garantizamos temas de
+045:32 ciberseguridad afortunadamente mucho de
+045:35 lo construimos de lo que construimos a
+045:36 la mayoría de lo que construimos lo
+045:38 hacemos sobre las nubes
+045:40 aws que ya por sí solas cuando tú las
+045:43 contratas tienen estos certificados de
+045:44 seguridad lo cual te deja tranquilo da
+045:46 la otra es el tema más de procesos hay
+045:49 un tema de procesos donde hay una ISO
+045:52 que que nos respalda en ese sentido de
+045:54 tenemos esta ISO para tratar el tus
+045:57 datos desde el principio a fin O sea
+045:58 desde que te contactamos hasta que te
+046:00 entregamos el proyecto Este es el
+046:02 proceso de cómo vamos a manejar tus
+046:04 datos Y por último hay un tema cultural
+046:07 donde realmente el equipo que designamos
+046:09 para manejar tus datos digamos Así que
+046:11 es como una extensión de tu equipo o sea
+046:12 hoy en día los equipos que destinamos a
+046:15 cada uno de nuestros clientes conocen a
+046:17 la perfección al cliente saben cómo se
+046:19 mueven cómo lo pueden ayudar y es muy
+046:21 difícil que cuando tienes este
+046:23 involucramiento o esta cultura realmente
+046:25 te juegan en contra no
+046:27 Y en este tema mencionaste algo que es
+046:30 bien importante el tema de la cultura Sí
+046:33 si no hay una muy buena cultura en el
+046:35 manejo de datos hoy actualmente cómo le
+046:37 haces para cuando tú llegas con un
+046:39 cliente no compite el tema de los
+046:42 contratos el tema de seguridad si tienes
+046:44 una barrera de entrada un poco fuerte
+046:46 Cómo lo haces dentro de tu empresa para
+046:48 que culturalmente a la hora de vender se
+046:51 vea como algo accesible algo como con
+046:55 más sencillo y no se vea como una
+046:56 barrera Qué has hecho normalmente lo que
+046:59 firmamos o sea primer paso y les da
+047:01 mucha tranquilidad y salen o sea Sabes
+047:03 que hay un tema que si me compartes Data
+047:06 no nada pasa entonces eso legalmente les
+047:09 da mucha mucha tranquilidad todos los
+047:12 otros procesos que te digo dependen del
+047:14 nivel de compliance que tenga la empresa
+047:16 si tú como empresa me dice sabes que yo
+047:19 no tengo tema de que mis datos estén en
+047:21 una nube pública como es sassroa WS ok
+047:24 No pasa nada entonces nos saltamos
+047:27 aparte de de ciertos procesos cuando los
+047:30 tienes en un servidor este digamos así
+047:32 un premio o en tu o en tu empresa en
+047:34 físico entonces depende mucho mucho de
+047:37 los clientes la idea no es complicar la
+047:40 las cosas realmente todos estos candados
+047:42 de seguridad son más para darle al
+047:44 cliente la seguridad de que nada va a
+047:46 pasar entonces esos candados dependen
+047:48 mucho de qué nivel de seguridad le da
+047:51 tranquilidad al cliente es lo que
+047:53 manejamos es muy personalizado con este
+047:56 cliente nada más manejamos en dj nada
+047:58 más manejamos este temas de
+048:00 ciberseguridad y algunos otros procesos
+048:02 porque su con playas no lo requiere pero
+048:05 con este otro son temas un poco más
+048:07 complejos pues aumentamos el tema de
+048:09 cómo tratamos sus datos Cuáles son
+048:13 algunos casos de éxito que has tenido en
+048:15 x Data tenemos bastantes Afortunadamente
+048:19 no estamos todavía enfocados a una
+048:22 industria estamos enfocados a distintas
+048:24 o sea estamos en farma estamos en este
+048:28 incluso de ferrocarriles este tema de
+048:30 retailers tenemos una gama amplia de de
+048:34 prospectos en ese sentido y también en
+048:37 el tema de los departamentos
+048:39 departamentos me refiero a finanzas Este
+048:42 no sé comercial compras y demás tenemos
+048:45 productos o algoritmos muy
+048:46 personalizados para los clientes y más
+048:49 si están en en México que es otro mundo
+048:51 muy distinto a otros países los
+048:54 algoritmos están muy personalizados para
+048:55 para este universo Entonces sí esa
+048:59 podría ser la ventaja o de los casos de
+049:01 éxito que tenemos qué tan cierto es que
+049:04 el tema de la Inteligencia artificial
+049:05 desde el manejo de datos y lo que tú
+049:07 sabes va a terminar con tantos empleos
+049:09 es muy cierto o sea realmente creo que
+049:12 ese punto hoy en día cobró auge porque
+049:16 lo único que se hizo fue productizar
+049:18 Inteligencia artificial o sea estos
+049:20 temas son muy viejos se han venido
+049:22 arrastrando este o pateando digámoslo
+049:24 así de ahí viene la Inteligencia
+049:25 artificial Sí pero como no lo vemos
+049:27 mañana no y se patea hoy en día ya no
+049:29 podemos darle la espalda lo que pasó con
+049:32 chat gpt es que por primera vez una
+049:35 empresa productizó la Inteligencia
+049:38 artificial que es productizar que hoy
+049:40 Jorge o fulanito se conecta y le puede
+049:43 preguntar una Inteligencia artificial
+049:44 antes habíamos que existía pero no tenía
+049:46 conciencia ni contacto con ella Entonces
+049:48 no me interesaba O sea si no lo veo y no
+049:51 tengo contacto porque me debería
+049:52 interesar hoy en día ya está aquí es
+049:54 donde todo mundo empieza a perder la
+049:57 cabeza sin embargo el tema de pérdida de
+050:00 empleos y todo este tipo de situaciones
+050:02 es real creo que en 2016 2017 fue de los
+050:06 temas del World economic Forum en su
+050:09 reunión en davos y lo que decían es bam
+050:12 es otra Revolución Industrial es como si
+050:14 hubiéramos descubierto no sé la máquina
+050:17 de vapor pero ahora por por 10 o de
+050:19 manera exponencial Y sí sí va a pasar el
+050:22 tema es de es real ya está aquí ahora
+050:24 cómo le damos la vuelta se van a perder
+050:26 empleos ok está bien pero como le doy la
+050:28 vuelta Cómo hago que ahora esas personas
+050:30 empiecen a desarrollar nuevos skills que
+050:32 les permitan
+050:33 adoptar estas nuevas oportunidades que
+050:36 hay chat de pity vino a crear empleos de
+050:40 programadores Chrome es la manera en la
+050:44 cual le das instrucciones a ti pero hay
+050:46 una documentación y si el día de mañana
+050:48 tú quieres ser un programador de de brom
+050:50 de chat de pipí te lees la documentación
+050:53 y estás más que listo para hacerlo
+050:54 entonces hay una nueva vacante hay una
+050:57 nueva oportunidad entonces eso se puede
+050:59 decir que contrarresta la pérdida de
+051:01 empleos no sé en qué medida creo que es
+051:04 un escenario muy complejo para para
+051:06 medirlo hay economistas que hablan de
+051:08 esto este todo el tiempo y creo que no
+051:10 hay datos como muy precisos para saber
+051:12 Hacia dónde se va
+051:13 tocayo es posible mediante el análisis y
+051:17 el manejo de datos resolver problemas de
+051:19 trabajo en equipo en una organización
+051:20 que es algo de lo que me gusta mucho
+051:22 hablar a mí el tema de trabajo en equipo
+051:23 y sinergia ayuda el manejo de datos para
+051:25 esto sí ayuda para darte una base otra
+051:29 vez pero no en tema de de equipos
+051:31 nosotros lo hemos hecho de manera
+051:33 interna ahí estudios de ambiente laboral
+051:36 hay estudios de cómo generas los
+051:38 arquetipos o sea como conoces mejor a tu
+051:40 empresa no lo trabajamos mucho con el
+051:42 tema de People tenemos una una este una
+051:45 sección muy enfocada tipo la analytics
+051:47 lo trabajamos con varias empresas en
+051:49 México muy grandes y el tema es pues
+051:52 primero ayúdame a conocer mejor a mi
+051:53 equipo qué es lo que pasa otra vez
+051:55 volvemos al tema del valor que estás
+051:57 entregando
+051:58 Por qué te preocupas tanto por tu
+052:01 cliente y no por tu cliente interno que
+052:03 es el colaborador Entonces cómo puedo
+052:04 hacer una mejor oferta de valor hacia el
+052:07 cliente pues conociendo más de él
+052:09 entonces haz lo mismo con el colaborador
+052:10 que tienes al lado Cuántos años tiene
+052:13 que les o sea tal vez la persona que
+052:15 tienes esos 35 años no le interesa lo
+052:17 mismo que la persona de los 25 Entonces
+052:19 puedes tener dos grandes poblaciones y
+052:21 hacer ofertas de valor personalizadas
+052:23 para cada uno de ellos a las personas
+052:25 que están en de los 35 a los 40 les
+052:27 puedo ofrecer no sé útiles para sus
+052:28 hijos este manejos en apoyo en
+052:31 colegiaturas este no sé un sinfín de
+052:34 cosas mientras que los de 25 tal vez les
+052:36 ofrezco más días libres este vacaciones
+052:39 en algún lugar entonces las ofertas de
+052:41 valor deberían de ser personalizadas eso
+052:44 no resuelve el trabajo en equipo pero si
+052:46 te da una base porque empiezas a conocer
+052:48 a tu a tu persona dentro a tus personas
+052:51 dentro de la empresa los arquetipos y
+052:54 puedes diseñar ofertas de valor que de
+052:57 alguna manera cultivan o crean todo este
+053:00 escenario perfecto para que las
+053:01 estrategias de liderazgo de trabajo en
+053:03 equipo funcionen mejor o sea muchas de
+053:05 las personas normalmente no se prestan a
+053:09 tener un buen desempeño o a tener una
+053:11 mejor actitud porque no les estás
+053:13 resolviendo problemas primarios no
+053:15 entonces creo que si lo empiezas a
+053:17 entender entonces Cuáles son esos
+053:18 problemas primarios entonces puedes
+053:20 llegar al siguiente paso Qué significa
+053:22 para ti el trabajo en equipo y cómo te
+053:24 ayuda en tu empresa lo significa todo
+053:27 creo que es la parte de la cual estamos
+053:30 más orgullosos en x Data hemos formado
+053:32 un equipo bastante bastante bueno y lo
+053:36 principal es que
+053:37 es digamos así casi casi formado por
+053:40 nosotros que voy con esto
+053:43 en 2018 tuvimos ahí una época de terror
+053:47 donde estábamos contratando a
+053:49 científicos de datos o sea hoy en día
+053:50 científico de datos todo mundo ubica Qué
+053:52 es y demás en 2018 era muy difícil saber
+053:54 que era y mucho más difícil contratar a
+053:57 uno porque no había entonces contratamos
+053:59 ahí a varios científicos de datos
+054:01 arquitectos de datos que todavía no
+054:03 existía la carrera y demás y pues te das
+054:06 cuenta que se iban a las tres semanas
+054:08 que no les importaba el proyecto y demás
+054:10 en 2020 la pandemia nosotros nos porque
+054:14 fue todo otra vez a digital y demás
+054:16 crecimos bastante Entonces es OK tenemos
+054:18 una cartera de clientes interesantes
+054:20 Tenemos muchos proyectos cómo le vamos a
+054:22 hacer o sea cómo cómo hacemos esto nos
+054:25 dimos cuenta que la idea no era este
+054:27 contratar sino formar empezamos a
+054:30 contratar a chicos muy talentosos que
+054:31 incluso ni habían terminado en la
+054:32 escuela están en séptimo octavo noveno
+054:35 algunas ya habían terminado y demás Pero
+054:36 sí creo que el patrón era que es su
+054:40 primer trabajo entonces eso demanda una
+054:44 curva de aprendizaje interesante en la
+054:45 parte técnica pero tienes una gran
+054:48 oportunidad a la hora de cultivarlos en
+054:50 skins que no son técnicos por ejemplo
+054:52 trabajo en equipo empatía liderazgo
+054:55 todas estas cosas que como no vienen
+054:57 viciados es que se escucha mal pero no
+054:59 vienen de otras historias de terror este
+055:02 lo venden lo más natural Entonces por
+055:04 ejemplo para el equipo de X Data muchas
+055:05 cosas como un buen ambiente laboral es
+055:08 como el defaul de yo a donde vaya Esto
+055:10 va a estar y tal vez tienen ese sesgo
+055:13 pero importantes para ellos es
+055:15 importante Entonces el tema del trabajo
+055:17 para aquí en equipo es muy importante
+055:19 para nosotros existe una muy buena
+055:21 cultura en ese sentido hoy en día le
+055:24 estamos apostando mucho a la estamos
+055:25 haciendo la la transición de tener un
+055:28 equipo muy joven este y muy talentoso
+055:31 allá tener un equipo más maduro porque
+055:33 la mayoría de personas se conserva o sea
+055:35 el 90% de las personas en x Data
+055:37 contratamos hace 3 años siguen estando y
+055:40 están muy contentos Entonces el tema es
+055:42 como le doy madurez y son temas de
+055:45 Liderazgo no donde estamos haciendo otro
+055:47 tipo de cosas para incentivarlo todo
+055:50 ello Qué significa para ti uno más uno
+055:51 igual a tres creo que es una muy buena
+055:55 es un muy muy buen ejemplo y de hecho lo
+055:59 estuve pensando antes de venir aquí o
+056:01 sea Creo que este eslogan que tienes de
+056:02 uno más uno igual a tres es muy muy
+056:05 bueno yo lo que te diría es Qué pasa
+056:07 cuando lo haces exponencial tú hablas
+056:09 uno más uno yo lo que lo pondré es
+056:11 comillas y hacerlo exponencial por cada
+056:13 persona agregando no entonces O sea que
+056:16 lo elevaras a la segunda tercera cuarta
+056:18 quinta potencia cuando tienes una
+056:20 persona interactuando con otra y suman
+056:22 creo que es muy muy importante pero
+056:24 cuando tienes un equipo de 10 personas
+056:26 el valor Se va se va a las nubes
+056:28 Entonces eso sí lo tenemos muy claro el
+056:32 mejor ejemplo es tenemos equipos
+056:33 multidisciplinarios donde tengo un
+056:35 científico de datos un arquitecto un
+056:37 analista este un visualizador de datos
+056:41 Son seis personas que están dedicadas a
+056:43 construir un proyecto y en conjunto el
+056:45 valor que entregan es muy muy alto más
+056:48 que el que te podría dar por por
+056:50 separado cada una de ellas podrías
+056:51 agarrar tu set de datos mandarse a un
+056:54 científico que te lo regrese y luego se
+056:55 lo pasas al analista y que te lo regrese
+056:57 y que luego se lo pases al visualizador
+057:00 de datos Y que te lo regrese el
+057:02 resultado que vas a obtener de separar
+057:04 digámoslo así el análisis en estas tres
+057:06 personas Va a ser muy distinto a formar
+057:08 una célula con esas tres personas y que
+057:11 te entreguen ese valor porque hay
+057:12 comunicación hay un objetivo en común
+057:14 este el análisis es mucho más limpio
+057:18 incluso hasta hasta entre ellos hay
+057:21 ideas lo que entregas es mucho más
+057:22 poderoso que hacerlo por separado
+057:25 para alguien que
+057:27 te está construyendo empresa que estás
+057:30 escalando una organización la mayoría de
+057:32 las personas que
+057:33 construyen empresas
+057:35 cometen muchos errores Perdón cometemos
+057:38 muchos errores pero pocos nos sentamos
+057:41 analizarlos o anotar todos los errores
+057:43 que he cometido en los cinco o seis años
+057:44 Sí pero en tu caso que tú entiendes el
+057:46 análisis de datos Cuál ha sido el error
+057:50 más fuerte que has cometido en escalar
+057:53 tu empresa que dices si tú estás
+057:56 escalando una empresa aguas con esto
+057:57 Liderazgo
+058:00 yo creo que eso es lo es el principal
+058:03 problema que existe en las
+058:04 organizaciones al menos de lo que yo he
+058:06 podido ver en México Tenemos una gran
+058:08 oportunidad ahí muchas personas están en
+058:12 puestos de valor o tienen empleos muy
+058:14 muy buenos pero realmente no les
+058:16 interesa lo que hacen Entonces eso
+058:18 permea permea hacia abajo si estás a
+058:21 cargo de 50 personas y a ti no te
+058:22 interesa lo que haces son las otras 50
+058:25 personas tampoco Entonces ese tema de
+058:28 alineamiento es un tema de Liderazgo
+058:29 creo que son de las grandes
+058:30 oportunidades que que tenemos y son de
+058:33 las cosas que nosotros hemos corregido
+058:34 de manera interna para que no no permee
+058:38 dentro de nosotros cómo lo corriges es
+058:41 difícil no no fue de la noche a la
+058:44 mañana como te comentaba primero
+058:46 creíamos que contratando personas de muy
+058:49 alto perfil técnico lo íbamos a hacer o
+058:51 con skills de tiene una maestría en esto
+058:53 tiene una maestría en otro y demás nos
+058:55 dimos cuenta que no que son eruditos que
+058:57 deberían de estar dando clases en la
+058:59 escuela y se acabó pero no tomando el
+059:02 control de de un proyecto que es
+059:04 importante para para una empresa no este
+059:06 Entonces ese es la primera gran lección
+059:10 que que tuvimos la segunda fue por
+059:13 apostar por el talento
+059:14 todo mundo quiere gente talentosa en su
+059:17 empresa pero pocos son los que se
+059:19 interesan por formarlos O sea si yo
+059:21 encontré a este chico que es muy
+059:23 talentoso y demás sí pero lo formó
+059:25 alguien más O sea normalmente pocos
+059:27 directivos o empresas se preocupan por
+059:30 la formación de de su personal y no en
+059:33 cuestiones otra vez de skills no sino
+059:35 más de Liderazgo que liderazgo aborda
+059:38 Mucha muchas aristas no entonces creo
+059:40 que son son de las cosas que más hemos
+059:42 aprendido este te decía a partir de 2020
+059:45 lo implementamos ya en nuestro ADN y Son
+059:49 creo que es el principal error que hemos
+059:51 cometido
+059:52 todo ello me gusta hacer esta pregunta
+059:54 siempre para finalizar si te ponemos
+059:57 todas las redes sociales radio
+059:59 televisión con traductor incluido para
+060:01 para dar un mensaje
+060:04 al mundo cuál sería tu mensaje
+060:11 Esto me lo dijo un amigo y en ese
+060:14 entonces no le entendía
+060:16 me dijo que una de las principales
+060:18 cualidades que tenía era hacer terco y
+060:20 hasta en ese punto lo sentí como este
+060:23 mal no O sea como no O sea Tengo otras
+060:26 cualidades además de ser terco y lo tomé
+060:28 mal pero creo que sí creo que el tema de
+060:30 ser con lo que estás haciendo sin
+060:33 importar que vengan y te digan no sé al
+060:36 inicio fue muy difícil porque nos
+060:37 sentábamos con a competir con grandes
+060:39 empresas que nos decían Oye pues tú
+060:42 seguramente son cinco o seis personas no
+060:44 este que puedes ofrecer que no tenga no
+060:47 tenga yo y cuando vas y lo meditas en la
+060:50 soledad de tu casa pues dices Sí no
+060:52 debería estar haciendo esto no el tema
+060:54 es que realmente nos apasiona esto somos
+060:56 muy tercos soy muy terco conjunto con mi
+060:59 socio Fer y este y creo que eso es lo
+061:01 que nos ha funcionado más no quiere
+061:04 decir que estemos exentos de errores sin
+061:06 embargo tenemos sería una frase que
+061:08 cometemos dentro que cometemos errores
+061:12 pero cometemos el mismo error solo una
+061:15 vez eso sí es este muy muy claro y son
+061:19 de las cosas que que yo diría o me
+061:21 gustaría expresarle a todos los demás
+061:23 okay tocayo Te agradezco mucho tu tiempo
+061:26 tu disponibilidad para platicar de este
+061:28 tema nunca hemos hablado y estoy seguro
+061:31 que mucha gente le gustó para las
+061:33 personas que quieran saber más de ti de
+061:35 tu empresa implementación de datos
+061:37 proximidad contigo cómo te pueden buscar
+061:40 es más fácil si lo hacen a través de las
+061:43 redes de la empresa Yo casi no estoy muy
+061:45 activo en redes pero la empresa tiene
+061:49 este redes sociales nos pueden buscar en
+061:52 ti nos pueden buscar en instagram
+061:53 tenemos mucha actividad por el tema de
+061:55 visualización de datos que es otro mundo
+061:57 en el cual somos muy muy buenos
+061:58 normalmente estamos haciendo análisis
+062:02 complejos Por así decirlo o traduciendo
+062:05 el resultado de algo ir poniéndolo una
+062:07 visualización que todo mundo pueda
+062:08 entender Entonces nos pueden buscar por
+062:09 ahí también derivado de todo este tema
+062:12 empezamos un podcast
+062:15 la gente de comunicación en x Data
+062:18 empezó un podcast donde lo que hace es
+062:19 entrevistar a personajes muy relevantes
+062:22 del tema del o del mundo de ciencia de
+062:24 datos o de análisis de datos en México y
+062:26 latinoamérica digo ha estado este la
+062:30 directora de todo el tema técnico de
+062:31 Data Q que es una empresa de
+062:33 inteligencia sueste o de ciencia de
+062:35 datos francesa ha estado también Javier
+062:38 que es un amigo de nosotros que lleva
+062:40 todo el tema de snowflake a nivel
+062:41 latinoamérica a nivel técnico no flex es
+062:44 una plataforma que todo el mundo ubica
+062:45 ahorita en temas técnicos este tenemos a
+062:48 personas de Microsoft científicos de
+062:50 datos reales que han hecho proyectos con
+062:52 gran impacto entonces creo que eso es
+062:54 como nuestro granito de arena para que
+062:55 más personas que les interese este punto
+062:58 puedan entrar al podcast escuchar las
+063:00 opiniones de estos expertos y que no se
+063:02 casen precisamente con la visión de X
+063:04 Data no sino que lo escuchen de de otros
+063:06 personajes que están en el ecosistema
+063:07 Cómo se llama el podcast se llama Data
+063:10 Shot Ok pues Mándele un saludo de mi
+063:12 parte vayan a escuchar el podcast los
+063:13 que quieran saber más del tema del
+063:15 manejo de datos y nos vemos en el
+063:16 siguiente episodio acuérdense que
+063:18 compartir es bueno mándenle este
+063:20 episodio a alguien más

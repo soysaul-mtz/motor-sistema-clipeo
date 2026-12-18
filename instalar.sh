@@ -13,7 +13,7 @@ if [ "$(uname)" = "Darwin" ]; then
   fi
   for p in ffmpeg yt-dlp; do command -v $p >/dev/null || brew install $p; done
 else
-  echo "No es Mac: instala ffmpeg y yt-dlp por tu cuenta. El clipper completo (clipper/) solo corre en Mac; en Windows usa estilo-reel/."
+  echo "No es Mac: instala ffmpeg y yt-dlp por tu cuenta. El clipper completo (contenido-corto-facebook/clipper/) solo corre en Mac; en Windows usa contenido-corto-facebook/estilo-reel/."
 fi
 
 echo "== 3. Python"
@@ -26,7 +26,8 @@ if [ "$(uname)" = "Darwin" ]; then
   if ! xcode-select -p >/dev/null 2>&1; then
     echo "Faltan las herramientas de Apple. Corre: xcode-select --install  y después otra vez ./instalar.sh"; exit 1
   fi
-  [ -x clipper/bin/personas ] || swiftc -O clipper/bin/personas.swift -o clipper/bin/personas
+  C=contenido-corto-facebook/clipper/bin
+  [ -x $C/personas ] || swiftc -O $C/personas.swift -o $C/personas
 fi
 
 echo "== 5. Comprobación"

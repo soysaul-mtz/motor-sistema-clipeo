@@ -1,0 +1,2282 @@
+000:00 Sabemos en física que la velocidad de la
+000:01 luz es un límite, que nada puede viajar
+000:03 más rápido que la luz, es una verdad de
+000:04 la física. Entonces me puse a pensar si
+000:06 habría alguna manera, digamos, de hacer
+000:07 trampa.
+000:09 ¿Cuál es la relación que hay con la
+000:10 velocidad de la luz y el [música]
+000:11 tiempo, doctor? En este modelo que
+000:13 propuse en el 94 de cómo viajar más
+000:15 rápido que la luz, es que modificas la
+000:17 geometría del espacio para llegar de
+000:19 aquí a otro lugar muy rápido. Esa es una
+000:21 velocidad alta, 300,000 km por segundo.
+000:24 ¿Qué tan rápido podemos llegar a la luna
+000:26 o al sol? A la luna a la velocidad de la
+000:27 luz en 1 segundo y medio, más o menos.
+000:29 Al sol
+000:31 En la película de Interstellar, ahorita
+000:32 que estamos hablando de esto, se habla
+000:33 mucho de los agujeros negros. ¿Qué son?
+000:36 Los agujeros negros son objetos
+000:38 astrofísicos que existen en la
+000:39 naturaleza, en donde la gravedad es tan
+000:41 tan tan intensa que ni siquiera puede
+000:43 escapar la luz. Un agujero de gusano es
+000:45 como un túnel que te permite conectar
+000:47 dos regiones del espacio con una especie
+000:49 de atajo. Si te fueras a un lugar con
+000:51 una gravedad muy intensa, o sea, si te
+000:52 acercas mucho a un agujero negro, en la
+000:54 película Interstellar justamente hacen
+000:56 eso. Cuando sales, a lo mejor para ti
+000:58 pasó poquito tiempo y afuera pasaron 100
+001:00 años. Entonces puedes viajar al futuro.
+001:02 ¿Es posible viajar en el tiempo o no?
+001:03 Viajar al futuro se puede. Si la
+001:05 pregunta es viajar al pasado
+001:15 Doctor, bienvenido a Sinérgicos. Gracias
+001:17 por venir a compartir. Estoy feliz,
+001:20 estoy este te decía que me acosté
+001:23 pensando en ti y me levanté pensando en
+001:25 ti porque estaba escuchando
+001:27 es la primera vez que entrevisto a
+001:28 alguien en esta área de la física. Yo
+001:31 dije, "Oye, pues déjame preparo un
+001:32 poquito más para ponernos en contexto."
+001:34 Pero la verdad es que lo hace superameno
+001:35 en todas las charlas que vi, en las
+001:37 TEDx, en las conferencias.
+001:39 Eh gracias por venir. No, muchas gracias
+001:42 a ustedes por la invitación. Siempre me
+001:43 gusta poder comunicar ciencia al público
+001:45 en general, siempre es algo que me que
+001:47 me apasiona. Se ve interesante. Hay una
+001:49 anécdota que estaba escuchando, que
+001:51 cuando estabas estudiando tu doctorado
+001:54 te dio por estudiar y por ver si se
+001:56 podía viajar este más rápido que la
+001:59 velocidad de la luz.
+002:01 Sí, yo estaba haciendo el doctorado en
+002:02 el Reino Unido en el país de Gales en la
+002:05 ciudad Cardiff en relatividad general
+002:07 que es la teoría de que de Einstein que
+002:09 nos que dice que la gravedad es la la
+002:11 distorsión y la curvatura del espacio y
+002:13 del tiempo.
+002:14 Estaba haciendo mi doctorado en eso,
+002:16 sobre todo estudiando agujeros negros e
+002:18 interacciones entre agujeros negros,
+002:20 pero siempre me ha gustado la ciencia
+002:21 ficción. Y en la ciencia ficción pues
+002:23 siempre los personajes viajan más rápido
+002:24 que la luz. Sí. Y sabemos en física que
+002:27 la velocidad de la luz es un límite, que
+002:28 nada puede viajar más rápido que la luz,
+002:30 es una de las leyes de la física.
+002:32 Entonces me puse a pensar si habría
+002:33 alguna manera digamos de hacer trampa,
+002:34 de deformar el espacio
+002:37 de manera que esta deformación del
+002:39 espacio te pudiera permitir viajar más
+002:41 rápido que la luz. Y de hecho hay un
+002:43 antecedente de esto porque sabemos en la
+002:45 expansión del universo que todo mundo
+002:47 seguramente ha oído hablar de que el
+002:48 universo se expande, eso lo sabemos hace
+002:50 100 años.
+002:51 La expansión del universo no es que todo
+002:53 haya explotado en algún lugar y salga
+002:54 volando. La expansión del universo es
+002:56 diferente, más bien el universo te lo
+002:57 puedes imaginar como una malla elástica
+002:59 que se estira
+003:00 y se estira igual en todos lados.
+003:02 Entonces galaxias que están a cierta
+003:03 distancia se alejan entre sí a cierta
+003:05 velocidad, al doble de distancia el
+003:07 doble de rápido, 10 veces más la lejos
+003:10 se alejan 10 veces más rápido y hay un
+003:11 momento que están tan lejos que se
+003:12 alejan entre sí más rápido que la luz. Y
+003:14 eso es parte de la teoría, eso no
+003:16 contradice la teoría, eso es parte de la
+003:18 relatividad general.
+003:19 Entonces dije, ¿qué tal si en lugar de
+003:20 hacerlo en todo el universo lo hacemos
+003:22 en chiquito?
+003:23 ¿Qué tal si pudiéramos expandir el
+003:25 espacio detrás de una nave y eso le
+003:28 permitiría a esta nave alejarse de lo
+003:30 que le queda atrás incluso más rápido
+003:31 que la luz. Entonces fue la idea que se
+003:33 me ocurrió, eh escribí rápido la idea,
+003:37 luego me fui a hacer cálculos
+003:38 matemáticos, este no era parte de mi
+003:40 doctorado, era parte aparte. ¿Qué
+003:43 estabas estudiando en el doctorado en
+003:44 ese momento?
+003:44 doctorado estaba yo estudiando
+003:45 interacciones entre agujeros negros,
+003:47 colisiones, choques de dos agujeros
+003:49 negros. Este de hecho es una cosa muy
+003:51 complicada, eh
+003:53 se requieren simulaciones
+003:54 computacionales, estos problemas no se
+003:56 resuelven con lápiz y papel, se
+003:57 resuelven con simulaciones
+003:59 computacionales.
+004:00 Y estaba yo desarrollando códigos
+004:02 computacionales
+004:03 para estudiar justamente agujeros negros
+004:05 e interacciones entre agujeros negros.
+004:06 Entonces, ese era mi tema de doctorado,
+004:08 el desarrollo de estos códigos
+004:09 numéricos, ¿no?
+004:10 Entonces, esto de viajar más rápido que
+004:11 la luz no era
+004:13 no era parte de mi doctorado, pero
+004:14 desarrollé la idea, hice los cálculos
+004:16 matemáticos, escribí una un resumen con
+004:19 las ecuaciones y lo que se me había
+004:20 ocurrido, se lo llevé a mi asesor de
+004:22 doctorado en ese momento, el profesor
+004:24 Bernard Schutz,
+004:25 pensando un poco que me iba a decir que
+004:27 es que eso era una tontería y que me
+004:28 dedicara a los agujeros negros. Este, y
+004:30 no, de hecho, lo leyó y le pareció muy
+004:32 interesante. Me dijo, "Esto está muy
+004:34 interesante, Miguel, se ve muy bonito,
+004:36 deberías publicarlo como un artículo
+004:38 científico."
+004:39 Y entonces, me ayudó un poco a redactar
+004:41 el artículo científico, a ver cómo tenía
+004:42 Yo nunca había publicado en ese momento
+004:44 un artículo, estaba apenas en el
+004:45 doctorado. Y finalmente, pues sí, me
+004:47 ayudó, se publicó y bueno, pues más o
+004:49 menos este, la gente lo empezó a leer y
+004:51 a la gente le pareció interesante. La la
+004:53 reacción del público en general siempre
+004:54 me sorprendió, porque me empezaron a
+004:56 llamar a entrevistas y cosas así, este,
+004:58 y eso no me lo esperaba.
+005:00 Pero pero bueno, esto es un poco la
+005:02 historia, pero mi doctorado al final no
+005:03 fue de eso, o sea, eso fue una cosa
+005:05 aparte, mi doctorado fue sobre este
+005:06 desarrollo de códigos computacionales
+005:09 para estudiar agujeros negros.
+005:11 ¿Cómo te metiste en este mundo de las
+005:12 conferencias, de la comunicación, de las
+005:14 entrevistas? Me imagino que cuando
+005:15 estabas estudiando esta parte de la
+005:17 física no lo tenías presupuestado. No,
+005:19 para nada. Siempre me ha gustado la
+005:20 divulgación, pero sobre todo leía mucha
+005:22 divulgación desde que estaba yo en la
+005:24 secundaria y en la prepa e incluso
+005:26 durante la carrera universitaria leía
+005:28 mucha divulgación. Leía mucho a Isaac
+005:29 Asimov. Isaac Asimov es un autor que es
+005:32 muy famoso por ser autor de ciencia
+005:33 ficción, pero también era un gran
+005:35 divulgador. Entonces, leí muchos libros
+005:37 de divulgación de Isaac Asimov, leí
+005:38 libros de Carl Sagan, vi la serie Cosmos
+005:41 cuando estaba yo en 1980 salió la serie
+005:43 de Cosmos con Carl Sagan en la
+005:45 televisión y la vi y me fascinó, leí
+005:47 todos los libros que pude encontrar,
+005:48 entonces siempre me gustó la
+005:49 divulgación. Y yo sí tenía la idea de
+005:51 alguna vez hacer divulgación, pero
+005:53 pensando sobre todo en escribir libros
+005:54 de divulgación, no no en dar charlas. Yo
+005:57 soy una persona de naturaleza tímida,
+006:00 y entonces la idea de dar charlas me
+006:01 daba miedo. De hecho, la primera vez que
+006:03 di una charla científica, que tendría yo
+006:05 24 años, 23, 24 años, sudaba del
+006:08 Sí.
+006:09 [risas]
+006:10 el susto.
+006:11 Y y cuando publiqué este artículo de la
+006:13 velocidad de la luz, me empezaron a
+006:14 llamar para hacer entrevistas en
+006:16 televisión y en radio. Todavía estaba yo
+006:18 en el Reino Unido, y la primera vez que
+006:20 me llamaron para una entrevista en la
+006:21 BBC del Reino Unido, este yo también
+006:23 sudaba de miedo y temblaba de miedo,
+006:25 [risas] estaba yo muy preocupado, ¿no?
+006:26 Me daba miedo. Pero pues la gente me
+006:28 empezó a llamar y me y entonces me
+006:30 empecé a acostumbrar y y luego des des
+006:32 decidí que bueno, podía aprovechar esto,
+006:35 el hecho de que me llamaran para
+006:36 divulgar otras cosas, para hablar de la
+006:38 de física, para hablar del universo,
+006:40 para hablar de la teoría de la
+006:41 relatividad. Y entonces me acostumbré a
+006:43 empezar a dar charlas de divulgación, y
+006:46 y y fui agarrando pues como callo, como
+006:48 decimos en México, fui agarrando un poco
+006:50 este
+006:51 la costumbre y un poco saber cómo
+006:53 hacerlo, y y a la fecha pues ahora doy
+006:55 muchísimas charlas, ya ya no me da
+006:56 miedo, ya doy charlas de divulgación muy
+006:59 frecuentemente.
+007:00 Y y me gusta, porque me gusta poder
+007:03 explicarle al público en general un poco
+007:05 qué es son estas ideas de la física
+007:06 moderna, con qué es lo que entendemos
+007:08 del universo, cómo es que lo entendemos,
+007:09 por qué lo entendemos, este y tratar de
+007:12 llevar al público en general estas
+007:14 ideas, siempre me ha gustado, creo que
+007:16 es una labor que los científicos tenemos
+007:17 que hacer, ¿no?
+007:18 El tratar de explicarle al público en
+007:20 general qué es lo que entendemos del
+007:21 universo, cómo lo entendemos, por qué lo
+007:23 entendemos,
+007:25 ¿Cómo entiendes tú el universo, doctor?
+007:27 Bueno, este
+007:29 lo entendemos a través de las leyes de
+007:30 la física que hemos ido descubriendo a
+007:32 lo largo de los últimos siglos, ¿no? 300
+007:35 años, este el universo que entendemos
+007:37 cada vez ha sido más grande, hoy sabemos
+007:39 que el universo es enorme, es un
+007:41 universo en el que nuestra galaxia es
+007:43 solo una entre miles de millones de
+007:44 galaxias. Sabemos que es un universo que
+007:47 se expande, sabemos que que no ha
+007:50 existido así siempre, que se originó en
+007:52 algún momento en el pasado, hace y
+007:54 sabemos cuándo, hemos calculado que el
+007:56 universo tiene una edad de
+007:57 aproximadamente 13,800 millones de años
+008:00 desde que desde la gran explosión.
+008:02 Sabemos que que se originó en este
+008:04 momento de enorme densidad, temperaturas
+008:06 altísimas, densidades altísimas que
+008:08 llamamos la gran explosión del que se
+008:10 empezó a expandir todo hacia afuera.
+008:12 No sabemos qué ocasionó la gran
+008:13 explosión, pero bueno, estoy seguro que
+008:15 eventualmente lo sabremos, o sea, es
+008:17 este hemos avanzado mucho. Entonces, hoy
+008:19 en día tenemos una imagen del universo
+008:21 muy distinta a la que existía incluso
+008:22 hace 100 años. De un universo con miles
+008:24 de millones de galaxias,
+008:26 con una edad de 13,800 millones de años,
+008:28 en un universo en expansión, este
+008:31 entonces, nuestra visión del universo ha
+008:32 cambiado muchísimo, pero tenemos muy
+008:34 buena idea de cómo se comporta. Eso a mí
+008:36 eso me impresiona mucho, cómo hemos
+008:38 avanzado en nuestro conocimiento del
+008:39 universo, ¿no? Háblame de tus estudios
+008:41 académicos, quiero hacerte una pregunta
+008:43 para poner en contexto aquí a la
+008:44 audiencia, desde que empezaste a
+008:46 estudiar hasta hoy que eres
+008:48 investigador. Bueno, la la carrera de
+008:50 científico es una carrera muy larga,
+008:52 toma mucho tiempo. Este, si quieres ser
+008:54 realmente un investigador científico en
+008:56 no solo en física, en química, en
+008:58 biología, en otras áreas, tienes que
+009:00 primero estudiar una carrera
+009:00 universitaria, este un una licenciatura,
+009:04 digamos, este la licenciatura en física,
+009:06 por ejemplo, en la en la UNAM aquí en
+009:07 México toma 5 años.
+009:10 Pero eso no es suficiente, porque cuando
+009:11 terminas la licenciatura, pues sabes las
+009:13 bases, pero no sabes ser investigador,
+009:15 no eres experto en ningún tema
+009:17 específico, sino que sabes un poco de
+009:18 todo, pero no eres experto en ningún
+009:20 tema. Después hay que hacer una
+009:21 maestría, la maestría toma otros 2 años,
+009:24 que son cursos ya de física muy avanzada
+009:26 que no se ven en la licenciatura, en
+009:27 donde ya te vas enfocando en un área,
+009:30 puedes hacer maestrías en física
+009:31 teórica, física de partículas o en
+009:33 cosmología o en física de materiales o
+009:35 algo así, ya ya son materias muy
+009:37 especializadas y después un doctorado.
+009:40 Un doctorado es un ya no se toman cursos
+009:42 en el doctorado, ya no lleva uno clases.
+009:44 El doctorado son este
+009:47 uno se pone a investigar un tema. Yo
+009:49 hice la licenciatura y la maestría aquí
+009:50 en México en la Universidad Nacional en
+009:52 la UNAM,
+009:53 pero el doctorado ya lo hice en el Reino
+009:54 Unido, me fui a la Universidad de Gales
+009:56 en el Reino Unido porque ahí había un
+009:57 experto en agujeros negros con quien me
+009:59 interesaba trabajar, el Dr. Bernard
+010:01 Schutz. Entonces me fui para allá y el
+010:02 doctorado dura normalmente 3, 4 años en
+010:05 donde es investigación pura y uno tiene
+010:07 que publicar artículos científicos y así
+010:09 escribir una tesis sobre un tema
+010:11 original, tienes que demostrar que tu
+010:13 tesis es un tema que nadie había
+010:14 estudiado en ese momento, que hiciste
+010:16 avances, que aprendiste cosas nuevas,
+010:18 que publicaste artículos y todavía eso
+010:20 no es suficiente. Cuando uno termina el
+010:21 doctorado
+010:23 este uno hace lo que se llaman
+010:24 postdoctorados. Los postdoctorados ya ya
+010:26 no es uno un estudiante formalmente, es
+010:29 uno como un investigador joven que tiene
+010:31 un trabajo temporal de 2 o 3 años en
+010:35 alguna universidad donde uno tiene un
+010:36 jefe que le dice, me interesa que
+010:38 estudies este tema y y los
+010:40 postdoctorados uno puede hacer varios,
+010:42 depende cómo tengas este, cómo vaya tu
+010:45 carrera, uno puede hacer 1, 2, 3, 4
+010:47 postdoctorados antes de conseguir una
+010:49 plaza en una universidad. Yo de hecho
+010:50 hice dos, uno en el Reino Unido y luego
+010:53 hice un postdoctorado largo en Alemania,
+010:55 estuve 5 años en en Potsdam que está al
+010:57 lado de Berlín en
+010:59 el Instituto Max Planck en Potsdam,
+011:00 Alemania haciendo un postdoctorado
+011:03 largo, haciendo ya estudiando agujeros
+011:04 negros, este de agujeros negros,
+011:06 desarrollando códigos computacionales y
+011:09 ya después de eso pude este competir una
+011:12 por una plaza en la universidad, en la
+011:13 UNAM aquí en México, se se abrió la
+011:15 posibilidad de tener una una plaza en
+011:17 México, competí por la plaza y
+011:19 y afortunadamente me la otorgaron.
+011:21 Entonces me regresé a México en el 2002
+011:24 a trabajar en la en la UNAM. Estoy en el
+011:26 Instituto de Ciencias Nucleares de la
+011:27 UNAM
+011:29 y en y ahí pues desde 2002 a la fecha ya
+011:31 tengo 24 años trabajando en en ese
+011:33 instituto, en la UNAM, y en algún
+011:35 momento incluso fui el director del
+011:36 instituto, o sea, yo fui director del
+011:38 Instituto de Ciencias Nucleares del 2012
+011:40 al 2020, durante 8 años. Hoy en día ya
+011:42 no soy director, ya ya otra persona es
+011:44 el director actual, y ya soy otra vez un
+011:46 investigador más y ya estoy ahí
+011:48 trabajando con mis alumnos y demás. Pero
+011:50 sí, es la la la ciencia es una carrera
+011:53 de muy largo alcance, el que además uno
+011:55 tiene que seguir aprendiendo todo el
+011:56 tiempo, porque no es simplemente ya
+011:57 acabé de estudiar y ya, no, uno tiene
+011:59 que seguir leyendo los artículos que se
+012:01 están publicando hoy en día sobre los
+012:03 temas en los que uno trabaja para seguir
+012:05 aprendiendo, ver qué hicieron otras
+012:07 personas en el tema similar al que tú
+012:09 estás trabajando, y entonces aprendes de
+012:10 ellos y ya tratas de hacer algo nuevo,
+012:13 pero tienes que estar todo el tiempo al
+012:14 día, manteniéndote leyendo los artículos
+012:16 más recientes para saber en dónde está
+012:18 el el qué campo, qué están haciendo
+012:20 personas en otros lugares del mundo,
+012:21 porque la ciencia también es
+012:22 internacional. No haces ciencia solo en
+012:25 tu instituto y solo hablando con los de
+012:26 tu instituto, tienes que saber qué está
+012:27 pasando en todo el mundo. Hay gente
+012:29 trabajando en los mismos temas en en
+012:31 España, en Inglaterra, en Alemania, en
+012:34 Japón, en China, y entonces tienes que
+012:35 estar leyendo lo que esas personas están
+012:37 haciendo para mantenerte al día.
+012:39 Doctor, y la pregunta que te quiero
+012:41 hacer es en todo lo que has estudiado,
+012:42 que me queda muy claro, yo tengo tres
+012:44 maestrías y dos doctorados y sé lo que
+012:46 implica el estudio y me imagino, eh,
+012:49 porque había un camino donde te puedes
+012:50 ir por la investigación, que ese no fue
+012:53 mi vocación y mi perfil, pero yo sé que
+012:55 un científico que se dedica al que hace
+012:58 postdoctorado, o sea, es una trayectoria
+013:01 vigente, sobre todo. ¿Qué es lo que más
+013:03 te ha impresionado de todo lo que has
+013:05 visto, de todo lo que has estudiado, de
+013:07 este
+013:08 conocimiento, a ti personalmente, que
+013:11 digas, esto me impresionó, que tenga que
+013:12 ver con la velocidad de la luz, con
+013:14 agujeros negros o a lo mejor no tiene
+013:15 nada que ver con eso. ¿Qué es lo que tú
+013:17 dices, Bueno, a mí lo que más me ha
+013:18 impresionado es que uno puede, cuando
+013:20 uno hace desarrollos en física teórica y
+013:22 en mi caso, este, simulaciones
+013:24 computacionales, uno está muy metido en
+013:27 esto y entonces la pasa uno haciendo
+013:28 estos cálculos y ver si funciona o no
+013:30 funciona o si el código funciona o no
+013:31 funciona, pero eventualmente después te
+013:33 das cuenta que lo que estabas haciendo
+013:35 sí existe en la naturaleza. O sea, para
+013:37 mí fue muy impresionante, aunque aunque
+013:38 sí de alguna manera se esperaba, en el
+013:41 año 2015 se detectaron por primera vez
+013:43 las ondas gravitacionales, que son
+013:45 perturbaciones a la gravedad que viajan
+013:47 a la velocidad de la luz, este, que se
+013:50 que se produjeron en el choque de dos
+013:51 agujeros negros y eso era lo que yo
+013:53 estaba estudiando, no solo yo, mucha
+013:55 gente, pero yo llevaba estudiando ese
+013:56 problema en ese momento ya 20 años y
+013:59 haciendo cálculos y haciendo
+014:00 predicciones y y es muy impresionante
+014:02 cuando alguien finalmente lo detecta en
+014:04 la naturaleza y te dice, "Eso que tú
+014:05 llevas estudiando 20 años
+014:07 sí está allá afuera en el universo. Sí
+014:09 detectamos esta señal de ondas en las
+014:11 que tú estabas trabajando, que tú y tus
+014:13 colegas habían predicho que se tenía que
+014:15 ver así y se ve así. Y se ve así
+014:17 realmente allá afuera en el universo.
+014:19 Entonces, eso es siempre muy muy
+014:21 impresionante. Saber que todo esto con
+014:22 lo que tú estabas haciendo cálculos en
+014:24 realidad se refiere a algo que está de
+014:26 verdad allá afuera, ¿no?
+014:28 Sigue siendo la velocidad más rápida,
+014:30 perdona si lo digo incorrecto,
+014:31 discúlpeme si aquí hay un persona eh
+014:34 culta en este tema, porque no como no lo
+014:35 sé, estoy argumentando mi pregunta de
+014:37 esta manera, sigue siendo verdad o mito
+014:41 que la velocidad más fuerte que tenemos
+014:43 es la velocidad de la luz o hay algo
+014:44 más. No, no, sigue siendo lo mismo. La
+014:46 velocidad de la luz es la velocidad
+014:48 máxima, la velocidad de la luz en el
+014:49 vacío, siempre hay que aclarar eso, es
+014:51 la velocidad máxima que se puede
+014:52 alcanzar en el universo, es una ley de
+014:54 la naturaleza, es así está construido
+014:56 nuestro universo, no hay nada que viaje
+014:58 más rápido que la luz en el vacío. Esa
+015:00 es una velocidad alta, 300.000 km por
+015:03 segundo, pero a escala del universo es
+015:05 lenta, por ejemplo, la luz de de Alfa
+015:07 Centauri, que es la estrella más cercana
+015:08 a nosotros, tarda 4 años en llegar.
+015:11 La luz de la la velocidad de la luz.
+015:13 de la luz. La luz que viene de la
+015:14 galaxia Andrómeda, que es la es nuestra
+015:16 vecina, es la galaxia de al lado, tarda
+015:17 2 millones de años en llegar. Entonces,
+015:19 la luz escala universo es lenta, pero
+015:21 sigue siendo la velocidad máxima, es la
+015:22 velocidad más rápida que se puede
+015:24 alcanzar localmente.
+015:26 La palabra localmente es importante, o
+015:28 sea, eso significa que no importa dónde
+015:30 esté yo en el universo, si pasa un rayo
+015:32 de luz siempre va a la misma velocidad y
+015:33 yo no lo puedo alcanzar.
+015:35 Pero lo que yo propuse en mis en en este
+015:37 modelo que que propuse en el 94 de cómo
+015:40 viajar más rápido que la luz, es
+015:41 haciendo trampa, o sea, no es que le
+015:43 ganes a la luz, la luz siempre te gana,
+015:45 es que modificas la geometría del
+015:47 espacio para llegar de aquí a otro lugar
+015:49 muy rápido.
+015:51 Con esta expansión del espacio y una
+015:53 contracción del espacio, podrías en
+015:55 principio llegar de aquí a otra estrella
+015:57 en semanas o en días, pero si la luz
+015:59 sigue el mismo camino te va a ganar
+016:00 también. Lo que lo que hiciste fue
+016:02 modificar el espacio, no ganarle en
+016:04 realidad a la luz. En este espacio
+016:06 modificado la luz sigue ganándote.
+016:09 Entonces sí, la velocidad de la luz
+016:10 medida localmente en cualquier lugar
+016:12 siempre es la velocidad máxima, esa es
+016:13 una ley de la naturaleza. Para ponernos
+016:15 en contexto,
+016:16 ¿qué tan grande es el universo cuando
+016:18 dices me me voló la cabeza de la esta de
+016:21 la galaxia, dije yo, cuánto tiempo
+016:23 tardas en llegar?
+016:24 El universo es enorme, no sabemos
+016:26 exactamente qué tan grande, puede ser
+016:28 tranquilamente infinito, hasta donde
+016:30 sabemos puede ser infinito.
+016:32 Esa es una posibilidad muy real, pero
+016:34 normalmente no hablamos de tamaño de
+016:36 todo el universo porque no podemos saber
+016:37 qué tan grande es, sino hay una cosa que
+016:39 llamamos el universo observable, qué tan
+016:41 lejos en principio tú podrías ver algo.
+016:44 Y eso sí lo tenemos muy bien medido,
+016:46 sabemos hoy en día que el universo
+016:47 observable, es decir, qué tan lejos
+016:50 están las galaxias más lejanas que en
+016:51 principio podríamos ver con un
+016:52 telescopio,
+016:54 ese universo observable tiene como
+016:56 90.000 millones de años luz de diámetro.
+017:00 90.000 millones de años luz, eso quiere
+017:02 decir que la luz de le tomaría 90.000
+017:04 millones de años atravesarlo.
+017:06 ¿Cómo lo saben? ¿Cómo cómo lo ven? ¿Cómo
+017:08 lo observan si está tan lejos? Eso lo lo
+017:11 tenemos a partir de las de las
+017:12 soluciones de las teóricas y conocer la
+017:15 expansión del universo. Vemos la
+017:16 expansión del universo, sabemos qué tan
+017:18 rápido se está expandiendo el universo,
+017:20 eso nos dice qué tan lejos están las
+017:21 galaxias de las que nos está llegando
+017:23 luz en ese momento, qué tan lejos están
+017:25 hoy, no qué tan lejos estaban cuando
+017:26 mandaron la luz, porque la luz está más
+017:28 tiempo en llegar, sino qué tan lejos en
+017:29 principio están hoy. Eso lo obtenemos a
+017:31 partir de estas mediciones de la
+017:33 velocidad de expansión del universo.
+017:35 Qué a ver, la velocidad de la luz, para
+017:37 ponernos en contexto, qué tan rápido
+017:38 podemos llegar a la luna o al sol. A la
+017:41 luna, a la velocidad de la luz, en un
+017:42 segundo y medio, más o menos. Al sol, 8
+017:45 minutos.
+017:46 La luz tarda, la luz del sol tarda 8
+017:48 minutos de que sale del sol a que llega
+017:50 a la Tierra, tarda 8 minutos.
+017:52 La luna está mucho más cerca, entonces a
+017:53 la luna, si pudieras ir a la velocidad
+017:54 de la luz, un segundo y medio, más o
+017:56 menos.
+017:57 Qué extraordinario. Cuando observamos
+017:59 estrellas,
+018:00 estamos viendo presente, estamos viendo
+018:02 pasado. Estás siempre viendo el pasado,
+018:03 porque estás viendo cómo era la estrella
+018:05 cuando salió la luz que estás recibiendo
+018:07 ahorita. Entonces si yo veo la estrella
+018:09 más cercana al sol, Alfa Centauri, no se
+018:12 ve desde México, se ve desde el
+018:13 hemisferio sur, pero si yo la la veo, la
+018:15 realmente estoy viendo cómo era hace 4
+018:17 años, porque ese es el tiempo que le
+018:18 tomó a la luz llegar aquí. Y así
+018:19 siempre, este y esa es la que nos queda
+018:21 más cerca. Este Sirio, que es la
+018:23 estrella más brillante que se ve en el
+018:24 cielo, está como a 8 años luz, lo quiere
+018:26 decir que cuando vemos Sirio, la vemos
+018:28 como era hace 8 años. Y así, este eh el
+018:31 centro de nuestra galaxia, que está en
+018:32 la constelación de Sagitario, la luz que
+018:34 viene de ahí tarda 30.000 años en llegar
+018:36 a nosotros. Entonces cuando vemos el
+018:38 centro de nuestra galaxia, en realidad
+018:39 estamos viéndolo como era hace 30.000
+018:41 años. Entonces siempre vemos el pasado.
+018:43 Incluso nosotros, yo te estoy viendo a
+018:44 ti como eras hace algunas de segundo.
+018:47 Okay.
+018:48 Digan, no nos importan fracciones de
+018:50 segundo, no cuentan mucho, pero sí, en
+018:51 realidad te estoy viendo hace algunas
+018:52 fracciones de segundo, que es el tiempo
+018:54 que tomó la luz en llegar hasta hasta
+018:55 mis ojos, ¿no?
+018:57 ¿Por qué es importante entender la
+018:58 física?
+019:00 Bueno, la física es la trata de entender
+019:02 las leyes fundamentales de la
+019:04 naturaleza, cómo funciona el universo a
+019:07 escala fundamental. Cuáles son las
+019:09 propiedades del espacio, cuáles son las
+019:10 propiedades del tiempo, cuáles son las
+019:12 propiedades de la materia, de las
+019:13 partículas, de los átomos. Eso es lo que
+019:15 hace la física. Y es importante
+019:17 entenderla, bueno, por por dos motivos.
+019:20 Eh un motivo es simplemente curiosidad.
+019:23 Somos seres curiosos, queremos entender
+019:25 el mundo en el que vivimos. Y esa
+019:27 curiosidad llevada a su máxima expresión
+019:29 es tratar de entender las leyes
+019:30 fundamentales de la naturaleza. Pero
+019:32 entender la física también tiene una
+019:34 aplicación es práctica. Si yo entiendo
+019:36 cómo funcionan la naturaleza, cómo
+019:38 funcionan los objetos, cómo funcionan
+019:39 los materiales, puedo aplicar este
+019:41 conocimiento para desarrollar
+019:42 tecnología, para controlar la
+019:44 naturaleza. La tecnología es básicamente
+019:46 eso, maneras de controlar la naturaleza
+019:48 de maneras que nos convienen, ¿no?
+019:50 Entonces, entender cómo funciona la
+019:52 naturaleza nos permite desarrollar
+019:53 tecnología que nos ayudará en nuestra
+019:55 vida cotidiana, en medicina, en
+019:57 etcétera. Entonces, este, para eso
+019:59 también es muy importante la física, no
+020:01 solo la física, todas las las las las
+020:03 ciencias, pero por ejemplo, la física
+020:04 fundamental se oye se utiliza muchísimo
+020:06 en medicina. Cuando uno va a estos
+020:08 tomografías que hacen en los hospitales,
+020:10 ahí estas funcionan porque entendemos la
+020:12 física de partículas. Si no
+020:13 entendiéramos cómo se comportan las
+020:15 partículas elementales, estos tomógrafos
+020:17 de los hospitales no funcionarían.
+020:19 Este, incluso una televisión. Las
+020:21 televisiones funcionan porque entendemos
+020:22 cómo se comportan los electrones dentro
+020:24 de materiales diferentes y entonces
+020:26 podemos controlar el flujo de electrones
+020:28 y eso nos permite producir imágenes en
+020:30 un televisor o nos permite mandar un
+020:32 celular, este, porque entendemos cómo
+020:34 funciona la las las las propiedades del
+020:37 electromagnetismo, podemos producir
+020:39 ondas electromagnéticas
+020:40 que mandamos de un celular a otro y nos
+020:42 podemos comunicar. Entonces, el entender
+020:44 física nos permite, este, manipular la
+020:47 naturaleza para desarrollar tecnología.
+020:49 Pero últimamente los físicos no lo
+020:52 hacemos por eso.
+020:53 Los físicos estudiamos física porque lo
+020:55 que por curiosidad. Queremos entender
+020:57 cómo funciona la naturaleza
+020:59 porque nos interesa entender,
+021:01 básicamente, ¿no?
+021:02 ¿Por qué quiere entender?
+021:04 Pues curiosidad. Sí, es curiosidad. Creo
+021:06 que es parte de lo de de lo que somos
+021:07 humanos, siempre queremos entender lo
+021:09 que nos rodea, ¿no? Y los científicos
+021:11 nomás lo llevamos más allá. Es
+021:12 curiosidad de querer entender por qué
+021:15 desde el la gran antigüedad, por qué
+021:17 sale el sol,
+021:18 por qué la Tierra, por qué el día dura
+021:20 24 horas, por qué de repente hay
+021:22 eclipses, o sea, entender por qué y
+021:24 poderlos predecir y a la fecha entender
+021:26 por qué funcionan las los objetos que
+021:28 nos rodean, este, entender cómo funciona
+021:30 el sol, entender por qué el sol produce
+021:32 luz, o sea, entender entender cómo
+021:35 funciona la naturaleza. Lo más
+021:36 sorprendente que ha ocurrido a lo largo
+021:38 de los últimos siglos es que justamente
+021:39 el universo se deja entender.
+021:42 Hemos avanzado mucho en nuestra
+021:43 comprensión del universo. El universo
+021:45 podría haber sido tan complicado que no
+021:47 lo pudiéramos entender, pero resulta que
+021:48 afortunadamente sí podemos, hemos ido
+021:50 avanzando cada vez más en nuestra
+021:52 comprensión del universo y hoy en día
+021:54 entendemos muchísimas cosas que hace
+021:56 incluso 100 años hubieran parecido
+021:58 fantásticas y que hoy entendemos en a
+022:00 detalle, entendemos el origen del
+022:01 universo, entendemos cómo funciona el
+022:04 sol, entendemos cómo funcionan los
+022:05 átomos, entonces, sabemos que existen
+022:07 los átomos y entendemos cómo funcionan,
+022:09 o sea, realmente entendemos muchas cosas
+022:11 y eso es una cosa muy impresionante,
+022:12 saber que el universo se deja entender,
+022:15 que la inteligencia humana al es
+022:17 suficiente para entender la ley de la
+022:18 naturaleza.
+022:20 Doc, ¿es posible viajar en el tiempo o
+022:21 no?
+022:22 Viajar en el tiempo depende de qué te
+022:23 refieras.
+022:25 Viajar en el tiempo, viajamos en el
+022:26 tiempo todo el tiempo, viajamos todo el
+022:28 tiempo al futuro al ritmo de un segundo
+022:30 por segundo. Entonces, viajar al futuro
+022:32 se puede,
+022:33 este, porque lo hacemos todo el tiempo.
+022:35 Eh, si la pregunta es viajar al pasado,
+022:37 esa, hasta donde sabemos hoy en día,
+022:39 parece imposible. Sí hay modelos
+022:42 teóricos
+022:43 de universos en los que uno en principio
+022:45 podría dar la vuelta y regresar al
+022:47 pasado,
+022:48 este, entonces, no es que esté prohibido
+022:50 en la relatividad, en principio en en la
+022:51 relatividad uno puede deformar el
+022:53 espacio y el tiempo de manera que se
+022:54 pueda viajar al pasado, pero siempre eso
+022:57 nos lleva a contradicciones lógicas,
+022:59 entonces, y no tenemos ninguna evidencia
+023:01 de que esto sea posible, no tendríamos
+023:03 ni la más remota idea de cómo hacerlo y
+023:05 si se pudiera viajar al pasado nos lleva
+023:07 a contradicciones lógicas muy fuertes
+023:09 que tienen que ver, por ejemplo, con el
+023:11 libre albedrío y cosas así. O sea, si yo
+023:12 viajo al pasado, decido, la famosísima
+023:14 paradoja del abuelo, si yo viajo al
+023:16 pasado y me encuentro a mi abuelo que
+023:17 era un niño y lo mato,
+023:19 pues entonces si yo maté a mi abuelo,
+023:20 ¿cómo es que nací? Nunca pude haber
+023:22 nacido si mi abuelo murió de niño, pero
+023:24 si no nací, ¿cómo lo maté? Entonces,
+023:25 esas contradicciones lógicas nos llevan
+023:27 a pensar que lo más probable es que no
+023:29 se pueda viajar al pasado.
+023:30 Viajar al futuro, sí.
+023:33 Te digo, lo hacemos todo el tiempo, pero
+023:34 también se puede hacer más rápido y eso
+023:36 lo sabemos. Sabemos que hay un efecto
+023:38 que se llama la dilatación del tiempo,
+023:39 que viene de la relatividad, de hecho
+023:40 hay dos maneras.
+023:42 Sabemos que cuando alguien se mueve muy
+023:43 rápido con respecto a nosotros, sus sus
+023:46 su tiempo se atrasa, su tiempo pasa más
+023:48 lento. Entonces, si tú haces un viaje de
+023:50 ida y vuelta
+023:52 a una estrella lejana, digamos, a una
+023:54 estrella que esté a 100 años luz de
+023:55 distancia y lo haces casi a la velocidad
+023:57 de la luz, no a la velocidad de la luz
+023:59 porque no puedes llegar, pero digamos
+024:00 que pasa al 99% de la velocidad de la
+024:02 luz y de ida y vuelta a esa estrella,
+024:04 cuando regreses a lo mejor en la Tierra
+024:05 pasaron 200 años, pero para ti a lo
+024:07 mejor solo pasaron 5 años o menos, 2
+024:09 años. Entonces, una manera de viajar al
+024:11 futuro es moverse muy rápido en un viaje
+024:14 de ida y regreso y cuando regresas, para
+024:16 ti pasó poco tiempo, en la Tierra pasó
+024:17 mucho tiempo.
+024:18 Otra manera de viajar al futuro rápido
+024:20 es usando la gravedad.
+024:22 La gravedad hace que el tiempo vaya más
+024:24 lento.
+024:25 Este, si hay mucha gravedad, el tiempo
+024:27 va muy lento.
+024:28 Incluso aquí en la Tierra, donde la
+024:29 gravedad es muy débil, el tiempo va un
+024:31 poquito más lento que allá afuera en el
+024:32 espacio. O sea, esto es una predicción
+024:35 de la relatividad, pero además lo hemos
+024:36 medido. Si tú tienes dos relojes
+024:38 idénticos, uno aquí arriba y uno arriba
+024:40 en la Estación Espacial Internacional,
+024:43 cada 50 años, el reloj en la Tierra se
+024:46 atrasa un segundo respecto al reloj que
+024:47 está allá arriba y eso es debido a la
+024:49 gravedad terrestre. El efecto es muy
+024:51 chiquito, pero lo hemos medido, está
+024:53 perfectamente medido y entonces quiere
+024:55 decir que tú en la Tierra envejeces un
+024:57 chirris más lento que allá arriba en la
+024:59 estación espacial. Pero eso es porque la
+025:01 gravedad de la tierra es muy débil. Si
+025:02 te fueras a un lugar con una gravedad
+025:03 muy intensa, o sea, si te acercas mucho
+025:05 a un agujero negro, sin caerte, mala
+025:07 idea caerse en un agujero negro,
+025:09 pero si te acercas mucho, te quedas
+025:10 digamos dando vueltas alrededor del
+025:12 agujero negro algunas semanas y sales,
+025:16 te puedes encontrar que afuera para ti
+025:17 pasaron algunas semanas, pero en cambio
+025:19 afuera a lo mejor pasaron 100 años.
+025:21 Entonces es otra manera de viajar al
+025:22 futuro. Encontrar un agujero negro
+025:24 cercano e ir a darle vueltas un rato,
+025:27 te quedas ahí dando vueltas un rato y
+025:28 cuando sales a lo mejor para ti pasó
+025:30 poquito tiempo y afuera pasaron cientos
+025:31 de años. Entonces puedes viajar al
+025:32 futuro.
+025:34 Como la película de Interestelar.
+025:35 En la película Interestelar justamente
+025:37 hacen eso. Este, se acercan mucho a un
+025:39 agujero negro gigante que llaman
+025:41 Gargantúa, que es un agujero negro
+025:42 monstruoso, gigantesco, y y van a un
+025:45 planeta que está muy muy cerca del
+025:47 agujero negro y si están en ese planeta
+025:49 nada más como una hora y cuando regresan
+025:51 a la nave espacial que estaba lejos del
+025:52 agujero negro, para esta persona pasaron
+025:54 20 años.
+025:56 Entonces viajaron al futuro en algún
+025:58 sentido, ¿no? Ellos Ellos nomás tuvieron
+026:00 una hora y afuera pasaron 100
+026:02 Eso es posible. Es posible en principio,
+026:05 lo hemos medido en en pequeñito en la
+026:07 tierra, hacerlo en la práctica está
+026:09 complicado porque no tenemos agujeros
+026:11 negros cerca, no tenemos naves
+026:12 espaciales así de buenas, etcétera, pero
+026:15 pero es posible y te digo, el efecto en
+026:16 la tierra está medido. El efecto de los
+026:18 relojes que se atrasan en la tierra
+026:20 respecto allá arriba en el espacio está
+026:22 medido. No solo está medido, el hecho de
+026:25 que el tiempo pasa un poquito más lento
+026:26 en tierra que en el espacio se usa en
+026:29 tecnología. Todos usamos el GPS cuando
+026:32 queremos llegar a algún lado, sacamos el
+026:33 teléfono, usamos el GPS. El GPS funciona
+026:37 con satélites en órbita que tienen
+026:39 relojes atómicos y están midiendo el
+026:41 tiempo y básicamente el GPS lo que hace
+026:44 es comparar el tiempo en diferentes
+026:45 relojes en atómicos en en órbita y
+026:48 compararlo con el tiempo en la la y con
+026:50 eso triangulan tu posición. Está basado
+026:52 en relojes de altísima precisión. Esos
+026:54 relojes están allá arriba y como están
+026:56 allá arriba en el espacio van un
+026:57 poquitito más rápido
+026:59 que los relojes en tierra. Como te
+027:01 decía, al ritmo de un segundo cada 50
+027:03 años. Y uno diría, un segundo cada 50
+027:05 años a quién le importa. Pues resulta
+027:07 que sí importa, importa muchísimo porque
+027:09 la tierra es muy grande y si quieres
+027:10 localizar a alguien con un metro de de
+027:13 precisión y no tomas en cuenta el hecho
+027:15 de que esos relojes van un poquito más
+027:16 rápido,
+027:17 rápidamente el GPS dejaría funcionar. O
+027:20 sea, si tú no tomas en cuenta ese efecto
+027:22 y y calibras el GPS hoy, dentro de un
+027:24 mes el GPS te daría errores de varios
+027:26 kilómetros
+027:28 en tierra debido a que esos relojes van
+027:30 un poquito más rápido que en la tierra.
+027:32 Entonces, el hecho de que esos relojes
+027:33 van más rápido lo lo usamos en
+027:35 tecnología.
+027:37 ¿Cuál es la relación que hay con la
+027:38 velocidad de la luz y el tiempo, doctor?
+027:41 Bueno, eh la velocidad de la luz, más
+027:43 bien moverse moverse a diferentes
+027:45 velocidades altera el flujo del tiempo.
+027:48 El tiempo no pasa igual para todo mundo.
+027:50 El tiempo fluye a distintos ritmos
+027:52 dependiendo cómo te muevas,
+027:54 cómo se mueva alguien respecto a otra
+027:55 persona. Re- relojes que se mueven
+027:57 respecto a ti siempre se atrasan
+027:59 respecto a ti. Eso es un hecho, lo
+028:00 tenemos medido también, es una
+028:02 predicción de la relatividad pero está
+028:03 medido. Entonces, si alguien se mueve
+028:05 respecto a ti, sus relojes se atrasan,
+028:07 incluso en un coche. Si vas en un coche
+028:09 y te mueves en un coche, el reloj que va
+028:11 en el coche se atrasa respecto a relojes
+028:13 que no estén en el coche, que estén en
+028:15 en reposo. Pero ya el efecto es tan
+028:17 chiquito que no nos importa, ni siquiera
+028:18 lo podemos medir. Pero te mueves cada
+028:20 vez más rápido, el efecto crece.
+028:23 Si te mueves al 80% de la velocidad de
+028:25 la luz, entonces el efecto ya es de un
+028:27 factor de dos. O sea, el tiempo fluye a
+028:29 la mitad del ritmo para el que se mueve
+028:32 que para el que se queda en tierra. Y si
+028:33 te mueves al 99% de la velocidad de la
+028:35 luz ya el efecto es a lo mejor un factor
+028:36 de 10 o más y y mientras más cerca de la
+028:39 velocidad de la luz el efecto es más
+028:40 grande. Entonces, moverse muy cerca de
+028:42 la velocidad de la luz hace que el
+028:43 tiempo se se atrase, le llamamos la
+028:45 dilatación del tiempo.
+028:46 Y eso te digo, está medido también, es
+028:48 un hecho. Entonces, no es tanto que la
+028:50 velocidad de la luz esté relacionada con
+028:51 el tiempo, sino que mientras más rápido
+028:52 te muevas, más lento fluye el tiempo.
+028:55 En la película de Interestelar, ahorita
+028:56 que estamos hablando de esto, se habla
+028:57 mucho de los agujeros negros, ¿no? Y de
+029:01 de este tipo de conceptos, ¿qué son?
+029:04 Bueno, los agujeros negros son
+029:06 objetos astrofísicos que existen en la
+029:09 naturaleza, en donde la gravedad es tan
+029:11 tan tan intensa que ni siquiera puede
+029:13 escapar la luz. O sea, la gravedad es
+029:15 tan fuerte que ni siquiera un rayo de
+029:17 luz que trates de lanzar hacia arriba no
+029:18 sale, cae.
+029:20 Porque la atrae la gravedad atrae
+029:22 también a la luz y se va. Este tipo de
+029:24 objetos
+029:25 donde esta gravedad es tan intensa sí
+029:27 existen, sabemos cómo se forman, se
+029:30 forman al final de la vida de estrellas
+029:32 muy masivas.
+029:33 El al sol no le va a pasar, el sol no es
+029:35 una estrella muy masiva, entonces el sol
+029:37 nunca va a ser un agujero negro,
+029:38 eventualmente morirá y se apagará, pero
+029:39 nunca será un agujero negro. Pero
+029:41 estrellas mucho más grandes que el sol,
+029:43 al final de su vida primero explotan en
+029:45 una cosa que llamamos una supernova.
+029:47 Esta explosión de la estrella manda casi
+029:49 toda la estrella para fuera, pero el
+029:50 centro de la estrella se queda ahí. Y
+029:52 ese centro de la estrella tiene mucha
+029:54 masa, es muy pesado y como la estrella
+029:56 ya no tiene combustible que quemar, se
+029:59 enfría y cuando se enfría la gravedad
+030:01 gana. Entonces la gravedad empieza a
+030:02 comprimir comprimir comprimir el núcleo
+030:04 de la estrella y se comprime tanto que
+030:06 básicamente para fines prácticos
+030:07 desaparece, se comprime en un solo
+030:09 punto.
+030:10 Y entonces la gravedad se vuelve tan
+030:11 intensa que no puede escapar ni siquiera
+030:13 la luz. A eso le llamamos un agujero
+030:15 negro.
+030:16 ¿Por qué agujero negro? Pues negro
+030:18 porque no puede escapar la luz, no se
+030:19 ve, entonces por eso es negro. Y agujero
+030:21 porque como la luz es la cosa que viaja
+030:23 más rápido en el universo, si la luz no
+030:26 puede escapar, nada puede escapar.
+030:28 Cualquier cosa que caiga en un agujero
+030:29 negro no puede nunca volver a salir, se
+030:31 va al centro y se destruye. Entonces por
+030:33 eso le llamamos un agujero, porque
+030:34 cualquier cosa que llegue tenga la mala
+030:35 suerte de caer ahí no puede volver a
+030:37 escapar, o sea, ahí queda comprimida en
+030:39 el centro. Entonces por eso le llamamos
+030:41 agujeros negros. existen.
+030:43 Este, sabemos, por ejemplo, que hay
+030:45 agujeros negros enormes, monstruosos, en
+030:47 el centro de todas las galaxias.
+030:49 En el centro de nuestra galaxia hay un
+030:51 agujero negro, le llamamos Sagitario A
+030:53 estrella.
+030:54 El nombre es un nombre de los astrónomos
+030:56 que usan esos nombres tan raros, pero
+030:57 así se llama, Sagitario A estrella, y
+030:59 está en el centro de nuestra galaxia,
+031:01 que es la Vía Láctea, y tiene y pesa 4
+031:03 millones de veces la masa del Sol.
+031:06 Es como 4 millones de veces el Sol, toda
+031:08 la masa del Sol con comprimida en un en
+031:10 una región chiquitita y es un agujero
+031:12 negro enorme. También hay agujeros
+031:13 negros más chicos, seguramente hay
+031:15 millones en nuestra galaxia, pero no hay
+031:17 ninguno cerca, afortunadamente. Este,
+031:19 pero sí sabemos que existen, entonces
+031:20 eso es un agujero negro. Son objetos con
+031:22 una gravedad muy muy muy intensa, tan
+031:24 intensa que no puede escapar la luz.
+031:27 ¿Y el agujero de gusano?
+031:29 Un agujero de gusano es otra cosa muy
+031:30 distinta, la gente los confunde, pero
+031:32 son cosas muy diferentes. Los agujeros
+031:34 negros existen, son objetos reales,
+031:36 sabemos cómo se forman y de hecho hemos
+031:38 tenemos evidencia de que existen muchos.
+031:40 Los agujeros de de gusano son objetos
+031:42 teóricos,
+031:44 hasta donde sabemos no existen en la
+031:45 naturaleza.
+031:46 Y son otra cosa, un agujero de gusano es
+031:48 como un túnel
+031:50 que te permite conectar dos regiones del
+031:51 espacio con una especie de atajo. Es
+031:54 como si te imaginas este que tienes una
+031:57 hoja de papel y la doblas y luego en
+031:59 medio haces un hoyito que pasa directo
+032:00 hacia abajo. Entonces, en lugar de tener
+032:02 que dar toda la vuelta alrededor de la
+032:04 hoja de papel, puedes pasar por el hoyo
+032:05 y llegar abajo, ¿no? Entonces, o es es
+032:08 son como como atajos en el espacio.
+032:11 Entonces, si un agujero negro es perdón,
+032:12 si un agujero de gusano existiera, tú
+032:14 podrías tener una entrada del agujero de
+032:16 gusano aquí y entras al agujero de
+032:18 gusano y sales en la Luna
+032:20 instantáneamente, ¿no?
+032:22 Entonces, viajaste más rápido que la
+032:23 luz. Estrictamente no viajas más rápido
+032:25 que la luz, porque si la luz se va por
+032:26 el atajo, te gana, pero es un atajo,
+032:28 entonces, eso es un agujero de gusano.
+032:31 En principio, te digo, si si pudiéramos
+032:32 formar un agujero de gusano aquí, a lo
+032:34 mejor lo podríamos usar para ir de aquí
+032:35 a Andrómeda
+032:37 instantáneamente. Este, pero son objetos
+032:39 teóricos,
+032:41 los permite la teoría de la relatividad,
+032:42 en la teoría de la relatividad general
+032:44 estas soluciones matemáticas están
+032:46 permitidas,
+032:47 pero nunca hemos visto uno en la
+032:49 naturaleza. Okay. No tenemos ni idea de
+032:51 cómo formar uno si es que no existen, y
+032:53 es muy probable que es no que es que es
+032:55 que no sean permitidos, es muy probable
+032:57 que aunque es estén con que las
+032:58 ecuaciones matemáticas te permitan
+033:00 describirlos, en la en la realidad a lo
+033:02 mejor son imposibles de formar porque
+033:04 requieren condiciones muy extremas de
+033:06 energía, este, que no sabemos cómo se
+033:08 podrían formar. Entonces sí son cosas
+033:10 muy diferentes. Si están en la teoría,
+033:12 entonces por eso en las películas los
+033:13 usan y el digo a nivel teórico uno sabe
+033:15 que en principio parecerían ser
+033:17 posibles, pero te digo en la realidad lo
+033:19 más probable es que no existan.
+033:20 Doctor, si la humanidad
+033:23 vive 500 años más, ¿qué cambios alcanzas
+033:26 a ver? ¿Cuál es tu interpretación? ¿Qué
+033:28 qué vamos a ver? ¿Qué crees que va a
+033:29 pasar?
+033:31 Hijo, pues en ya es más difícil. No me
+033:33 acuerdo quién decía que hacer
+033:34 predicciones es muy difícil, sobre todo
+033:36 cuando se trata del futuro.
+033:38 [risas]
+033:39 Este, entonces es difícil saberlo, pero
+033:42 ¿qué creo yo que puede pasar? Yo creo
+033:45 que primero ya lo estamos empezando a
+033:46 ver, la inteligencia artificial viene
+033:48 y viene rápido, y a lo mejor en 500 años
+033:51 tenemos máquinas
+033:54 o robots mucho más inteligentes que los
+033:56 seres humanos y yo no sé cómo la
+033:57 sociedad se va a adaptar a eso, ¿no?
+034:00 Entonces eso va a ser un problema,
+034:02 pero y creo que viene.
+034:03 Otra cosa que espero que ocurra en los
+034:05 próximos años es que hayamos vencido
+034:07 casi todas las enfermedades.
+034:10 Yo me imagino que en 500 años la
+034:11 esperanza de vida de los seres humanos a
+034:13 lo mejor ya llegó a los 200 años o algo
+034:15 así, y a lo mejor ya sabemos curar el
+034:17 cáncer, ya se han sobrado casi todas las
+034:18 enfermedades que hoy en día nos nos
+034:20 aquejan. Es otra posibilidad en 500
+034:22 años.
+034:23 Y otra posibilidad en 500 años es que
+034:25 viajemos por lo menos por nuestro
+034:26 sistema solar.
+034:28 Yo creo que en 500 años habrá bases,
+034:31 gente viviendo en la luna, probablemente
+034:34 gente viviendo en Marte, gente viviendo
+034:35 en las lunas de Júpiter y los viajes
+034:38 espaciales por el sistema solar serán
+034:41 relativamente comunes, a lo mejor casi
+034:43 tan comunes como hoy en día es tomar un
+034:45 avión.
+034:46 Entonces eso también me imagino que
+034:47 puede pasar en 500 años. De hecho si eso
+034:49 no ha pasado en 500 años me sentiría muy
+034:51 decepcionado.
+034:52 [risas]
+034:53 Porque diríamos [carraspeo] qué hicimos
+034:54 mal, porque eso se ve que es algo que en
+034:56 principio
+034:57 la tecnología se puede desarrollar y va
+034:59 a ocurrir. Pero sobre todo te creo, yo
+035:00 creo que avances médicos serían los más
+035:03 los mejores o los más
+035:05 interesantes para la humanidad serían
+035:06 grandes avances médicos, ¿no? Como este
+035:08 lograr vencer muchas de las enfermedades
+035:10 que hoy nos acogen. Y lo que sí me
+035:12 preocupa es la inteligencia artificial.
+035:13 Eso te iba a decir, que era lo que más
+035:14 te preocupaba. Me preocupa más la
+035:16 inteligencia artificial, no, o sea,
+035:18 estamos empezando, la inteligencia
+035:20 artificial que tenemos hoy en día, chat
+035:21 GPT y esas cosas, está en pañales.
+035:25 Llamarle inteligencia artificial es un
+035:27 poco también tramposo porque estos estos
+035:29 sistemas no son conscientes, o sea, la
+035:31 computadora no sabe
+035:33 en realidad como nosotros entendemos,
+035:35 ella no entiende, simplemente está
+035:36 tomando información de aquí y te la y te
+035:38 la escupe.
+035:39 Pero ya está analizando cosas a
+035:41 velocidades que nosotros no podemos. Y
+035:43 este y si esto sigue avanzando
+035:46 me preocupa que estas inteligencias
+035:47 artificiales artificiales eventualmente
+035:49 sí sean inteligentes en el sentido
+035:51 nuestro, que se vuelvan conscientes. Y
+035:53 una vez que sean conscientes y mucho más
+035:55 inteligentes que nosotros, pues qué
+035:56 vamos a hacer nosotros, ¿no? O sea,
+035:58 ¿cómo vamos a controlarlas? Eh, este,
+036:00 entonces sí me preocupa. Me preocupa que
+036:02 lo que está pasando demasiado rápido y
+036:04 yo creo que los países tendrían que
+036:06 desarrollar legislación, leyes para un
+036:10 poco controlar esto antes de que se nos
+036:12 salga de las manos, ¿no? Sí, sí me
+036:13 preocupa. Y que y que de alguna manera
+036:15 muchísimos de los empleos que utiliza la
+036:17 gente hoy en día, o que tiene la gente
+036:19 hoy en día, perdón, se vuelvan obsoletos
+036:21 y entonces también qué va a pasar, ¿no?
+036:23 Si si muchos de los empleos para la
+036:26 gente hoy en día ahora los hace la
+036:27 inteligencia artificial, entonces qué
+036:28 vamos a hacer las personas para vivir,
+036:30 ¿no?
+036:31 ¿Qué es que se salga de las manos? ¿Cómo
+036:33 lo interpretas?
+036:34 Que una inteligencia artificial empiece
+036:35 a controlar el mundo en que vivimos, que
+036:37 empiece a controlar la tecnología sin
+036:39 nuestro permiso.
+036:40 Que empiece a hacer cosas de manera
+036:42 independiente para su propio beneficio y
+036:44 no para beneficio de las personas, eso
+036:46 me preocuparía mucho. Este, o incluso
+036:49 aunque no sea la inteligencia artificial
+036:51 misma que la que haga cosas malas, me
+036:54 preocupa que estas tecnologías se
+036:55 vuelvan tan poderosas que seres humanos
+036:58 malos
+036:59 [risas]
+037:00 tomen control de estas inteligencias
+037:02 artificiales para su propio beneficio y
+037:04 para desgracia de los demás, ¿no? Eso
+037:06 también me preocupa que que
+037:08 que que que el que gente y sabemos por
+037:10 desgracia que siempre hay personas que
+037:12 se aprovechan de las situaciones para
+037:14 hacerle el daño a otros, ¿no? Y para
+037:15 aprovecharse ellos. Entonces a mí me
+037:16 preocupa que estas tecnologías sean tan
+037:18 poderosas
+037:19 que que que la siguiente criminales
+037:21 puedan tener tomar control de
+037:22 instituciones y demás a través de
+037:24 inteligencias artificiales y que sea muy
+037:26 difícil evitarlo, ¿no?
+037:29 Fíjate que le estaba escuchando a quién
+037:31 esa teoría, esto es tengo el nombre
+037:33 ahorita, alguien me había dicho lo
+037:34 mismo.
+037:36 En este podcast de diario de CEO, no me
+037:38 acuerdo cómo se llama este científico
+037:39 que dice que iban a hablar de otros
+037:41 temas y se centraron en eso, dice que
+037:43 era abrumante y que era preocupante lo
+037:45 que podía pasar, no en 500 años, en 5
+037:47 años.
+037:48 años. Bueno, y es hay cosas que ya son
+037:49 preocupantes hoy en día. A mí me
+037:51 preocupa ya la inteligencia artificial
+037:52 puede hacer videos falsos
+037:55 que son muy difíciles de distinguir de
+037:56 un video de verdad, ¿eh? Entonces tú
+037:58 puedes hacer un video falso de una
+037:59 persona cometiendo un crimen cuando esa
+038:01 persona no es culpable de nada y
+038:03 entonces esto
+038:04 ¿qué va a pasar? ¿Cómo vamos a
+038:05 distinguir la realidad de la fantasía y
+038:08 de cosas falsas creadas con inteligencia
+038:10 artificial?
+038:12 Ya está pasando en algunos lugares, ya
+038:14 hay muchas gentes, por ejemplo, la
+038:15 industria del entretenimiento, actores
+038:16 que están diciendo no pueden usar
+038:18 imágenes generadas por inteligencia
+038:20 artificial para sustituir a los actores,
+038:21 porque entonces qué vamos a hacer los
+038:22 actores, ¿no? Este y eso es apenas la
+038:24 punta del iceberg, o sea, sí sí me
+038:26 preocupa que llegue un momento en que no
+038:27 podamos distinguir la realidad del de
+038:29 cosas falsas, no no solo de noticias
+038:31 falsas, de imágenes falsas, de
+038:33 de voces falsas, de que se pueda
+038:35 falsificar todo de una manera que no
+038:36 puedas saber si un video es real o no.
+038:39 Doctor, ¿qué es realmente la gravedad?
+038:40 ¿Cómo la podemos explicar y entender
+038:42 como si tuviéramos 8 años?
+038:45 La la gravedad, ¿qué es realmente la
+038:46 gravedad y cómo podemos entenderla como
+038:49 si todos tuviéramos 8 años?
+038:50 Digo, a a a nivel más básico la gravedad
+038:52 es una una fuerza, una interacción que
+038:55 hay entre objetos masivos que hace que
+038:58 se atraigan mutuamente, como si fueran
+038:59 imanes, pero el no es no es una fuerza
+039:02 magnética, es algo similar, pero es
+039:04 diferente, es la gravedad, es esta
+039:05 fuerza entre dos objetos que tienden a
+039:07 más por tener masa.
+039:10 Entonces, la gravedad del Sol es una
+039:11 fuerza que el Sol ejerce sobre la Tierra
+039:13 y que mantiene la Tierra dándole vueltas
+039:14 al Sol, si no la Tierra saldría
+039:16 disparada si no hubiera gravedad. La
+039:17 gravedad es la fuerza que nos mantiene
+039:18 ahorita sentados y pegados en la silla,
+039:21 ahí no salimos flotando, es la fuerza
+039:23 que hace que las cosas caigan, entonces
+039:24 esa es la gravedad. La la entendemos
+039:26 razonablemente bien desde el siglo XVII,
+039:29 desde las desde Newton, Newton fue el
+039:31 primero que empezó a entender las leyes
+039:32 de la gravedad. En el siglo XX nuestra
+039:35 visión de la gravedad cambió. Sí.
+039:37 Porque la teoría de la relatividad de
+039:39 Einstein nos enseñó que la gravedad no
+039:41 es simplemente una fuerza como las
+039:42 otras, es distinta, la gravedad es una
+039:45 una deformación de la geometría del
+039:46 espacio y del tiempo. Entonces, desde
+039:49 este punto de vista, la gravedad más que
+039:51 una fuerza misteriosa, el Sol deforma el
+039:53 espacio a su alrededor y esta
+039:55 deformación este espacio deformado, la
+039:57 Tierra se mueve en este espacio
+039:58 deformado y por eso acaba dando vueltas.
+040:01 O sea, digamos, la Tierra no sabe que el
+040:02 Sol está ahí, lo que hace es que se
+040:04 mueve y el espacio está deformado, el
+040:05 espacio está curvado y acaba dando una
+040:07 curva,
+040:08 este porque el espacio está deformado y
+040:10 esa formación del espacio la produjo el
+040:12 Sol. Y aquí donde estamos, el espacio
+040:14 está ligeramente deformado, esa esa
+040:16 formación la produce la tierra y eso
+040:17 hace que nosotros tendamos a movernos
+040:20 hacia la tierra y no y no y no en línea
+040:22 recta. Entonces, esa es la gravedad, es
+040:23 una interacción en la naturaleza, es una
+040:25 interacción fundamental en la naturaleza
+040:27 entre objetos con masa. Hoy en día
+040:29 sabemos que no solo la masa, porque la
+040:31 masa y la energía producen gravedad,
+040:33 porque Einstein nos enseñó que masa y
+040:34 energía son equivalentes. Sí. Entonces,
+040:37 cualquier cosa con energía produce
+040:39 gravedad o es afectada por la gravedad.
+040:41 Entonces, esto es una interacción que
+040:43 hace es la responsable de que estemos
+040:45 pegados al piso, de que existan eh los
+040:47 sistemas solares, de que existan las
+040:49 galaxias. También es la responsable de
+040:51 la expansión del universo, la expansión
+040:52 del universo es una deformación del
+040:54 espacio de alguna manera, entonces
+040:56 también es debida a la gravedad del
+040:57 universo.
+040:59 Entonces, es una de las de las
+041:00 interacciones fundamentales de la
+041:01 naturaleza.
+041:02 Y este, pero es en la que estamos más
+041:04 acostumbrados todo el tiempo, porque es
+041:05 la que nos mantiene pegados al piso, y
+041:07 la que hace que nos matemos si nos
+041:08 caemos de cinco pisos de altura, ¿no?
+041:11 Entonces, este
+041:12 y entonces, es esa es la gravedad, es un
+041:14 y es es una de las entendemos una de las
+041:15 cuatro interacciones fundamentales de la
+041:17 naturaleza que entendemos hoy en día.
+041:19 Hay cuatro, hoy en día entendemos
+041:21 cuatro.
+041:22 O sea, todo lo que hemos aprendido del
+041:24 universo en los últimos siglos nos dice
+041:25 que todo lo que entendemos del universo
+041:27 se puede explicar con cuatro fuerzas
+041:30 fundamentales, cuatro interacciones
+041:32 fundamentales.
+041:33 Una es la gravedad, ¿Okay? La gravedad.
+041:35 Otra es la que llamamos
+041:36 electromagnetismo,
+041:38 que tiene que ver con la electricidad y
+041:39 el magnetismo, que sabemos que son
+041:41 básicamente lo mismo desde el siglo XIX.
+041:44 Por eso hablamos de electromagnetismo,
+041:46 no de electricidad y magnetismo, porque
+041:47 la electricidad y magnetismo son dos
+041:48 manifestaciones del mismo fenómeno, en
+041:50 realidad.
+041:51 Esa es la segunda. ¿Y qué es el
+041:53 electromagnetismo? El electromagnetismo
+041:54 es esta otra fuerza que tiene que ver
+041:56 con la con la electricidad y con los con
+041:58 con con este con con con los imanes, que
+042:01 es la fuerza que mantiene, por ejemplo,
+042:02 es la fuerza que mantiene a los átomos
+042:03 juntos. La los átomos son un protón que
+042:06 tiene carga eléctrica positiva y
+042:07 electrones que le dan, bueno, protones y
+042:09 electrones que le dan vueltas a su
+042:10 alrededor con carga eléctrica negativa.
+042:13 Entonces, ahí la fuerza eh que importa
+042:15 es la electricidad, pero y el magnetismo
+042:17 es una manifestación más o menos de lo
+042:18 mismo, tiene que ver también con las
+042:19 propiedades de los átomos. Entonces, el
+042:21 electromagnetismo también es la
+042:22 propiedad que nos permite tener
+042:24 electricidad y cualquier aparato
+042:25 eléctrico que utilizamos hoy en día es
+042:26 electromagnetismo.
+042:28 Las comunicaciones, las
+042:29 telecomunicaciones son ondas
+042:31 electromagnéticas, las ondas de radio
+042:32 son ondas electromagnéticas, la luz es
+042:34 una onda electromagnética, son
+042:35 oscilaciones de campos eléctricos y
+042:37 magnéticos que se propagan por el vacío
+042:39 a la velocidad de la luz. Está toda la
+042:41 luz, los rayos X, los rayos gamma, las
+042:42 ondas de radio, todo eso es
+042:44 electromagnetismo. Pero también
+042:46 fundamentalmente el electromagnetismo es
+042:47 el que mantiene a los átomos y las
+042:48 moléculas juntas. Entonces, nuestros
+042:50 cuerpos existen gracias al
+042:52 electromagnetismo. O sea, toda la
+042:53 interacción, lo que mantiene nuestros
+042:55 cuerpos juntos es son interacciones
+042:57 electromagnéticas. Es la segunda gran
+042:59 interacción de la naturaleza. Y hay
+043:01 otras dos que solo ocurren en los
+043:03 núcleos de los átomos.
+043:05 Que las llamamos dos fuerzas nucleares,
+043:07 que un poco por falta de imaginación de
+043:09 los físicos en ese momento le llamamos
+043:11 simplemente la fuerza nuclear fuerte y
+043:13 la fuerza nuclear débil.
+043:15 La fuerza nuclear fuerte es la que
+043:16 mantiene los núcleos de los átomos
+043:18 juntos.
+043:19 Nos han enseñado en la a todo mundo
+043:21 desde las preparatorias que en el núcleo
+043:23 de un átomo hay protones y neutrones.
+043:25 Los neutrones no tienen carga eléctrica
+043:28 y los protones todos tienen carga
+043:29 positiva.
+043:30 Y también nos han enseñado que las
+043:32 cargas iguales se repelen.
+043:34 Entonces, una pregunta es ¿cómo puede
+043:35 haber muchos protones juntos en el
+043:36 núcleo si tienen la misma carga?
+043:38 Deberían repelerse.
+043:39 La respuesta es que hay otra fuerza, que
+043:41 se llama la fuerza nuclear, que es más
+043:43 fuerte que la fuerza electromagnética y
+043:45 los mantiene pegados pese a que
+043:46 quisieran repelerse por su por su por la
+043:48 electricidad, la fuerza nuclear fuerte
+043:50 los mantiene pegados. Es una fuerza que
+043:52 ocurre entre protones y neutrones.
+043:55 Y que es la responsable de que existan
+043:57 los núcleos atómicos o de que se puedan
+043:59 romper los núcleos atómicos como en los
+044:00 reactores nucleares o en las bombas
+044:02 atómicas, eso es debido a la fuerza
+044:03 nuclear fuerte. Y la otra, la fuerza
+044:06 nuclear débil, es la que produce la
+044:08 radioactividad.
+044:10 Es la que hace que en el núcleo atómico
+044:12 se den interacciones que que cambian un
+044:13 neutrón por un protón y salga disparado
+044:16 este un un electrón, un neutrino o algo.
+044:19 La radioactividad es esta esta otra
+044:22 interacción que se llama la fuerza
+044:23 nuclear débil, que hace que unas
+044:24 partículas se conviertan en otras. Por
+044:26 ejemplo, el neutrón, si está solito, Sí.
+044:29 se descompone en un protón, un neutrino
+044:31 y un electrón.
+044:33 Y un y un antielectrón, perdón.
+044:35 Entonces, este, eh esta fuerza nuclear
+044:37 débil es la responsable de la
+044:38 radioactividad. Pero con estas cuatro
+044:40 interacciones, gravedad,
+044:41 electromagnetismo y las dos fuerzas
+044:43 nucleares, fuerte y débil, entendemos
+044:45 toda la física hoy en día.
+044:46 Este, entonces, es hemos llegado a
+044:49 simplificar bastante la naturaleza.
+044:51 Podemos entender todas las interacciones
+044:52 físicas con estas cuatro cuatro fuerzas
+044:54 fundamentales. ¿Por qué la podemos
+044:56 entender?
+044:58 Bueno, la podemos entender porque
+044:59 tenemos modelos matemáticos que
+045:01 describen lo que está pasando, que hacen
+045:02 predicciones
+045:04 que luego podemos comprobar en el
+045:06 laboratorio. De hecho, normalmente es al
+045:07 revés, primero vemos, hacemos
+045:09 experimentos, a través de los
+045:10 experimentos vemos más o menos cómo se
+045:12 están comportando las cosas,
+045:14 desarrollamos modelos matemáticos para
+045:16 tratar de explicarlas
+045:18 y esos modelos matemáticos, si funcionan
+045:19 bien, nos permiten no solo explicar lo
+045:21 que vemos, sino predecir cosas nuevas y
+045:24 checamos en el laboratorio si esas cosas
+045:25 nuevas pasan. Y cuando sí pasan,
+045:28 entonces nos nos nos da la idea de que
+045:30 lo que el nuestros modelos matemáticos
+045:32 son correctos y que lo que estamos
+045:33 entendiendo lo que está pasando a través
+045:35 de estos modelos matemáticos.
+045:37 Entonces, afortunadamente la naturaleza
+045:39 se ha dejado entender y y y podemos
+045:42 modelar la naturaleza con estos modelos
+045:43 matemáticos que funcionan. Podemos
+045:45 modelar las diferentes interacciones,
+045:46 podemos modelar el interior de un átomo
+045:48 a través de matemáticas
+045:50 y te digo, estas matemáticas nos
+045:51 predicen las propiedades del átomo bien
+045:53 y nos permiten predecir cosas que no
+045:55 habíamos visto, que luego checamos y
+045:57 vemos. Entonces, este, en ese sentido sí
+045:59 podemos entenderlo, pero se entiende a
+046:01 través de modelos matemáticos. Doctor,
+046:03 ¿qué es la física cuántica?
+046:05 La física cuántica, bueno, eso es otra
+046:07 cosa. De hecho, curiosamente los físicos
+046:08 nunca le llamamos física cuántica. Okay.
+046:10 Porque hoy se habla mucho de la física
+046:11 cuántica Sí, pero ningún físico le dice
+046:13 física cuántica. Los físicos le decimos
+046:15 mecánica cuántica. Okay. O teoría
+046:17 cuántica. La física cuántica es algo que
+046:19 dicen en
+046:21 divulgación y eso, pero nunca la
+046:22 llamamos física cuántica. Es la mecánica
+046:24 cuántica o la teoría cuántica. La
+046:25 mecánica cuántica es la la parte de la
+046:27 física que estudia cómo se comportan los
+046:30 objetos muy pequeños, las moléculas, los
+046:33 átomos y las partículas elementales.
+046:35 Las leyes de la física que siguen estos
+046:37 objetos muy pequeños son muy diferentes
+046:39 a las leyes de la física que habíamos
+046:40 desarrollado desde el siglo XVII para
+046:43 entender cómo se comportan los objetos
+046:45 grandes, como nosotros, los aviones, los
+046:46 planetas o incluso este las tazas, las
+046:49 piedras.
+046:51 Todos esos objetos siguen leyes de la
+046:52 física que se conocen como las leyes de
+046:54 Newton, que desarrolló Newton en el
+046:55 siglo XVII y que se entienden muy bien
+046:57 hace 300 años. Pero desde principios del
+047:00 siglo XX nos dimos cuenta que los
+047:01 objetos muy pequeños, los átomos, las
+047:03 partículas elementales, no se comportan
+047:05 siguiendo esas leyes. Okay.
+047:07 Siguen leyes muy diferentes, siguen
+047:09 leyes este que a veces parecen muy
+047:11 antiintuitivas, este se comportan a
+047:13 veces como si en lugar de ser objetos
+047:15 con partículas se comportan como si
+047:16 fueran ondas, con cosas ondulatorias, se
+047:19 comportan de manera que no podemos
+047:21 predecir exactamente dónde están, sino
+047:23 más o menos de manera estadística la
+047:25 probabilidad de que estén en algún lugar
+047:26 y no en otro. Este entonces sus leyes
+047:29 son distintas. Y estas leyes nos costó
+047:31 trabajo entenderlas, se fueron
+047:33 entendiendo a lo largo del principios
+047:34 del siglo XX, entre 1900 y 1930 se
+047:37 desarrolló la mecánica cuántica.
+047:39 Se llama cuántica,
+047:41 que viene de viene de una palabra en
+047:42 latín que es cuánto, que quiere decir
+047:44 pedacito. Sí. Y se refiere a que las
+047:46 cosas en el en el mundo cuántico se
+047:48 comportan de manera discreta. La energía
+047:50 en el en el mundo de los átomos no no es
+047:53 un continuo como pensamos en la
+047:55 aquí en en el mundo grande, donde la
+047:57 energía puede tener cualquier valor, en
+047:58 el en el mundo de las partículas
+048:00 elementales, la energía viene en
+048:01 pedacitos y esos pedacitos se llaman
+048:03 cuantos, de ahí viene la palabra
+048:05 mecánica cuántica. Entonces, la mecánica
+048:07 cuántica es la que nos nos habla de cómo
+048:09 se comportan las partículas elementales,
+048:11 los núcleos de los átomos, los átomos
+048:12 mismos, estos objetos muy muy pequeños
+048:14 se comportan de maneras distintas. A
+048:17 veces hacen cosas raras, parecería que a
+048:19 veces brincan de un lugar a otro sin que
+048:21 nunca hubieran estado en medio, que es
+048:22 muy raro. Aparecería si si lanzas una
+048:25 partícula, como un electrón, el electrón
+048:27 es a dos rendijas, a veces parece que
+048:29 pasó por las dos rendijas y no nomás por
+048:31 una, sino que pasó de alguna manera por
+048:32 las dos o de alguna manera sabía que
+048:34 estaba la otra y se compo, o sea, se
+048:36 comporta distinto si cierro una y dejo
+048:38 una, hace una cosa, si abro las dos,
+048:39 hace otra cosa.
+048:41 Pero era una sola partícula, entonces,
+048:42 ¿cómo sabía que estaba la otra?
+048:44 Ese tipo de cosas raras pasan en
+048:46 mecánica cuántica, lo podemos describir,
+048:47 tenemos, afortunadamente pudimos
+048:49 desarrollar modelos matemáticos que nos
+048:51 permiten describir esos comportamientos.
+048:53 Entonces, podemos describir cómo se
+048:54 comportan los átomos, las moléculas y lo
+048:56 usamos en tecnología, o sea,
+048:58 los microprocesadores que hay dentro de
+048:59 cualquier computadora usan leyes
+049:01 cuánticas para poder predecir cómo se
+049:03 van a comportar los electrones en el
+049:05 microprocesador y poder saber qué es lo
+049:06 que está pasando, entonces, las usamos
+049:07 mucho en tecnología y se refieren a eso.
+049:11 Este, por desgracia, la mecánica
+049:13 cuántica se ha popularizado Sí. en la en
+049:16 la, para el bul, para la gente en
+049:18 general y para muchas cosas, películas y
+049:20 demás, como si fuera algo medio mágico,
+049:22 medio esotérico, no es así.
+049:24 Sí. Luego ve uno letreros que dicen
+049:26 medicina cuántica y dice uno, ¿qué es
+049:28 eso? Eso es una tontería, no tiene nada,
+049:29 o sea, es absurdo. Y luego hay gente que
+049:31 dice, "Ah, la mecánica cuántica dice que
+049:33 tenemos libre albedrío y que tampoco." O
+049:36 películas que dicen, "La mecánica
+049:37 cuántica nos dice que tú puedes
+049:38 controlar la realidad." Tampoco. De todo
+049:40 eso es falso. La mecánica cuántica es
+049:42 simplemente la parte de la física que
+049:43 estudia cómo se comportan los objetos
+049:45 muy pequeños, como átomos, núcleos
+049:47 atómicos, partículas elementales y sí,
+049:49 hacen cosas raras,
+049:51 pero pero no hay nada esotérico ahí, es
+049:53 simplemente que la naturaleza a esa
+049:55 escala se comporta diferente a como
+049:56 estamos acostumbrados. ¿Por qué crees
+049:58 que se popularizó hacia allá, hacia este
+050:00 lado?
+050:01 ¿De dónde crees que sale esta
+050:03 interpretación?
+050:03 hay una cosa ahí muy complicada que pasó
+050:05 desde el origen de la mecánica cuántica.
+050:08 Como yo te comentaba en este experimento
+050:09 de la doble rendija, que si tengo dos
+050:11 rendijas, el, y mando electrones hacen
+050:13 una cosa y si nada más cierro una y dejo
+050:14 solo una abierta hacen otra. Entonces de
+050:16 alguna manera saben
+050:18 que las dos rendijas están abiertas,
+050:19 incluso si los mando de uno en uno, de
+050:21 todas maneras de alguna manera saben que
+050:22 las dos rendijas están ahí.
+050:25 Y y la mecánica cuántica te predice
+050:27 este, el comportamiento,
+050:29 te da probabilidades, o sea, te dice, la
+050:31 probabilidad de que esto pase es tal,
+050:32 pero no estoy seguro si va a pasar o no.
+050:35 Y lo que ocurre es que cuando, cuando
+050:36 mides, pasa una cosa.
+050:38 Tú mides una, un electrón y entonces
+050:40 hizo una sola cosa, no hizo todas las
+050:42 posibilidades, hizo una. Entonces de
+050:44 aquí vino un, este, una discusión de qué
+050:46 era lo que realmente estaba pasando
+050:47 entre los mismos físicos, de hecho se
+050:49 hizo una, una cosa muy un experimento
+050:50 del gato de Schrödinger.
+050:52 Schrödinger, un gran físico, se le
+050:53 ocurrió este experimento, nunca se hizo,
+050:55 es nada más un experimento pensado. La
+050:57 idea es pones un gato dentro de una caja
+050:59 y dentro de la caja pones una partícula
+051:01 radioactiva y pones una ampolleta de
+051:03 veneno, de gas venenoso.
+051:05 Y la cosa es que si la partícula
+051:06 radioactiva decae, eso hace que se rompa
+051:09 la ampolleta y se muere el gato. Y si la
+051:11 partícula no decae, entonces no se rompe
+051:12 la, la ampolleta y el gato sigue vivo.
+051:15 Y la mecánica cuántica te dice
+051:17 la probabilidad de que decaiga o no
+051:18 decaiga la partícula, pero no te dice
+051:20 cuándo.
+051:21 Este, entonces hay una cosa más, la
+051:22 función de onda, que te dice, esta
+051:24 función de onda te dice cuál es la
+051:25 probabilidad de una cosa u otra, pero
+051:27 cuando abres la caja o el gato está vivo
+051:29 o está muerto, no hay una, no hay, no
+051:31 hay, entonces lo que dice la gente es
+051:33 que al momento de abrir la caja, la
+051:34 función de onda colapsó.
+051:36 Se, una de las posibilidades se hizo
+051:38 real y las otras no.
+051:40 Entonces de ahí hubo discusiones
+051:41 diciendo que esto pasaba porque alguien
+051:42 observaba, que si el observador
+051:44 consciente
+051:45 ve, entonces eso colapsa la función de
+051:47 onda. Este, y entonces de ahí la gente
+051:50 empezó a decir, esto tiene que ver con
+051:51 la conciencia, porque si soy consciente
+051:53 y lo veo, y entonces la gente discutía,
+051:54 si lo ve un ser humano es una cosa, si
+051:56 lo ve un perro que no es consciente es
+051:57 otra, o qué pasa. Y se volvieron
+051:59 discusiones muy bizantinas que desde mi
+052:02 punto de vista eran bastante absurdas,
+052:04 este, pero de ahí se popularizó. Y
+052:06 entonces empezaron a creer la gente de
+052:08 no los físicos que la mecánica cuántica
+052:10 tenía algo que ver con la conciencia y
+052:11 con el espíritu y con, entonces ahí
+052:14 salió. Pero en realidad no es tan, o
+052:16 sea, la mecánica cuántica te da
+052:17 probabilidades, en la práctica ocurre
+052:20 una de las cosas y ya, no, yo eso no es
+052:22 tan misterioso, ¿no?
+052:24 Doctor, ¿qué pregunta te gustaría que
+052:26 más personas se hicieran?
+052:28 ¿Qué pregunta que más personas me
+052:29 hicieran? Esa es buena pregunta.
+052:32 Este, pues a mí me gusta que me
+052:33 pregunten sobre por qué estudiamos
+052:35 física, este, este, por qué nos interesa
+052:38 entender la naturaleza, ese tipo de
+052:40 cosas, ¿no? Este, también me interesa
+052:43 que me gusta cuando me preguntan sobre
+052:44 el origen del universo. Una pregunta que
+052:46 me gusta mucho es cuando me preguntan
+052:47 sobre la inteligencia en otros planetas,
+052:49 la posibilidad de vida extraterrestre,
+052:51 esa también me gusta mucho.
+052:52 ¿Y esa posibilidad existe o no existe?
+052:54 Sí, no es algo en lo que yo trabaje,
+052:56 hay, hay tengo colegas que trabajan en
+052:58 en la búsqueda de vida extraterrestre.
+053:00 Este, yo creo que sí, el universo es muy
+053:02 grande.
+053:03 Vivimos en una galaxia, la Vía Láctea,
+053:05 que tiene aproximadamente
+053:08 entre 100.000 y 200.000 millones de
+053:10 estrellas, 200.000 millones de soles.
+053:14 Cada uno de esas estrellas probablemente
+053:15 tiene planetas, hemos aprendido en los
+053:17 últimos 20 años que prácticamente todas
+053:18 las estrellas tienen planetas.
+053:20 Entonces, si hay 200.000 millones de
+053:21 estrellas con planetas nada más en
+053:23 nuestra galaxia,
+053:24 la probabilidad de que haya vida solo en
+053:26 este planeta en que vivimos nosotros es
+053:27 baja, lo más probable es que haya vida
+053:29 en otros planetas.
+053:31 Nada más que no la hemos detectado.
+053:33 Pero lo más probable es que haya vida.
+053:35 Entonces, vida seguramente hay, vida
+053:37 simple, cosas tipo bacterias y eso
+053:39 seguramente, en mi opinión, debe haber
+053:40 millones de planetas que tienen algo
+053:42 parecido a las bacterias.
+053:44 Vida más compleja, como animales y
+053:46 plantas, seguramente es más raro.
+053:48 Se, porque nuestra pla, en nuestro mismo
+053:49 planeta sabemos que las, las primeras
+053:51 bacterias aparecieron hace 3,500
+053:53 millones de años en la Tierra, tenemos
+053:55 evidencia fósil. Y en cambio, los
+053:57 primeros seres complejos, como plantas y
+053:58 animales, aparecieron hace como 600
+054:01 millones de años. Entonces, pasaron como
+054:02 3,000 millones de años en lo que lo
+054:04 único vivo en la Tierra eran bacterias,
+054:05 no había otra cosa.
+054:07 Entonces, eso me hace pensar que lo más
+054:08 probable es que haya millones de
+054:09 planetas con algo parecido a las
+054:11 bacterias, pero muchos menos planetas
+054:13 con algo parecido a plantas y animales.
+054:16 Ahí seguramente son menos. Y algo
+054:18 inteligente, capaz de desarrollar una
+054:20 civilización y comunicarse con nosotros,
+054:22 seguramente es muy raro.
+054:24 Entonces, en mi opinión, inteligencias
+054:25 extraterrestres, seguramente en nuestra
+054:27 galaxia debe haber muy poquitas.
+054:30 A lo mejor hay 10, o menos.
+054:32 Es una opinión personal. Hay gente que
+054:34 trabaja en estas cosas y piensa que a lo
+054:36 mejor hay millones de civilizaciones
+054:37 extraterrestres. Yo lo veo difícil,
+054:39 porque creo que si hubiera millones de
+054:40 civilizaciones extraterrestres, ya
+054:42 habríamos tenido evidencia de ellas, ya
+054:44 habríamos visto evidencia de ellas. No
+054:46 solo recibido mensajes, sino que
+054:47 habríamos visto algo con nuestros
+054:49 telescopios.
+054:50 Algo en alguna estrella que se ve raro,
+054:52 algo que claramente señal de tecnología,
+054:54 y no hemos visto nada así. Entonces, yo
+054:56 creo que inteligencia avanzada
+054:58 tecnológica debe ser rara.
+055:00 En una de esas somos los primeros en la
+055:02 galaxia.
+055:03 Pero dado que el universo es enorme y
+055:04 tiene cientos de miles de millones de
+055:07 galaxias,
+055:08 en algún otro lugar del universo
+055:09 seguramente hay civilizaciones, pero a
+055:11 lo mejor están tan lejos que nunca nos
+055:13 vamos a comunicar con ellas.
+055:15 ¿Cómo se originó el universo?
+055:17 El universo se originó en la, en la gran
+055:20 explosión.
+055:21 La gran explosión fue este instante
+055:24 hace 13,800 millones de años. Tenemos
+055:26 bastante bien medido cuándo fue, porque
+055:27 sabemos qué tan rápido se expande y lo
+055:29 podemos echar para atrás.
+055:30 Y en ese momento, todo el universo
+055:32 estaba en un estado de altísima
+055:34 densidad. O sea, la densidad de la
+055:36 materia está mucho más brutal que la
+055:38 densidad del núcleo atómico, las
+055:39 temperaturas eran probablemente millones
+055:41 de grados y en ese momento esa enorme
+055:43 presión y esa enorme temperatura hizo
+055:45 que todo se expandiera y a partir de esa
+055:47 expansión poco a poco se fue enfriando.
+055:49 Cuando se fue enfriando se fueron
+055:50 formando los primeros átomos, las
+055:52 moléculas, eventualmente nubes de gas,
+055:54 esas nubes de gas fueron formando las
+055:55 primeras galaxias, las primeras
+055:57 estrellas y desde entonces se ha ido
+055:58 expandiendo. Eso es lo que entendemos
+056:00 hoy en día, lo entendemos bastante bien.
+056:02 Tenemos modelos matemáticos que predicen
+056:04 las observaciones con alta precisión.
+056:07 ¿Qué fue lo que ocasionó ese primer
+056:09 instante? Eso no sabemos.
+056:13 Okay.
+056:13 ¿De qué surgió ese ese primer instante
+056:15 de altísima densidad y altísima? Eso no
+056:17 lo sabemos hoy en día. Este hay
+056:19 propuestas,
+056:21 hay propuestas, hay una una de las
+056:23 propuestas más populares, digamos, más
+056:25 posibles, es que esto viene de un
+056:27 universo anterior que se comprimió,
+056:29 que es que colapsó, un colapso de un
+056:31 universo anterior y es y entonces se
+056:32 como como un rebote, un un universo de
+056:34 antes se colapsó y eso rebotó y entonces
+056:37 dio origen a nuestro universo. Ese es
+056:39 lo, digamos, hoy en día parece lo más
+056:40 probable. Son pero son propuestas
+056:43 teóricas, lo que pasa es que de momento
+056:44 no tenemos manera de confirmarlas.
+056:46 Porque para confirmar que estas cosas
+056:47 serían ciertas, tendríamos que poder ver
+056:49 el instante de la gran explosión con
+056:51 nuestros telescopios o o reproducirlo en
+056:53 un laboratorio, hasta ahora no podemos.
+056:55 Pero yo no dudo que en algún momento
+056:57 sepamos exactamente qué fue lo que
+056:59 ocasionó la gran explosión. Pero de
+057:00 momento sabemos que en ese momento hubo
+057:03 este este evento que llamamos la gran
+057:04 explosión, del que del que dio origen al
+057:06 universo como lo entendemos hoy en día.
+057:08 Es un universo en expansión.
+057:10 Sabemos cómo se expande, sabemos qué tan
+057:12 rápido se expande, tenemos muy buena
+057:14 idea de cómo se fueron formando las
+057:15 primeras galaxias, cómo se formaron las
+057:17 primeras estrellas este y podemos seguir
+057:19 la expansión del universo con mucho
+057:21 detalle a lo largo de esos 13.800
+057:23 millones de años. Eso también es algo
+057:25 que es muy impresionante, que ha
+057:26 cambiado recientemente mucho. O sea,
+057:28 sabemos de la gran ex explosión, o sea,
+057:31 sabemos origen del de la expansión del
+057:32 universo sabemos hace 100 años. La la la
+057:34 expansión del universo se detectó con
+057:36 observaciones astronómicas en 1926,
+057:39 justo hace 100 años. Este, y luego las
+057:43 la teoría fue se fue desarrollando a lo
+057:44 largo de las siguientes décadas y eso lo
+057:46 hemos entendido muy bien, pero todavía
+057:48 la edad del universo, cuando yo era
+057:50 estudiante de física en los 80,
+057:52 cuando tomabas cursos de cosmología, la
+057:54 cosmología es la parte de la física que
+057:56 estudia la evolución y el origen del
+057:58 universo, cuando yo tomaba cursos de
+058:00 cosmología en los 80, se decía, bueno,
+058:02 hoy en día todo parece indicar que el
+058:04 universo tiene entre 10.000 millones de
+058:06 años y 20.000 millones de años de edad.
+058:08 Exactamente cuál no sabemos, pero es
+058:10 entre 10 y 20, entre 10.000 millones de
+058:12 años y 20.000 millones de años.
+058:13 [resoplido]
+058:14 Eso fue hace 30 años. Hoy en día sabemos
+058:16 que son no no es entre 10 y 20, es
+058:18 13.800 millones de años con un error
+058:21 quizás del 1%. Entonces, eso ha pasado
+058:24 en los últimos 30 años, hemos aumentado
+058:26 la precisión enorme de la de nuestras
+058:29 observaciones astronómicas para
+058:30 determinar la edad del universo con
+058:32 mucha precisión, para entender la
+058:34 evolución del universo, cómo se fueron
+058:35 formando las galaxias. Ha habido una
+058:37 revolución en en el área que la
+058:38 cosmología, gracias sobre todo a que
+058:42 hemos tenido muchas mejores
+058:43 observaciones, hemos mandado satélites
+058:45 artificiales con grandes telescopios,
+058:48 con grandes detectores afuera de la
+058:50 Tierra que pueden ver el universo con
+058:52 enorme precisión. Entonces, esta enorme
+058:54 cantidad de datos, de datos
+058:55 observacionales, [resoplido]
+058:56 nos ha permitido refinar nuestras
+058:59 nuestras mediciones muchísimo y por eso
+059:02 tenemos la edad del universo tan bien
+059:03 medida hoy en día, tenemos modelos de la
+059:06 expansión del universo muy bien
+059:07 desarrollados. Entonces, lo entendemos
+059:09 bastante bien a partir de entonces. ¿Qué
+059:10 ocasionó la Gran Explosión? De momento
+059:12 no lo sabemos,
+059:14 pero siempre me llama la atención cuando
+059:15 la gente dice, "Ah, pues no saben qué la
+059:16 ocasionó." Bueno, ¿no te impresiona que
+059:19 hoy en día sabemos que el universo se
+059:21 se creó hace 13.800 millones de años con
+059:24 una precisión de un de 1%? Para mí eso
+059:26 es brutalmente impresionante. Y cuando
+059:28 dicen bueno no sabes qué pasó antes,
+059:29 bueno no, pero antes no sabíamos ni
+059:31 siquiera esto, o sea, la ciencia avanza
+059:33 así. Poco a poco, entonces hoy en día
+059:36 sabemos muchísimo, qué pasó antes no
+059:38 sabemos, pero yo soy de los que están
+059:39 seguros que eventualmente lo
+059:40 aprenderemos.
+059:42 Tienes una charla TEDx que dice viajar
+059:44 va a una estrella lejana y regresar a
+059:46 tiempo para cenar. Sí, esa fue
+059:48 gran título, ¿de qué habla?
+059:50 charla de TEDx en la que hablé
+059:51 justamente de este modelo para viajar
+059:53 más rápido que la luz que yo desarrollé
+059:54 en el 94
+059:55 y ese fue el título que le puse a la
+059:57 charla y justamente ahí es en esa charla
+059:58 TEDx, esas son muy cortitas, las charlas
+060:00 TEDx son de 11 minutos, en esa ocasión
+060:03 eran 11 minutos, entonces tienes que
+060:04 tener todo el entrenamiento para poder
+060:06 dar esa charla, tienes que practicarla
+060:08 varias veces
+060:09 para poderla hacer amena y saber que
+060:11 tienes solo 11 minutos y ahí hablé
+060:13 justamente de este modelo para viajar
+060:14 más rápido que la luz que me hizo más o
+060:15 menos famoso que es el que publiqué en
+060:18 el 94.
+060:19 ¿Qué es aquello que la física, doctor,
+060:21 aún no ha resuelto, no ha explicado, que
+060:24 te gustaría saber a ti a título
+060:25 personal?
+060:25 ¿Qué me gustaría saber? Bueno, hay
+060:26 varias cosas, en la física hay cosas en
+060:28 física fundamental que no entendemos.
+060:31 Eh, la típica, no, justo hablamos hace
+060:34 poco de mecánica cuántica, teoría
+060:35 cuántica y de gravitación, la la
+060:38 gravedad hoy en día la entendemos con la
+060:39 con la la ley de relatividad, la
+060:41 relatividad de Einstein, la relatividad
+060:42 general y la la física cuántica, la
+060:45 teoría cuántica es la la teoría que nos
+060:46 explica el mundo pequeño, resulta que de
+060:49 las cuatro interacciones que yo
+060:50 mencioné, eh, la el electromagnetismo y
+060:53 las dos interacciones nucleares
+060:55 funcionan muy bien con las leyes de la
+060:57 teoría cuántica, pero la gravedad no.
+060:59 La teoría de la gravedad, la relatividad
+061:01 general, no no es compatible con las
+061:03 leyes de la mecánica cuántica.
+061:05 Cuando se ha tratado de aplicar las
+061:07 leyes de la física cuántica a la
+061:08 gravedad no funciona, las matemáticas no
+061:10 funcionan y entonces ese es un problema
+061:12 muy serio en física teórica, no tenemos
+061:14 una teoría cuántica de la gravedad hoy
+061:16 en día. La gente lleva investigando este
+061:18 problema pues ya 70 años y seguimos sin
+061:21 tener una buena teoría cuántica de la
+061:22 gravedad. Entonces, el problema más
+061:24 fuerte en la física teórica fundamental
+061:25 hoy en día. Me gustaría ver que alguien
+061:27 lo resuelva, eso me encantaría, se ve
+061:29 difícil.
+061:31 Todavía, yo estoy seguro que alguien
+061:32 eventualmente lo resolverá, pero se ve
+061:34 que es un problema muy complicado y
+061:35 puede tomar décadas todavía para esto
+061:37 pase.
+061:38 Otra cosa que es más cercana a lo que yo
+061:40 hago en en el en cosmología y en el
+061:43 universo sabemos que hay dos tipos de
+061:45 materia extraña que no entendemos qué
+061:47 son. Cuando estudiamos la dinámica de
+061:49 las galaxias, resulta que tiene que
+061:51 haber mucha más masa en las galaxias de
+061:54 la que podemos detectar.
+061:55 Y este se llama problema que llamamos de
+061:57 la materia oscura. Materia que no vemos,
+061:59 que no podemos detectar de ninguna
+062:01 manera, pero que de alguna manera ejerce
+062:03 mucha gravedad para explicar la dinámica
+062:05 de las galaxias. ¿Qué es la materia
+062:07 oscura? No sabemos.
+062:09 Suponemos que es algún tipo de partícula
+062:11 elemental que no hemos descubierto en
+062:13 los aceleradores, pero es una
+062:14 suposición, no estamos seguros.
+062:16 Entonces, saber qué es la materia oscura
+062:18 sería una gran revolución en la física.
+062:21 Y hay otra cosa que se llama parecido,
+062:22 pero que es distinta, que se llama la
+062:23 energía oscura.
+062:25 Aunque suenan parecidos, es otra cosa.
+062:27 Descubrimos hace 30 años que la
+062:28 expansión del universo
+062:30 se está acelerando.
+062:32 Hasta ese momento, hasta los 90, se
+062:34 pensaba que como el universo está en
+062:35 expansión, se está expandiendo,
+062:37 pero las galaxias tienen gravedad. Esa
+062:39 gravedad de las galaxias es como un
+062:41 freno, porque se atraen. Entonces, la
+062:42 gravedad de las galaxias tendría que ir
+062:43 poco a poco frenando la expansión del
+062:45 universo.
+062:46 Y eso era lo que se suponía hasta los
+062:48 90, pero no se había podido medir porque
+062:50 es necesitábamos telescopios muy
+062:52 potentes, etcétera. Finalmente, en los
+062:54 90 teníamos los telescopios
+062:55 suficientemente potentes para poder
+062:57 medir qué tanto se frenaba la expansión
+062:59 del universo y lo que descubrimos es al
+063:01 revés.
+063:02 Que la expansión del universo no se está
+063:03 frenando.
+063:05 El universo se está expandiendo cada vez
+063:06 más rápido, no cada vez más lento. Y eso
+063:09 es una enorme revolución y lo que
+063:11 hacemos hoy en día es postulamos un tipo
+063:13 de energía que llamamos energía oscura,
+063:16 que tiene una especie de antigravedad y
+063:18 que produce esta esta repulsión
+063:20 gravitacional que hace que el universo
+063:21 expanda cada vez más rápido. Hasta
+063:23 ahorita también es un postulado. Le
+063:24 llamamos energía oscura, pero no sabemos
+063:27 estrictamente qué es, tampoco la hemos
+063:28 detectado en el laboratorio, solo vemos
+063:30 sus efectos a escala de todo el universo
+063:32 y no sabemos bien qué es. Entonces son
+063:34 los dos grandes misterios de la
+063:35 cosmología moderna. ¿Qué es la materia
+063:37 oscura que que domina la dinámica de las
+063:39 galaxias y qué es la energía oscura que
+063:41 produce la expansión acelerada del
+063:43 universo? Ninguna de las dos nos queda
+063:44 claro qué son y yo espero que también en
+063:47 las próximas décadas entendamos qué son
+063:49 la materia oscura y la energía oscura.
+063:51 A nivel personal, doctor, para ti, ¿cuál
+063:53 es el sentido del propósito de la vida?
+063:57 Ah, que yo es una buena pregunta. Yo
+063:58 creo que la vida en sí misma no tiene un
+064:00 propósito. El propósito lo hacemos
+064:02 nosotros.
+064:03 O sea, no hay un propósito en que
+064:04 existan los seres humanos, es parte de
+064:06 la evolución de la vida y lo y los seres
+064:07 vivos lo único que están aquí es para
+064:09 reproducirse y te y y y ya. Ese es el
+064:12 ese es el objetivo de la vida en sí,
+064:13 reproducirse y tener más descendencia.
+064:16 Pero nosotros como seres humanos y
+064:18 conscientes e inteligentes, pues le
+064:19 queremos dar otro sentido a nuestra vida
+064:21 y ese se lo damos nosotros. Yo creo que
+064:23 nosotros podemos debemos buscar nuestro
+064:25 propio sentido y y y nuestro propio
+064:27 sentido puede ser hacer arte, puede ser
+064:29 hacer este ciencia, puede ser hacer otra
+064:32 puede ser este amar a nuestros
+064:34 semejantes, pero eso es un propósito que
+064:35 le damos nosotros. Yo creo que no hay un
+064:37 propósito más allá
+064:39 este de la vida. El propósito lo tenemos
+064:41 que generar nosotros mismos y nosotros
+064:44 mismos darle propósito a nuestra vida
+064:46 personal,
+064:47 el que decidamos nosotros, ¿no? Y en mi
+064:50 caso personal ese propósito es tratar
+064:51 por un lado tratar de entender la
+064:53 naturaleza, que es algo que me gusta, y
+064:55 por otro lado tratar de ser eh
+064:58 amoroso con la gente que me rodea,
+064:59 querer, o sea, ser darle una buena vida
+065:01 y ser feliz con la gente que me rodea,
+065:03 con los seres que mis seres queridos, mi
+065:05 familia, mis amigos, etcétera. Y y creo
+065:07 que ese es el propósito que uno le da.
+065:09 No creo que haya un propósito
+065:11 sobrenatural o una, o sea, simplemente
+065:13 el propósito lo generamos nosotros
+065:15 mismos.
+065:16 ¿Qué es la sinergia desde el punto de
+065:18 vista de la física? ¿Hay algún ejemplo?
+065:20 Yo hablo del concepto sinergia y digo
+065:23 que el todo es mayor que la suma de las
+065:25 partes. Sí, bueno, sinergia tiene que
+065:27 ver con eso y sobre todo conjuntar cosas
+065:29 de diferentes lugares y
+065:31 en la ciencia pues sería hacer cosas
+065:33 interdisciplinarias, gente expertos en
+065:36 diferentes ramas que pudieran resolver
+065:37 problemas importantes. Este, no es algo
+065:40 en lo que yo trabaje en ese tipo de
+065:42 cosas, pero sí, yo creo que es es sobre
+065:44 todo eso, ¿no? La sinergia es tomar
+065:46 ideas de diferentes lugares, expertos de
+065:48 diferentes lugares para que puedan
+065:50 trabajar en conjunto
+065:51 para entender problemas complejos o
+065:54 atender problemas complejos. Eso podría
+065:56 ser, por ejemplo, lo importante, hacer
+065:58 sinergia entre expertos en diferentes
+066:00 áreas de la ciencia que pueda ayudar a
+066:02 atacar problemas este de enfermedades a
+066:05 nivel nacional este
+066:08 tecnológicos o demás. Yo creo que puede
+066:09 ser una una herramienta superpoderosa
+066:11 hacer sinergia entre expertos en
+066:13 diferentes áreas
+066:14 este para el desarrollo de la humanidad
+066:16 en general, ¿no? O sea, en medicina, en
+066:18 agricultura, en muchas áreas eso puede
+066:20 ser superimportante, ¿no?
+066:22 No es algo en lo que yo me dedique, yo
+066:23 soy bastante especialista.
+066:25 [risas]
+066:26 ¿Qué interpretación o qué significa o
+066:28 qué piensas cuando ves u observas 1 + 1
+066:30 = 3?
+066:32 1 + 1 = 3.
+066:35 Bueno, en matemáticas no tiene sentido,
+066:36 pero si a lo que te refieres es que la
+066:37 suma de las partes puede ser
+066:39 la suma de las partes puede ser el todo
+066:41 puede ser mayor que la suma de las
+066:42 partes, perdón. Eso sí puede ser, o sea,
+066:44 hay hay este sistemas eh
+066:48 donde tenemos fenómenos que llamamos
+066:49 emergentes, ¿no? Y y eso sí puede
+066:51 ocurrir, o sea, cuando tú piensas, por
+066:53 ejemplo, como físico, si yo pienso en
+066:54 las moléculas y los átomos y no sé qué,
+066:56 pues me quedo en una, digamos, pues las
+066:58 moléculas son átomos [resoplido] que se
+067:00 juntan y no sé qué. Sí, pero si ves más
+067:02 allá, esos átomos pueden formar
+067:04 moléculas y esas moléculas pueden formar
+067:06 sistemas complejos y esos sistemas
+067:07 complejos pueden formar células y esas
+067:09 células pueden formar seres vivos que no
+067:11 ves en las ecuaciones que gobiernan los
+067:12 átomos. Si yo me quedo nada más
+067:14 estudiando las las parti- las
+067:16 interacciones entre átomos nunca voy a
+067:17 poder entender cómo funciona un ser
+067:19 vivo. Entonces, en ese tipo de
+067:21 situaciones sí claramente es evidente
+067:23 que el todo es más que la suma de las
+067:24 partes. Ese tipo de cosas son fenómenos
+067:26 que vamos a llamar emergentes, ¿no? Que
+067:28 cuando tienes una interacción entre
+067:29 muchos objetos de repente pueden
+067:31 aparecer comportamientos muy complejos
+067:33 que no son para nada evidentes en las
+067:36 leyes que gobiernan a esos pequeños este
+067:38 sistemas individuales, ¿no? Entonces,
+067:40 ese tipo de fenómenos emergentes
+067:42 justamente no no los tienes que estudiar
+067:44 de otra manera. Y en ese sentido sí el
+067:46 el todo es más que la suma de las
+067:48 partes, ¿no?
+067:50 Doctor, fíjate que me gusta mucho cerrar
+067:52 esta conversación en una analogía. Si te
+067:54 ponen esta cámara con traductor incluido
+067:56 y te dicen radio, televisión, redes
+067:58 sociales, el mundo te escucha y tienes
+068:00 un minuto para un mensaje, ¿cuál mensaje
+068:02 te gustaría compartir con el mundo?
+068:05 ¿Cuál mensaje me gustaría compartir?
+068:06 Pues me gustaría compartir el mensaje de
+068:07 que
+068:08 la la ciencia es interesante, la ciencia
+068:10 es importante, la ciencia no es solo
+068:12 para genios, que la gente que me está
+068:14 viendo no piensa que la ciencia es solo
+068:16 para genios, sobre todo los jóvenes, que
+068:17 si hay jóvenes interesados en la ciencia
+068:19 que estudien carreras científicas,
+068:21 cualquier persona interesante lo puede
+068:23 hacer, que el universo afortunadamente
+068:25 se deja entender,
+068:26 que la ciencia además es una carrera muy
+068:29 apasionante, porque de alguna manera
+068:31 siempre estás aprendiendo cosas nuevas
+068:33 y somos un poco como niños que seguimos
+068:35 siempre curiosos, no hemos perdido la
+068:38 curiosidad, queremos aprender cosas
+068:40 nuevas y estamos tratando de entender
+068:42 cosas fundamentales, entonces eso lo
+068:44 vuelve muy apasionante. Entonces, ese
+068:46 sería un mensaje que yo daría. Este
+068:48 también a los jóvenes, si hay jóvenes
+068:49 pensando en carreras científicas
+068:52 que no lo piensen más, que lo hagan,
+068:54 que no se dejen convencer por la gente
+068:56 que les dice que la ciencia no sirve o
+068:58 que la ciencia se van a morir de hambre,
+068:59 que no es cierto,
+069:01 que que necesitamos más científicos en
+069:02 países como México y que y que si están
+069:05 interesados que lo aprendan y que de
+069:07 verdad se la la carrera científica es
+069:08 una carrera apasionante, justo por eso,
+069:10 porque todos los días estamos
+069:11 aprendiendo cosas nuevas y estamos
+069:13 estudiando cosas nuevas, este y estamos
+069:15 manteniendo esta curiosidad que tenemos
+069:17 desde niños por entender la naturaleza y
+069:19 se me ocurren pocas cosas más
+069:21 apasionantes que tratar de entender cómo
+069:24 funciona el mundo en el que vivimos.
+069:26 Bonito. Doctor, muchas gracias por
+069:27 venir, ha sido un placer compartir
+069:29 contigo. Va para las personas que no te
+069:31 conocen, que quieren saber más de lo que
+069:33 haces, ¿cómo apareces en redes sociales?
+069:35 ¿Dónde te puedo buscar?
+069:36 en Facebook, tengo una página de
+069:38 Facebook que se llama Profesor Miguel
+069:39 Alcubierre, este ahí lo pueden seguir y
+069:42 también en Instagram estoy como
+069:44 malcubierreoficial.
+069:46 Okay. Me pueden encontrar, o sea, M de
+069:48 Miguel, malcubierreoficial todo junto,
+069:50 esa es mi página de Instagram. Tengo un
+069:52 TikTok pero no lo uso,
+069:53 ese creo que nomás dice Miguel
+069:55 Alcubierre pero no soy experto en
+069:57 TikTok, pero pero en Instagram y en
+069:59 Facebook sí lo pueden encontrar. Pues
+070:00 mándale un saludo de mi parte, espero
+070:02 que hayan disfrutado tanto esta
+070:03 conversación como lo hice yo. Acuérdense
+070:05 que compartir es bueno, mándale este
+070:06 episodio a la mayor cantidad de personas
+070:08 que ustedes lo consideren prudente. Nos
+070:10 vemos en el siguiente episodio, muchas
+070:11 gracias.
+070:14 [música]
+070:19 [música]
+070:26 [música]

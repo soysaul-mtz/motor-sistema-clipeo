@@ -1,0 +1,1799 @@
+000:00 ¿Cuánto dinero necesito o tengo que
+000:02 tener para arrancar? 99 pesos mexicanos,
+000:05 o sea, unos menos de 5 dólares por mes.
+000:07 Luego hay que tener en consideración tal
+000:09 vez algún pequeño em presupuesto de
+000:14 difusión, poder pagar a los proveedores,
+000:16 tener un lugar para alojar ese stock en
+000:18 el mundo físico, pero si todo eso lo
+000:20 tienes resuelto, el la barrera hacia el
+000:22 salto hacia el mundo online es muy muy
+000:25 accesible.
+000:33 ¿Cómo están sinergéticos? Bienvenidos a
+000:35 un nuevo episodio de su podcast
+000:37 sinergéticos. Hoy estamos de manteles
+000:41 largos con un superinvitado y además
+000:43 estamos rompiendo un vamos a decirlo de
+000:47 alguna manera, un récord. Es el primer
+000:50 podcast que grabamos digital. Sí, y es
+000:54 el primero que se va a subir digital de
+000:57 de cuatro que salen los próximos dos
+000:59 meses. Cuando inició el proyecto este,
+001:02 nunca lo pensamos así.
+001:04 Y y tengo un invitado que les va a
+001:06 gustar mucho de lo que vamos a hablar el
+001:08 día de hoy. Santi, bienvenido a a este
+001:11 espacio sinergéticos. ¿Cómo estás? ¿Qué
+001:14 tal, Jorge? Bueno, muchas gracias por la
+001:16 la invitación y me siento honrado de ser
+001:18 el el primer invitado digital. Espero
+001:20 que igual nos podamos cruzar, conocer en
+001:23 algún momento personalmente.
+001:24 Sí, no, vas a ver que va a estar muy
+001:26 bueno. La verdad es que fíjate que
+001:27 cuando iniciamos con este proyecto uno
+001:30 de los objetivos centrales
+001:33 por lo que nosotros sabemos editar y
+001:35 cómo encapsulamos el contenido, era
+001:38 forzarnos a los primeros 60 episodios no
+001:41 hacerlos digitales. Teníamos que mover,
+001:44 volábamos, venían, pero algunos
+001:46 episodios hasta los pospusimos hasta dos
+001:49 meses, pero el objetivo era que fueran
+001:51 que fueran presenciales, ¿no? Y este, y
+001:54 de hace dos o tres meses para acá el
+001:55 equipo por por los invitados, por lo que
+001:58 ha crecido el proyecto, el podcast, y
+002:00 hemos lo vamos a abrir a digital y
+002:01 fíjate, se llegó, se llegó el momento y
+002:05 y qué mejor que contigo Santi. Cuando
+002:07 gustes comenzamos a a compartir
+002:09 entonces. Santi, pues quiero iniciar por
+002:11 el principio, en en la filosofía
+002:14 sinarquética, en el podcast, siempre es
+002:17 la persona antes que el negocio, el ser
+002:19 antes que el hacer.
+002:21 Eh, ¿quién es Santiago? Bueno, yo soy,
+002:24 soy Santiago, soy ingeniero en
+002:26 informática, estudié en la Universidad
+002:29 de Buenos Aires, creo que a esta altura
+002:30 ya se notaba por mi acento que no soy de
+002:32 México.
+002:33 Este, y
+002:36 básicamente siempre me interesó la la
+002:39 tecnología desde muy chico y
+002:40 específicamente los videojuegos, que
+002:42 fueron una de los grandes motivos que me
+002:44 llevaron a querer
+002:46 convertirme en un desarrollador,
+002:47 básicamente en un programador.
+002:49 Ahí empecé mi mi carrera, estudié cinco
+002:53 años el curso de ingeniería y fui
+002:55 descubriendo que los videojuegos eran un
+002:56 lindo pasatiempo, pero había cosas que
+002:58 creía que podían tener mayor impacto.
+003:00 Y ahí fue cuando empezamos una un
+003:02 emprendimiento llamado Linkstore, un
+003:04 emprendimiento que nada tiene que ver
+003:05 con con Tienda Nube, pero que fue el
+003:07 inicio, no sé si quieres que te cuente
+003:08 la historia ahora o más adelante, pero
+003:10 la historia corta es que ese
+003:11 emprendimiento no no fue exitoso y
+003:14 finalmente se convirtió en en un pivote,
+003:17 en hicimos un giro total y terminó
+003:19 siendo lo que es Tienda Nube hoy.
+003:21 Así que así es como como arranca nuestra
+003:23 historia.
+003:24 ¿Cómo inició entonces Tienda Nube?
+003:28 Em, en el último
+003:30 básicamente en el último o anteúltimo
+003:33 año de la universidad, eh, es
+003:36 obligatorio para los estudiantes de
+003:37 ingeniería en en mi en la universidad
+003:39 donde yo estudié hacer una una pasantía,
+003:40 un básicamente un trabajo obligatorio,
+003:42 se llama pasantía obligatoria. No sé si
+003:44 en México se utiliza la misma
+003:45 terminología, pasantía obligatoria se
+003:47 llama aquí. Básicamente tú vas a
+003:48 trabajar a una a una empresa, trabajas
+003:50 cuatro horas por día, haces un trabajo.
+003:52 A nosotros no nos interesaba ir a ir a
+003:55 una empresa y le preguntamos a la
+003:57 a la decana si podíamos hacer nuestra
+003:59 propia empresa, le preguntamos si esta
+004:01 empresa podía ser si lográbamos armar
+004:02 una empresa exitosa, si podíamos obtener
+004:04 nuestro diploma, nuestro título a través
+004:05 del trabajo. Y ella accedió. Y creamos
+004:08 un marketplace donde básicamente la idea
+004:10 era conectar a compradores y vendedores
+004:13 con la idea de el indicador de confianza
+004:15 siendo la relación en el grafo social.
+004:17 Entonces, imagínate que tú vendías una
+004:19 bicicleta y yo hacía, pero tenías un
+004:21 amigo en común a través de Facebook o a
+004:23 través de LinkedIn y eso en teoría nos
+004:26 nos brindaba un indicador de confianza
+004:27 mutua. Y así tomamos las los grafos
+004:30 sociales de Facebook, de LinkedIn,
+004:31 conectábamos a la gente y cuantas más
+004:34 conexiones había, mayor era el el
+004:35 indicador de confianza. La idea estaba
+004:37 buena, pero nunca funcionó. Finalmente
+004:39 decidimos eh
+004:41 matar esa idea, pero lo que aprendimos
+004:44 en este proceso fue que muchas pymes,
+004:46 muchos pequeños comercios querían usar
+004:48 nuestra tecnología para mostrar su
+004:50 propia imagen de marca. Ya existían
+004:51 otros marketplaces en esa época, pero no
+004:53 existía una plataforma para que pudiesen
+004:55 mostrar realmente su propia identidad. Y
+004:57 ahí fue cuando nació Tienda Nube.
+004:59 Eliminamos el marketplace y nos
+005:00 convertimos en una plataforma para que
+005:01 cualquier pyme, emprendedor o
+005:02 emprendedora pueda mostrar su propia
+005:04 identidad, su propia imagen de marca, su
+005:06 propia esencia y obviamente vender por
+005:08 por internet.
+005:10 ¿Qué es Tienda Nube hoy, Santi,
+005:12 actualmente?
+005:14 Tienda Nube, tal vez la forma más fácil
+005:16 de pensarlo hoy es es una plataforma
+005:19 que le permite a cualquier
+005:21 pequeño, mediano negocio, le permite a
+005:23 un emprendedor o una emprendedora
+005:25 que tiene un producto para vender, poder
+005:27 hacerlo. Y la la mayoría de la gente
+005:29 viene porque está buscando su propia
+005:31 tienda en línea. La tienda en línea no
+005:33 es ni más ni menos que un sitio web. Es
+005:35 un sitio web que tiene la propia
+005:37 identidad de la de la marca, o sea,
+005:38 tiene su propio logo, tiene su propia
+005:40 paleta de colores, sus tipografías, sus
+005:42 fotos, pero no es solamente un sitio
+005:44 institucional, sino que es un sitio con
+005:46 carrito de que básicamente le permite eh
+005:49 vender, ¿no?
+005:50 Y este es ese es ese es el motivo por el
+005:51 cual los buscan, pero después, detrás de
+005:54 ese de esa de esa tienda en línea, hay
+005:55 todo un ecosistema mucho más completo de
+005:58 herramientas que tienen que ver con
+005:59 gestión, gestión de inventario, de
+006:01 catálogo, herramientas de
+006:03 estadísticas para e-commerce,
+006:05 herramientas de marketing online,
+006:06 herramientas promocionales,
+006:08 procesamiento de pagos, procesamiento de
+006:09 envíos. Entonces, básicamente es en la
+006:12 superficie es una página web con carrito
+006:13 de compras, pero luego hay toda una
+006:17 serie de herramientas, de todo un
+006:18 sistema muy completo que le permite a a
+006:20 cualquier eh pequeño negocio, mediano
+006:23 negocio, incluso grandes marcas,
+006:24 desarrollar toda su estrategia de
+006:26 comercio digital.
+006:28 ¿Cuánto tiempo te llevó de cómo funciona
+006:31 actualmente
+006:33 Tienda Nube en programación, en
+006:36 implementación,
+006:37 eh ¿cuántos años fueron? Nuestra
+006:40 historia es una historia larga. Eh te
+006:42 cuento un poco como los distintos hitos,
+006:44 pero son más de 10 años. Nosotros
+006:46 estábamos estudiando ingeniería,
+006:49 estábamos en la universidad, tendríamos
+006:50 unos 20, 21 años cuando empezamos con
+006:53 este otro proyecto que te dije que
+006:54 finalmente no progresó.
+006:56 En el año 2010, más o menos entre 2010,
+006:58 2011, fue cuando empezamos a hacer este
+007:01 este pivot hacia Tienda Nube. Eh y ahí
+007:04 sí empezamos a ver tracción real, ¿no?
+007:05 Si bien era muy chiquito, empezamos como
+007:07 un día teníamos cinco clientes, luego
+007:09 teníamos 10 clientes, 15 clientes, 25
+007:11 clientes, 100 clientes. Y ahí
+007:13 conseguimos nuestra primera inversión,
+007:16 eh que fue una inversión de 300.000
+007:17 dólares con la que decidimos expandirnos
+007:19 en principio a
+007:20 a a Brasil. Y luego fue una década de
+007:23 mucho trabajo. Los primeros cinco años
+007:25 fueron tal vez más duros porque la
+007:27 penetración del comercio electrónico era
+007:28 muy baja. Eh estamos hablando de
+007:30 penetración de comercio electrónico de
+007:31 menos del 1%, o sea,
+007:33 de cada 100 ventas del retail solo una
+007:36 transcurría online,
+007:37 eh mientras que hoy estamos hablando de
+007:38 mucho más del 10, entonces el el el
+007:40 mercado creció más de 10 veces.
+007:42 Em, pero ya los últimos años Tienda Nube
+007:44 empezó a ganar mucha velocidad y mucho
+007:46 crecimiento y bueno, entre los
+007:48 particularmente los últimos dos años con
+007:50 todas las las cuarentenas y los
+007:51 lockdowns, eh, eh, creo que hubo un una
+007:54 transformación masiva en en consumo
+007:57 digital y ahí dio un salto, la compañía
+007:59 dio un salto enorme.
+008:01 Hoy tenemos más de 100.000 clientes que
+008:02 utilizan nuestra plataforma, eh,
+008:04 cerramos una una inversión de más de 500
+008:07 millones de dólares liderada por fondos
+008:10 de de total renombre, tal vez conozcas
+008:12 algunos como eh, Axel Ventures, Tiger,
+008:15 Insight, fondos americanos de de
+008:17 excelente renombre y nos posicionamos
+008:18 como el como el líder en Latinoamérica
+008:21 en esta categoría de construcción de
+008:23 de de sitios de tiendas en línea.
+008:26 ¿Cuál es el caso de éxito más grande que
+008:28 has tenido ahorita en este trayecto
+008:30 largo de 10 años? ¿Cómo lo describirías
+008:33 ese caso exitoso de Tienda Nube? Mira,
+008:36 hemos tenido
+008:38 muchos casos de éxito de de distintos
+008:41 sabores, por así decirlo. Te voy a
+008:42 contar tal vez alguno de los más
+008:44 tradicionales que son de Brasil y
+008:45 Argentina y luego te cuento algunos de
+008:47 los casos que se están empezando a crear
+008:48 en México. Eh, en en la en Latinoamérica
+008:51 nosotros tenemos más de 100.000
+008:52 clientes. Hay un caso que a mí me gusta
+008:54 mucho que es de nuestro país de origen,
+008:56 de Argentina, que es de Mar del Plata.
+008:58 Una pareja de profesionales que cuando
+009:00 tuvieron hijos decidieron de dejar sus
+009:03 sus empleos, no recuerdo exactamente
+009:04 era, creo que uno era abogado y el otro
+009:07 abogada y administrador de de empresa,
+009:08 si no recuerdo bien, no recuerdo
+009:09 exactamente de las profesiones, pero se
+009:11 dedicaron directamente a hacer eh,
+009:13 indumentaria, marca de ropa para bebé.
+009:15 El proyecto se llama eh, Mini Anima,
+009:18 comenzaron en pareja y fueron creciendo
+009:21 con nosotros durante toda esta década,
+009:23 ellos fueron creciendo y creciendo y
+009:24 creciendo y hoy eh, básicamente emplean
+009:28 eh, decenas de personas, tienen negocios
+009:30 en en en la calle, tienen negocios
+009:32 físicos, venden en múltiples canales de
+009:33 venta, entonces se convirtió en un en un
+009:35 proyecto prácticamente unipersonal a una
+009:38 un mediano negocio que está generando
+009:40 empleo eh para decenas de personas de
+009:43 forma directa.
+009:44 Y es interesante porque estas 100,000
+009:45 pymes de las que hablamos em
+009:48 indirectamente emplean casi medio millón
+009:50 de personas, entonces tiene también un
+009:51 impacto muy muy grande en en la
+009:54 economía. Hablando de México, en México
+009:56 empezamos hace unos 18 meses nuestra
+009:58 operación. Hoy tenemos aproximadamente
+010:00 unas 2,000 marcas en México, son todos
+010:02 casos similares que esperamos que en 10
+010:05 años poder contar casos como el que
+010:07 describí antes, pero ya hay algunas eh
+010:09 algunas algunos clientes de
+010:11 eh de mayor perfil, por ejemplo, yo yo
+010:14 no soy eh no soy un gran fanático del
+010:16 fútbol, no sé si tú lo eres eh Jorge,
+010:19 pero el el club el Atlético San Luis de
+010:21 México montaron su tienda en línea con
+010:24 con nosotros, están vendiendo camisetas
+010:26 y demás. Eh te hago la aclaración del
+010:28 fútbol porque tal vez me haces dos tres
+010:29 preguntas de fútbol y no te voy a saber
+010:30 responder ninguna, pero pero sé que el
+010:33 el eh el equipo estaba muy contento con
+010:35 este caso porque es un caso muy icónico
+010:37 de una categoría específica deportiva,
+010:39 ¿no? Y así en distintas categorías de
+010:41 ropa, indumentaria, decoración se están
+010:43 están haciendo casos todos los días.
+010:46 ¿Quién quién sería como
+010:49 ahorita hablaste de un equipo de fútbol
+010:51 de renombre, grande, una empresa fuerte
+010:54 en México, pero si pudieses definir
+010:57 quién sería como tu cliente ideal en
+010:58 Tienda Nube, ¿cuál sería? Hay hay de
+011:02 vuelta, siempre hay diferentes
+011:03 características, pero tal vez el cliente
+011:04 más icónico icónico que que nos ha
+011:05 representado siempre
+011:08 es eh aquella persona o pareja
+011:11 profesional que quiere ganar un poco más
+011:13 de control sobre su vida, sobre sus
+011:15 tiempos, que es muy apasionado de alguna
+011:18 idea, no importa cuál sea, puede ser de
+011:20 indumentaria, puede ser de decoración
+011:23 y que quiere dedicarse a emprender, no
+011:25 quiere quiere controlar en algún punto
+011:27 su su su su destino, sus tiempos, su su
+011:31 es su su y su su deseo de de básicamente
+011:34 son creadores con con ideas que saben
+011:36 mucho de algún, de alguna categoría
+011:38 específico, como decía antes,
+011:39 indumentaria o saben mucho de
+011:40 electrónica o saben mucho de decoración
+011:42 o saben mucho de arte.
+011:44 Eh, tal vez no saben tanto de comercio
+011:46 digital, esa es la parte donde nosotros
+011:47 los ayudamos
+011:49 y y pueden empezar a desarrollar esto y
+011:51 y el cliente ideal es ese cliente que
+011:52 crece, así tenemos eh, te, tenemos
+011:55 centenas de miles de historias, hemos
+011:56 visto muchas historias de de pequeños
+011:58 clientes que se convierten en marca.
+012:00 Luego hay otro cliente ideal que son
+012:01 marcas ya consolidadas.
+012:03 Tenemos, por ejemplo, no sé, desde
+012:05 ejemplos como marcas internacionales, en
+012:08 en Brasil el gran grupo alemán de de
+012:11 de, llamado Osram, de productos eh
+012:15 no me sale la palabra ahora, básicamente
+012:16 productos de lumínicos, opera con
+012:19 nosotros, entonces grandes grupos
+012:20 internacionales, hasta grandes marcas de
+012:22 shopping eh
+012:25 nacionales, eh, digamos, es es como otra
+012:27 gran categoría, pero si se quiere el el
+012:29 el ideal es aquel emprendedor,
+012:31 emprendedora que va creciendo y que que
+012:34 tiene un proyecto y lo lo desarrolla.
+012:36 Oye, fíjate que yo yo tengo varios
+012:39 conocidos, amigos que se dicen
+012:41 startuperos,
+012:43 pero pues no tienen un startup exitoso y
+012:47 han intentado cinco, seis o siete, pero
+012:50 ellos dicen, yo visto como startupero,
+012:52 camino como startupero y mi ADN es
+012:54 startupero.
+012:56 Eh
+012:57 he entrevistado a cuatro startuperos que
+013:01 que son exitosos, son titules exitosos,
+013:03 tienes una un una empresa, un negocio,
+013:06 un startup, un emprendimiento, depende
+013:07 cómo lo entienda quien nos esté
+013:08 escuchando en este momento, y te quiero
+013:10 preguntar
+013:13 dos cosas, la primera sería
+013:15 se necesita, o hay como un, en México se
+013:18 utiliza mucho el, si estudiaste un MBA
+013:21 en Stanford o estudiaste en una
+013:23 universidad de prestigio es como igual
+013:26 vas a tener este éxito como startupero,
+013:29 ¿sí o no? Y la otra es, en tus palabras,
+013:33 Santi.
+013:34 ¿Qué se necesita para tener éxito cuando
+013:37 estás haciendo una startup? Tal vez es
+013:39 más fácil.
+013:40 Empezar por la segunda y creo que va a
+013:42 responder un poco la primera, ¿no? Y
+013:43 entonces lo que he pensado mucho.
+013:45 Creo que hay.
+013:47 Tal vez cuatro o cinco ingredientes, no
+013:49 sé si son cuatro o cinco, ahora los los
+013:50 pensamos juntos, pero hay hay hay unos
+013:52 tres, cuatro o cinco ingredientes que
+013:53 son muy importantes a la hora de tener
+013:55 éxito.
+013:56 Eh, yo siempre pienso en lo siguiente,
+013:58 creo que hay un tema que es la.
+014:00 La condición de la cual uno parte, ¿no?
+014:02 Y esto no lo podemos controlar, este, yo
+014:04 tuve la suerte y el privilegio de que me
+014:06 mis padres me enviaron a una universidad
+014:08 de ingeniería, en la cual pude aprender
+014:10 y ganar conocimiento que después fue
+014:11 fundamental para el desarrollo de Tienda
+014:13 Nube y bueno, esto es claramente es eh
+014:16 no todo el mundo tiene esa suerte, tiene
+014:17 ese privilegio, entonces creo que hay
+014:18 como una condición de partida que es muy
+014:20 importante.
+014:21 Hay otra que creo que tiene que ver con.
+014:24 Voy a empezar con los que no podemos
+014:25 controlar. Hay otro que lo llamaría
+014:27 suerte, tampoco lo podemos controlar,
+014:29 nosotros tuvimos la suerte, tuvimos
+014:30 suerte de varias cosas, ¿no? La primera
+014:32 fue que nuestra decana de la universidad
+014:34 aceptó que nuestro startup fuera
+014:36 nuestra. Nuestra nuestra práctica de
+014:39 trabajo obligatoria, si nos hubiese
+014:40 dicho que no, Tienda Nube no hubiese
+014:41 existido, eso no lo controlábamos, creo
+014:43 que tuvimos suerte en la elección de un
+014:44 mercado.
+014:46 Elegimos un mercado que es el mercado de
+014:47 e-commerce.
+014:48 Que hoy eh es un mercado de de 100.000
+014:51 millones de dólares.
+014:52 Eh que va a ser un mercado de que es el
+014:54 que se va a digitalizar de forma entera
+014:56 y nosotros.
+014:58 Eh cuando teníamos 20 años no estábamos
+015:00 pensando en eso, no no fue un análisis
+015:02 de mercado que hicimos, creo que fue
+015:03 algo de suerte, también haber elegido el
+015:06 timing correcto antes de que un poco
+015:08 antes de la ola, pero pero bien,
+015:11 entonces creo que hay como un elemento
+015:12 de condición de partida, creo que hay
+015:13 como un elemento de.
+015:15 De suerte y después vienen los elementos
+015:17 que tal vez podemos más controlar, ¿no?
+015:18 O sea, lo que más podemos controlar creo
+015:19 que es hay hay un elemento de esfuerzo
+015:21 muy grande.
+015:22 Eh, digamos esta esto fue un trabajo de
+015:25 más de una década. Durante
+015:28 los primeros años se trabajaba
+015:30 casi te diría 24/7, o sea, sábados,
+015:33 domingos, feriados. Eh, hoy por hoy no
+015:35 se trabaja 24/7 literal, pero todavía
+015:39 seguimos trabajando, o sea, te te hablo
+015:40 digamos de de mí y de mis cofundadores,
+015:42 todavía hay un trabajo muy fuerte,
+015:44 siempre estás conectado, pendiente,
+015:46 pensando, la cabeza está siempre activa,
+015:47 entonces ese elemento de esfuerzo creo
+015:49 que sigue presente.
+015:51 Em, y después creo que hay un elemento,
+015:53 si se quiere, de
+015:55 eh,
+015:56 habilidad, ¿no? Básicamente poder
+015:57 rodearte de gente muy
+015:59 muy talentosa, atraer talento, armar
+016:01 equipos, entusiasmar personas alrededor
+016:04 de una cierta misión y y obviamente todo
+016:07 esto tiene que girar alrededor de un de
+016:08 un negocio real, porque muchas veces
+016:10 em,
+016:11 esta estas estas me gusta el término de
+016:14 startupero, a veces hay gente que tiene
+016:16 muchas ganas de hacer algo, pero
+016:17 realmente no hay un negocio, no hay un
+016:19 negocio detrás. Que haya un negocio
+016:20 detrás significa que haya un cliente que
+016:21 esté dispuesto a sacar pesos de su
+016:24 bolsillo y ponerlos en el tuyo.
+016:26 Eh, eso eso eso tan básico que estoy
+016:27 describiendo muchas veces no existe,
+016:29 ¿viste? Muchas veces incluso
+016:31 a nosotros nos pasaba al inicio que
+016:33 pensábamos en grandes ideas de
+016:35 tecnología que nos divertían y nos
+016:36 apasionaban, pero nadie estaba dispuesto
+016:37 a pagar por ellas.
+016:38 Entonces te diría que eso es un poco lo
+016:40 que yo creo que se necesita para ser
+016:41 exitoso.
+016:42 Y como hay elementos que no controlamos,
+016:44 creo que es eso hace que sea todavía más
+016:47 importante poner el quíntuple de energía
+016:49 en lo que sí controlamos, porque eh,
+016:51 creo que a las a las suerte no no la
+016:53 podemos controlar, pero sí la podemos
+016:54 ayudar, ¿no? Entonces creo que es eso. Y
+016:56 tal vez hablando del tema de las citas
+016:58 de grandes universidades, las
+017:00 las Ivy Leagues y demás,
+017:03 obviamente si tú tienes la posibilidad
+017:05 de ir, creo que se aprende mucho. Em, yo
+017:08 no estudié formalmente allá, hice un
+017:09 pequeño curso que me invitaron de una
+017:11 semana, pero no tuve la posibilidad de
+017:13 hacer una maestría, me hubiera
+017:15 encantado. Eh,
+017:18 son universidades que te dan mucho
+017:19 acceso a capital y red de contactos, te
+017:22 ponen en una situación de
+017:24 de de ventaja, pero no creo que sea una
+017:26 condición para nada necesaria. Yo creo
+017:28 que nuestro caso es un caso icónico
+017:30 donde sin haber ido a Estados Unidos con
+017:32 una universidad de Argentina, que era
+017:34 una universidad buena, pero una
+017:35 universidad local al fin y al cabo,
+017:37 pudimos establecer nuestras propias
+017:39 redes de contactos, simplemente
+017:40 trabajando, buscando, eh siendo
+017:43 perseverantes y siendo hábiles, ¿no?
+017:44 Entonces, creo que si uno lo puede
+017:46 hacer, genial, pero no dejaría de
+017:48 emprender si no tengo acceso a una
+017:50 universidad de Estados Unidos. Creo que
+017:51 hay muchas chances de tener éxito de
+017:52 todas formas.
+017:54 Okay. Santi, ¿crees en la suerte
+017:55 entonces? Sí.
+017:58 Hay cosas que no las podemos controlar,
+018:00 definitivamente, sí.
+018:02 O sea, es decir, creer en la suerte no
+018:04 me refiero a que trato de depender de
+018:06 ella, trato de construir para no
+018:08 depender de la suerte.
+018:09 Pero la realidad es que la suerte
+018:11 existe, hay cosas que no las
+018:12 controlamos, hay hay hay fenómenos que
+018:15 juegan a favor y fenómenos que juegan en
+018:16 contra y
+018:17 y nos tenemos que enfocar en lo que
+018:19 podemos controlar.
+018:20 Yo trato siempre hay me encanta la frase
+018:23 eh del inglés del "leave nothing to
+018:26 luck", ¿no? O sea, no dejes nada
+018:29 a la suerte,
+018:30 pero que no le dejes nada a la suerte no
+018:32 significa que la suerte no exista.
+018:34 O sea, hay hay cosas que no uno no
+018:35 controla y que muchas veces son fuerzas
+018:39 positivas y muchas veces son fuerzas
+018:41 negativas. De hecho, bueno, hablando un
+018:42 poco de los últimos años del
+018:44 del del COVID, ¿no? Ese no sé si no se
+018:47 no se llamaría suerte, pero digo, es una
+018:48 fuerza tan grande que a tantas
+018:51 industrias las impulsó y a tantas otras
+018:52 las destrozó y nadie podría haber
+018:53 planificado para eso, ¿no?
+018:55 Sí, totalmente. A ti, por ejemplo, en tu
+018:57 industria te aceleró el COVID, este, muy
+018:59 fuerte.
+019:00 En nuestra industria generó una
+019:02 transformación digital y de consumo
+019:04 digital que obviamente generó efectos
+019:07 positivos, pero hay tantas otras
+019:08 industrias, por ejemplo, las industrias
+019:09 hoteleras, las industrias
+019:11 de de viajes, totalmente destruidas,
+019:13 ¿no? Entonces, realmente existen esos
+019:16 Hay muchos factores que están totalmente
+019:17 fuera de nuestro control. Sí. ¿Por qué
+019:19 crees entonces, Santi, que
+019:22 una gran mayoría de las personas que
+019:24 empiezan un startup no tiene éxito ese
+019:26 startup? ¿Qué sería? Mira, te puedo
+019:28 contar un poco de
+019:30 que he visto yo en en mi vida, ¿no? De
+019:32 amigos que han emprendido y que no han
+019:33 no han encontrado éxito.
+019:36 Te diría que hay dos grandes fuentes de
+019:38 problemas, sobre todo en en el área
+019:40 temprana. Una es el encontrar el famoso
+019:43 eh en inglés se llama el famoso product
+019:45 market fit, ¿no? Que no tiene una
+019:46 traducción muy buena al español, pero es
+019:48 es esta idea de que
+019:50 el producto y el mercado se hablan, que
+019:53 que el producto que se desarrolla
+019:54 realmente atiende una necesidad
+019:57 eh de un mercado y que existe un cliente
+019:58 que está dispuesto a pagar por ello.
+020:00 Y creo que muchos de los startups que
+020:02 han comenzado en Estados Unidos, en
+020:03 Latinoamérica, en distintos en México,
+020:05 en Brasil, Argentina, muchas veces salen
+020:07 a resolver un problema que no no existe.
+020:10 O que existe, pero no es tan grande.
+020:12 Entonces, por ahí consiguen alguno que
+020:13 otro cliente, pero el cliente
+020:16 tiene rotación, se va, viene otro y
+020:17 nunca eh y y esto creo que es un es un
+020:20 proceso superdifícil de calibrar,
+020:22 encontrar una necesidad real.
+020:24 Después creo que hay otro motivo
+020:26 que yo he visto muchos startups fallar,
+020:28 que tiene que ver con relaciones entre
+020:29 personas, relaciones societarias, ¿no? O
+020:32 sea, socios que parecen que comienzan
+020:35 bien, con el pie derecho, pero en algún
+020:36 momento del camino o no se entienden o o
+020:39 cambian las prioridades o se desarman
+020:40 las sociedades o Entonces, eso también
+020:43 creo que es un gran motivo de de
+020:45 startups que no logran pasar ese
+020:47 ese momento inicial.
+020:49 Una vez que las cosas empiezan a andar y
+020:50 a crecer,
+020:52 ya los riesgos pasan a ser más bien de
+020:53 de ejecución. Ejecución quiere decir
+020:56 poder atraer el talento, poder
+020:57 desarrollar o refinar la estrategia,
+021:00 poder acceder a capital, pero la gran
+021:02 mayoría
+021:03 de los startups no sé cuál es el número,
+021:04 pero mueren antes, o sea, casi casi
+021:06 nunca llegan a ese lugar donde la
+021:08 ejecución empieza a ser el verdadero
+021:09 desafío.
+021:11 Okay. Oye, Santi,
+021:14 tú aparte me platicabas ahorita que
+021:16 Tienda Nube, antes de eso hicieron un
+021:18 proyecto que lo dejaron morir. Quiero
+021:20 hacerte una pregunta,
+021:22 ¿en cuántas startups estuviste?
+021:23 Solamente estas dos o trabajaste en ese
+021:27 o desde la universidad te enfocaste en
+021:29 esto.
+021:30 No, yo nunca tuve un trabajo que no sea
+021:32 emprender, salvo una
+021:36 una experiencia de 3 meses en India, que
+021:38 esta misma universidad que te contaba
+021:40 tenía un programa
+021:42 de intercambio con una gran empresa
+021:44 llamada Infosys
+021:45 y surgió la posibilidad de ir 3 meses
+021:49 a trabajar en la ciudad de Bangalore, en
+021:51 India, donde fui a trabajar como
+021:52 desarrollador y para mí fue una
+021:54 experiencia
+021:55 increíble, divertida, enriquecedora, la
+021:57 verdad que estuvo genial. Pero sacando
+021:59 esa esa esa experiencia de 3 meses,
+022:01 que fue muy eh
+022:03 diría enriquecedora y
+022:05 nos nos iluminó a mí y a uno de mis
+022:06 socios, fuimos juntos, nos iluminó en
+022:08 términos de de
+022:09 de deseo de emprender, tuve este primer
+022:11 startup que no funcionó, que se llamaba
+022:13 Linkstore,
+022:14 y ahí el grupo de socios medio que se
+022:16 disolvió, pero algunos de los que
+022:18 estábamos ahí, no todos, decidimos
+022:20 intentar de nuevo con Tienda Nube. Y
+022:22 luego Tienda Nube, o sea, Tienda Nube
+022:23 básicamente es el
+022:25 es el trabajo de mi vida, o sea, esos
+022:26 son los últimos 10, 12 años post
+022:29 universidad.
+022:31 Santi, si si no trabajaste en nada
+022:34 antes, aquí hay una pregunta muy
+022:35 interesante,
+022:38 ¿cuántas personas están actualmente
+022:39 colaborando en Tienda Nube para poner a
+022:41 la audiencia en contexto?
+022:43 Tienda Nube tiene alrededor de un poco
+022:45 menos de 1,000 personas entre entre toda
+022:48 la gente que está en Brasil, Argentina y
+022:49 México principalmente.
+022:51 Okay.
+022:52 ¿Cómo cómo te preparas tú, cómo te
+022:54 capacitas si, vamos a decir, entre
+022:57 comillas, sin experiencia en otras
+022:59 industrias, en otros trabajos, como
+023:01 típicamente te dicen que tienes que ir a
+023:02 agarrar para tener la responsabilidad
+023:05 de una empresa de esta magnitud, ¿qué
+023:09 haces?
+023:11 Creo que hay una ventaja y una
+023:12 desventaja.
+023:14 Yo creo que el consejo, el mejor consejo
+023:16 es ganar experiencia. Si yo tuviese que
+023:17 aconsejar, por ejemplo, a mis hijas que
+023:19 son chiquitas, hoy tienen 2 años y 5
+023:22 años, yo el día de mañana las les
+023:23 aconsejaría que ganen experiencia en
+023:24 alguna
+023:26 buena escuela, alguna buena escuela me
+023:27 refiero a alguna compañía buena
+023:29 eh de renombre, que esté creciendo y
+023:32 demás.
+023:33 Pero creo que hay una ventaja en no
+023:34 tener esa experiencia. Creo que el
+023:35 mercado también tiene muchos vicios, hay
+023:37 muchas prácticas que el mercado está
+023:41 eh
+023:42 que no necesariamente son eh son buenas,
+023:45 que simplemente se hacen así porque
+023:46 históricamente se hicieron así, porque
+023:47 hay inercia de hacer las cosas así.
+023:50 Por por ahí para darles algún ejemplo
+023:51 simple, no sé, históricamente el mercado
+023:54 creo que menospreció mucho la función de
+023:56 Recursos Humanos.
+023:58 Eh
+023:59 creo que siempre fue una función que fue
+024:00 catalogada como más administrativa y
+024:02 poco estratégica, y eso estuvo eso
+024:04 empezó a cambiar en los últimos años.
+024:06 Para nosotros, desde el 1, todo lo que
+024:09 es llevar con personas fue estratégico.
+024:11 Entonces, para darles un ejemplo simple,
+024:13 eh
+024:14 voy a ver si se me ocurre algún otro
+024:15 ejemplo. Este, reuniones, el mercado
+024:18 está muy acostumbrado a agendar
+024:19 reuniones para lo que sea, invitar a
+024:21 todo el mundo, tener interrupciones.
+024:23 Nosotros desde el día 1 siempre fuimos
+024:24 muy de una cultura escrita antes de
+024:26 agendar una reunión, entender muy bien
+024:28 el por qué de esa reunión, eh hacer un
+024:30 pequeño documento
+024:32 con con un resumen de qué es lo que se
+024:34 va a dialogar, cuáles son los objetivos,
+024:36 y eso cuida mucho el tiempo de la gente,
+024:38 ¿no? Y así puedo pensar varios ejemplos,
+024:40 y creo que la ventaja de no haber
+024:42 tenido estas experiencias adicionales es
+024:44 que
+024:46 por la desventaja es que por ahí
+024:47 reconstruimos algunas ruedas que ya
+024:48 estaban inventadas.
+024:50 La ventaja es que tal vez no tomamos
+024:52 ciertos vicios y creamos desde cero
+024:55 soluciones que creemos que son más
+024:57 innovadoras a la hora de de ejecutarlo.
+025:00 Este,
+025:01 ahora, no sé si respondí tu pregunta,
+025:03 pero digamos, creo que lo que hicimos
+025:04 fue tratar de rodearnos de gente muy
+025:05 buena, que nos fue guiando, entonces
+025:07 tuve distintos mentores en distintos
+025:08 momentos, al día de hoy sigo teniendo
+025:10 gente muy buena,
+025:11 que son eh miembros de directorios de
+025:14 compañías
+025:16 grandes de Latinoamérica y Estados
+025:17 Unidos, y rodearse también de talento,
+025:20 ¿no? En la medida que la empresa fue
+025:20 creciendo fuimos trayendo gente más
+025:23 eh con más con más años que nosotros,
+025:25 con más experiencia, este, básicamente
+025:27 es eso.
+025:29 ¿Cuáles son los tres libros que que han
+025:31 marcado tu vida, Santi?
+025:34 Eh no sé si puedo decir tres.
+025:36 Ahí te voy a decir dos que me encantan,
+025:38 dos. Así si me ocurre el tercer si se me
+025:39 ocurre el tercero te lo digo.
+025:41 Hay un libro que me encanta que se llama
+025:43 The Unopened Gift,
+025:45 eh que sería algo así como el el regalo
+025:47 no abierto, se se traduciría al español,
+025:50 que básicamente dice que como seres
+025:52 humanos somos
+025:53 analfabetos en términos de emociones.
+025:55 Nos enseñan
+025:57 eh matemáticas, nos enseñan arte, nos
+026:00 enseñan comunicación, pero no nos
+026:02 enseñan a manejar nuestras propias
+026:04 emociones.
+026:05 Y es y es es crítico aprender a
+026:07 identificar nuestras emociones y
+026:08 manejarlas para poder navegar en un
+026:10 mundo que es muy dinámico, ¿no?
+026:11 Entonces, el libro te enseña a
+026:12 diferenciar, por ejemplo, la empatía de
+026:14 la compasión,
+026:16 la ira de
+026:17 de de la furia, eh y así va describiendo
+026:21 cada una de las emociones y te enseña a
+026:22 navegar de una hacia la otra. Ese libro
+026:24 a mí me encantó, me hizo me hizo muy
+026:25 bien. Lo empecé
+026:26 por una búsqueda de de manejar mejor mi
+026:28 estrés, ¿no? Y me ayudó a entender un
+026:29 poco mejor cómo manejar eso.
+026:31 Otro otro libro que me encantó,
+026:34 este, es un libro de divulgación,
+026:37 eh pero con bases científicas. Hay una
+026:39 materia en ingeniería que se llama
+026:40 simulación de sistemas,
+026:42 que básicamente
+026:44 trata de describir cómo funcionan
+026:45 sistemas complejos, el cuerpo humano o
+026:48 una economía eh o una población o una
+026:51 comunidad o
+026:53 eh no sé, el calentamiento global, lo
+026:54 que sea, cualquier cosa puede definirse
+026:56 como un sistema. Y en general, las
+026:58 personas tendemos a ver la realidad de
+027:00 forma muy lineal. Eh. Y la realidad es
+027:03 que la realidad no se comporta de manera
+027:04 lineal. Hay existen constantemente lo
+027:06 que se llaman eh loops de
+027:08 retroalimentación
+027:10 eh que van afectando el sistema y
+027:13 fuerzas positivas y negativas que hacen
+027:15 que un sistema se comporte como se
+027:16 comporta. Entonces, eh no sé, si uno
+027:19 estudia la pobreza puede tratar de
+027:20 entender por qué la pobreza crece o
+027:22 decrece en un en un país, pero no hay
+027:24 una sola fuerza que afecte, o sea, hay
+027:25 un conjunto de fuerzas que se van
+027:26 retroalimentando. Y este libro describe
+027:29 muchos sistemas con un lenguaje de
+027:31 divulgación, un lenguaje sencillo, pero
+027:33 con mucha base teórica de fondo, eh sin
+027:36 entrar en la matemática, pero sin
+027:38 menospreciarla. Es un libro que
+027:40 me gusta mucho y me ayuda a pensar, en
+027:43 general trato de pensar todo como un
+027:44 sistema. Eh y creo que creo que está muy
+027:47 bueno hacerlo.
+027:48 Y el tercero,
+027:50 eh no lo sé.
+027:52 Señal que son dos los que faltan.
+027:58 Que que que este que haces cuando no
+028:01 estás en el tema de la startup, qué
+028:02 hobbies te gustan, cómo te despejas,
+028:05 cómo te desconectas. Todavía no lo tengo
+028:06 bien resuelto el tema de
+028:09 de despejarme, de desconectarme. Los
+028:11 videojuegos me siguen gustando. Eh hoy
+028:13 tengo dos hijas, son milagros y
+028:16 victoria, me gusta mucho pasar tiempo
+028:17 con ellas y jugar, estar con mi familia.
+028:21 Eh en realidad no tiene mucho más
+028:23 espacio para el trabajo y la familia,
+028:25 ¿no? O sea, trabajo y familia ambos creo
+028:27 que consumen el
+028:29 98% de mi tiempo y el lo poquito que
+028:31 queda eh
+028:34 me gusta soy muy a
+028:36 muy muy amater de tocar el piano, pero
+028:38 muy muy básico lo mío. Eh te diría que
+028:42 esos son mis hobbies.
+028:43 ¿Qué edad tienen tus hijas?
+028:45 Dos y cinco años. Va, hago empatía
+028:49 contigo, más o menos las mismas fechas.
+028:51 Mi hija tiene cuatro años y tiene siete
+028:54 meses. Yo también tengo dos niñas.
+028:57 Eh.
+028:58 Y creo que ya no voy a tener más hijos,
+028:59 entonces, ¿piensas tener más hijos o ya
+029:01 no?
+029:02 Que cre- creemos que creo que hasta acá
+029:05 llegamos, pero bueno, la puerta
+029:08 nunca digas nunca, pero creemos que
+029:10 hasta acá llegamos.
+029:12 Es importante, ¿cómo ves el tema de la
+029:14 pareja en el tema de decías que cuando
+029:17 arrancaste 24 por 7, ¿no? O sea, en una
+029:19 startup se necesita
+029:21 pero enfoque al 1000%,
+029:25 eh todas las startups que la han sacado
+029:26 del parque y que después después se
+029:27 vuelven películas, platican su historia,
+029:29 platican lo mismo, 24/7.
+029:32 ¿Cómo
+029:33 ¿cómo combinas esa parte de la pareja y
+029:37 de estar tan enfocado? ¿Cómo encuentras
+029:39 esos tiempos? ¿Qué has hecho?
+029:41 No sé si tengo
+029:43 alguna respuesta mágica a esa pregunta.
+029:46 Te diría que
+029:47 creo que ha- han hecho más del otro lado
+029:49 de lo que he hecho yo, de tener del otro
+029:51 lado una persona
+029:53 eh que acompaña y que es eh
+029:57 me saldrá peor en inglés, eh que apoya
+029:59 básicamente, ¿no? Es supportive, que que
+030:01 compañera.
+030:03 Este, en general trato de aislar
+030:05 momentos para la familia, pareja, hijas,
+030:08 etcétera. Hoy por hoy los fines de
+030:10 semana intento prácticamente no trabajar
+030:13 delante de la computadora. La cabeza
+030:15 siempre está, la cabeza siempre está
+030:17 pensando. Siempre hay una idea que estás
+030:19 anotando, siempre hay una conversación
+030:21 que tienes en la cabeza, pero intento
+030:22 que haya momentos dedicados que sean de
+030:24 buena calidad. Digo intento porque a
+030:26 veces es difícil, ¿no? O sea, a veces
+030:28 me pasa que estamos jugando con con las
+030:31 chicas y viene una idea a la cabeza y
+030:33 agarro el teléfono y la empiezo a anotar
+030:34 y veo un mensaje y ya enseguida me
+030:37 desconecté de la realidad. Este, pero
+030:41 pero eh creo que es difícil, ¿no? Para
+030:43 cualquiera que le apasione mucho su
+030:44 trabajo, buscar balance con las cosas
+030:46 que no son el trabajo es, eh, es
+030:48 difícil.
+030:49 Sí, me imagino. Oye, Santi, y fíjate que
+030:51 me viene algo a la a la a la mente, que
+030:54 creo creo que tu personalidad es como
+030:55 muy marcada, cuando la gente sabe de
+030:57 programación
+030:59 eh, y entiende eso, tenemos tienes un
+031:01 cierto tipo de personalidad, pero
+031:04 ¿se necesita
+031:06 ser programador
+031:08 y entender tecnología para tener una
+031:10 tienda en línea?
+031:11 No, no, no, con Tienda Nube eh, para
+031:14 nada. De hecho es, eh, para eso
+031:16 existimos nosotros, ¿no? Este, nosotros
+031:18 nos encanta la tecnología y nos
+031:19 apasiona,
+031:20 pero hemos podido crear una plataforma
+031:23 que es muy sencilla, la puede usar
+031:24 cualquiera que
+031:26 que no tenga ningún tipo de de
+031:28 entrenamiento, de práctica, de
+031:29 conocimiento tecnológico.
+031:31 Lo único que necesita es poder sacar
+031:33 fotos, que hoy por hoy cualquiera puede
+031:35 hacerlo desde su celular, es una forma
+031:36 muy sencilla, estamos recontra
+031:37 acostumbrados. Esas fotos se suben, se
+031:40 publican,
+031:41 eh, básicamente se pueden elegir
+031:44 distintos diseños para tu sitio, eh, ya
+031:47 vienen todos prearmados. Si eres un
+031:49 usuario un poco más avanzado o te gusta
+031:51 el diseño, puedes personalizarlos más,
+031:53 cambiar los colores, cambiar las
+031:54 tipografías, pero también puedes usar
+031:57 los modelos que nosotros tenemos
+031:58 prearmados que funcionan muy bien.
+032:00 Y después es es simple con- conectar,
+032:02 básicamente hay que hacer una conexión
+032:03 con medios de pago y medios de envío,
+032:04 que es tan sencillo como
+032:06 eh, abrir una una cuenta de email, ¿no?
+032:08 Entonces, hay un hay que dedicar algunas
+032:10 horas para hacer el la puesta en marcha,
+032:14 pero pero es muy sencillo. Y nosotros
+032:16 estamos para eso, para facilitarlo, para
+032:17 ayudar, tenemos un equipo de atención al
+032:19 cliente en México que que básicamente
+032:21 está en contacto, que responde, que se
+032:23 puede hablar por por WhatsApp, tenemos
+032:25 muchos tutoriales escritos en español,
+032:27 así que es eh, es muy sencillo.
+032:30 Para la gente que nos escucha en México,
+032:32 fíjate que yo tengo una audiencia muy
+032:33 grande en este podcast, eh, y voy a
+032:35 hacerte la pregunta un poco más
+032:36 sencilla. Si yo tengo una, ¿cómo le
+032:39 llamamos nosotros acá? Una tiendita en
+032:41 la esquina,
+032:42 ¿puedo empezar a vender en en internet
+032:45 con ustedes? Sí, sí, sí. Es eh eh eh es
+032:48 como decía antes, es realmente muy
+032:49 sencillo. Es cuestión de sacar las
+032:51 fotos, subirlas y listo, ya está ahí.
+032:54 Una vez que está eso, hay que empezar a
+032:56 buscar los mecanismos de o las maneras
+032:59 de comunicarlo, eh maneras de comunicar
+033:03 Si tú tienes una tiendita en el en el en
+033:06 el mundo físico, ya has aprendido de que
+033:08 eh los clientes te conocen más o menos
+033:11 en la medida que tú haces ciertas
+033:12 acciones, ¿no? Puedes simplemente no
+033:13 hacer nada y te va a conocer el que pasa
+033:15 por
+033:17 por la vereda, por la calle enfrente
+033:18 tuyo, puedes hacer algunas acciones como
+033:20 de repente un día, no sé, repartir eh
+033:24 volantes o panfletos o publicidad,
+033:26 puedes hacer acciones como asociarte con
+033:28 otra marca. Y en el mundo online existen
+033:31 esos mismos esos esos mismos mecanismos
+033:34 del mundo tradicional existen en el
+033:35 mundo online. Tal vez eh eh que no sé,
+033:39 por ejemplo, si en lugar de si si tú
+033:40 tienes tu tiendita y cada tanto vas a
+033:42 una feria o una plaza y distribuyes
+033:44 publicidad, puedes hacer publicidad
+033:45 online. Eh si has hecho alianzas con
+033:47 marcas, puedes hacer alianzas con un
+033:49 influencer. Pero digo, ya ya
+033:52 obviamente se necesita algo de
+033:53 conocimiento, pero todo es muy
+033:54 aprendible. Tenemos lo que llamamos la
+033:56 Universidad del E-commerce, que
+033:57 básicamente son clases y cursos que
+033:59 justamente buscan enseñar, pero
+034:02 cualquiera que haya
+034:03 tenido su propia tiendita en el mundo en
+034:06 el mundo real y haya haya eh encarado
+034:09 los desafíos de emprender y de gestionar
+034:10 un negocio en México o en América
+034:11 Latina, perfectamente está capacitado
+034:13 para hacer lo mismo en su versión
+034:15 digital. ¿Cuánto dinero necesito o tengo
+034:18 que tener para arrancar? La parte de
+034:20 Tienda Nube es eh
+034:23 es muy muy accesible. Nuestro plan de
+034:24 entrada cuesta 99 pesos mexicanos, o
+034:27 sea, menos de 5 dólares por mes. Luego
+034:30 hay que tener en consideración tal vez
+034:32 algún pequeño em presupuesto de difusión
+034:37 o
+034:38 algún pequeño presupuesto, bueno y
+034:40 obviamente el catálogo, hay que hay que
+034:42 tener un presupuesto para poder tener
+034:44 inventario o stock, que eso asumo que en
+034:47 general las marcas ya lo tienen, pero si
+034:48 tú eres un negocio que empieza de cero
+034:50 con una idea, tal vez antes de
+034:52 preocuparte por los costos de la tienda
+034:54 online tienes que pensar un poco en los
+034:55 costos
+034:56 intrínsecos de tener tu propio negocio,
+034:58 acceso al catálogo, acceso a mercadería,
+035:02 poder pagar a los proveedores, tener un
+035:04 lugar para alojar ese stock en el mundo
+035:05 físico, pero si todo eso lo tienes
+035:07 resuelto el la barrera el salto hacia el
+035:10 mundo online
+035:11 es muy muy accesible,
+035:13 es muy muy
+035:14 es muy muy sencillo.
+035:16 Lo importante aquí es tener muy claro,
+035:20 más que preocuparte como bien dices la
+035:21 tienda en línea, tu modelo de negocio
+035:23 pequeño o grande que sepas cuál es, ¿no?
+035:26 Sí, nosotros hemos visto también un poco
+035:29 hablando cuando hablamos de las
+035:30 startuperos y por qué a veces tienen
+035:31 éxito y por qué no, muchas veces los
+035:33 errores con los clientes nuestros
+035:35 nosotros estamos ayudándolos,
+035:37 no son errores propios del mundo online,
+035:39 son si se quiere errores o oportunidades
+035:42 propias de un negocio, entonces tener el
+035:43 producto correcto, entender quién es tu
+035:46 audiencia, cómo le vas a comunicar las
+035:47 ventajas del producto,
+035:50 poner el precio adecuado, o sea que no
+035:51 esté no esté
+035:53 muy barato que no pague los márgenes
+035:55 pero ni muy caro que se lo van a comprar
+035:56 a la competencia, que son todas cosas
+035:58 que en general quien ya tiene su negocio
+036:00 en el mundo físico o su tiendita como
+036:02 como tú dices, en general ya
+036:04 ha madurado muchos aspectos.
+036:07 Luego sí obviamente hay algunos costos o
+036:09 desafíos del mundo online que tiene que
+036:10 ver con esto de poder dar la página a
+036:12 conocer, hacer la distribución, trabajar
+036:15 con influenciadores, ir montando tu
+036:17 propio
+036:18 Instagram o red social para que te
+036:20 conozcan, dar la atención por WhatsApp,
+036:22 pero son todas cosas que como decíamos
+036:24 antes se pueden se pueden aprender y hay
+036:26 muchas herramientas que hemos
+036:27 desarrollado nosotros o nuestros socios
+036:29 comerciales que facilitan todo esto.
+036:33 ¿Qué
+036:33 qué tanto ves el el ancho de crecimiento
+036:37 en los próximos años? Tú que estás en
+036:38 este tema.
+036:40 Del dinero que se mueve en
+036:42 Latinoamérica, en México, en internet,
+036:44 ¿cómo cómo ves que va a crecer? Ya ves,
+036:46 con la pandemia se aceleró mucho, pero
+036:48 los umbrales de crecimiento cuáles
+036:50 serían.
+036:51 Mira, nosotros
+036:52 a ver el el
+036:54 siempre es difícil Latinoamérica porque
+036:56 todas las monedas fluctúan hacia todos
+036:58 lados, ¿no? Pero hoy el e-commerce, el
+036:59 comercio electrónico en México son más
+037:01 más de 20.000 millones de
+037:03 de
+037:04 de dólares. En Latinoamérica todas se
+037:06 habla de 50, 60, algunos en en algunos
+037:08 momentos de acuerdo al tipo de cambio se
+037:10 habla de 100.
+037:12 Estoy hablando de miles de millones de
+037:13 dólares, ¿no? El comercio electrónico en
+037:14 todo.
+037:15 A mí me gusta siempre pensar en función
+037:17 al al al retail tradicional, o sea, el
+037:20 si hoy hablamos del 10% de penetración,
+037:24 cuando tiene una empresa de menos del 1.
+037:26 Pero regiones más desarrolladas como
+037:28 China, por ejemplo, están cerca del 50.
+037:31 Eh yo no veo por qué Latinoamérica
+037:33 no vaya a tener 50, 60% de penetración
+037:36 en en la próxima década. O sea, yo creo
+037:38 que
+037:39 cuando nosotros nos transportamos 10
+037:40 años hacia el futuro, eh es inevitable
+037:44 que la mitad del del retail va a estar
+037:46 ocurriendo por canales online.
+037:48 Entonces, yo creo que es hoy es el día
+037:50 correcto si tú eres el dueño de un
+037:51 negocio, es el día correcto para empezar
+037:53 a prepararte para esa transformación.
+037:55 Porque son transformaciones si bien si
+037:56 bien dijimos que
+037:58 todo eso es aprendible y es eh es
+038:00 sencillo y es fácil, no no es costoso,
+038:03 todo toma tiempo, ¿no? Entonces, si si
+038:05 tú eres el dueño de un negocio, ya sabes
+038:06 que en 10 años la mitad del comercio,
+038:08 una de cada dos ventas van a ocurrir
+038:11 en en medios eh
+038:13 eh digitales, ¿por qué no empezar hoy?
+038:14 ¿Por qué no ir preparándote hoy para esa
+038:16 realidad?
+038:18 ¿Por qué crees que se resiste la gente,
+038:20 Santi, si ya saben eso como oh, lo
+038:22 digital es lo de hoy, una de cada dos
+038:24 ventas va a ser el futuro." Y lo sabes,
+038:26 pero no haces nada, ¿por qué crees que
+038:28 sea? Buena pregunta. Creo que es difícil
+038:31 romper los hábitos, ¿no? Estamos muy
+038:32 acostumbrados a el comienzo de nuestra
+038:35 semana, el lunes a la mañana y tenemos
+038:37 que hacer todas nuestras rutinas,
+038:38 nuestras tareas y muchas veces estamos
+038:40 más preocupados en
+038:42 en poder resolver lo que es urgente hoy,
+038:44 nos cuesta ocuparnos de lo que es
+038:45 importante
+038:47 mañana.
+038:48 Eh, por eso creo que es muy importante
+038:50 ser disciplinado y poder
+038:52 manejar bien nuestra agenda. Eh, y
+038:54 cuando planeamos nuestra semana,
+038:57 eh, por ahí el 80% de nuestro tiempo,
+038:59 nuestra energía tiene que estar puesto
+039:00 en que nuestra operación de hoy
+039:01 funcione, pero tenemos que dedicar un
+039:03 15, 20% de nuestro tiempo a pensar un
+039:05 poco más allá de la semana que viene,
+039:07 ¿no? De cómo va a ser, qué va a pasar el
+039:09 año que viene, qué va a pasar el
+039:10 siguiente, qué va a pasar en 10 años.
+039:12 Tal vez 10 años es un periodo muy
+039:13 lejano, pero digo, eh, a mí me gusta
+039:16 mucho
+039:18 una frase que creo que es de Jeff Bezos,
+039:20 no no no recuerdo exactamente cómo dice,
+039:21 pero dice,
+039:22 eh,
+039:24 "Yo no sé qué es lo que va a cambiar en
+039:26 los próximos 10 años,
+039:28 pero sí sé qué es lo que no va a
+039:29 cambiar."
+039:30 Entonces, estoy seguro que la gente va a
+039:32 querer productos más baratos, eso no va
+039:34 a cambiar.
+039:35 Estoy seguro que la gente va a querer
+039:36 que le entreguen los productos más
+039:37 rápido, eso no va a cambiar. Entonces, a
+039:39 veces es enfocarse un poco en las cosas
+039:40 que sabemos que
+039:42 que no van a cambiar. Ya tenemos
+039:43 claridad hoy que a la gente le gusta lo
+039:45 digital y cada vez más.
+039:46 En 10 años, eh, yo creo que se viene.
+039:49 Entonces, eso es una inversión de tiempo
+039:50 y de dinero muy aconsejada.
+039:54 Creo que es una, creo que es la
+039:56 mentalidad a largo plazo, ¿no?
+039:58 Que cuesta mucho trabajo, sobre todo en
+040:00 el latino.
+040:01 En, sí, en, eh, en, eh, quita.
+040:05 Oye, Santi, si si nos vamos a, fíjate
+040:07 que a mí me me ha pasado en diferentes
+040:09 momentos,
+040:10 eh, a varios socios y creo que también a
+040:13 mucha gente que nos escucha en la
+040:14 audiencia,
+040:16 ¿cómo le hiciste tú para desbloquear esa
+040:19 mentalidad vamos a llamarle mentalidad
+040:21 de abundancia, ¿no? De la primera ronda
+040:23 de capital que tuviste cuando estabas
+040:25 más chavo, a ahorita que mencionabas 500
+040:27 millones de dólares, ¿cómo ha venido
+040:29 evolucionando?
+040:31 ¿Cómo le hiciste tú? ¿Te costó trabajo
+040:34 en cuanto a decir
+040:36 empezar a pensar en no en cientos, no en
+040:40 miles, no en millones, sino en miles de
+040:43 millones empezar a pensar en grande en
+040:46 cuanto a temas económicos o para ti fue
+040:48 algo muy normal.
+040:50 Mira, es una pregunta muy buena y creo
+040:52 que es un arma de doble filo, ¿no?
+040:53 Porque
+040:55 eh
+040:57 por un lado tú no quieres em
+041:00 tener la cabeza tal vez
+041:03 entre comillas, no sé si llamar cabeza
+041:05 pequeña, porque la verdad es que
+041:06 nosotros siempre soñamos muy grande
+041:08 desde el principio
+041:10 pero sí cuidamos
+041:11 mucho cada centavo literal
+041:14 y con una compañía que crece rápido y
+041:16 que tiene presupuesto, tal vez no tiene
+041:18 sentido
+041:20 andar dando el control de todas las
+041:21 filas de los costos. Por otro lado
+041:24 es muy fácil, muy muy fácil entrar en
+041:27 una mentalidad de desperdicio, es
+041:29 extremadamente sencillo
+041:31 soltar las riendas a la compañía y que
+041:33 se empiecen a hacer iniciativas, sobre
+041:36 todo en una escala ya mayor, ¿no?
+041:37 Distinto es cuando sos de
+041:39 tienes 20, 30, 40, 50 personas, eso es
+041:41 una cosa pero ya cuando estamos hablando
+041:43 de centenas o de miles
+041:45 es muy fácil que las áreas empiecen a
+041:47 desperdiciar el dinero y nadie lo hace
+041:49 con mala intención, todo el mundo cree
+041:51 que está trabajando en cosas importantes
+041:53 Sí. pero cuando tú miras objetivamente
+041:55 la la cómo tu capital está alocado en
+041:57 distintas iniciativas, geografías,
+041:59 etcétera, es muy fácil que no esté
+042:01 inteligentemente alocado.
+042:03 Eh y te digo que
+042:05 creo que para nosotros, respondiendo a
+042:06 tu pregunta, creo que para nosotros
+042:08 fue más o menos natural porque en
+042:11 general fue un crecimiento
+042:13 en el tiempo, no es que o sea fuimos
+042:15 viviendo distintas etapas y en cada
+042:17 etapa íbamos creciendo y vamos viendo
+042:19 presupuestos cada vez mayores. Entonces
+042:21 hubo algo algo de gradualismo en ese
+042:23 proceso que nos permitió ir aprendiendo.
+042:25 Pero el día de hoy, si yo tengo que
+042:27 elegir entre mentalidad de abundancia o
+042:29 mentalidad de escasez
+042:31 prefiero más esa mentalidad de escasez
+042:33 realmente, porque creo que cuando por
+042:35 más que uno tenga mucho dinero en el
+042:36 banco es muy fácil desperdiciarlo si no
+042:38 es si no es muy muy
+042:41 disciplinado y es muy fácil
+042:43 indisciplinarse.
+042:45 Dice mi socio gastar dinero es bien
+042:47 fácil y es bien sencillo.
+042:50 Sí.
+042:51 Así es. Invertir correctamente es es
+042:55 ¿Cómo cómo fue el cómo fue el proceso de
+042:57 encontrar a tus socios ideales para
+042:59 Tienda Nube, para este proyecto?
+043:02 Mira, mis socios
+043:03 iniciales, los cofundadores, eh
+043:07 empezó más como un grupo de amigos si se
+043:09 quiere, ¿no? Un grupo de amigos de la
+043:10 universidad que decidieron emprender
+043:12 juntos.
+043:13 Eh esas dinámicas de equipo fueron
+043:15 cambiando, entonces uno de los socios se
+043:18 fue hace algunos años, eh
+043:20 eh otro de los socios tomó
+043:22 responsabilidades que no tienen tanto
+043:23 que ver con el liderazgo, sino que se
+043:24 dedica más a a tareas específicas de
+043:27 programación. Cada uno fue acomodándose
+043:29 en su
+043:30 en su lugar y después fueron viniendo
+043:33 si se quiere nuevos socios, ¿no? Por por
+043:35 llamarlos así, o sea nuevos nuevos
+043:36 gestores, nuevos líderes
+043:38 que más allá de los inversores, digo,
+043:40 este nuevos profesionales, nuevos
+043:43 ejecutivos que fuimos integrando eh en
+043:47 en los últimos años.
+043:48 Creo que fue interesante a nivel
+043:50 cultural ver cómo
+043:52 pasamos de ser un grupo de amigos
+043:54 que le gustaba trabajar juntos a
+043:55 nosotros mismos ir profesionalizándonos
+043:58 y distribuyéndonos roles
+044:00 pero todavía con una cultura muy coesa y
+044:02 muy
+044:03 eh si se quiere muy eh
+044:06 eh no me la palabra.
+044:09 Eh, la misma.
+044:11 Para luego una cultura un poco más eh
+044:13 variada, con con profesionales
+044:15 distintos, más diversos, otros perfiles.
+044:16 Al principio éramos todos eh hombres de
+044:19 Argentina, de la misma universidad. Sí.
+044:22 Hoy tenemos, no sé, nuestra líder de de
+044:24 people es una mujer de Grecia que vive
+044:26 en San Pablo. Este, tenemos ejecutivos
+044:29 en Brasil, tenemos ejecutivos en México.
+044:31 Fue fue creándose una una variedad de de
+044:35 de roles y perfiles bien interesantes.
+044:37 ¿Tú dónde estás de base actualmente?
+044:41 Yo estoy en Buenos Aires, en Argentina.
+044:43 ¿Nunca te moviste en estos 10 años?
+044:46 Al principio pasé mucho mucho tiempo en
+044:49 San Pablo, eh más o menos un
+044:51 un año y medio que estaba
+044:54 te diría mmm más de la mitad de mi
+044:55 tiempo allá, no no no formalmente
+044:57 viviendo, pero tres cuartos de mi tiempo
+044:59 allá.
+045:00 Este, y después estuve en Argentina,
+045:03 pero bueno, mi día a día tiene mucho
+045:04 viaje, ¿No? Ahora en
+045:07 eh en un mes y medio voy a estar en en
+045:09 México, luego estoy en Brasil, luego
+045:11 vuelvo a estar en Brasil, o sea,
+045:13 Brasil voy varias veces al año, México
+045:15 un poquito menos, Estados Unidos también
+045:17 un poquito menos, pero en general
+045:18 estamos siempre moviéndonos.
+045:22 ¿Por qué te mueves tanto dentro de
+045:26 dentro de vuelos y de viajes? ¿Cuál es
+045:27 tu función?
+045:28 Nuestro equipo ejecutivo está
+045:29 distribuido. Sí. Entonces, eh entonces
+045:32 ya de por sí para vernos en persona nos
+045:34 tenemos que juntar en algún lado. Eh y
+045:37 siempre siempre que o sea, creemos que
+045:39 sigue teniendo mucho valor el trabajo
+045:40 presencial. Si bien no lo forzamos, o
+045:42 sea, la compañía opera de manera remota,
+045:45 eh opera todo a través de de
+045:47 videoconferencias, pero que le vemos
+045:49 mucho valor a juntarnos
+045:51 eh con alguna formalidad. Últimamente lo
+045:53 que estamos haciendo son reuniones, de
+045:55 depende, pero todo el equipo junto
+045:57 alrededor de cada tres meses, pero
+045:59 después instancias
+046:01 individuales eh se hacen en el medio,
+046:03 ¿no?
+046:04 Entonces, con los que tenemos los de
+046:05 Buenos Aires por ahí nos juntamos un
+046:06 poco más frecuentemente, los que están
+046:08 en San Pablo siempre vienen a Buenos
+046:09 Aires, los que estamos en Buenos Aires
+046:10 siempre vamos a San Pablo, entonces ese
+046:11 tránsito es medio natural, porque
+046:13 también todos tenemos equipos cruzados,
+046:15 o sea, yo tengo gente que está en mi
+046:17 equipo y vive en San Pablo, pero gente
+046:18 de mi equipo que está en San Pablo tiene
+046:19 gente en Buenos Aires,
+046:21 etcétera. Y ahora la operación de México
+046:23 es más es más reciente, la abrimos hace
+046:24 unos 18 meses, hay unas 50 personas en
+046:26 México,
+046:27 eh y está empezando a ser como un tercer
+046:29 polo de
+046:31 de talento, donde también estamos
+046:32 estamos viajando. Y entonces los
+046:33 objetivos son siempre estar
+046:35 eh con los eh básicamente creemos que la
+046:37 calidad de las interacciones
+046:38 presenciales son mayores o superiores a
+046:39 las
+046:41 a las que ocurren por por Zoom o por
+046:42 Hangouts, y nos conocemos más y existen
+046:45 espacios informales que salen más allá
+046:47 de la hora de conversación, ¿viste?
+046:48 Puedes ir a ir a almorzar, a cenar,
+046:50 creemos que se aprende mucho.
+046:52 Eh se se se conecta mucho la gente.
+046:55 ¿Cada cuánto tratan de juntarse todos?
+046:57 Formalmente lo hacemos eh más somos
+047:00 cinco veces al al año. A todos me
+047:02 refiero a mi equipo directo, ¿no? Al
+047:03 equipo ejecutivo. Sí. Eh eh
+047:06 no no es que juntamos a 750 personas
+047:10 cinco veces al año. De hecho, eso
+047:11 todavía no lo hemos hecho nunca, este,
+047:13 juntar literalmente a todo el mundo no
+047:15 lo hemos hecho nunca, sí hacemos algunas
+047:16 reuniones con por ahí con con líderes
+047:19 del del siguiente nivel. ¿Qué sigue para
+047:21 Tienda Nube? ¿Qué sigue para ti, Santi?
+047:23 ¿Cómo ves el
+047:25 ¿Cómo ves el futuro?
+047:26 Vuelvo a conectar con esta idea de que
+047:28 el 50 60% del comercio electrónico va a
+047:31 estar online,
+047:32 eh
+047:34 y las grandes marcas
+047:36 eh los grandes marketplaces ya están
+047:38 online hoy. Entonces, creemos que gran
+047:40 parte de ese crecimiento va a venir de
+047:41 los
+047:42 pequeños negocios, de los emprendedores,
+047:44 de las emprendedoras, de las de los
+047:45 negocios familiares.
+047:47 Y la próxima década se trata de lo mismo
+047:50 que se trató la primera década, se trata
+047:51 de apoyar a este a este perfil de de
+047:55 pyme
+047:56 a que haga su salto de crecimiento.
+047:58 Para ser más concreto,
+048:00 tenemos mucha innovación en lo que es la
+048:02 parte de tiendas en línea, estamos
+048:03 lanzando
+048:05 varios productos que tienen que ver con
+048:06 aumentar las
+048:07 las conversiones de compra en los
+048:09 sitios, tenemos muchos lanzamientos de
+048:11 herramientas de gestión para gestionar
+048:14 operaciones más complejas con con
+048:16 múltiples depósitos, para darte un
+048:18 ejemplo, nuevas herramientas
+048:19 promocionales, o sea, mucha mucha
+048:21 inversión en lo que es nuestro producto
+048:23 y después tenemos una serie de productos
+048:24 nuevos que estamos lanzando
+048:26 que tienen que ver con
+048:28 procesamiento de pagos y envíos, son dos
+048:30 áreas que para nosotros son
+048:31 estratégicas, estamos lanzando
+048:33 soluciones propias.
+048:34 Y por último, y algo que no te conté,
+048:36 pero es interesante destacar, es que
+048:37 Tienda Nube para nosotros es
+048:39 lo que llamamos una plataforma.
+048:41 Es no solo nosotros lo desarrollamos,
+048:43 sino que hay terceros que desarrollan.
+048:46 Nosotros lo que hacemos es desarrollamos
+048:48 funcionalidades que resuelven
+048:50 una gran parte de las necesidades de
+048:51 nuestros clientes,
+048:52 pero hay miles de necesidades que
+048:54 nosotros nunca vamos a poder resolver
+048:55 solos. Lo que hacemos es a través de lo
+048:57 que se llaman las APIs o Apis, abrimos
+049:00 el acceso a que otras compañías que
+049:03 hacen otro tipo de cosas, herramientas
+049:04 digitales, herramientas de facturación,
+049:07 etcétera, se puedan conectar a nuestro a
+049:10 nuestro ecosistema.
+049:11 De hecho, funciona muy parecido al no sé
+049:13 si tú usas o iPhone o Android, pero
+049:15 funciona muy parecido con lo que es un
+049:16 App Store o un Play Store. Hoy Tienda
+049:18 Nube tiene su plataforma, pero tenemos
+049:19 300 aplicaciones que las construyeron
+049:21 terceros que tú puedes instalar a tu
+049:23 tienda aplicaciones de terceros y eso
+049:25 hace que tu tienda sea más
+049:27 más robusta, con más herramientas.
+049:31 Okay.
+049:32 Oye, este, si a mí me gusta mucho hacer
+049:35 esta metáfora con con personas como tú
+049:38 que realmente, yo le llamo en mis
+049:40 términos, que la han sacado del parque,
+049:42 para preguntarle no sus aciertos, porque
+049:45 es claro que has tenido muchos aciertos,
+049:47 sino tus errores principales y tú
+049:50 regresaras,
+049:52 le prendieras la máquina del tiempo con
+049:54 el conocimiento que tienes ahora
+049:57 hace 10 años cuando estabas empezando
+049:59 con Tienda Nube
+050:00 ¿qué te dirías en en un minuto? ¿Qué no
+050:03 qué no
+050:04 qué no error qué no tienes que cometer?
+050:07 Aunque aunque yo sé que la gente siempre
+050:09 dice comete los errores más rápido para
+050:12 que aprendas y en los errores no tenemos
+050:14 crecimiento pero pero es una metáfora
+050:16 para entender
+050:18 en dónde estuvo el crecimiento.
+050:20 Mira, creo que los errores más grandes
+050:22 yo siempre los asocio a
+050:24 decisiones estratégicas equivocadas.
+050:27 Porque después hay muchos errores que
+050:28 tienen que ver con la ejecución, por ahí
+050:30 con la selección de una persona, por ahí
+050:32 con no sé, no haber hecho un despido a
+050:34 tiempo, con pero creo que los errores
+050:36 más grandes los más costosos son con
+050:38 decisiones estratégicas equivocadas.
+050:41 Y en este caso te diría hay tres
+050:42 iniciativas que hoy estamos
+050:44 desarrollando y que son muy importantes
+050:45 que creo que las tendríamos que haber
+050:46 hecho antes.
+050:47 Eh te y te voy a dar eh tal vez este el
+050:50 ejemplo para mí más icónico de todas. Yo
+050:52 creo que el desarrollo de México lo
+050:54 tendríamos que haber empezado a la par
+050:56 con el Brasil. O sea, en Argentina
+050:58 empezamos en el 2010
+051:00 y en Brasil empezamos en 2011
+051:01 inmediatamente después. 2012 o 2011
+051:04 tendríamos que haber empezado a
+051:05 desarrollar el mercado de México.
+051:07 Eh y empezamos mucho más tarde,
+051:09 empezamos alrededor del año 2020.
+051:11 Eh hoy tenemos ya 2000 negocios en
+051:14 México, 2000 marcas. Tal vez tendríamos
+051:16 20000, 25000 si hubiésemos empezado eh
+051:19 una década antes. Entonces así como como
+051:22 ese es ese error creo que hubo otras
+051:26 otras grandes iniciativas que las
+051:27 empezamos tarde
+051:29 y y si pudiese volver al pasado diría eh
+051:32 tal vez menos plata y energía o foco en
+051:35 en algunas batallas que creíamos que
+051:37 eran importantes y no lo eran y más más
+051:38 foco en estas grandes iniciativas de
+051:41 de mucho aporte estratégico.
+051:43 Esa sería una. ¿Cuáles son las otras dos
+051:45 que mencionaste?
+051:46 Eh bueno, todo lo que te contaba de que
+051:48 Tienda Nube es una plataforma y que hay
+051:50 terceros que se pueden conectar, eso
+051:52 empezamos a desarrollarlo
+051:54 con seriedad y con fuerza en algún
+051:55 momento entre el año 2017 y 18,
+051:58 pero la idea la teníamos desde mucho
+051:59 antes. Eh, y ya habíamos empezado en el
+052:02 2014 2015 con esto, pero nunca le dimos
+052:06 fuerza realmente. O sea, hicimos
+052:08 experimentos y demás, teníamos la idea,
+052:10 pero no terminamos de entender bien su
+052:11 impacto estratégico
+052:13 y lo terminamos de entender bien creo yo
+052:16 2017 y 18, ahí fue cuando empezamos a
+052:19 invertir realmente en serio. Me hubiera
+052:20 encantado poder
+052:21 hacerlo antes y hoy tenemos 300
+052:24 aplicaciones,
+052:25 tal vez tendríamos de vuelta eh 1,000 o
+052:28 3,000, ¿no? Si hubiésemos empezado
+052:29 antes.
+052:30 Y la otra tiene que ver con nuestra
+052:31 solución de pagos. Nosotros hoy tenemos
+052:33 en Brasil una solución de pagos propia
+052:35 que también habíamos intentado lanzar en
+052:37 2015 sin éxito y después la
+052:39 la básicamente la frenamos y la volvimos
+052:42 a lanzar de nuevo con éxito en 2021
+052:45 y ya procesa
+052:47 eh, o sea, de las ventas totales que
+052:49 ocurren en Tienda Nube, esto es un dato
+052:50 que no te compartí, pero se procesa más
+052:52 de 1,000 millones de dólares por año,
+052:54 esta solución ya está procesando
+052:56 casi un 10% de esas ventas. Para
+052:58 nosotros es una fuente de ingresos
+053:00 adicional y es un mejor servicio para
+053:01 nuestro
+053:03 para nuestro cliente, más integrado. Y y
+053:05 creo que también si hubiésemos empezado
+053:07 antes, por ahí hoy en lugar de estar
+053:08 procesando el 10% de nuestro volumen,
+053:10 estaríamos procesando el 20 o 25, ¿no?
+053:13 Entonces, son como lugares, si yo
+053:14 pudiese volver y hacer como una
+053:16 replanificación estratégica,
+053:18 por ahí eh alocaría el capital, la
+053:21 energía, el tiempo de manera
+053:23 diferente.
+053:24 ¿Por qué crees que en ese momento no
+053:26 tomaste esas decisiones de de expansión?
+053:29 Creo que tal vez las iniciativas
+053:31 parecían
+053:33 eh
+053:35 No sé, es una buena pregunta, ¿no?
+053:36 Porque uno siempre cree que está
+053:37 haciendo lo correcto, pero
+053:38 Sí.
+053:40 Que creo que tiene que ver con el tema
+053:41 de con hablábamos al principio del del
+053:43 del largo plazo, creo que es creo que a
+053:44 veces es cuestión de simplemente frenar,
+053:47 parar la pelota, salir un poco del del
+053:49 día a día y tratar de pensar
+053:51 eh es eso, creo que ese pensamiento a
+053:53 largo plazo, creo que que en su momento
+053:55 tal vez nos concentramos demasiado en
+053:58 asuntos de día a día que nos nos
+053:59 cegaron, nos nublaron la posibilidad de
+054:01 ver
+054:02 que había ciertos ciertos lugares donde
+054:04 no estábamos alocando energía y
+054:05 tendríamos que haberlo hecho. Yo creo
+054:06 que es eso, creo que es eso.
+054:08 Hoy tratamos de ser más disciplinados
+054:10 con eso, hoy hoy somos más disciplinados
+054:11 en el sentido de que
+054:12 una vez por trimestre
+054:14 frenamos, discutimos eh sobre
+054:17 diferenciación, sobre estrategia,
+054:19 tratamos de mirar tendencias, tratamos
+054:21 de entender cómo va a cambiar el mundo o
+054:23 de cómo no va a cambiar el mundo, o sea,
+054:24 tratamos de ser más diligentes
+054:26 eh con esa planificación. Igual la
+054:29 verdad que es difícil, ¿no? Porque si
+054:31 nadie tiene la bola de cristal. Este hay
+054:33 hay hay apuestas que siempre van a salir
+054:35 mal y creo que hay apuestas que sí van a
+054:36 salir bien, pero lo lo que importa es
+054:38 que las que salgan bien vayan repagando
+054:42 todas aquellas que no
+054:44 que no salieron bien.
+054:46 Me encanta eso, tocaste una palabra bien
+054:48 importante, diferenciación.
+054:52 ¿Qué qué sientes tú que hace diferente a
+054:54 Tienda Nube de los demás, Santi?
+054:57 ¿Por qué son diferentes? Nos siempre nos
+054:59 intentamos posicionar en la intersección
+055:01 de dos mundos, si se quiere, que es eh
+055:04 el mundo de la tecnología de primera
+055:05 punta.
+055:07 Entonces creemos que hoy tenemos una
+055:08 plataforma que no tiene nada que
+055:10 envidiar a
+055:12 a las grandes plataformas que uno
+055:15 normalmente ve países como Estados
+055:17 Unidos o como Europa, pero a su vez
+055:21 es una plataforma que entiende la
+055:23 realidad de cada país en la que opera,
+055:25 ¿no? Entonces eh nuestro equipo de
+055:28 México entiende de México y nuestro
+055:30 equipo de Argentina entiende de
+055:31 Argentina, nuestro equipo de Brasil
+055:32 entiende de Brasil y en esa intersección
+055:34 creo que logramos mostrar eh una
+055:36 tecnología que es muy diferenciada y que
+055:38 es muy buena eh sin duda es la la la
+055:41 mejor a nivel local pero con un con un
+055:42 soporte y una atención al cliente que te
+055:45 habla en tu idioma local a través de
+055:47 WhatsApp por teléfono y no no a través
+055:50 de un call center en Estados Unidos
+055:52 donde nadie entiende lo que
+055:54 lo que está pasando con tu negocio con
+055:56 tu día a día, ¿no? Entonces te diría que
+055:57 es como esa creo que esa intersección es
+055:59 lo que nos hace
+056:00 diferentes.
+056:02 Okay. Oye Santi, para terminar la la
+056:06 entrevista, fíjate que hay una pregunta
+056:08 que me gusta hacerle siempre a mis
+056:09 invitados
+056:11 eh
+056:12 que habla mucho de tu esencia, de tu
+056:13 persona. Yo creo que no tendrías
+056:16 te lo dije al principio, ¿no? Fondo
+056:17 antes que forma, no tendrías
+056:20 un negocio tan exitoso, una startup tan
+056:23 tan próspera si tu persona no está bien
+056:25 o si tú no te enfocas en ti, ¿no?
+056:28 Si metafóricamente hablando, si fuera tu
+056:31 último día en este mundo
+056:33 fuera tu última cena
+056:35 y pudieses escoger solamente una persona
+056:38 viva o muerta, solo una persona, no dos,
+056:40 no tres, ¿con quién te gustaría cenar y
+056:43 por qué?
+056:45 ¿Con quién cenarías Santi?
+056:47 no tiene no tiene solución esa pregunta.
+056:50 Sí tiene.
+056:52 Automáticamente pienso en mis hijas que
+056:54 son dos
+056:55 y que no me escuche mi mujer. Okay.
+056:59 Eh
+057:01 ¿Qué les dirías?
+057:03 Me da vergüenza decir esto en el podcast
+057:05 pero
+057:06 no sé, les diría que las que que las amo
+057:08 muchísimo y que
+057:12 que sean auténticas
+057:14 que
+057:16 que sean verdaderas con consigo mismas,
+057:19 que sigan sus pasiones pero que traten
+057:21 de hacerlo con los pies en la tierra.
+057:25 Eh
+057:27 Y bueno, las
+057:29 otras cosas te las cuento fuera de la
+057:31 grabación, ya me da vergüenza. Okay.
+057:34 Sí, eh eh eres un gran ser humano, esta
+057:36 pregunta no falla, se ve la esencia.
+057:38 Va, yo escogería también a mis hijas,
+057:40 Santi. A mí nunca me han hecho esa
+057:42 pregunta en ninguno de los podcast que
+057:44 me han invitado, pero
+057:46 pero yo hubiera yo hubiera escogido
+057:47 una sola persona. Yo yo contestaría, es
+057:50 más fácil hacer las preguntas que
+057:51 contestarlas, ¿no? Pero yo contestaría
+057:53 lo mismo que tú, con mis hijas.
+057:55 Y y y prácticamente respondería lo mismo
+057:58 que tú, que vivan la vida en sus
+057:59 términos y que sean auténticos.
+058:01 Santi, pues mira,
+058:03 que este es me dejo como como
+058:05 sentimientos encontrados, eh una
+058:07 entrevista
+058:09 digital, espero que cuando vaya yo a
+058:11 Argentina, cuando vengas a México,
+058:14 coincidamos, nos tomemos un café, una
+058:16 comida y este y podamos podamos conectar
+058:19 de manera física. Agradezco tu tiempo,
+058:22 eh tu sinceridad, tu apertura para
+058:24 contestar todas las respuestas.
+058:26 Si si alguien quiere saber más
+058:29 de Tienda Nube, quiere
+058:32 empezar con su con su tienda en línea,
+058:35 ¿dónde te puede buscar?
+058:37 ¿Qué datos quieres dejar?
+058:39 Mi mail es santiago@tiendanube.com,
+058:42 es muy sencillo. Eh yo respondo siempre
+058:46 todos los emails, a veces tardo más, a
+058:48 veces tardo menos, a veces le pido a mi
+058:50 equipo
+058:51 eh o delego en mi equipo, dependiendo de
+058:53 qué se trate, pero pero me pueden
+058:55 escribir directamente.
+058:57 Okay. Bueno, pues ya saben, le mandan un
+059:00 un un mensajito, un correo de mi parte,
+059:02 Santi. ¿Algo más que quieras aportar,
+059:04 algo que no te haya preguntado, que te
+059:06 gustaría que la audiencia supiera de ti?
+059:09 No, la verdad es que creo que
+059:12 que tocamos eh un montón de temas, ¿no?
+059:14 Eh personales, de la compañía, de la
+059:17 historia, así que simplemente
+059:19 agradecerte, Jorge, por por el tiempo,
+059:21 por el espacio, por por la oportunidad
+059:23 de contar esta historia.
+059:25 Eh eh y la verdad que estamos muy
+059:27 entusiasmados con con México, es un país
+059:30 eh muy muy eh emprendedor y creemos que
+059:34 Latinoamérica tiene eso en común, ¿no?
+059:36 Creo que hay tenemos muchas diferencias
+059:38 culturales, pero también tenemos en
+059:40 común que todos nos ha tocado vivir a
+059:42 Brasil, Argentina, México, Colombia, son
+059:44 todos países que han atravesado
+059:46 contextos históricamente desafiantes y
+059:49 que eso ha hecho que que digamos los
+059:52 pueblos sean pueblos emprendedores en
+059:54 naturaleza y Tienda Nube tiene todo que
+059:57 ver con esta idea de de emprender, así
+059:59 que muy entusiasmados de estar pudiendo
+060:01 crecer en México y mmm y y de compartir
+060:05 la historia en en tu podcast.
+060:08 Santi, pues, me despido, te mando un
+060:10 fuerte abrazo buena sinergia, que sigan
+060:13 los éxitos y este
+060:16 y nos vemos. Saludos a la audiencia, ya
+060:18 saben, mándenle un mensaje, recuerden
+060:19 que uno más uno son tres.
+060:22 Nos vemos. La unión hace la fuerza, con
+060:25 trabajo y con sinergia, nuestra
+060:28 filosofía
+060:29 es buscar el bien común, que nada nos
+060:32 detenga, logremos nuestras metas para
+060:36 seguir creciendo, solo faltas tú, uno
+060:40 más uno
+060:41 tres, súbete al mismo tren,
+060:45 de esfuerzo, lealtad, de unidad,
+060:48 abre tus alas, ve, no existen límites,
+060:53 unidos se puede lograr.
